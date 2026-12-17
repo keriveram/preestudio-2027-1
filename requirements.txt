@@ -1,0 +1,15 @@
+# Sitio (Jupyter Book 1.x) y diagramas
+jupyter-book==1.0.4.post1
+sphinxcontrib-mermaid>=0.9
+
+# Cuadernos: cálculo, gráficas y deslizadores
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+ipywidgets>=8.1
+
+# Ejecutar cuadernos localmente (construir.py) y abrirlos en el navegador
+ipykernel>=6.29
+nbclient>=0.10
+nbformat>=5.10
+jupyterlab>=4.1

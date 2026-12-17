@@ -11,20 +11,20 @@ sin marcar**.
 - [x] TEMARIO.md, PROGRESO.md, DECISIONES.md, CLAUDE.md
 
 ## Paso 2 — Esqueleto
-- [ ] Configuración del Jupyter Book (`book/_config.yml`, `book/_toc.yml`), estilos y herramientas de construcción
-- [ ] Workflow de despliegue (`.github/workflows/deploy.yml`), `requirements.txt`, README
-- [ ] Portada: cómo usar el sitio, mapa de conexiones, plan de vacaciones por semanas
-- [ ] Módulo 0 — Diagnóstico general (`modulo0/diagnostico-general`)
-- [ ] Módulo 0 — Python mínimo (`modulo0/python-minimo`)
-- [ ] Módulo 0 — Índice de mini-repasos (`modulo0/repasos/index`)
-- [ ] Mini-repaso: límites
-- [ ] Mini-repaso: derivadas
-- [ ] Mini-repaso: trigonometría
-- [ ] Mini-repaso: álgebra
-- [ ] Mini-repaso: vectores
-- [ ] Mini-repaso: números complejos
-- [ ] Mini-repaso: Newton y energía
-- [ ] Mini-repaso: sistemas lineales y valores propios
+- [x] Configuración del Jupyter Book (`book/_config.yml`, `book/_toc.yml`), estilos y herramientas de construcción
+- [x] Workflow de despliegue (`.github/workflows/deploy.yml`), `requirements.txt`, README
+- [x] Portada: cómo usar el sitio, mapa de conexiones, plan de vacaciones por semanas
+- [x] Módulo 0 — Diagnóstico general (`modulo0/diagnostico-general`)
+- [x] Módulo 0 — Python mínimo (`modulo0/python-minimo`)
+- [x] Módulo 0 — Índice de mini-repasos (`modulo0/repasos/index`)
+- [x] Mini-repaso: límites
+- [x] Mini-repaso: derivadas
+- [x] Mini-repaso: trigonometría
+- [x] Mini-repaso: álgebra
+- [x] Mini-repaso: vectores
+- [x] Mini-repaso: números complejos
+- [x] Mini-repaso: Newton y energía
+- [x] Mini-repaso: sistemas lineales y valores propios
 
 ## Paso 3.1 — Cálculo Integral (`integral/`)
 - [ ] Presentación (`index`)

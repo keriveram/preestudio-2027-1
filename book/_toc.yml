@@ -1,0 +1,18 @@
+# Archivo generado por herramientas/construir.py: edita INDICE allí, no aquí.
+format: jb-book
+root: intro
+parts:
+  - caption: "Módulo 0 · Común (empieza aquí)"
+    chapters:
+      - file: modulo0/diagnostico-general
+      - file: modulo0/python-minimo
+      - file: modulo0/repasos/index
+        sections:
+          - file: modulo0/repasos/limites
+          - file: modulo0/repasos/derivadas
+          - file: modulo0/repasos/trigonometria
+          - file: modulo0/repasos/algebra
+          - file: modulo0/repasos/vectores
+          - file: modulo0/repasos/complejos
+          - file: modulo0/repasos/newton-energia
+          - file: modulo0/repasos/sistemas-valores-propios

@@ -1,0 +1,53 @@
+# Compila el Jupyter Book en cada push y lo publica en GitHub Pages desde main.
+# Para que publique: Settings → Pages → Source: "GitHub Actions".
+name: Construir y publicar el libro
+
+on:
+  push:
+    branches: ["main", "claude/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      # Los cuadernos ya traen sus salidas (execute_notebooks: off): solo se compila el HTML.
+      - name: Compilar el libro
+        run: jupyter-book build book
+
+      - name: Subir el sitio como artefacto de Pages
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: book/_build/html
+
+  publicar:
+    if: github.ref == 'refs/heads/main'
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4
