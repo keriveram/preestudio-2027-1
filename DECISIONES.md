@@ -155,3 +155,6 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 37. **Recuadros de conexión del otro lado.** La U06 enlaza a E&M U10 (escalera LC) sin agregar el recuadro recíproco en E&M U10, para
     no reconstruir una unidad ya cerrada en medio de Oscilaciones; queda para la revisión de cierre. La U07 sí responde a los recuadros
     que ya existían en Vectorial U01 y E&M U12 (el de E&M U12 se responde con el enlace a la U10 de Oscilaciones, que tratará las ondas EM).
+38. **U08A arranca con la cuerda pulsada y sus coeficientes** (como pide FUENTES_UNAL.md) y después generaliza a la serie de Fourier.
+    Incluye como NÚCLEO el tren de pulsos rectangulares y la forma exponencial con el espectro, porque son las clases 12 y 13 del curso
+    real; Parseval queda como PROFUNDIZACIÓN. El recuadro de laboratorio usa la onda cuadrada del generador del Lab 10 pasando por el RC.
