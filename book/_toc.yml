@@ -47,3 +47,6 @@ parts:
       - file: vectorial/u08-divergencia-rotacional
       - file: vectorial/u09-integrales-superficie
       - file: vectorial/u10-stokes-gauss
+      - file: vectorial/formulario
+      - file: vectorial/evaluacion-final
+      - file: vectorial/referencias

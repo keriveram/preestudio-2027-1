@@ -31,7 +31,7 @@ con lo indispensable de cada idea.
 | [U07](u07-green.ipynb) | Teorema de Green | 2 h | 🟡 |
 | [U08](u08-divergencia-rotacional.ipynb) | Divergencia y rotacional | 2.5 h | 🟢 |
 | [U09](u09-integrales-superficie.ipynb) | Superficies paramétricas e integrales de superficie | 3 h | 🟡 |
-| [U10](u10-stokes-gauss.ipynb) | Teoremas de Stokes y de Gauss | 3 h | 🟡 |
+| [U10](u10-stokes-gauss.ipynb) | Teoremas de Stokes y de Gauss | 3.5 h | 🟡 |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
 | [Evaluación final](evaluacion-final.md) | Tipo parcial, con soluciones ocultas | 2 h | — |
 | [Referencias](referencias.md) | Dónde leer cada tema en tus libros | — | — |

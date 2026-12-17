@@ -56,9 +56,9 @@ sin marcar**.
 - [x] U08 Divergencia y rotacional
 - [x] U09 Superficies paramétricas e integrales de superficie
 - [x] U10 Teoremas de Stokes y Gauss
-- [ ] Formulario
-- [ ] Evaluación final
-- [ ] Referencias
+- [x] Formulario
+- [x] Evaluación final
+- [x] Referencias
 
 ## Paso 3.3 — Electricidad y Magnetismo (`em/`)
 - [ ] Presentación (`index`)
