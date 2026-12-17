@@ -88,3 +88,4 @@ parts:
       - file: oscilaciones/diagnostico
       - file: oscilaciones/nivelacion
       - file: oscilaciones/p1-complejos-fasores
+      - file: oscilaciones/p2-edo-segundo-orden

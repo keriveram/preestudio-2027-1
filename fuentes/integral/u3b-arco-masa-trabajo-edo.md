@@ -220,8 +220,12 @@ interact(dibujar_enfriamiento, k=FloatSlider(min=0.01, max=0.2, step=0.002, valu
          T0=FloatSlider(min=10, max=100, step=1, value=90), h=FloatSlider(min=0.5, max=15, step=0.5, value=5));
 ```
 
-Si $kh>1$, Euler "se pasa" del ambiente y oscila; si $kh>2$, explota. Esto vuelve a aparecer al
-simular osciladores en Oscilaciones y Ondas.
+Si $kh>1$, Euler "se pasa" del ambiente y oscila; si $kh>2$, explota.
+
+> 🔗 **Conexión con Oscilaciones y Ondas.** Con un oscilador ($\ddot x=-\omega^2x$) Euler es todavía peor:
+> la energía crece en cada paso por un factor $1+\omega^2h^2$, con **cualquier** $h$. El
+> [pre-módulo P2 de Oscilaciones](../oscilaciones/p2-edo-segundo-orden.ipynb) lo demuestra y muestra los
+> remedios: Euler-Cromer y Runge-Kutta (`solve_ivp`).
 
 ## 6. Teorema de Pappus y la trompeta de Gabriel · 🔵 PROFUNDIZACIÓN
 

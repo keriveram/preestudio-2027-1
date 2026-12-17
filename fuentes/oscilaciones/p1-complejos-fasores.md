@@ -37,6 +37,9 @@ $$
 e^{i\theta}=\cos\theta+i\sin\theta,\qquad\cos\theta=\frac{e^{i\theta}+e^{-i\theta}}{2},\qquad\sin\theta=\frac{e^{i\theta}-e^{-i\theta}}{2i}.
 $$
 
+> 🔗 **Conexión con Cálculo Integral.** La fórmula de Euler no es una definición caída del cielo: sale de sumar las series de Taylor de
+> $e^x$, $\cos x$ y $\sin x$ con $x=i\theta$, como se hace en la [U5B de Integral](../integral/u5b-potencias-taylor.ipynb).
+
 ### Ejemplo 1 (identidades gratis)
 
 $e^{i(a+b)}=e^{ia}e^{ib}$. Desarrollando las dos partes y comparando reales e imaginarias:
