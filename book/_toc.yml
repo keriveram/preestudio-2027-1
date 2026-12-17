@@ -68,3 +68,4 @@ parts:
       - file: em/u08-biot-savart-ampere
       - file: em/u09-induccion
       - file: em/u10-circuitos-rl-lc-rlc
+      - file: em/u11-materiales-magneticos
