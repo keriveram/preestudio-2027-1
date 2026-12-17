@@ -110,3 +110,4 @@ parts:
       - file: probabilidad/nivelacion
       - file: probabilidad/u01-conceptos-variables
       - file: probabilidad/u02-descriptiva-una-variable
+      - file: probabilidad/u03-dos-variables-correlacion
