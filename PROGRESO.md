@@ -152,7 +152,7 @@ cuadernos tocados, compilar, anotar en DECISIONES.md qué cambió, commit y push
 Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propia al final del sitio.
 - [x] Presentación (`index`)
 - [x] Diagnóstico (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
-- [ ] Nivelación de entrada (`nivelacion`, incluye mini-kit de EDO)
+- [x] Nivelación de entrada (`nivelacion`, incluye mini-kit de EDO)
 - [ ] U01 Espacio de configuración y ligaduras
 - [ ] U02 Trabajo virtual y principio de D'Alembert
 - [ ] U03 Ecuaciones de Euler-Lagrange (flujo SymPy → animación)

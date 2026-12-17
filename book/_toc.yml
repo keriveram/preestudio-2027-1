@@ -128,3 +128,4 @@ parts:
     chapters:
       - file: analitica/index
       - file: analitica/diagnostico
+      - file: analitica/nivelacion
