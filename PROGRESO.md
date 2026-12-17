@@ -47,7 +47,7 @@ sin marcar**.
 - [x] Presentación (`index`)
 - [x] Mini-diagnóstico (`diagnostico`)
 - [x] U01 Funciones de varias variables y derivadas parciales
-- [ ] U02 Gradiente, derivada direccional y regla de la cadena
+- [x] U02 Gradiente, derivada direccional y regla de la cadena
 - [ ] U03 Máximos, mínimos y multiplicadores de Lagrange
 - [ ] U04 Integrales dobles
 - [ ] U05 Integrales triples y cambio de variables
