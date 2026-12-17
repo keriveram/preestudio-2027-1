@@ -68,7 +68,7 @@ sin marcar**.
 - [x] K2 Kit justo a tiempo: divergencia
 - [x] U02 Ley de Gauss
 - [x] K3 Kit justo a tiempo: integral de línea y gradiente
-- [ ] U03 Potencial eléctrico
+- [x] U03 Potencial eléctrico
 - [ ] U04 Conductores y capacitancia
 - [ ] U05 Dieléctricos
 - [ ] U06 Corriente, resistencia y circuitos DC
