@@ -12,6 +12,15 @@ reemplazar el curso. Todo el contenido es original: no subir PDFs ni material de
 - `PROGRESO.md`: lista de verificación de cada página del sitio.
 - `DECISIONES.md`: decisiones tomadas sin consultar y su razón. Anotar ahí cada nueva decisión.
 
+## Material real de la UNAL (leer antes de escribir o revisar cualquier unidad)
+- `referencias_unal/FUENTES_UNAL.md`: orden, énfasis y estilo de ejercicios de cursos reales de la
+  UNAL (clases de Oscilaciones, complementos de parcial de E&M, bancos de Cálculo Integral). **Manda
+  sobre TEMARIO.md** en orden, énfasis y estilo. Trae ajustes concretos por materia.
+- `referencias_unal/LAB_MEDICIONES_EM.md`: las 12 prácticas del laboratorio de Mediciones
+  Electromagnéticas de Orizo, con resultados y la unidad del sitio a la que corresponde cada una.
+  Recuadros `> 🧪 **Esto lo mediste en el Lab N ...**` y página de cierre `em/laboratorio`.
+- Las unidades escritas antes de que existieran estos archivos se revisan en el Paso 4 de `PROGRESO.md`.
+
 ## Flujo de trabajo (autónomo, sin pedir aprobación)
 1. Si el usuario dice "sigue": leer `PROGRESO.md` y `DECISIONES.md` y continuar desde la primera
    casilla sin marcar.
