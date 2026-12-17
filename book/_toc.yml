@@ -103,3 +103,6 @@ parts:
       - file: oscilaciones/formulario
       - file: oscilaciones/evaluacion-final
       - file: oscilaciones/referencias
+  - caption: "Probabilidad y Estadística"
+    chapters:
+      - file: probabilidad/index
