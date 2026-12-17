@@ -118,7 +118,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] Referencias
 
 ## Paso 3.5 — Probabilidad y Estadística (`probabilidad/`)
-- [ ] Presentación (`index`)
+- [x] Presentación (`index`)
 - [ ] Mini-diagnóstico ampliado (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
 - [ ] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
 - [ ] U01 Conceptos básicos, variables y escalas
