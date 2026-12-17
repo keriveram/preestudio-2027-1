@@ -192,7 +192,8 @@ $$
 \oint_S\mathbf J\cdot d\mathbf a=-\frac{dQ_{\text{enc}}}{dt}\quad\Longleftrightarrow\quad\nabla\cdot\mathbf J+\frac{\partial\rho}{\partial t}=0.
 $$
 
-(La equivalencia es el teorema de la divergencia, [kit K2](kit2-divergencia.ipynb).) En corriente **estacionaria**, $\partial\rho/\partial t=0$ y
+(La equivalencia es el teorema de la divergencia, [kit K2](kit2-divergencia.ipynb); el paso a la regla de los nodos es el ejercicio 7 de la
+[U10 de Vectorial](../vectorial/u10-stokes-gauss.ipynb).) En corriente **estacionaria**, $\partial\rho/\partial t=0$ y
 $\nabla\cdot\mathbf J=0$: la regla de los nodos de Kirchhoff es esta ecuación aplicada a un nodo. Esta misma ecuación es la
 que obligará a Maxwell a agregar la corriente de desplazamiento (U12).
 

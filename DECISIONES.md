@@ -224,3 +224,10 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     Bessel como NÚCLEO y los ejercicios del tubo de órgano y del diapasón de 500 Hz; U10 tiene polarización, Young y N rendijas
     como NÚCLEO, con línea, conductores y guías como PROFUNDIZACIÓN (decisión de la línea 174); U02 tiene el recuadro 🧪 del
     Lab 11 sin copiar los valores incoherentes de L, C y R.
+51. **Paso 4, casilla de Cálculo Vectorial (17 dic 2026).** Taylor de segundo orden en varias variables entra como sección 2
+    (NÚCLEO) de la U03, antes del criterio de la segunda derivada, que lo usa; las secciones siguientes se renumeraron (nadie
+    enlazaba a sus números). Trae dos ejemplos, una figura de error de orden 1 contra orden 2 y los ejercicios 13 y 14 (el 14 es
+    Earnshaw con la traza de la hessiana); los ejercicios 1-12 conservan su número porque Probabilidad U10 cita el 10. El
+    recuadro 🔗 con E&M responde a los enlaces que ya iban de E&M U03 (silla y Earnshaw) y E&M U08 (Helmholtz) hacia
+    Vectorial. Revisión de conexiones: los demás pares Vectorial↔E&M ya eran recíprocos; faltaba la vuelta de E&M U06 a
+    Vectorial U10 (Kirchhoff, ejercicio 7), que se agregó en la sección de continuidad. La U03 pasa de 2.5 h a 3 h.

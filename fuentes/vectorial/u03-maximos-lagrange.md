@@ -1,8 +1,8 @@
 # U03 · Máximos, mínimos y multiplicadores de Lagrange
 
-**Tiempo estimado:** 2.5 h · **Prerrequisitos:** [U02](u02-gradiente-cadena.ipynb) y el
+**Tiempo estimado:** 3 h · **Prerrequisitos:** [U02](u02-gradiente-cadena.ipynb) y el
 [repaso de sistemas y valores propios](../modulo0/repasos/sistemas-valores-propios.ipynb).
-**Al terminar podrás:** encontrar y clasificar los puntos críticos de una función de dos
+**Al terminar podrás:** escribir el desarrollo de Taylor de segundo orden de una función de varias variables, encontrar y clasificar los puntos críticos de una función de dos
 variables, hallar sus extremos absolutos en una región cerrada y acotada, y resolver problemas de
 optimización con restricciones usando multiplicadores de Lagrange.
 
@@ -33,9 +33,73 @@ o donde $\nabla f$ no existe se llaman **puntos críticos**. Ser crítico es nec
 $f(x,y)=x^2+y^2-2x-6y+14$. $\nabla f=(2x-2,\ 2y-6)=\mathbf 0$ en $(1,3)$. Completando cuadrados,
 $f=(x-1)^2+(y-3)^2+4\ge4$: es un mínimo (absoluto) con valor 4.
 
-## 2. Criterio de la segunda derivada · 🟢 NÚCLEO
+## 2. Taylor de segundo orden en varias variables · 🟢 NÚCLEO
 
-En un punto crítico $\mathbf a$, Taylor de segundo orden dice que
+En la [U01](u01-derivadas-parciales.ipynb) el plano tangente aproximó $f$ cerca de $\mathbf a$ con las primeras
+derivadas. El paso siguiente agrega la curvatura, igual que el polinomio de Taylor de grado 2 de una variable,
+$f(a+h)\approx f(a)+f'(a)h+\frac12f''(a)h^2$. Con $\mathbf h=(h,k)$:
+
+$$
+f(\mathbf a+\mathbf h)\approx f(\mathbf a)+\nabla f(\mathbf a)\cdot\mathbf h+\frac12\,\mathbf h^{T}H(\mathbf a)\,\mathbf h
+=f+f_xh+f_yk+\frac12\left(f_{xx}h^2+2f_{xy}hk+f_{yy}k^2\right),
+$$
+
+con todas las derivadas evaluadas en $\mathbf a$ y $H$ la **hessiana**, la matriz de segundas derivadas. El término
+cuadrático es una **forma cuadrática**: el mismo objeto de Álgebra Lineal. En tres variables es igual, con $\mathbf h$ de
+tres componentes y $H$ de $3\times3$. Se obtiene aplicando Taylor de una variable a $g(t)=f(\mathbf a+t\mathbf h)$: la regla
+de la cadena de la [U02](u02-gradiente-cadena.ipynb) da $g'(0)=\nabla f\cdot\mathbf h$ y $g''(0)=\mathbf h^TH\mathbf h$. El error es pequeño
+frente a $|\mathbf h|^2$ si las segundas derivadas son continuas.
+
+### Ejemplo A
+
+$f(x,y)=e^x\cos y$ en $(0,0)$: $f=1$, $\nabla f=(1,0)$, $f_{xx}=1$, $f_{xy}=0$, $f_{yy}=-1$. Entonces
+
+$$e^x\cos y\approx1+x+\tfrac12\left(x^2-y^2\right).$$
+
+Es el producto de los Taylor de una variable, $\left(1+x+\frac{x^2}2\right)\left(1-\frac{y^2}2\right)$, sin los términos de orden 3 y 4.
+
+### Ejemplo B (mejorar una cuenta)
+
+$f(x,y)=\sqrt{x^2+y^2}$ en $(3,4)$, donde $f=5$. El gradiente es $\left(\frac35,\frac45\right)$ y
+$H=\frac1{125}\begin{pmatrix}16&-12\\-12&9\end{pmatrix}$. Para $(3.1,\ 3.9)$, con $\mathbf h=(0.1,\,-0.1)$: el plano tangente da $5-0.02=4.98$, y el término
+cuadrático suma $\frac12\cdot\frac{0.49}{125}\approx0.00196$, que da $4.98196$. El valor exacto es $\sqrt{24.82}=4.98197$.
+
+```{code-cell}
+:tags: [hide-input]
+t = np.linspace(-1.2, 1.2, 241)
+u = np.array([2.0, 1.0]) / np.sqrt(5)                      # dirección (2, 1)/√5 desde (0, 0)
+x, y = t * u[0], t * u[1]
+exacta = np.exp(x) * np.cos(y)
+lineal = 1 + x
+cuadratica = 1 + x + 0.5 * (x**2 - y**2)
+fig, axs = plt.subplots(1, 2, figsize=(11, 3.7))
+axs[0].plot(t, exacta, color="k", lw=2, label="exacta: eˣ cos y")
+axs[0].plot(t, lineal, "--", color="C0", label="orden 1 (plano tangente)")
+axs[0].plot(t, cuadratica, "--", color="C1", label="orden 2 (con la hessiana)")
+axs[0].set_xlabel("t, distancia desde (0, 0) en la dirección (2, 1)/√5"); axs[0].set_ylabel("f")
+axs[0].legend(fontsize=9); axs[0].set_title("eˣ cos y a lo largo de una recta", fontsize=10)
+axs[1].semilogy(t[t != 0], np.abs(exacta - lineal)[t != 0], color="C0", label="error de orden 1 (∝ t²)")
+axs[1].semilogy(t[t != 0], np.abs(exacta - cuadratica)[t != 0] + 1e-16, color="C1", label="error de orden 2 (∝ t³)")
+axs[1].set_ylim(1e-5, 1); axs[1].set_xlabel("t"); axs[1].set_ylabel("|error|")
+axs[1].legend(fontsize=9); axs[1].set_title("el término cuadrático achica el error", fontsize=10)
+for ax in axs:
+    ax.grid(alpha=0.3)
+plt.tight_layout(); plt.show()
+```
+
+En un **punto crítico** el término del gradiente desaparece y solo queda la forma cuadrática: eso es lo que usa el
+criterio de la sección siguiente.
+
+> 🔗 **Conexión con Electricidad y Magnetismo.** El potencial de una carga, $V\propto\frac1r$, alrededor del punto
+> $(1,0,0)$ da $\frac1r\approx1-h+h^2-\frac12\left(k^2+l^2\right)$ con $\mathbf h=(h,k,l)$ (ejercicio 14). La hessiana es
+> $\mathrm{diag}(2,-1,-1)$, de traza cero: la traza de la hessiana es $\nabla^2V$, que vale $0$ donde no hay carga. Por eso un
+> potencial electrostático no tiene mínimos en el vacío, y no hay equilibrio estable para una carga: es el teorema de Earnshaw de
+> la [U03 de E&M](../em/u03-potencial.ipynb), y el punto de silla de dos cargas iguales de su simulación. El mismo desarrollo, en
+> una variable, es el de las bobinas de Helmholtz del ejercicio 7 de la [U08 de E&M](../em/u08-biot-savart-ampere.ipynb).
+
+## 3. Criterio de la segunda derivada · 🟢 NÚCLEO
+
+En un punto crítico $\mathbf a$, Taylor de segundo orden (sección 2) dice que
 
 $$
 f(\mathbf a+\mathbf h)\approx f(\mathbf a)+\frac12\,\mathbf h^{T}H\,\mathbf h,\qquad
@@ -96,7 +160,7 @@ plt.tight_layout(); plt.show()
 > positivos, y esos valores propios (con las masas) dan las frecuencias de los **modos normales**
 > de la [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb).
 
-## 3. Extremos absolutos en regiones cerradas y acotadas · 🟢 NÚCLEO
+## 4. Extremos absolutos en regiones cerradas y acotadas · 🟢 NÚCLEO
 
 > **Teorema del valor extremo.** Una función continua en una región **cerrada y acotada**
 > alcanza un máximo y un mínimo absolutos.
@@ -120,7 +184,7 @@ $f=x^2-xy+y^2-x-y$ en el cuadrado $[0,2]\times[0,2]$.
 
 Máximo absoluto $2$ en $(2,0)$ y $(0,2)$; mínimo absoluto $-1$ en $(1,1)$.
 
-## 4. Multiplicadores de Lagrange · 🟢 NÚCLEO
+## 5. Multiplicadores de Lagrange · 🟢 NÚCLEO
 
 Problema: extremos de $f(x,y)$ **sobre la curva** $g(x,y)=c$.
 
@@ -214,7 +278,7 @@ interact(dibujar_lagrange, objetivo=Dropdown(options=list(OBJETIVOS)),
          t=IntSlider(value=20, min=0, max=360, step=1));
 ```
 
-## 5. Dos restricciones y el significado de λ · 🔵 PROFUNDIZACIÓN
+## 6. Dos restricciones y el significado de λ · 🔵 PROFUNDIZACIÓN
 
 Con dos restricciones $g=c_1$, $h=c_2$ (una curva en el espacio), el gradiente de $f$ tiene que
 estar en el plano de $\nabla g$ y $\nabla h$:
@@ -398,6 +462,48 @@ $\sqrt5\sqrt c$, y $\frac{d}{dc}\sqrt{5c}=\frac{\sqrt5}{2\sqrt c}=\frac12$ en $c
 
 </details>
 
+**13 ★★.** **Taylor de segundo orden.** (a) Escribe el desarrollo de orden 2 de $f(x,y)=x\,e^y$ alrededor de $(1,0)$.
+(b) Úsalo para estimar $f(1.1,\ 0.2)$ y compáralo con el plano tangente y con el valor exacto.
+
+<details>
+<summary>Pista 1</summary>
+
+$f_x=e^y$, $f_y=xe^y$, $f_{xx}=0$, $f_{xy}=e^y$, $f_{yy}=xe^y$. Evalúa todo en $(1,0)$ y usa $\mathbf h=(x-1,\ y)$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) $f=1$, $\nabla f=(1,1)$, $H=\begin{pmatrix}0&1\\1&1\end{pmatrix}$: $x\,e^y\approx1+h+k+hk+\frac{k^2}2$ con $h=x-1$, $k=y$.
+(b) Con $h=0.1$, $k=0.2$: el plano tangente da $1.3$ y el orden 2 da $1.3+0.02+0.02=1.34$. El exacto es $1.1\,e^{0.2}=1.3435$: el error baja de
+$0.044$ a $0.004$.
+
+</details>
+
+**14 ★★★.** **Por qué no hay equilibrio electrostático estable.** (a) Para $V=\frac1r$ con $r=\sqrt{x^2+y^2+z^2}$, calcula el gradiente y la
+hessiana en $(1,0,0)$ y escribe el desarrollo de orden 2. (b) Comprueba que la traza de la hessiana vale $0$. (c) Demuestra que, en un punto
+crítico de cualquier $V$ con $\nabla^2V=V_{xx}+V_{yy}+V_{zz}=0$ y hessiana no nula, hay al menos un valor propio positivo y uno negativo, así
+que ese punto es una silla.
+
+<details>
+<summary>Pista 1</summary>
+
+$\partial_x\frac1r=-\frac x{r^3}$ y $\partial_x^2\frac1r=\frac{3x^2-r^2}{r^5}$; las cruzadas son $\frac{3xy}{r^5}$. Para (c): la traza de una matriz simétrica
+es la suma de sus valores propios.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) $V=1$, $\nabla V=(-1,0,0)$, $H=\mathrm{diag}(2,-1,-1)$: $\frac1r\approx1-h+h^2-\frac12\left(k^2+l^2\right)$. (b) $2-1-1=0$. Es lo esperado:
+$\nabla^2\frac1r=0$ lejos de la carga. (c) Los tres valores propios suman $\nabla^2V=0$. Si no son todos cero, alguno es positivo y otro negativo:
+el potencial sube en una dirección y baja en otra, y no hay mínimo. Es el teorema de Earnshaw de la
+[U03 de E&M](../em/u03-potencial.ipynb).
+
+</details>
+
 ## Errores comunes
 
 - **Concluir "mínimo" solo porque $\nabla f=\mathbf 0$.** Puede ser una silla: hay que usar el criterio.
@@ -406,6 +512,7 @@ $\sqrt5\sqrt c$, y $\frac{d}{dc}\sqrt{5c}=\frac{\sqrt5}{2\sqrt c}=\frac12$ en $c
 - **Dividir entre una variable que puede ser 0** al resolver el sistema de Lagrange: perderás
   soluciones. Mejor factorizar.
 - **Leer $D=0$ como "silla".** $D=0$ significa que el criterio no decide.
+- **Olvidar el factor $\frac12$ o el término cruzado** en Taylor de segundo orden: es $\frac12\left(f_{xx}h^2+2f_{xy}hk+f_{yy}k^2\right)$.
 
 ## Quiz
 
@@ -445,6 +552,14 @@ $\sqrt5\sqrt c$, y $\frac{d}{dc}\sqrt{5c}=\frac{\sqrt5}{2\sqrt c}=\frac12$ en $c
 <summary>🃏 Puntos críticos</summary>
 
 $\nabla f=\mathbf 0$ (o no existe). Necesario para un extremo local interior, no suficiente.
+
+</details>
+
+<details>
+<summary>🃏 Taylor de segundo orden</summary>
+
+$f(\mathbf a+\mathbf h)\approx f(\mathbf a)+\nabla f\cdot\mathbf h+\frac12\mathbf h^TH\mathbf h$, con la hessiana $H$ de segundas derivadas en $\mathbf a$. En un punto
+crítico queda solo la forma cuadrática.
 
 </details>
 

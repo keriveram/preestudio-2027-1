@@ -25,7 +25,7 @@ con lo indispensable de cada idea.
 | [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-4 h | 🟢 |
 | [U01](u01-derivadas-parciales.ipynb) | Funciones de varias variables y derivadas parciales | 2.5 h | 🟢 |
 | [U02](u02-gradiente-cadena.ipynb) | Gradiente, derivada direccional y regla de la cadena | 2.5 h | 🟢 |
-| [U03](u03-maximos-lagrange.ipynb) | Máximos, mínimos y multiplicadores de Lagrange | 2.5 h | 🟢 |
+| [U03](u03-maximos-lagrange.ipynb) | Taylor de 2.º orden, máximos, mínimos y multiplicadores de Lagrange | 3 h | 🟢 |
 | [U04](u04-integrales-dobles.ipynb) | Integrales dobles (cartesianas y polares) | 3 h | 🟢 |
 | [U05](u05-triples-cambio-variables.ipynb) | Integrales triples, cilíndricas, esféricas y jacobiano | 3 h | 🟢 |
 | [U06](u06-campos-integrales-linea.ipynb) | Campos vectoriales e integrales de línea | 3 h | 🟢 |

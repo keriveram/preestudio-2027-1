@@ -141,7 +141,7 @@ Hacer después de terminar las cinco materias. En cada casilla: aplicar los ajus
 `FUENTES_UNAL.md` y los recuadros de `LAB_MEDICIONES_EM.md` que correspondan, reconstruir los
 cuadernos tocados, compilar, anotar en DECISIONES.md qué cambió, commit y push.
 - [ ] Cálculo Integral: nueva página U4B Curvas paramétricas + ejercicios tipo banco UNAL en las unidades y en la evaluación final
-- [ ] Cálculo Vectorial: Taylor de 2.º orden en varias variables (NÚCLEO) y revisión de conexiones con E&M
+- [x] Cálculo Vectorial: Taylor de 2.º orden en varias variables (NÚCLEO) y revisión de conexiones con E&M
 - [ ] E&M: recuadros 🧪 del laboratorio en U01-U10 (los que se escribieron sin el archivo) y problemas tipo complemento (cavidad, condensador aislado, carga + resorte en B, Helmholtz)
 - [ ] E&M: página de cierre `em/laboratorio` — "Lo que hicimos en el lab, explicado" (12 prácticas + hilos entre prácticas + simulación RLC con R interna)
 - [ ] E&M: evaluación final con formato de complemento (2-3 problemas largos, uno que cruce materias)
