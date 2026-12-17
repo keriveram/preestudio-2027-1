@@ -60,3 +60,4 @@ parts:
       - file: em/u02-gauss
       - file: em/kit3-integral-linea
       - file: em/u03-potencial
+      - file: em/u04-conductores-capacitancia

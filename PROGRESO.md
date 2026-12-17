@@ -69,7 +69,7 @@ sin marcar**.
 - [x] U02 Ley de Gauss
 - [x] K3 Kit justo a tiempo: integral de línea y gradiente
 - [x] U03 Potencial eléctrico
-- [ ] U04 Conductores y capacitancia
+- [x] U04 Conductores y capacitancia
 - [ ] U05 Dieléctricos
 - [ ] U06 Corriente, resistencia y circuitos DC
 - [ ] U07 Campo magnético y fuerza de Lorentz
