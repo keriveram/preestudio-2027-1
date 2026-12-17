@@ -133,3 +133,4 @@ parts:
       - file: analitica/u02-trabajo-virtual
       - file: analitica/u03-euler-lagrange
       - file: analitica/u04-multiplicadores-disipacion
+      - file: analitica/u05-lagrangiano-em

@@ -76,6 +76,6 @@ verlo en clase.
 - 🔗 **Cálculo Integral:** la longitud de arco de la [U3B](../integral/u3b-arco-masa-trabajo-edo.ipynb) es el funcional de
   la geodésica (U08), y las [curvas paramétricas](../integral/u4b-parametricas.ipynb) dan la cicloide de la braquistócrona.
 - 🔗 **Electricidad y Magnetismo:** la fuerza de Lorentz y los potenciales $\phi$ y $\mathbf A$ (U05) vienen de la
-  [U07](../em/u07-campo-magnetico-lorentz.ipynb) y la [U12](../em/u12-maxwell.ipynb) de E&M.
+  [U07](../em/u07-campo-magnetico-lorentz.ipynb) y la [U08](../em/u08-biot-savart-ampere.ipynb) de E&M.
 - 🔗 **Álgebra Lineal (ya aprobada):** rotaciones como matrices ortogonales, el tensor de inercia y sus ejes principales
   (diagonalizar una matriz simétrica, U15).

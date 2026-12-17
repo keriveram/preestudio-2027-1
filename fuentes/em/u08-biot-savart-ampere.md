@@ -242,6 +242,10 @@ idéntica a la del potencial eléctrico, componente por componente. Para un sole
 $\oint\mathbf A\cdot d\mathbf l=\Phi_B$, por Stokes). En mecánica cuántica eso tiene consecuencias medibles (efecto Aharonov-Bohm):
 $\mathbf A$ resulta más fundamental que $\mathbf B$.
 
+> 🔗 **Conexión con Mecánica Analítica I.** En la [U05 de Analítica](../analitica/u05-lagrangiano-em.ipynb), $\mathbf A$ deja de ser opcional: el
+> lagrangiano de una carga es $L=\frac12mv^2-qV+q\mathbf v\cdot\mathbf A$, y de él sale la fuerza de Lorentz. La fuerza magnética no se puede escribir con $\mathbf B$
+> dentro de un lagrangiano, y el momento que se conserva es $m\mathbf v+q\mathbf A$.
+
 ## Ejercicios
 
 **1 ★.** ¿Qué campo produce un alambre recto muy largo con $25$ A a $5$ cm?

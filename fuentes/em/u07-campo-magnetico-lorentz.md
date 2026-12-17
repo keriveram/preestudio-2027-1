@@ -227,6 +227,10 @@ Con un campo débil ($\omega_c\ll\omega_0$), $\omega_\pm\approx\pm\omega_0-\frac
 explica el efecto Zeeman en los átomos. El método de las raíces de $e^{i\omega t}$ es el de los modos normales de
 [Oscilaciones U03](../oscilaciones/u03-acoplados-modos.ipynb).
 
+> 🔗 **Conexión con Mecánica Analítica I.** En la [U05 de Analítica](../analitica/u05-lagrangiano-em.ipynb) este mismo problema sale del lagrangiano
+> $L=\frac12mv^2-\frac12m\omega_0^2r^2+q\mathbf v\cdot\mathbf A$. En cilíndricas $\varphi$ es cíclica, y lo que se conserva no es el momento angular $mr^2\dot\varphi$ sino
+> $mr^2\dot\varphi+\frac12qBr^2$: los dos modos circulares $\omega_\pm$ salen de una sola ecuación, la de $r$.
+
 En la simulación la partícula sale del origen con velocidad hacia $+x$, así que $\alpha(0)=0$ y $\dot\alpha(0)=1$ (en unidades
 arbitrarias). Prueba $\omega_0=0$ (círculo ciclotrónico que pasa por el origen), $\omega_c=0$ (vaivén sobre el eje $x$), y
 $\omega_0=2$ con $\omega_c=0.3$ (la recta que gira: roseta).

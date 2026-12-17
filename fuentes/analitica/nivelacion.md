@@ -284,8 +284,9 @@ $T=2\sqrt{\frac mk}\int_{-A}^{A}\frac{dx}{\sqrt{A^2-x^2}}=2\sqrt{\frac mk}\,\pi$
 ### 2.6 Fuerza de Lorentz y potenciales (de E&M)
 
 Una carga $q$ en campos $\mathbf E$ y $\mathbf B$ siente $\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B)$ ([U07 de E&M](../em/u07-campo-magnetico-lorentz.ipynb)). La parte magnética es perpendicular a $\mathbf v$
-y no hace trabajo; en un campo uniforme, la carga gira con la frecuencia de ciclotrón $\omega_c=qB/m$. Los campos salen de dos **potenciales**
-([U12 de E&M](../em/u12-maxwell.ipynb)):
+y no hace trabajo; en un campo uniforme, la carga gira con la frecuencia de ciclotrón $\omega_c=qB/m$. Los campos salen de dos **potenciales**: el
+eléctrico de la [U03 de E&M](../em/u03-potencial.ipynb) y el vectorial de la sección 5 de la [U08 de E&M](../em/u08-biot-savart-ampere.ipynb) (el término $-\partial\mathbf A/\partial t$ lo exige la ley
+de Faraday, como se ve en la U05):
 
 $$
 \mathbf E=-\nabla\phi-\frac{\partial\mathbf A}{\partial t},\qquad\mathbf B=\nabla\times\mathbf A .
