@@ -124,7 +124,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U01 Conceptos básicos, variables y escalas
 - [x] U02 Datos de una variable
 - [x] U03 Datos de dos variables y correlación
-- [ ] U04 Probabilidad
+- [x] U04 Probabilidad
 - [ ] U05 Variables aleatorias
 - [ ] U06A Modelos discretos
 - [ ] U06B Modelos continuos
