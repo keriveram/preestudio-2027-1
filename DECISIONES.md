@@ -162,3 +162,9 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     propias grabaciones; el ejemplo sintetiza la cuerda de la U08A pulsada en L/4 y la FFT muestra el armónico que falta. El aliasing
     entra como NÚCLEO dentro de la sección de la FFT, porque sin él la FFT se lee mal. La incertidumbre cuántica es PROFUNDIZACIÓN, como
     dice TEMARIO.md. El recuadro de laboratorio usa el Lab 11 (Q y ancho de banda) para mostrar que Δω·τ = 1.
+40. **U09 pone reflexión, transmisión e impedancia como NÚCLEO y como primera sección** (clase 16 del curso real), con la impedancia
+    de la cuerda $Z=\sqrt{T\mu}$ que ya anunciaban la P1 y la U06, y la impedancia acústica $\rho v$ en la sección de sonido. Las membranas
+    circulares con Bessel son NÚCLEO (clase 11), con una simulación hecha con `scipy.special.jn_zeros`. La barra en voladizo y el
+    diapasón con funciones hiperbólicas (clase 9) quedan como PROFUNDIZACIÓN, como anunciaba la P2. Ejemplos con objetos reales
+    (flauta, tubo de órgano, diapasón de 500 Hz, tambor). La U09 no lleva recuadro de laboratorio, porque ninguna práctica de
+    Mediciones EM midió sonido.
