@@ -107,3 +107,4 @@ parts:
     chapters:
       - file: probabilidad/index
       - file: probabilidad/diagnostico
+      - file: probabilidad/nivelacion

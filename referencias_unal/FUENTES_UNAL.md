@@ -89,3 +89,5 @@ En el Drive solo hay libros (Apostol vol. 2 y Marsden-Tromba), ningún material 
 ## Probabilidad y Estadística
 
 En el Drive hay diapositivas semanales de un curso de **Probabilidad (2015178)** del Depto. de Estadística (2020-II), que es otra asignatura, más formal que la 1000013, además de Ross y DeGroot con solucionario. **No cambies el temario por eso.** Úsalo como referencia de profundización en conteo, variables aleatorias y modelos. El aporte más útil para esta materia son los **resultados reales del laboratorio** (ver LAB_MEDICIONES_EM.md): regresión ponderada, χ² reducido, media ponderada e incertidumbre interna y externa. Úsalos como ejemplos en U08 y U10 en lugar de, o además de, los datos simulados.
+
+Los dos libros del Drive (títulos revisados el 17 dic 2026): Ross, *A First Course in Probability* (1998), que es un libro de probabilidad (conteo, condicional, variables aleatorias, modelos, teoremas límite), y DeGroot, *Probability and Statistics* (1986), que cubre además la inferencia (estimación, intervalos, pruebas, regresión), con su solucionario. Se citan así en las referencias de Probabilidad.
