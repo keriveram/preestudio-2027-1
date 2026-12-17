@@ -177,3 +177,8 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     derecha e izquierda, porque las convenciones de los libros chocan.
 42. **U07: se completaron las pistas plegadas** de los ejercicios que solo tenían solución (de 2 a 15 pistas, al menos una por
     ejercicio y dos en los ★★ y ★★★ largos), a pedido de Orizo, para que quede al nivel de las demás unidades.
+43. **Cierre de Oscilaciones.** El formulario sigue el formato del de E&M (una página imprimible, por bloques de unidades). La
+    evaluación final tiene dos partes de 100 minutos y 50 puntos: A = U01-U05 (el primer parcial del curso real) y B = U06-U10,
+    con problemas de varios pasos al estilo de FUENTES_UNAL y uno (A3) con los datos del Lab 11, que no reconstruye L ni C.
+    En la presentación, U09 y U10 pasan de 3 h a 3.5 h, porque quedaron más largas. En "Para leer más" de U10 se quitó un
+    libro que Orizo no tiene.

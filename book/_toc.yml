@@ -100,3 +100,5 @@ parts:
       - file: oscilaciones/u08b-paquetes-incertidumbre
       - file: oscilaciones/u09-sonido
       - file: oscilaciones/u10-ondas-em
+      - file: oscilaciones/formulario
+      - file: oscilaciones/evaluacion-final

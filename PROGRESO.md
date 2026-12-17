@@ -114,7 +114,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U09 Ondas sonoras
 - [x] U10 Ondas electromagnéticas
 - [x] Formulario
-- [ ] Evaluación final
+- [x] Evaluación final
 - [ ] Referencias
 
 ## Paso 3.5 — Probabilidad y Estadística (`probabilidad/`)
