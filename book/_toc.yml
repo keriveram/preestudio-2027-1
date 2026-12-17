@@ -26,3 +26,4 @@ parts:
       - file: integral/u2b-trigonometricas
       - file: integral/u2c-fracciones-impropias
       - file: integral/u3a-areas-volumenes
+      - file: integral/u3b-arco-masa-trabajo-edo
