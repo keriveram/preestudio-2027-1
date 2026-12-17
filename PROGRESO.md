@@ -107,7 +107,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U03 Dos osciladores acoplados
 - [x] U04 Dos osciladores amortiguados y forzados
 - [x] U05 N osciladores acoplados
-- [ ] U06 Redes forzadas
+- [x] U06 Redes forzadas
 - [ ] U07 Límite continuo: ecuación de onda
 - [ ] U08A Series de Fourier desde cero
 - [ ] U08B Transformada de Fourier, paquetes e incertidumbre
