@@ -49,7 +49,7 @@ sin marcar**.
 - [x] U01 Funciones de varias variables y derivadas parciales
 - [x] U02 Gradiente, derivada direccional y regla de la cadena
 - [x] U03 Máximos, mínimos y multiplicadores de Lagrange
-- [ ] U04 Integrales dobles
+- [x] U04 Integrales dobles
 - [ ] U05 Integrales triples y cambio de variables
 - [ ] U06 Campos vectoriales e integrales de línea
 - [ ] U07 Teorema de Green
