@@ -58,3 +58,4 @@ parts:
       - file: em/kit1-flujo
       - file: em/kit2-divergencia
       - file: em/u02-gauss
+      - file: em/kit3-integral-linea
