@@ -114,3 +114,4 @@ parts:
       - file: probabilidad/u04-probabilidad-bayes
       - file: probabilidad/u05-variables-aleatorias
       - file: probabilidad/u06a-modelos-discretos
+      - file: probabilidad/u06b-modelos-continuos
