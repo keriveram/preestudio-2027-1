@@ -134,3 +134,4 @@ parts:
       - file: analitica/u03-euler-lagrange
       - file: analitica/u04-multiplicadores-disipacion
       - file: analitica/u05-lagrangiano-em
+      - file: analitica/u06-simetrias-noether

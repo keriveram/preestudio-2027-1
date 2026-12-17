@@ -60,6 +60,10 @@ $(\sin\frac{2\pi}3,\sin\frac{4\pi}3)\propto(1,-1)$. Es el sistema simétrico con
 > ortogonales: $\sum_{j=1}^N\sin\frac{jn\pi}{N+1}\sin\frac{jm\pi}{N+1}=\frac{N+1}{2}\delta_{nm}$. Es la versión discreta de la ortogonalidad de senos que da las series de
 > Fourier en la [U08A](u08a-series-fourier.ipynb).
 
+> 🔗 **Conexión con Mecánica Analítica I.** ¿Por qué senos? En la [U06 de Analítica](../analitica/u06-simetrias-noether.ipynb) las simetrías del lagrangiano
+> clasifican los modos. Si la cadena se cierra en un anillo, correr todas las masas un sitio deja el lagrangiano igual, y los modos son $e^{ij\theta}$, que esa
+> traslación solo multiplica por $e^{i\theta}$. Las paredes obligan a combinar $e^{ij\theta}$ y $e^{-ij\theta}$ en un seno que se anule en los extremos.
+
 ## 3. La relación de dispersión · 🟢 NÚCLEO
 
 Escribe la posición de la masa $j$ como $z_j=ja$ y el largo total como $L=(N+1)a$. El modo $n$ es $\sin(k_nz_j)$ con **número de onda** $k_n=\frac{n\pi}{L}$ (longitud de onda

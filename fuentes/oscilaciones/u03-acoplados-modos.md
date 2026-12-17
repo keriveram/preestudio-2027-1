@@ -160,6 +160,8 @@ los modos.
 > 🔗 **Conexión con Mecánica Analítica I.** En la [U03 de Analítica](../analitica/u03-euler-lagrange.ipynb) estas ecuaciones salen de un solo escalar, el
 > lagrangiano $L=T-U$: cerca de un equilibrio, $T\approx\frac12\dot{\mathbf x}^TM\dot{\mathbf x}$ y $U\approx U_0+\frac12\mathbf x^TK\mathbf x$, y las ecuaciones de Euler-Lagrange dan
 > directamente $M\ddot{\mathbf x}=-K\mathbf x$, sin dibujar una sola fuerza. Allí se obtienen así los péndulos acoplados por un resorte y los modos del péndulo doble.
+> Y la [U06 de Analítica](../analitica/u06-simetrias-noether.ipynb) explica los modos por simetría de la sección 2: el lagrangiano no cambia al intercambiar
+> $x_1\leftrightarrow x_2$, así que los modos son simétricos o antisimétricos.
 
 ## 4. Pulsaciones e intercambio de energía · 🟢 NÚCLEO
 
