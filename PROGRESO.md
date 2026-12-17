@@ -73,7 +73,7 @@ sin marcar**.
 - [x] U05 Dieléctricos
 - [x] U06 Corriente, resistencia y circuitos DC
 - [x] U07 Campo magnético y fuerza de Lorentz
-- [ ] K4 Kit justo a tiempo: rotacional y circulación
+- [x] K4 Kit justo a tiempo: rotacional y circulación
 - [ ] U08 Biot-Savart y ley de Ampère
 - [ ] U09 Inducción: Faraday, Lenz e inductancia
 - [ ] U10 Circuitos RL, LC y RLC
