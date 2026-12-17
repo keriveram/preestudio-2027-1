@@ -118,3 +118,4 @@ parts:
       - file: probabilidad/u07-muestreo-tcl
       - file: probabilidad/u08-estimacion-intervalos
       - file: probabilidad/u09-pruebas-hipotesis
+      - file: probabilidad/u10-regresion

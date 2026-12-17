@@ -131,7 +131,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U07 Muestreo y teorema central del límite
 - [x] U08 Estimación e intervalos de confianza
 - [x] U09 Pruebas de hipótesis
-- [ ] U10 Regresión lineal simple
+- [x] U10 Regresión lineal simple
 - [ ] Formulario
 - [ ] Evaluación final
 - [ ] Referencias
