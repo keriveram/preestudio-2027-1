@@ -113,3 +113,4 @@ parts:
       - file: probabilidad/u03-dos-variables-correlacion
       - file: probabilidad/u04-probabilidad-bayes
       - file: probabilidad/u05-variables-aleatorias
+      - file: probabilidad/u06a-modelos-discretos
