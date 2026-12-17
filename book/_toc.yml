@@ -44,3 +44,4 @@ parts:
       - file: vectorial/u05-triples-cambio-variables
       - file: vectorial/u06-campos-integrales-linea
       - file: vectorial/u07-green
+      - file: vectorial/u08-divergencia-rotacional

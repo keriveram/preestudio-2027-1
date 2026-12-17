@@ -53,7 +53,7 @@ sin marcar**.
 - [x] U05 Integrales triples y cambio de variables
 - [x] U06 Campos vectoriales e integrales de línea
 - [x] U07 Teorema de Green
-- [ ] U08 Divergencia y rotacional
+- [x] U08 Divergencia y rotacional
 - [ ] U09 Superficies paramétricas e integrales de superficie
 - [ ] U10 Teoremas de Stokes y Gauss
 - [ ] Formulario
