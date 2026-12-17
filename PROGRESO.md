@@ -70,7 +70,7 @@ sin marcar**.
 - [x] K3 Kit justo a tiempo: integral de línea y gradiente
 - [x] U03 Potencial eléctrico
 - [x] U04 Conductores y capacitancia
-- [ ] U05 Dieléctricos
+- [x] U05 Dieléctricos
 - [ ] U06 Corriente, resistencia y circuitos DC
 - [ ] U07 Campo magnético y fuerza de Lorentz
 - [ ] K4 Kit justo a tiempo: rotacional y circulación
