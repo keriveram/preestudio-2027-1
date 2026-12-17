@@ -168,3 +168,10 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     diapasón con funciones hiperbólicas (clase 9) quedan como PROFUNDIZACIÓN, como anunciaba la P2. Ejemplos con objetos reales
     (flauta, tubo de órgano, diapasón de 500 Hz, tambor). La U09 no lleva recuadro de laboratorio, porque ninguna práctica de
     Mediciones EM midió sonido.
+41. **U10 sigue el final del curso real (clases 17, 19 y 20) y no el TEMARIO original.** NÚCLEO: ondas planas y esféricas (con la
+    impedancia del vacío y la reflexión normal $r=\frac{n_1-n_2}{n_1+n_2}$ como puente con la U09), polarización lineal, circular y
+    elíptica (Malus y Brewster), Young, N rendijas con simulación, y coherencia (láser frente a luz solar, con una figura de Young con
+    luz blanca). PROFUNDIZACIÓN: línea de transmisión (responde al enlace de la U06), medios conductores y guías de onda, que el
+    TEMARIO tenía como NÚCLEO o P y FUENTES_UNAL pide pasar a P. El recuadro 🧪 usa la resistencia interna de 50 Ω del Lab 10 como
+    acople con los coaxiales de 50 Ω. El sentido de giro de la polarización circular se describe en el dibujo, sin los nombres
+    derecha e izquierda, porque las convenciones de los libros chocan.

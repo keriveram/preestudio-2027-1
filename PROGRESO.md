@@ -112,7 +112,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U08A Series de Fourier desde cero
 - [x] U08B Transformada de Fourier, paquetes e incertidumbre
 - [x] U09 Ondas sonoras
-- [ ] U10 Ondas electromagnéticas
+- [x] U10 Ondas electromagnéticas
 - [ ] Formulario
 - [ ] Evaluación final
 - [ ] Referencias
