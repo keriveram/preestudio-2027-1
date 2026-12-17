@@ -65,3 +65,4 @@ parts:
       - file: em/u06-corriente-circuitos-dc
       - file: em/u07-campo-magnetico-lorentz
       - file: em/kit4-rotacional
+      - file: em/u08-biot-savart-ampere
