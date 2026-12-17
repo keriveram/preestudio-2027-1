@@ -102,3 +102,28 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     la del curso. En E&M y Oscilaciones se usa la de física, $(r,\theta,\phi)$ con $\theta$ polar y
     $\phi$ azimutal (Purcell, Griffiths). La U05 de Vectorial trae una tabla que compara las dos.
     Para no chocar con $\rho$, la densidad de masa en esféricas se llama $\delta$.
+
+## Sesión del 17 dic (tarde): fin de E&M y nivelación
+
+24. **Simulaciones de E&M con métodos numéricos estándar**: la ecuación de Laplace se resuelve por
+    relajación (U03) o con un sistema disperso de `scipy.sparse` (U04, capacitancia con efectos de
+    borde); el movimiento en campos E y B con el integrador de Boris (U07); Biot-Savart sumando
+    segmentos de espira (U08); la onda de la U12 con el método de Yee en 1D. Todas corren en pocos
+    segundos para que el cuaderno se ejecute completo al construir.
+25. **E&M U10 enlaza a P1 y P2 de Oscilaciones** como lectura previa recomendada (no obligatoria):
+    la unidad es autocontenida, pero los fasores y la EDO de 2.º orden se explican mejor allá.
+26. **El encargo de nivelación (`NIVELACION.md`) llegó a mitad de la sesión** (lo agregó otra sesión
+    en la misma rama, mientras esta terminaba E&M). Se siguió el orden de `PROGRESO.md`: primero el
+    Paso 3.3b (nivelación de Módulo 0, Integral, Vectorial y E&M) y después Oscilaciones. Las
+    unidades de Oscilaciones y Probabilidad se escriben ya con su `nivelacion` y con los ajustes de
+    `referencias_unal/FUENTES_UNAL.md`, en vez de dejarlos para el Paso 4.
+27. **Veredicto por puntaje en los diagnósticos**: el motor de quices acepta líneas
+    `@nivel umbral | mensaje` dentro de un bloque `{diagnostico}`; al calificar muestra el mensaje
+    del mayor umbral alcanzado ("Listo para empezar", "Repasa estos temas (≈ 1 h)", "Haz la
+    nivelación completa"). Los cuadernos viejos no cambian: el motor nuevo es compatible.
+28. **Anclas para enlazar secciones de `nivelacion`**: se usan etiquetas HTML `<a id="nivel-...">`
+    antes de cada subsección, porque funcionan igual en el sitio, en Jupyter y en Colab (los
+    identificadores automáticos de Sphinx dependen del título y cambian si se edita).
+29. **Diagnóstico general de 36 preguntas** (24 + 2 por cada uno de los seis temas nuevos), con
+    35-40 minutos estimados. Supera las 20-25 del brief original, pero el encargo de nivelación
+    pidió explícitamente cubrir los temas nuevos.

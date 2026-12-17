@@ -20,7 +20,8 @@ kit es un repaso de 30 minutos.
 
 | Unidad | Tema | Tiempo | Prioridad |
 |---|---|---|---|
-| [Mini-diagnóstico](diagnostico.ipynb) | 5 preguntas de lo específico de esta materia | 10 min | — |
+| [Mini-diagnóstico](diagnostico.ipynb) | 11 preguntas de lo específico de esta materia, con veredicto | 15 min | — |
+| [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-4 h | 🟢 |
 | [U01](u01-coulomb-campo.ipynb) | Ley de Coulomb y campo eléctrico | 3 h | 🟢 |
 | [K1](kit1-flujo.ipynb) | Kit justo a tiempo: flujo | 45 min | 🟢 |
 | [K2](kit2-divergencia.ipynb) | Kit justo a tiempo: divergencia | 45 min | 🟢 |
