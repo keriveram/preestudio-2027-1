@@ -137,3 +137,4 @@ parts:
       - file: analitica/u06-simetrias-noether
       - file: analitica/u07-calculo-variacional
       - file: analitica/u08-problemas-variacionales
+      - file: analitica/u09-hamilton-legendre

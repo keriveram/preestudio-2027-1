@@ -161,7 +161,7 @@ Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propi
 - [x] U06 Simetrías, Noether y gauge
 - [x] U07 Cálculo variacional y ecuaciones de Euler
 - [x] U08 Problemas variacionales clásicos (braquistócrona, catenaria, geodésicas, Dido)
-- [ ] U09 Principio de Hamilton, Legendre y hamiltoniano
+- [x] U09 Principio de Hamilton, Legendre y hamiltoniano
 - [ ] U10 Ecuaciones de Hamilton y espacio de fases
 - [ ] U11 Dos cuerpos, fuerza central y potencial efectivo
 - [ ] U12 Movimiento planetario, Kepler, Bertrand y virial
