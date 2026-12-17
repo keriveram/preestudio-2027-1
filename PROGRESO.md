@@ -148,5 +148,32 @@ cuadernos tocados, compilar, anotar en DECISIONES.md qué cambió, commit y push
 - [ ] Oscilaciones: ajustes del curso real (energía, método matricial, cuerda pulsada antes de Fourier, Bessel, impedancia, U10 con polarización e interferencia como NÚCLEO) y recuadro 🧪 Lab 11 en U02
 - [ ] Probabilidad: ejemplos con resultados reales del laboratorio en U08 y U10
 
+## Paso 5 — Materia extra: Mecánica Analítica I (`analitica/`, ver `referencias_unal/MECANICA_ANALITICA_I.md`)
+Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propia al final del sitio.
+- [ ] Presentación (`index`)
+- [ ] Diagnóstico (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
+- [ ] Nivelación de entrada (`nivelacion`, incluye mini-kit de EDO)
+- [ ] U01 Espacio de configuración y ligaduras
+- [ ] U02 Trabajo virtual y principio de D'Alembert
+- [ ] U03 Ecuaciones de Euler-Lagrange (flujo SymPy → animación)
+- [ ] U04 Multiplicadores de Lagrange y fuerzas no conservativas
+- [ ] U05 Lagrangiano electromagnético y fuerzas impulsivas
+- [ ] U06 Simetrías, Noether y gauge
+- [ ] U07 Cálculo variacional y ecuaciones de Euler
+- [ ] U08 Problemas variacionales clásicos (braquistócrona, catenaria, geodésicas, Dido)
+- [ ] U09 Principio de Hamilton, Legendre y hamiltoniano
+- [ ] U10 Ecuaciones de Hamilton y espacio de fases
+- [ ] U11 Dos cuerpos, fuerza central y potencial efectivo
+- [ ] U12 Movimiento planetario, Kepler, Bertrand y virial
+- [ ] U13 Dispersión y sección eficaz (Rutherford)
+- [ ] U14 Sistemas rotantes y fuerzas ficticias
+- [ ] U15 Tensor de inercia y ecuaciones de Euler
+- [ ] U16 Ángulos de Euler, trompo y giroscopio
+- [ ] Formulario
+- [ ] Parcial 1 (Cap. 1)
+- [ ] Parcial 2 (Cap. 2)
+- [ ] Parcial 3 (Caps. 3-4)
+- [ ] Referencias
+
 ## Cierre
 - [ ] Revisión final: enlaces entre unidades, recuadros de conexión en ambos lados, compilación sin advertencias graves

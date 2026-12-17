@@ -29,8 +29,9 @@ reemplazar el curso. Todo el contenido es original: no subir PDFs ni material de
 ## Flujo de trabajo (autónomo, sin pedir aprobación)
 1. Si el usuario dice "sigue": leer `PROGRESO.md` y `DECISIONES.md` y continuar desde la primera
    casilla sin marcar.
-2. Orden de construcción: Módulo 0 → Cálculo Integral → Cálculo Vectorial → E&M → Oscilaciones →
-   Probabilidad. Unidad por unidad.
+2. Orden de construcción: el de `PROGRESO.md` (Módulo 0 → Integral → Vectorial → E&M → nivelación →
+   Oscilaciones → Probabilidad → Paso 4 → Paso 5: Mecánica Analítica I, ver
+   `referencias_unal/MECANICA_ANALITICA_I.md`). Unidad por unidad.
 3. Después de cada unidad: construir y ejecutar su cuaderno sin errores, compilar el libro,
    marcar la casilla en `PROGRESO.md`, commit y push a la rama de trabajo.
 
