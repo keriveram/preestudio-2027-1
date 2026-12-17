@@ -82,3 +82,8 @@ parts:
       - file: em/formulario
       - file: em/evaluacion-final
       - file: em/referencias
+  - caption: "Oscilaciones y Ondas"
+    chapters:
+      - file: oscilaciones/index
+      - file: oscilaciones/diagnostico
+      - file: oscilaciones/nivelacion

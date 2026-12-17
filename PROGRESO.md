@@ -97,9 +97,9 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] E&M: diagnóstico ampliado (10-12) + página `nivelacion`
 
 ## Paso 3.4 — Oscilaciones y Ondas (`oscilaciones/`)
-- [ ] Presentación (`index`)
-- [ ] Mini-diagnóstico ampliado (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
-- [ ] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
+- [x] Presentación (`index`)
+- [x] Mini-diagnóstico ampliado (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
+- [x] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
 - [ ] P1 Números complejos y fasores
 - [ ] P2 EDO lineales de 2.º orden
 - [ ] U01 Osciladores libres y amortiguados
