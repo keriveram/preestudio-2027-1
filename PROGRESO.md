@@ -133,7 +133,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U09 Pruebas de hipótesis
 - [x] U10 Regresión lineal simple
 - [x] Formulario
-- [ ] Evaluación final
+- [x] Evaluación final
 - [ ] Referencias
 
 ## Paso 4 — Integración con el material real de la UNAL (`referencias_unal/`)
