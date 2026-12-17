@@ -244,3 +244,12 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     propiedades y "halle $k$" (la integral de A2 anterior repetía el ejercicio 6 de U2A), B1 empieza con "halle $m$" y gira
     alrededor de $x=3$, B4 suma un verdadero o falso, y entra B7 de paramétricas (lazo de $x=t^2$, $y=t^3-3t$). Puntajes de
     la parte B rebalanceados para seguir sumando 50.
+53. **Paso 4, casilla de E&M: recuadros 🧪 y problemas tipo complemento (17 dic 2026).** Recuadros 🧪 con los números de los
+    informes en U01 (Labs 1 y 2), U03 (Lab 3), U04 (Lab 3 blindaje y Lab 12), U05 (Lab 12 dieléctricos), U06 (Labs 4, 5-7 y
+    10), U07 (Lab 8), U08 (Lab 9, con la gráfica de $B$ fuera del centro: 2.8 cm explican el +20 % de $\mu_0$) y U10 (Lab 11, solo
+    $f_0$ y $Q$ medidos; se advierte que los $L$, $C$, $R$ del informe no son coherentes con 82.5 kHz). Del Lab 12 no se afirma el
+    signo del error de $\varepsilon_0$. Problemas tipo complemento: cavidad cilíndrica (campo uniforme en U02 12 y potencial en
+    U03 12), carga con resorte en $\mathbf B$ (nueva sección 6 🔵 de U07 con simulación de la roseta, y U07 9) y Helmholtz
+    (U08 7 reescrito en cadena con $b$ general y el coeficiente de Taylor; conserva el número 7 porque Vectorial U03 lo
+    cita). El condensador aislado ya estaba (U04 7). Ejercicios con números del laboratorio: U03 11, U05 9, U06 10-12, U08 10,
+    U10 9. En U06 11 (paralelo del Lab 6) se dice que el informe no lo explica y se da la explicación más probable.

@@ -38,6 +38,13 @@ lejos de toda carga: eso es la luz (U12). Todo el curso trata de cómo se crean 
 - **Conductores y aislantes.** En un conductor (metal) hay electrones libres de moverse; en un
   aislante, las cargas están amarradas a sus átomos.
 
+> 🧪 **Esto lo mediste en el Lab 1 (fenómenos electrostáticos).** Frotados con el mismo paño, el acrílico quedó positivo y el
+> acetato negativo: dos signos de carga, y lo que gana uno lo pierde el otro. Con el electróforo cargaste por **contacto** y
+> por **inducción** (acercar sin tocar, conectar a tierra, separar), y el electroscopio mostró que las cargas se suman y se
+> neutralizan. Los tiempos de descarga dicen cuánto conduce cada camino: unos 1900 s por el aire, entre 480 y 680 s por
+> puentes de cinta de 5 a 15 cm (más cinta, más resistencia, más tiempo) e instantáneo con una llama, que ioniza el aire.
+> Es un circuito RC con una resistencia enorme; el ejercicio 12 de la [U06](u06-corriente-circuitos-dc.ipynb) estima cuánto.
+
 ## 2. Ley de Coulomb y superposición · 🟢 NÚCLEO
 
 La fuerza que una carga $q'$ en $\mathbf r'$ ejerce sobre una carga $q$ en $\mathbf r$ es
@@ -167,6 +174,13 @@ interact(dibujar_cargas, q2=FloatSlider(min=-3, max=3, step=0.5, value=-1, descr
    campo nulo **fuera** del segmento, del lado de la carga pequeña (ejercicio 3).
 4. Cambia $d$: el punto donde la curva negra se junta con la recta de referencia se corre. "Lejos"
    significa "lejos comparado con $d$".
+
+> 🧪 **Esto lo mediste en el Lab 2 (líneas de campo eléctrico).** En la cubeta con agua, entre un electrodo plano y uno
+> circular a 20 V de diferencia, trazaste 5 líneas siguiendo la dirección en que el potencial cambia más rápido. Llegaban
+> perpendiculares al electrodo circular y se apretaban cerca de él: el campo es más intenso donde el conductor se curva más
+> (las puntas de la [U04](u04-conductores-capacitancia.ipynb)). Cerca de los extremos del electrodo plano las líneas se
+> abrían hacia los lados: es el **efecto de borde** de un plano finito. Como la separación (20 cm) era comparable al tamaño
+> de los electrodos, el campo no era uniforme en ninguna parte. Cada línea recuperó entre el 97 % y el 99 % de los 20 V.
 
 ## 4. Distribuciones continuas de carga · 🟢 NÚCLEO
 

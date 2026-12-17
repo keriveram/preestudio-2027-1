@@ -72,6 +72,13 @@ Un bombillo incandescente de $60$ W para $120$ V tiene, encendido, $R=\frac{V^2}
 filamento de tungsteno tiene más o menos la décima parte: por eso los bombillos se funden casi siempre al
 prenderlos.)
 
+> 🧪 **Esto lo mediste en el Lab 4 (caracterización de elementos).** La resistencia de 690 Ω dio una recta I-V casi perfecta,
+> $R=(682\pm9)$ Ω con $R^2=0.99994$: es óhmica. El bombillo no lo es: pasó de ≈ 3.6 Ω en frío a ≈ 32.6 Ω a 6.5 V, porque el
+> filamento llega a unos 1900 K y la resistividad crece con la temperatura. El diodo siguió la ecuación de Shockley en directa
+> y bloqueó en inversa. La ley de Ohm es una propiedad de algunos materiales, no de todos los elementos. Con el diodo en
+> inversa mediste también la resistencia interna del voltímetro, $R_V=(10.6\pm0.2)$ MΩ; el ejercicio 10 muestra por qué
+> tiene que ser tan grande.
+
 ## 3. Fem, resistencia interna y Kirchhoff · 🟢 NÚCLEO
 
 Una **batería** mantiene una diferencia de potencial gracias a reacciones químicas: su **fuerza electromotriz**
@@ -103,6 +110,13 @@ solo quiere decir que va en el sentido contrario al supuesto.
 > con eliminación gaussiana o con `np.linalg.solve` (ejercicio 9). La matriz es simétrica y definida positiva
 > si se usan corrientes de malla: es la misma estructura que aparece en los modos normales de
 > [Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb).
+
+> 🧪 **Esto lo mediste en los Labs 6 y 7.** En el Lab 6, las curvas V-I de las combinaciones en serie y mixta salieron un 6-8 %
+> por encima de lo que daba el óhmetro. El voltaje se leía en la fuente, así que incluía la caída en el amperímetro, cuya
+> resistencia interna en la escala de 2 mA era $(1.21\pm0.18)$ kΩ: un amperímetro real no tiene $R=0$ (ejercicio 11). En el
+> Lab 7, el puente de hilo midió resistencias de 142 Ω a 8 kΩ con la condición de equilibrio $R_1/R_2=L_3/L_4$, que sale de
+> Kirchhoff cuando no pasa corriente por el galvanómetro (el ejercicio 9 resuelve un puente así). El error es mínimo cuando
+> el equilibrio cae en el centro del hilo.
 
 ## 4. El circuito RC · 🟢 NÚCLEO
 
@@ -183,6 +197,13 @@ interact(dibujar_rc, R_k=FloatSlider(min=1, max=100, step=1, value=10, descripti
 2. En $t=\tau$ la línea punteada marca el $63\ \%$ (carga) o el $37\ \%$ (descarga).
 3. Euler con 40 pasos ($\Delta t=0.15\tau$) ya es bastante bueno. Es el mismo método numérico que se usa en Oscilaciones
    para ecuaciones que no tienen fórmula cerrada.
+
+> 🧪 **Esto lo mediste en los Labs 5 y 10.** En el Lab 5 grabaste el multímetro mientras un condensador de 1 mF nominal se
+> cargaba y descargaba con 10 V, y linealizaste con $\ln V$ contra $t$. Las dos rectas dieron un $\tau$ un 7.7 % mayor que el
+> teórico, **en el mismo sentido**: no es ruido, es que la capacitancia real era ≈ 1.08 mF, dentro de la tolerancia. En el
+> Lab 10, con osciloscopio y onda cuadrada, mediste $t_{1/2}=\tau\ln2$ en microsegundos. Sin resistencia externa salió que el
+> generador tiene ≈ 50.5 Ω internos, que quedan **en serie**, y con resistencias externas $\tau=(R+R_{\text{int}})C$ se cumplió
+> con un error promedio del 3.5 %. Esos 50 Ω vuelven a aparecer en el RLC de la [U10](u10-circuitos-rl-lc-rlc.ipynb).
 
 ## 5. Ecuación de continuidad · 🔵 PROFUNDIZACIÓN
 
@@ -340,6 +361,46 @@ ax.axhline(0, color="0.5", lw=0.8); ax.axvline(600, color="C3", ls="--", label="
 ax.set_xlabel("R₄ (Ω)"); ax.set_ylabel("I_g (mA)"); ax.legend(); ax.set_title("corriente por el galvanómetro", fontsize=10)
 plt.show()
 ```
+
+**10 ★ (Lab 4).** Para medir una resistencia $R$ se pone el voltímetro en paralelo con ella y se divide su lectura por la
+corriente total que entra al par. ¿Qué $R_V$ hace falta para medir $R=10$ kΩ con menos del 1 % de error? ¿Cuánto error comete
+el voltímetro de tu laboratorio ($R_V=10.6$ MΩ)?
+
+<details>
+<summary>Solución completa</summary>
+
+Se mide el paralelo $\frac{RR_V}{R+R_V}$, que es menor que $R$ en la fracción $\frac{R}{R+R_V}$. Pedir $\frac{R}{R+R_V}<0.01$ da $R_V>99R=990$ kΩ.
+Con $10.6$ MΩ el error es $\frac{10}{10\,010.6}\approx0.09\ \%$: despreciable, por eso el voltímetro casi no afectó el Lab 4.
+
+</details>
+
+**11 ★★ (Lab 6).** En el Lab 6 el voltaje se leía en la fuente y la corriente con un amperímetro en serie, así que lo que se
+medía era $\frac VI=R+R_A$. (a) Con $R_A=1.2$ kΩ, ¿qué error introduce en un circuito de unos 15 kΩ? (b) En paralelo el error casi
+no se notó. ¿Por qué puede ser?
+
+<details>
+<summary>Solución completa</summary>
+
+(a) $\frac{1.2}{15}=8\ \%$, justo en el rango del 6-8 % que viste.
+(b) El informe no lo dice. La explicación más probable: en paralelo la resistencia equivalente es menor y la corriente mayor,
+así que el amperímetro trabaja en una escala más alta, y en esas escalas su resistencia interna es mucho menor que 1.2 kΩ.
+Lección general: la conexión correcta de un medidor depende de qué tan grande es lo que mides comparado con su resistencia
+interna.
+
+</details>
+
+**12 ★★ (Lab 1).** Trata el electroscopio como un condensador de unos $10$ pF que se descarga por la resistencia del camino.
+Con tiempos de descarga de ≈ 1900 s por el aire y ≈ 480 s por la cinta de 5 cm, estima el orden de magnitud de cada
+resistencia.
+
+<details>
+<summary>Solución completa</summary>
+
+Si el tiempo medido es del orden de $\tau=RC$: aire, $R\approx\frac{1900}{10^{-11}}\approx2\times10^{14}$ Ω; cinta, $\approx5\times10^{13}$ Ω. Si lo
+que mediste fueron unas pocas $\tau$, $R$ cambia en un factor de pocos, no en órdenes de magnitud. Son resistencias de
+cientos de teraohmios: por eso la carga estática dura minutos.
+
+</details>
 
 ## Errores comunes
 

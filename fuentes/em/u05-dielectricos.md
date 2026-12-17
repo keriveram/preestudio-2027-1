@@ -78,6 +78,11 @@ $$
 Con $t=d$: $C=\kappa\varepsilon_0A/d$ ✓. Con $\kappa\to\infty$ (como un metal): $C=\frac{\varepsilon_0A}{d-t}$, como si las placas se acercaran $t$.
 Si en cambio el dieléctrico llena una fracción del **área** (franja de lado a lado), es un **paralelo**.
 
+> 🧪 **Esto lo mediste en el Lab 12 (dieléctricos).** Con papel, acrílico y vidrio entre las placas la capacitancia subió, en
+> el orden vidrio > acrílico > papel, como pide $C=\kappa C_0$. Pero las $\kappa$ que calculaste salieron **menores** que las de
+> tabla. La razón más probable: entre la lámina y las placas quedaban capas de aire, y aire más dieléctrico son dos
+> condensadores en serie. El ejercicio 9 calcula cuánto baja la $\kappa$ aparente.
+
 ## 3. El campo D y la ley de Gauss en medios · 🟢 NÚCLEO
 
 La ley de Gauss sigue siendo $\oint\mathbf E\cdot d\mathbf a=Q_{\text{enc}}/\varepsilon_0$, pero ahora $Q_{\text{enc}}$ incluye las cargas ligadas, que no se
@@ -272,6 +277,28 @@ Gauss para $\mathbf E$ (contando cargas libres y ligadas) que el campo dentro de
 
 $P=\varepsilon_0\chi_eE=\varepsilon_0(\kappa-1)\frac{\sigma}{\kappa\varepsilon_0}=\left(1-\frac1\kappa\right)\sigma$, y $\sigma_b=P$ en cada cara, con signo opuesto a la placa vecina. Caja de
 pastillas con una tapa en el metal y la otra en la lámina: $EA=\frac{(\sigma-\sigma_b)A}{\varepsilon_0}=\frac{\sigma A}{\kappa\varepsilon_0}$ ✓.
+
+</details>
+
+**9 ★★ (Lab 12).** Unas placas separadas $d=2.0$ mm tienen entre ellas una lámina de espesor $t=1.8$ mm y $\kappa=4.0$; el resto
+es aire. (a) Muestra que $C=\frac{\varepsilon_0A}{(d-t)+t/\kappa}$. (b) Si alguien supone que la lámina llena todo el espacio, ¿qué $\kappa$
+aparente $C/C_0$ mide? ($C_0$ es la capacitancia con aire a la misma separación.) (c) Con $d$ fijo, ¿qué espesor de aire basta
+para que la $\kappa$ aparente sea la mitad de la real?
+
+<details>
+<summary>Pista 1</summary>
+
+Aire y lámina están en serie: $\frac1C=\frac1{C_{\text{aire}}}+\frac1{C_{\text{lámina}}}$, con $C_{\text{aire}}=\frac{\varepsilon_0A}{d-t}$ y $C_{\text{lámina}}=\frac{\kappa\varepsilon_0A}{t}$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) Sumando los inversos: $\frac1C=\frac{(d-t)+t/\kappa}{\varepsilon_0A}$.
+(b) $\kappa_{\text{ap}}=\frac{C}{C_0}=\frac{d}{(d-t)+t/\kappa}=\frac{2.0}{0.2+0.45}\approx3.1$, un 23 % menos que 4.0, con solo 0.2 mm de aire.
+(c) Con aire $g$ y lámina $2-g$ (en mm): $\frac{2}{g+(2-g)/4}=2$ da $g=\frac23$ mm. Un tercio del espacio con aire basta para que la
+$\kappa$ aparente quede en la mitad. Por eso el contacto entre la lámina y las placas importa tanto.
 
 </details>
 

@@ -24,6 +24,13 @@ magnético no hace trabajo**. Puede cambiar la dirección de una carga, nunca su
 teslas ($1$ T $=1$ N·s/(C·m)); el de la Tierra es de unos $3\times10^{-5}$ T en Bogotá, un imán de nevera $\sim10^{-2}$ T, un
 resonador de resonancia magnética $1.5$-$3$ T.
 
+> 🧪 **Esto lo mediste en el Lab 8 (campo terrestre con el celular).** Durante 24 h el magnetómetro del celular dio en Bogotá
+> $|\mathbf B|=(30.01\pm0.57)\ \mu$T con una inclinación de $(26.8\pm2.9)°$, de acuerdo con el modelo geomagnético WMM2025
+> (29.88 μT y 26.4°). La componente vertical salió negativa: el campo apunta hacia adentro de la Tierra, porque Bogotá está al
+> norte del ecuador magnético. Para tener escala: la Tierra da unas decenas de μT, la bobina de 15 espiras del Lab 9 casi
+> 100 μT con medio amperio, un imán de nevera unos mT junto a su superficie y un resonador de hospital de 1.5 a 3 T. Las
+> variaciones de hasta 5 μT que viste eran del entorno de la casa; la variación diaria del campo terrestre es de 10 a 50 nT.
+
 ## 1. Movimiento en un campo uniforme · 🟢 NÚCLEO
 
 Si $\mathbf v\perp\mathbf B$, la fuerza $qvB$ es perpendicular a $\mathbf v$ y de magnitud constante: la carga describe un **círculo**.
@@ -183,6 +190,77 @@ tipo p ¡son positivos!: los "huecos"); (2) con $n$ conocido, mide $B$: así fun
 celulares. Para el cobre ($n=8.5\times10^{28}$ m⁻³), con $I=10$ A, $B=1$ T y $t=0.1$ mm: $V_H=7\ \mu$V. En un semiconductor,
 con $n$ un millón de veces menor, son voltios.
 
+## 6. Una carga con resorte en un campo magnético · 🔵 PROFUNDIZACIÓN
+
+Este es uno de los problemas favoritos de los complementos de parcial, porque mezcla tres cosas: la fuerza de Lorentz, un
+oscilador y los números complejos. Una partícula de masa $m$ y carga $q$ está atada al origen por un resorte de constante $k$
+y hay un campo uniforme $\mathbf B=B\hat{\mathbf z}$. Con $\omega_0=\sqrt{k/m}$ y $\omega_c=\frac{qB}m$:
+
+$$
+\ddot x=-\omega_0^2x+\omega_c\dot y,\qquad \ddot y=-\omega_0^2y-\omega_c\dot x,\qquad \ddot z=-\omega_0^2z .
+$$
+
+En $z$ el campo no hace nada: oscila con $\omega_0$. En el plano las dos ecuaciones están acopladas, pero se desacoplan con
+la variable compleja $\alpha=x+iy$. Sumando la primera con $i$ veces la segunda:
+
+$$
+\ddot\alpha+i\omega_c\dot\alpha+\omega_0^2\alpha=0 .
+$$
+
+Con $\alpha=e^{i\omega t}$ queda $\omega^2+\omega_c\omega-\omega_0^2=0$, con dos raíces reales:
+
+$$
+\omega_{\pm}=-\frac{\omega_c}2\pm\sqrt{\omega_0^2+\frac{\omega_c^2}4}.
+$$
+
+Cada raíz es un **movimiento circular**: $e^{i\omega t}$ gira en sentido antihorario si $\omega>0$ y horario si $\omega<0$, y las
+dos tienen rapidez angular distinta. Cualquier movimiento en el plano es una suma de los dos círculos. Dos límites para
+comprobar:
+
+- **Sin resorte** ($\omega_0\to0$): $\omega_+\to0$ y $\omega_-\to-\omega_c$. Queda el giro ciclotrónico de la sección 1, en sentido
+  horario para $q>0$, más un término constante (el centro del círculo).
+- **Sin campo** ($\omega_c\to0$): $\omega_\pm\to\pm\omega_0$. Dos círculos iguales en sentidos opuestos suman una oscilación sobre una
+  recta: el oscilador de siempre.
+
+Con un campo débil ($\omega_c\ll\omega_0$), $\omega_\pm\approx\pm\omega_0-\frac{\omega_c}2$: la oscilación sobre una recta sigue, pero la recta
+**gira despacio** con rapidez angular $\frac{\omega_c}2$ en sentido horario. Es la *precesión de Larmor*, la misma idea que
+explica el efecto Zeeman en los átomos. El método de las raíces de $e^{i\omega t}$ es el de los modos normales de
+[Oscilaciones U03](../oscilaciones/u03-acoplados-modos.ipynb).
+
+En la simulación la partícula sale del origen con velocidad hacia $+x$, así que $\alpha(0)=0$ y $\dot\alpha(0)=1$ (en unidades
+arbitrarias). Prueba $\omega_0=0$ (círculo ciclotrónico que pasa por el origen), $\omega_c=0$ (vaivén sobre el eje $x$), y
+$\omega_0=2$ con $\omega_c=0.3$ (la recta que gira: roseta).
+
+```{code-cell}
+:tags: [hide-input]
+def resorte_en_B(w0=2.0, wc=0.3, t_fin=40.0):
+    t = np.linspace(0, t_fin, 4000)
+    raiz = np.sqrt(w0**2 + wc**2 / 4)
+    w1, w2 = -wc / 2 + raiz, -wc / 2 - raiz
+    if abs(w1 - w2) < 1e-9:
+        alfa = t.astype(complex)
+    else:
+        alfa = 1j / (w2 - w1) * (np.exp(1j * w1 * t) - np.exp(1j * w2 * t))
+    fig, eje = plt.subplots(figsize=(5.6, 5.6))
+    eje.plot(alfa.real, alfa.imag, color="C0", lw=1)
+    eje.plot(0, 0, "o", color="C3", label="salida (origen)")
+    lim = 1.1 * np.max(np.abs(alfa)) + 1e-9
+    eje.set_xlim(-lim, lim); eje.set_ylim(-lim, lim); eje.set_aspect("equal")
+    eje.axhline(0, color="gray", lw=0.6); eje.axvline(0, color="gray", lw=0.6)
+    eje.set_xlabel("x"); eje.set_ylabel("y"); eje.legend(loc="upper right", fontsize=8)
+    eje.set_title(f"ω₀ = {w0:.2f}, ω_c = {wc:.2f}:  ω₊ = {w1:.3f},  ω₋ = {w2:.3f}")
+    plt.show()
+
+resorte_en_B()
+```
+
+```{code-cell}
+:tags: [interactivo]
+interact(resorte_en_B, w0=FloatSlider(value=2.0, min=0.0, max=3.0, step=0.05),
+         wc=FloatSlider(value=0.3, min=0.0, max=3.0, step=0.05),
+         t_fin=FloatSlider(value=40.0, min=5.0, max=100.0, step=5.0));
+```
+
 ## Ejercicios
 
 **1 ★.** Un protón se mueve a $5\times10^6$ m/s hacia $+x$ en un campo $\mathbf B=0.4\,\hat{\mathbf y}$ T. Halla la fuerza (magnitud y dirección).
@@ -273,6 +351,38 @@ Velocidad constante exige $\mathbf E+\mathbf v\times\mathbf B=\mathbf 0$. Prueba
 $\frac{(\mathbf E\times\mathbf B)\times\mathbf B}{B^2}=\frac{\mathbf B(\mathbf E\cdot\mathbf B)-\mathbf E B^2}{B^2}=-\mathbf E$ si $\mathbf E\perp\mathbf B$ ✓. En el sistema que se mueve con $\mathbf v_d$ solo hay un campo
 magnético y la partícula da círculos; visto desde el laboratorio, círculo más traslación es una cicloide (como un
 punto en el borde de una rueda que rueda).
+
+</details>
+
+**9 ★★★ (tipo complemento: carga con resorte en un campo).** Para la partícula de la sección 6: (a) deduce las tres
+ecuaciones de movimiento a partir de $m\ddot{\mathbf r}=-k\mathbf r+q\dot{\mathbf r}\times\mathbf B$; (b) deduce la ecuación para $\alpha=x+iy$ y sus
+frecuencias $\omega_\pm$; (c) con $\omega_0=4$ rad/s y $\omega_c=6$ rad/s calcula $\omega_\pm$ y di en qué sentido gira cada círculo;
+(d) muestra que $\omega_+\omega_-=-\omega_0^2$ y $\omega_++\omega_-=-\omega_c$, y explica qué dicen esas relaciones en los dos límites.
+
+<details>
+<summary>Pista 1</summary>
+
+$\dot{\mathbf r}\times B\hat{\mathbf z}=B(\dot y,\ -\dot x,\ 0)$. Para (b), multiplica la ecuación de $y$ por $i$ y súmala a la de $x$: aparece
+$\dot y-i\dot x=-i(\dot x+i\dot y)=-i\dot\alpha$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Para (d), son las relaciones entre las raíces y los coeficientes de $\omega^2+\omega_c\omega-\omega_0^2=0$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) $m\ddot x=-kx+qB\dot y$, $m\ddot y=-ky-qB\dot x$, $m\ddot z=-kz$.
+(b) $\ddot\alpha=-\omega_0^2\alpha-i\omega_c\dot\alpha$; con $e^{i\omega t}$, $\omega^2+\omega_c\omega-\omega_0^2=0$ y $\omega_\pm=-\frac{\omega_c}2\pm\sqrt{\omega_0^2+\frac{\omega_c^2}4}$.
+(c) $\sqrt{16+9}=5$: $\omega_+=2$ rad/s (antihorario) y $\omega_-=-8$ rad/s (horario, cuatro veces más rápido).
+(d) Producto y suma de las raíces de la cuadrática. El producto negativo dice que siempre hay un círculo en cada sentido. Sin
+campo la suma es cero (dos giros iguales y opuestos: una recta); sin resorte el producto es cero (uno de los giros se detiene
+y queda solo el ciclotrónico, $-\omega_c$).
 
 </details>
 

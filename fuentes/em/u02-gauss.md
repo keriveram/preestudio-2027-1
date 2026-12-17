@@ -375,6 +375,40 @@ cero ✓.
 
 </details>
 
+**12 ★★★ (tipo complemento: superposición con una cavidad).** Un cilindro infinito de radio $R$ tiene densidad volumétrica
+uniforme $\rho$, salvo un agujero cilíndrico de radio $a$, paralelo al eje, cuyo eje está a una distancia $d$ del eje del
+cilindro ($d+a<R$). (a) Escribe en forma vectorial el campo dentro de un cilindro lleno: $\mathbf E=\frac{\rho}{2\varepsilon_0}\mathbf s$, con $\mathbf s$
+el vector perpendicular que va del eje al punto. (b) Muestra que **dentro del agujero el campo es uniforme**, y da su magnitud
+y su dirección. (c) ¿Qué pasa si $d=0$?
+
+<details>
+<summary>Pista 1</summary>
+
+Un cilindro con agujero es lo mismo que un cilindro lleno de densidad $\rho$ más un cilindro de radio $a$ con densidad $-\rho$
+justo donde está el agujero. El campo de cada uno se saca con Gauss y después se suman.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Llama $\mathbf s$ al vector desde el eje del cilindro grande y $\mathbf s'$ al vector desde el eje del agujero. Si $\mathbf d$ va de un eje al otro,
+$\mathbf s-\mathbf s'=\mathbf d$ para todos los puntos.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) Gauss con un cilindro de radio $s$ y largo $\ell$: $E\,2\pi s\ell=\frac{\rho\pi s^2\ell}{\varepsilon_0}$, así que $E=\frac{\rho s}{2\varepsilon_0}$, radial: $\mathbf E=\frac{\rho}{2\varepsilon_0}\mathbf s$.
+(b) Dentro del agujero están los dos cilindros: $\mathbf E=\frac{\rho}{2\varepsilon_0}\mathbf s-\frac{\rho}{2\varepsilon_0}\mathbf s'=\frac{\rho}{2\varepsilon_0}\mathbf d$. No depende del punto:
+es **uniforme**, de magnitud $\frac{\rho d}{2\varepsilon_0}$ y apunta del eje del cilindro hacia el eje del agujero.
+(c) Con $d=0$ el campo en el agujero es cero, como pide Gauss para una región sin carga encerrada y con simetría cilíndrica.
+La versión con esferas (esfera con hueco esférico) da $\frac{\rho}{3\varepsilon_0}\mathbf d$ por la misma cuenta. El potencial de este
+problema sigue en el [ejercicio 12 de la U03](u03-potencial.ipynb).
+
+</details>
+
 ## Errores comunes
 
 - **"Si $Q_{\text{enc}}=0$, entonces $E=0$ en la superficie."** Falso: solo el **flujo neto** es cero. Una

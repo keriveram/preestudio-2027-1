@@ -65,6 +65,32 @@ $$
 En el centro: $B=\frac{\mu_0I}{2a}$. Lejos ($z\gg a$): $B\approx\frac{\mu_0}{4\pi}\frac{2\mu}{z^3}$ con $\mu=I\pi a^2$, **la misma forma que el campo de un dipolo
 eléctrico** en su eje ($\frac{2kp}{z^3}$): la espira es un **dipolo magnético**.
 
+> 🧪 **Esto lo mediste en el Lab 9 (campo de una bobina plana).** Con bobinas de 5, 10 y 15 espiras de unos 12 cm de diámetro
+> y corrientes hasta 0.5 A, el celular midió en el centro un campo proporcional a $NI$, con pendiente
+> $(12.6\pm0.2)\ \mu$T/(A·vuelta), igual en las tres series. Restaste el fondo (la lectura con corriente cero, 42-43 μT) gracias
+> a la superposición. Con $B=\frac{\mu_0NI}{2a}$ (ejemplo 2) sale $\mu_0=(1.51\pm0.07)\times10^{-6}$ T·m/A, un 20 % por encima de
+> $4\pi\times10^{-7}$. Un error igual en las tres series es sistemático. La gráfica de abajo muestra una causa que basta: si el sensor
+> queda unos 2.8 cm fuera del centro, en el plano de las espiras, el campo sube un 20 %. El ejercicio 10 rehace la cuenta.
+
+```{code-cell}
+:tags: [hide-input]
+from scipy.integrate import quad as _quad
+_a = 0.06
+def _bz_plano(rho):
+    f = lambda p: _a * (_a - rho * np.cos(p)) / (_a**2 + rho**2 - 2 * _a * rho * np.cos(p))**1.5
+    return _quad(f, 0, 2 * np.pi, limit=200)[0]
+_rho = np.linspace(0, 0.045, 120)
+_rel = np.array([_bz_plano(r) for r in _rho]) / _bz_plano(0)
+fig, eje = plt.subplots(figsize=(7, 3.8))
+eje.plot(100 * _rho, _rel, color="C0", lw=2)
+eje.axhline(1.2, color="C3", ls="--", lw=1, label="20 % más que en el centro")
+eje.axvline(2.8, color="gray", ls=":", lw=1)
+eje.set_xlabel("distancia al centro, en el plano de la espira (cm)")
+eje.set_ylabel("B / B(centro)")
+eje.set_title("Espira de radio 6 cm: el campo crece hacia el alambre")
+eje.legend(fontsize=8); plt.show()
+```
+
 ## 2. Fuerza entre alambres · 🟢 NÚCLEO
 
 El alambre 1 produce en el alambre 2 (a distancia $d$) un campo $\frac{\mu_0I_1}{2\pi d}$; con la U07, la fuerza por unidad de largo
@@ -283,26 +309,58 @@ centro? (c) ¿Cuál es su momento magnético?
 
 </details>
 
-**7 ★★★.** **Bobinas de Helmholtz:** dos espiras coaxiales de radio $a$, con la misma corriente en el mismo sentido,
-separadas una distancia $d$. Muestra que con $d=a$ el campo en el punto medio es "lo más uniforme posible": la
-segunda derivada de $B_z(z)$ se anula allí.
+**7 ★★★ (tipo complemento: bobinas de Helmholtz).** Dos espiras coaxiales de radio $a$, con la misma corriente $I$ en el mismo
+sentido, están en $z=\pm\frac b2$. (a) Usa el ejemplo 2 para escribir $B_z(z)$ en el eje. (b) Desarrolla $B_z(z)$ en serie de Taylor
+alrededor de $z=0$ hasta orden 2. ¿Por qué no hay términos de orden impar? (c) Halla la separación $b$ que anula el término
+cuadrático. (d) Mira la gráfica de abajo: ¿qué pasa en el centro con $b<a$ y con $b>a$?
 
 <details>
 <summary>Pista 1</summary>
 
-Con $f(z)=(a^2+z^2)^{-3/2}$, el campo es proporcional a $f(z-d/2)+f(z+d/2)$. Por simetría la primera derivada en $z=0$ es
-cero; impón $f''(d/2)=0$.
+Con $f(u)=(a^2+u^2)^{-3/2}$, el campo es $\frac{\mu_0Ia^2}{2}\left[f\left(z-\frac b2\right)+f\left(z+\frac b2\right)\right]$. Desarrolla cada término alrededor de
+$\mp\frac b2$: los términos con $f'$ se cancelan.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+$f''(u)=3(a^2+u^2)^{-7/2}(4u^2-a^2)$.
 
 </details>
 
 <details>
 <summary>Solución completa</summary>
 
-$f''(z)=3(a^2+z^2)^{-7/2}(4z^2-a^2)$, que se anula en $z=a/2$, es decir, $d=a$. Con esa separación los términos hasta
-$z^3$ del desarrollo de Taylor se cancelan y el campo es uniforme a menos del 1 % en buena parte de la región
-central. Se usan en los laboratorios (y en el experimento de $e/m$) para producir campos uniformes accesibles.
+(a) $B_z(z)=\frac{\mu_0Ia^2}{2}\left[f\left(z-\frac b2\right)+f\left(z+\frac b2\right)\right]$.
+(b) $f$ es par, así que $B_z$ es par en $z$ y solo sobreviven potencias pares. Con $f\left(\pm\frac b2+z\right)\approx f\left(\frac b2\right)\pm f'\left(\frac b2\right)z+\frac12f''\left(\frac b2\right)z^2$:
+
+$$
+B_z(z)\approx B_z(0)\left[1+\frac32\,\frac{b^2-a^2}{\left(a^2+b^2/4\right)^2}\,z^2\right],\qquad B_z(0)=\frac{\mu_0Ia^2}{\left(a^2+b^2/4\right)^{3/2}} .
+$$
+
+(c) El término cuadrático se anula con $b=a$: es la **condición de Helmholtz**. Entonces el primer término que queda es de
+orden 4 y el campo es uniforme a menos del 1 % en buena parte de la región central.
+(d) Con $b<a$ el coeficiente es negativo: el campo es máximo en el centro y cae hacia los lados. Con $b>a$ es positivo: el
+centro es un mínimo local entre dos picos, uno en cada espira. Helmholtz es la frontera entre los dos casos. Es la misma
+cuenta del Taylor de segundo orden de [Integral U5B](../integral/u5b-potencias-taylor.ipynb), y estas bobinas son las que se usan
+para producir campos uniformes, por ejemplo en el experimento de $e/m$. Tu bobina del Lab 9 era una sola espira múltiple: su
+campo en el eje cae desde el centro como el caso $b\to0$.
 
 </details>
+
+```{code-cell}
+:tags: [hide-input]
+fig, eje = plt.subplots(figsize=(7.5, 4))
+z = np.linspace(-1.5, 1.5, 600)
+f = lambda u: (1 + u**2) ** -1.5
+for b, color in [(0.6, "C1"), (1.0, "C0"), (1.4, "C2")]:
+    B = f(z - b / 2) + f(z + b / 2)
+    eje.plot(z, B / B[300], color=color, lw=2, label=f"b/a = {b}")
+eje.set_xlabel("z / a"); eje.set_ylabel("B(z) / B(0)")
+eje.set_title("Dos espiras coaxiales: campo en el eje para tres separaciones")
+eje.set_ylim(0, 1.3); eje.legend(fontsize=8); plt.show()
+```
 
 **8 ★★★ ⏭️.** Para un solenoide de largo finito, integra los campos de las espiras en el eje para mostrar que
 $B=\frac{\mu_0nI}{2}(\cos\alpha_1-\cos\alpha_2)$, con $\alpha_{1,2}$ los ángulos con que se ven los bordes. ¿Cuánto vale en el borde de
@@ -326,6 +384,22 @@ Con Ampère, halla $\mathbf B$ arriba y abajo de la lámina.
 Por simetría, $\mathbf B$ es paralelo a $\pm\hat{\mathbf y}$, opuesto arriba y abajo. Rectángulo que atraviesa la lámina, de ancho $\ell$ en $y$: $2B\ell=\mu_0K\ell$,
 así que $B=\frac{\mu_0K}{2}$: $-\hat{\mathbf y}$ arriba, $+\hat{\mathbf y}$ abajo. Es el "plano cargado" del magnetismo; dos láminas opuestas forman un
 solenoide aplanado.
+
+</details>
+
+**10 ★★ (con tus números, Lab 9).** (a) Con $B=\frac{\mu_0NI}{2a}$ y $a=6$ cm, ¿qué pendiente $B/(NI)$ esperabas con
+$\mu_0=4\pi\times10^{-7}$ T·m/A? (b) A partir de la pendiente medida, $(12.6\pm0.2)\ \mu$T/(A·vuelta), recalcula $\mu_0$ y su
+incertidumbre (supón el radio exacto). (c) ¿Por qué una desviación que es igual en las tres series no puede ser ruido?
+
+<details>
+<summary>Solución completa</summary>
+
+(a) $\frac{\mu_0}{2a}=\frac{1.2566\times10^{-6}}{0.12}=10.47\ \mu$T/(A·vuelta).
+(b) $\mu_0=2a\cdot\text{pendiente}=0.12\times12.6\times10^{-6}=1.51\times10^{-6}$ T·m/A, con incertidumbre $0.12\times0.2\times10^{-6}\approx0.02\times10^{-6}$ solo
+por la pendiente. El informe da $\pm0.07$ porque también incluye la incertidumbre del radio. El cociente $\frac{12.6}{10.47}=1.20$ es
+el 20 %.
+(c) El ruido sube unas lecturas y baja otras; un factor multiplicativo igual en todas las series apunta a algo fijo del
+montaje: la posición del sensor (la gráfica de arriba), el radio efectivo o materiales magnéticos cerca.
 
 </details>
 

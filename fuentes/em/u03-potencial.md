@@ -115,6 +115,12 @@ hechos que salen del gradiente:
 Para una carga puntual son esferas; para placas paralelas, planos paralelos a las placas; en un conductor en
 equilibrio, todo el conductor es una equipotencial (U04).
 
+> 🧪 **Esto lo mediste en el Lab 3 (líneas equipotenciales).** En el mismo montaje del Lab 2 mapeaste las equipotenciales de
+> 2, 5, 10, 15 y 18 V con 100 puntos. Cerca del plano eran casi rectas y cerca del anillo se curvaban y lo rodeaban. Con
+> $E\approx\Delta V/\Delta n$, el campo sobre el eje creció de $(72\pm1)$ V/m a $(132\pm4)$ V/m al acercarse al anillo, y el promedio
+> (≈ 91 V/m) coincidió en un 4 % con los 94 V/m del Lab 2, medidos trazando líneas de campo. Dos métodos independientes
+> dieron el mismo campo: es $\mathbf E=-\nabla V$ con datos. El ejercicio 11 usa tus números.
+
 ## Simulación: equipotenciales y líneas de campo
 
 Hasta tres cargas en el plano (unidades con $k=1$). Las curvas de colores son equipotenciales espaciadas el
@@ -386,6 +392,56 @@ fig.colorbar(im, label="V (voltios)"); ax.set_xlabel("x (m)"); ax.set_ylabel("y 
 ax.set_title(f"Laplace por relajación: V(centro) = {V[N//2, N//2]:.3f}", fontsize=10)
 plt.show()
 ```
+
+**11 ★ (con tus números, Lab 3).** Donde mediste $E=72$ V/m, ¿qué distancia separa dos equipotenciales que difieren en
+$5$ V? ¿Y donde mediste $132$ V/m? ¿Cuántas veces más juntas quedan cerca del anillo?
+
+<details>
+<summary>Solución completa</summary>
+
+$\Delta n\approx\frac{\Delta V}{E}$: $\frac{5}{72}=0.069$ m $\approx6.9$ cm y $\frac{5}{132}=0.038$ m $\approx3.8$ cm. Quedan
+$\frac{132}{72}\approx1.8$ veces más juntas: en el mapa se ve como equipotenciales que se aprietan contra el anillo.
+
+</details>
+
+**12 ★★★ (tipo complemento: potencial con una cavidad).** Sigue con el cilindro con agujero del
+[ejercicio 12 de la U02](u02-gauss.ipynb): radio $R$, densidad $\rho$, agujero de radio $a$ con su eje a distancia $d$ del eje
+del cilindro, con $a<d$ y $d+a<R$. (a) Halla la diferencia de potencial entre el centro del agujero y el eje del cilindro.
+(b) Comprueba que con $a\to0$ recuperas el cilindro lleno. (c) ¿Cuál de los dos puntos está a mayor potencial si $\rho>0$?
+
+<details>
+<summary>Pista 1</summary>
+
+Superposición otra vez: cilindro lleno de densidad $\rho$ más cilindro de radio $a$ con densidad $-\rho$. Calcula la
+diferencia de potencial que produce cada uno entre los dos puntos y súmalas.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Para el cilindro lleno, dentro, $E=\frac{\rho s}{2\varepsilon_0}$ y $V(d)-V(0)=-\frac{\rho d^2}{4\varepsilon_0}$. Para el cilindro del agujero, el eje
+del cilindro grande queda **fuera** de él (porque $d>a$): integra su campo de adentro ($\propto s'$) de $0$ a $a$ y el de
+afuera ($\propto\frac1{s'}$) de $a$ a $d$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+Cilindro lleno: $V_1(\text{agujero})-V_1(\text{eje})=-\frac{\rho d^2}{4\varepsilon_0}$.
+Cilindro del agujero (densidad $-\rho$): adentro $E=-\frac{\rho s'}{2\varepsilon_0}$ y afuera $E=-\frac{\rho a^2}{2\varepsilon_0s'}$ (radiales). Entonces
+$V_2(0)-V_2(d)=\int_0^aE\,ds'+\int_a^dE\,ds'=-\frac{\rho a^2}{4\varepsilon_0}-\frac{\rho a^2}{2\varepsilon_0}\ln\frac da$. Sumando:
+
+$$
+V(\text{centro del agujero})-V(\text{eje})=-\frac{\rho}{4\varepsilon_0}\left[d^2+a^2+2a^2\ln\frac da\right].
+$$
+
+(b) Con $a\to0$, $a^2\ln\frac da\to0$ y queda $-\frac{\rho d^2}{4\varepsilon_0}$, la del cilindro lleno.
+(c) El corchete es positivo, así que con $\rho>0$ el eje está a mayor potencial: el campo apunta hacia afuera, del eje
+hacia el agujero, como encontraste en la U02.
+
+</details>
 
 ## Errores comunes
 

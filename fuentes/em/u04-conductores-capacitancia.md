@@ -52,6 +52,10 @@ potencial, $\frac{kQ_1}{R_1}=\frac{kQ_2}{R_2}$. Entonces $\frac{\sigma_1}{\sigma
 superficial 10 veces mayor.** Por eso la carga se concentra en las puntas, el aire se ioniza cerca de ellas
 (efecto corona) y los pararrayos son puntudos.
 
+> 🧪 **Esto lo mediste en el Lab 3 (blindaje).** Dentro del electrodo en forma de anillo de la cubeta mediste
+> $V=(19.69\pm0.02)$ V en todos los puntos y un campo prácticamente nulo, aunque afuera, junto al anillo, el campo llegaba a
+> 132 V/m. Es el blindaje de esta sección: el interior de un conductor hueco es una equipotencial, como en una jaula de Faraday.
+
 ## 2. Capacitancia · 🟢 NÚCLEO
 
 Dos conductores con cargas $+Q$ y $-Q$ tienen una diferencia de potencial $\Delta V$ proporcional a $Q$ (si se duplica la
@@ -185,6 +189,13 @@ interact(dibujar_condensador, L=FloatSlider(min=0.5, max=4.0, step=0.25, value=2
 2. Con $d$ comparable a $L$, la capacitancia real es bastante **mayor** que la ideal: la carga se acumula en los
    bordes y en las caras exteriores, y el campo se escapa.
 3. Las equipotenciales nunca se cruzan con las placas: cada placa es una equipotencial (sección 1).
+
+> 🧪 **Esto lo mediste en el Lab 12 (condensador de placas paralelas).** Con placas circulares ajustables y un capacímetro
+> mediste $C$ para separaciones de 1 a 75 mm. La gráfica de $C$ contra $1/d$ salió recta, como pide $C=\varepsilon_0A/d$, y de la
+> pendiente sacaste $\varepsilon_0$ con un error de ≈ 17.7 %, que el grupo atribuyó a efectos de borde, capacitancias parásitas y
+> falta de paralelismo. La simulación de arriba muestra el primero: cuando $d$ deja de ser pequeña frente al tamaño de las
+> placas, el campo se escapa por los bordes y $C$ ya no es $\varepsilon_0A/d$. Por eso los puntos de separación grande pesan más
+> en la desviación.
 
 ## 5. Método de imágenes · 🔵 PROFUNDIZACIÓN
 

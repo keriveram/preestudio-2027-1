@@ -105,6 +105,14 @@ $I_{\text{rms}}=|\tilde I|/\sqrt2$: los $120$ V de un tomacorriente son RMS; el 
 $R=10$ Ω, $L=10$ mH, $C=1\ \mu$F, $\mathcal E_0=5$ V. $\omega_0=10^4$ rad/s ($f_0=1.59$ kHz); en resonancia $|\tilde I|=0.5$ A. $Q=\frac{\omega_0L}{R}=10$, y el
 ancho del pico es $\Delta\omega=10^3$ rad/s. A $\omega=2\omega_0$: $\omega L-\frac1{\omega C}=200-50=150$ Ω, $|Z|=150.3$ Ω y $|\tilde I|=33$ mA, quince veces menos.
 
+> 🧪 **Esto lo mediste en el Lab 11 (resonancia RLC).** Barriendo la frecuencia del generador, la potencia en la resistencia
+> llegó a un máximo de ≈ 29 mW cerca de 82.5 kHz, y ahí el desfase entre la corriente y la fuente fue mínimo (≈ 4.5° a 83 kHz):
+> en resonancia $X_L=X_C$, $Z=R$ y corriente y voltaje van casi en fase. Del ancho de banda a media potencia salió $Q\approx4.75$,
+> frente a 7.07 teórico. Como $Q=\frac1R\sqrt{L/C}$, una $Q$ menor indica **más resistencia en serie de la que se contó**: los ≈ 50 Ω
+> internos del generador que mediste en el Lab 10 y la resistencia del alambre de la bobina (ejercicio 9). Los valores de $L$, $C$
+> y $R$ que trae la sección de procedimiento de tu informe no son coherentes con 82.5 kHz, así que aquí solo se usan $f_0$ y $Q$
+> medidos.
+
 ## Simulación: el RLC libre y forzado
 
 Escoge $R$, $L$ y $C$. Arriba, la carga del condensador en la descarga libre desde $q=1$ (con la clasificación
@@ -263,6 +271,22 @@ quedar por debajo del $1\ \%$ en los casos $R=100$ Ω, $200$ Ω y $400$ Ω.
 $R_c=2\sqrt{L/C}=200$ Ω. El crítico es el más rápido en quedarse cerca de cero: con $R=100$ Ω oscila y tarda en que la envolvente
 baje; con $R=400$ Ω, una de las exponenciales es lenta ($s_1=-\frac{\gamma}{2}+\sqrt{\frac{\gamma^2}4-\omega_0^2}\approx-2.7\times10^3$ s⁻¹ frente a $-10^4$ del crítico).
 Por eso los amortiguadores de los carros y las agujas de los instrumentos se diseñan cerca del amortiguamiento crítico.
+
+</details>
+
+**9 ★★ (con tus números, Lab 11).** (a) Si el $Q=7.07$ teórico se calculó con la $R$ del circuito y $L$, $C$ no cambian, ¿qué
+resistencia total en serie, como múltiplo de $R$, explica la $Q=4.75$ medida? (b) ¿Qué ancho de banda $\Delta f$ midieron? (c) Si
+todo el exceso fuera el generador (50 Ω), ¿qué $R$ tendría que tener el circuito? Compárala con la resistencia que pusiste en el
+montaje para decidir si el generador alcanza a explicarlo solo.
+
+<details>
+<summary>Solución completa</summary>
+
+(a) Con $L$ y $C$ fijos, $Q\propto\frac1{R_{\text{total}}}$: $R_{\text{total}}=\frac{7.07}{4.75}R\approx1.49R$. Sobra casi la mitad de $R$.
+(b) $\Delta f=\frac{f_0}{Q}=\frac{82.5}{4.75}\approx17.4$ kHz.
+(c) $0.49R=50$ Ω da $R\approx100$ Ω. Si la resistencia del montaje era mucho mayor, 50 Ω no alcanzan y hay que sumar la
+resistencia de la bobina (que a 80 kHz crece por el efecto piel) y las pérdidas. La página
+«Lo que hicimos en el lab», al final del curso, simula la curva con distintas resistencias totales.
 
 </details>
 
