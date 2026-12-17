@@ -71,7 +71,7 @@ sin marcar**.
 - [x] U03 Potencial eléctrico
 - [x] U04 Conductores y capacitancia
 - [x] U05 Dieléctricos
-- [ ] U06 Corriente, resistencia y circuitos DC
+- [x] U06 Corriente, resistencia y circuitos DC
 - [ ] U07 Campo magnético y fuerza de Lorentz
 - [ ] K4 Kit justo a tiempo: rotacional y circulación
 - [ ] U08 Biot-Savart y ley de Ampère
