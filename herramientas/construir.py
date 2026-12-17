@@ -508,9 +508,18 @@ def ejecutar(nb: nbformat.NotebookNode, carpeta: Path, nombre: str) -> bool:
     from nbclient import NotebookClient
     from nbclient.exceptions import CellExecutionError
 
+    import shutil
+    import tempfile
+    from jupyter_client import KernelManager
+
     original = nbformat.from_dict(json.loads(json.dumps(nb)))
     for intento in range(3):
-        cliente = NotebookClient(nb, timeout=240, startup_timeout=60, kernel_name="python3",
+        # Transporte IPC (sockets locales): con TCP el cliente a veces se quedaba esperando
+        # mensajes que nunca llegaban. Los sockets van a una carpeta temporal que se borra.
+        tmp = tempfile.mkdtemp(prefix="nucleo-")
+        km = KernelManager(kernel_name="python3", transport="ipc")
+        km.ip = str(Path(tmp) / "k")
+        cliente = NotebookClient(nb, km=km, timeout=60, startup_timeout=60, kernel_name="python3",
                                  record_timing=False, resources={"metadata": {"path": str(carpeta)}})
         try:
             cliente.execute()
@@ -522,6 +531,10 @@ def ejecutar(nb: nbformat.NotebookNode, carpeta: Path, nombre: str) -> bool:
             print(f"  ⟳ reintento {intento + 1} en {nombre}: {type(exc).__name__}: {exc}", file=sys.stderr)
             nb.cells = original.cells
             original = nbformat.from_dict(json.loads(json.dumps(nb)))
+        finally:
+            if km.has_kernel:  # nbclient no apaga un núcleo que no creó él
+                km.shutdown_kernel(now=True)
+            shutil.rmtree(tmp, ignore_errors=True)
     else:
         return False
     avisos = 0

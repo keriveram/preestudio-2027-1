@@ -94,3 +94,6 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 21. **Calendario supuesto**: el semestre 2027-1 empieza hacia la primera mitad de febrero de 2027,
     así que hay unas **8 semanas** desde mediados de diciembre. El plan de la portada está en 8
     semanas de ~15 h y trae una versión comprimida (solo NÚCLEO) por si hay menos tiempo.
+22. **Ejecución de cuadernos por IPC**: `herramientas/construir.py` lanza cada núcleo con
+    transporte IPC (sockets locales en una carpeta temporal) en vez de TCP, con 60 s por celda y
+    hasta 3 intentos. Con TCP el cliente se quedaba a veces esperando mensajes que nunca llegaban.

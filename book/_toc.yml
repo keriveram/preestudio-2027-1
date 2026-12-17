@@ -28,3 +28,4 @@ parts:
       - file: integral/u3a-areas-volumenes
       - file: integral/u3b-arco-masa-trabajo-edo
       - file: integral/u4-polares
+      - file: integral/u5a-sucesiones-series
