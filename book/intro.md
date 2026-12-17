@@ -104,3 +104,7 @@ E&M*), Probabilidad U07-U10 y Vectorial U09-U10.
 | [Electricidad y Magnetismo](em/index.md) | 2016657 | 3 |
 | [Oscilaciones y Ondas](oscilaciones/index.md) | 2016682 | 3 |
 | [Probabilidad y Estadística Fundamental](probabilidad/index.md) | 1000013 | 3 |
+
+**Extra: [Mecánica Analítica I](analitica/index.md)** (2016679, 3 créditos). Va al final del sitio, para un compañero
+que la ve en 2027-1; en el plan de Orizo está en 5.º semestre, así que **no hace parte del plan de vacaciones** de
+arriba. Usa SymPy para obtener las ecuaciones de movimiento a partir del lagrangiano.

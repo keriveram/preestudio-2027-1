@@ -2,7 +2,7 @@
 
 Sitio de estudio (Jupyter Book) para adelantar en vacaciones las cinco materias de 2027-1:
 Cálculo Integral, Cálculo Vectorial, Electricidad y Magnetismo, Oscilaciones y Ondas, y
-Probabilidad y Estadística Fundamental. Una portada con el plan semanal y el mapa de conexiones,
+Probabilidad y Estadística Fundamental, más una sección extra de Mecánica Analítica I (5.º semestre). Una portada con el plan semanal y el mapa de conexiones,
 un Módulo 0 común (diagnóstico, Python mínimo, mini-repasos) y una sección por materia; cada
 unidad es un cuaderno con simulaciones (botón **Abrir en Colab**), ejercicios con pistas
 plegadas y un quiz que se califica solo.

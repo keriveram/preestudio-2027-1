@@ -289,3 +289,13 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     (b) Libros: el sitio toma "French" como *Newtonian Mechanics* (propio) y cita *Vibraciones y ondas* como lectura
     estándar que no tienes. Si Orizo tiene *Vibraciones y ondas*, basta cambiar esa línea en los "Para leer más" de
     Oscilaciones.
+
+## Paso 5: Mecánica Analítica I
+
+59. **Arranque de la sección `analitica/`.** Va al final del índice como "Extra · Mecánica Analítica I (5.º semestre)", con
+    una línea en la portada y en el README que aclara que no hace parte del plan de vacaciones. Las unidades se marcan 🟢
+    (Capítulo 1, primer parcial) o 🟡 (el resto), como en las demás materias. Libros: Goldstein (3.ª ed., en inglés) está
+    en el Drive de Orizo, así que se cita como propio, por tema y sin números de sección; de los libros que Orizo tiene
+    sirven Kleppner-Kolenkow y Alonso-Finn (fuerza central, cuerpo rígido, sistemas rotantes), French (*Newtonian
+    Mechanics*) y Apostol o Marsden-Tromba para la parte matemática. Marion, Hand-Finch, Chow y Lanczos, que trae la
+    bibliografía del programa, se nombran como lecturas que no tiene. SymPy se agregó a `requirements.txt`.

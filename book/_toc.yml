@@ -124,3 +124,6 @@ parts:
       - file: probabilidad/formulario
       - file: probabilidad/evaluacion-final
       - file: probabilidad/referencias
+  - caption: "Extra · Mecánica Analítica I (5.º semestre)"
+    chapters:
+      - file: analitica/index
