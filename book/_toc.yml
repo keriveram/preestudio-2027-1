@@ -97,3 +97,4 @@ parts:
       - file: oscilaciones/u06-redes-forzadas
       - file: oscilaciones/u07-limite-continuo
       - file: oscilaciones/u08a-series-fourier
+      - file: oscilaciones/u08b-paquetes-incertidumbre

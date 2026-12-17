@@ -158,3 +158,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 38. **U08A arranca con la cuerda pulsada y sus coeficientes** (como pide FUENTES_UNAL.md) y después generaliza a la serie de Fourier.
     Incluye como NÚCLEO el tren de pulsos rectangulares y la forma exponencial con el espectro, porque son las clases 12 y 13 del curso
     real; Parseval queda como PROFUNDIZACIÓN. El recuadro de laboratorio usa la onda cuadrada del generador del Lab 10 pasando por el RC.
+39. **U08B: la FFT es NÚCLEO y su ejemplo va con el código a la vista** (sin `hide-input`), para que Orizo lo copie y lo use con sus
+    propias grabaciones; el ejemplo sintetiza la cuerda de la U08A pulsada en L/4 y la FFT muestra el armónico que falta. El aliasing
+    entra como NÚCLEO dentro de la sección de la FFT, porque sin él la FFT se lee mal. La incertidumbre cuántica es PROFUNDIZACIÓN, como
+    dice TEMARIO.md. El recuadro de laboratorio usa el Lab 11 (Q y ancho de banda) para mostrar que Δω·τ = 1.
