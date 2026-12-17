@@ -38,7 +38,7 @@ sin marcar**.
 - [x] U3B Longitud de arco, superficies, masa, trabajo e intro a EDO
 - [x] U4 Coordenadas polares
 - [x] U5A Sucesiones y series: criterios
-- [ ] U5B Series alternantes, de potencias y Taylor
+- [x] U5B Series alternantes, de potencias y Taylor
 - [ ] Formulario
 - [ ] Evaluación final
 - [ ] Referencias
