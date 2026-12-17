@@ -45,4 +45,6 @@ sphinx:
     myst_heading_anchors: 3
     mermaid_version: "10.9.1"
     mermaid_height: "560px"
+    nb_code_prompt_show: "Mostrar el código ({type})"
+    nb_code_prompt_hide: "Ocultar el código ({type})"
     suppress_warnings: ["mystnb.unknown_mime_type"]

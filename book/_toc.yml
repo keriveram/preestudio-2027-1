@@ -16,3 +16,8 @@ parts:
           - file: modulo0/repasos/complejos
           - file: modulo0/repasos/newton-energia
           - file: modulo0/repasos/sistemas-valores-propios
+  - caption: "Cálculo Integral"
+    chapters:
+      - file: integral/index
+      - file: integral/diagnostico
+      - file: integral/u1a-primitivas-riemann

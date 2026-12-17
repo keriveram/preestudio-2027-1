@@ -27,9 +27,9 @@ sin marcar**.
 - [x] Mini-repaso: sistemas lineales y valores propios
 
 ## Paso 3.1 — Cálculo Integral (`integral/`)
-- [ ] Presentación (`index`)
-- [ ] Mini-diagnóstico (`diagnostico`)
-- [ ] U1A Primitivas, sumatorias y sumas de Riemann
+- [x] Presentación (`index`)
+- [x] Mini-diagnóstico (`diagnostico`)
+- [x] U1A Primitivas, sumatorias y sumas de Riemann
 - [ ] U1B Integral definida, TFC e integración numérica
 - [ ] U2A Sustitución e integración por partes
 - [ ] U2B Integrales trigonométricas y sustitución trigonométrica
