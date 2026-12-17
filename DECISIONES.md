@@ -139,3 +139,19 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 32. **Enlaces a secciones de `nivelacion` desde otras unidades**: se nombra la sección ("secciones 2.1 y 2.2 de Antes de
     empezar") en vez de enlazar al ancla, porque Sphinx no ve las anclas HTML y deja una advertencia por cada enlace
     (los enlaces sí funcionaban en el sitio).
+
+## Sesión del 17 dic (noche, continuación en Claude Duet)
+
+33. **Claude Code se quedó sin uso con la U06 hecha pero sin subir.** Se rehízo la U06 desde cero a partir de TEMARIO.md,
+    FUENTES_UNAL.md y el estilo de la U05 (no había nada de ella en la rama). Desde aquí las unidades las sube otra sesión.
+34. **U06: la respuesta forzada se calcula resolviendo el sistema lineal de amplitudes complejas** (`np.linalg.solve` con un
+    amortiguamiento pequeño), en vez de integrar en el tiempo: es exacta, instantánea y muestra las resonancias con altura finita.
+    La función `respuesta_cadena` sirve para la cadena simple y para los péndulos acoplados (resorte a tierra).
+35. **U06 incluye los péndulos acoplados (pasa-banda) y la ionosfera como NÚCLEO**, porque son el puente a Klein-Gordon y a las
+    ondas evanescentes de la U07, y la impedancia de la cadena como PROFUNDIZACIÓN, porque la impedancia de cuerdas es NÚCLEO en la U09.
+36. **U07: modos de la cuerda con las tres fronteras (fijo-fijo, fijo-libre, libre-libre) como NÚCLEO**, siguiendo FUENTES_UNAL.md
+    (el curso real ve cuerdas con distintas condiciones de frontera). La cuerda pulsada como problema de coeficientes se deja para el
+    comienzo de la U08A, como pide ese archivo; en la U07 solo se muestra su movimiento con d'Alembert.
+37. **Recuadros de conexión del otro lado.** La U06 enlaza a E&M U10 (escalera LC) sin agregar el recuadro recíproco en E&M U10, para
+    no reconstruir una unidad ya cerrada en medio de Oscilaciones; queda para la revisión de cierre. La U07 sí responde a los recuadros
+    que ya existían en Vectorial U01 y E&M U12 (el de E&M U12 se responde con el enlace a la U10 de Oscilaciones, que tratará las ondas EM).

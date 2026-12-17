@@ -95,3 +95,4 @@ parts:
       - file: oscilaciones/u04-acoplados-forzados
       - file: oscilaciones/u05-n-osciladores
       - file: oscilaciones/u06-redes-forzadas
+      - file: oscilaciones/u07-limite-continuo
