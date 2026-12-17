@@ -44,9 +44,9 @@ sin marcar**.
 - [x] Referencias
 
 ## Paso 3.2 — Cálculo Vectorial (`vectorial/`)
-- [ ] Presentación (`index`)
-- [ ] Mini-diagnóstico (`diagnostico`)
-- [ ] U01 Funciones de varias variables y derivadas parciales
+- [x] Presentación (`index`)
+- [x] Mini-diagnóstico (`diagnostico`)
+- [x] U01 Funciones de varias variables y derivadas parciales
 - [ ] U02 Gradiente, derivada direccional y regla de la cadena
 - [ ] U03 Máximos, mínimos y multiplicadores de Lagrange
 - [ ] U04 Integrales dobles

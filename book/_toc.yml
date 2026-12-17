@@ -33,3 +33,8 @@ parts:
       - file: integral/formulario
       - file: integral/evaluacion-final
       - file: integral/referencias
+  - caption: "Cálculo Vectorial"
+    chapters:
+      - file: vectorial/index
+      - file: vectorial/diagnostico
+      - file: vectorial/u01-derivadas-parciales
