@@ -140,4 +140,3 @@ parts:
       - file: analitica/u09-hamilton-legendre
       - file: analitica/u10-ecuaciones-hamilton
       - file: analitica/u11-fuerza-central
-      - file: analitica/u11-fuerza-central
