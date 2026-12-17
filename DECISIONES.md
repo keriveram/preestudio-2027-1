@@ -127,3 +127,15 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 29. **Diagnóstico general de 36 preguntas** (24 + 2 por cada uno de los seis temas nuevos), con
     35-40 minutos estimados. Supera las 20-25 del brief original, pero el encargo de nivelación
     pidió explícitamente cubrir los temas nuevos.
+
+## Sesión del 17 dic (noche): Oscilaciones
+
+30. **P2 deja una receta numérica reutilizable** (`aceleracion` → `derivadas` → `solve_ivp`), como 🔵 PROFUNDIZACIÓN,
+    y las unidades siguientes la reutilizan para los casos no lineales (péndulo de amplitud grande). Euler explícito se
+    muestra solo para explicar por qué no sirve con osciladores.
+31. **Simulación del Lab 11 en U02 con $R_{\text{total}}/R$ relativa.** `LAB_MEDICIONES_EM.md` advierte que los valores de
+    $L$, $C$ y $R$ del informe no son coherentes con $82.5$ kHz, así que la simulación usa solo $f_0=82.5$ kHz y $Q=7.07$
+    (teórico con la $R$ nominal) y un deslizador de resistencia en serie. Con $R_{\text{total}}/R=1.49$ sale el $Q=4.75$ medido.
+32. **Enlaces a secciones de `nivelacion` desde otras unidades**: se nombra la sección ("secciones 2.1 y 2.2 de Antes de
+    empezar") en vez de enlazar al ancla, porque Sphinx no ve las anclas HTML y deja una advertencia por cada enlace
+    (los enlaces sí funcionaban en el sitio).

@@ -90,3 +90,4 @@ parts:
       - file: oscilaciones/p1-complejos-fasores
       - file: oscilaciones/p2-edo-segundo-orden
       - file: oscilaciones/u01-osciladores-libres
+      - file: oscilaciones/u02-forzado-resonancia
