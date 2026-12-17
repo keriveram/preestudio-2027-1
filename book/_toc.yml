@@ -132,3 +132,4 @@ parts:
       - file: analitica/u01-configuracion-ligaduras
       - file: analitica/u02-trabajo-virtual
       - file: analitica/u03-euler-lagrange
+      - file: analitica/u04-multiplicadores-disipacion

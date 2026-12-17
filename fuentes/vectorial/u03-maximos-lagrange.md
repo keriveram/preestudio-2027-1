@@ -294,6 +294,11 @@ es la **fuerza de ligadura** (la normal que mantiene una cuenta sobre un alambre
 estadística el inverso de la temperatura aparece como el multiplicador de la restricción de
 energía.
 
+> 🔗 **Conexión con Mecánica Analítica I.** En la [U04 de Analítica](../analitica/u04-multiplicadores-disipacion.ipynb) este $\lambda$ entra en
+> las ecuaciones de movimiento: con una ligadura $g=0$, la fuerza que la sostiene es $\lambda\nabla g$, perpendicular a la superficie, y su
+> valor sale de resolver las ecuaciones. Una partícula que resbala desde la cima de una esfera lisa se despega justo cuando $\lambda$
+> (la normal) llega a cero, en $\cos\theta=\frac23$.
+
 ## Ejercicios
 
 **1 ★.** Encuentra y clasifica los puntos críticos de $f=x^2+xy+y^2-3y$.

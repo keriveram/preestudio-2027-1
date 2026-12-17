@@ -299,3 +299,14 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     sirven Kleppner-Kolenkow y Alonso-Finn (fuerza central, cuerpo rígido, sistemas rotantes), French (*Newtonian
     Mechanics*) y Apostol o Marsden-Tromba para la parte matemática. Marion, Hand-Finch, Chow y Lanczos, que trae la
     bibliografía del programa, se nombran como lecturas que no tiene. SymPy se agregó a `requirements.txt`.
+
+60. **U03: el flujo SymPy y la simulación del soporte móvil.** El flujo "del lagrangiano a la simulación" son tres funciones
+    visibles (`ecuaciones_de_lagrange`, `a_numpy`, `sistema_de_primer_orden`) con `dynamicsymbols` e
+    `init_vprinting(use_latex="mathjax")`, para que las ecuaciones salgan como LaTeX y no como imágenes. La animación es un
+    deslizador de tiempo sobre la solución (con una nota sobre `FuncAnimation` para Colab), porque una animación incrustada
+    pesaría varios MB en el cuaderno. Para el "péndulo con soporte móvil" del temario la simulación es el péndulo de Kapitza
+    (soporte que vibra en vertical), que muestra algo que no se puede adivinar; su explicación por promedios va en 🔵.
+61. **U04: la normal como multiplicador.** La simulación es la partícula que resbala por una esfera con $v_0$ y fricción de
+    Coulomb, porque ahí el multiplicador entra en la propia ecuación (la fricción vale $\mu\lambda$). La palabra "pológenas" del
+    programa se trata como las fuerzas **poligénicas** de Lanczos (las que no salen de un potencial). El 🔵 muestra la deriva
+    de la ligadura al integrar con multiplicadores, para justificar que se integre en coordenadas que cumplen las ligaduras.
