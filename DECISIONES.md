@@ -190,3 +190,8 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     estratificado, observacional frente a experimento) y la resolución del instrumento ($\Delta/\sqrt{12}$) van como
     PROFUNDIZACIÓN, porque el temario solo pide población, muestra, tipos de variables y escalas. Desde la tanda 5 se trabaja
     en tandas de 4 casillas (pedido de Orizo).
+45. **Probabilidad U02: convención de cuartiles.** A mano, los cuartiles son las medianas de las dos mitades (sin la mediana si
+    $n$ es impar), la regla de Tukey; el texto avisa que `np.percentile` interpola y puede dar valores un poco distintos con
+    pocos datos, y pide decir qué regla se usó. La asimetría ($g$) y los cambios de unidades van como PROFUNDIZACIÓN; el temario
+    pide la forma solo de modo cualitativo. El recuadro 🧪 usa el Lab 8 (lecturas del magnetómetro con perturbaciones de la casa)
+    como ejemplo de atípicos, sin afirmar que allí se hicieran histogramas.

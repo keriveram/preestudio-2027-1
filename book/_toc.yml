@@ -109,3 +109,4 @@ parts:
       - file: probabilidad/diagnostico
       - file: probabilidad/nivelacion
       - file: probabilidad/u01-conceptos-variables
+      - file: probabilidad/u02-descriptiva-una-variable
