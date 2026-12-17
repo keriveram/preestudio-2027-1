@@ -91,3 +91,4 @@ parts:
       - file: oscilaciones/p2-edo-segundo-orden
       - file: oscilaciones/u01-osciladores-libres
       - file: oscilaciones/u02-forzado-resonancia
+      - file: oscilaciones/u03-acoplados-modos

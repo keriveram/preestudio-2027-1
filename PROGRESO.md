@@ -104,7 +104,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] P2 EDO lineales de 2.º orden
 - [x] U01 Osciladores libres y amortiguados
 - [x] U02 Oscilador forzado y resonancia
-- [ ] U03 Dos osciladores acoplados
+- [x] U03 Dos osciladores acoplados
 - [ ] U04 Dos osciladores amortiguados y forzados
 - [ ] U05 N osciladores acoplados
 - [ ] U06 Redes forzadas
