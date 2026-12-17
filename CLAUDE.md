@@ -21,6 +21,11 @@ reemplazar el curso. Todo el contenido es original: no subir PDFs ni material de
   Recuadros `> 🧪 **Esto lo mediste en el Lab N ...**` y página de cierre `em/laboratorio`.
 - Las unidades escritas antes de que existieran estos archivos se revisan en el Paso 4 de `PROGRESO.md`.
 
+## Nivelación de entrada
+- `NIVELACION.md`: encargo de diagnóstico ampliado + página `nivelacion` ("Antes de empezar") por
+  materia, y mini-repasos nuevos del Módulo 0. Las materias que aún no existen la llevan desde el
+  inicio; las ya hechas se completan en el Paso 3.3b de `PROGRESO.md`.
+
 ## Flujo de trabajo (autónomo, sin pedir aprobación)
 1. Si el usuario dice "sigue": leer `PROGRESO.md` y `DECISIONES.md` y continuar desde la primera
    casilla sin marcar.

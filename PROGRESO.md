@@ -83,9 +83,23 @@ sin marcar**.
 - [ ] Evaluación final
 - [ ] Referencias
 
+## Paso 3.3b — Nivelación de entrada (ver `NIVELACION.md`)
+Hacer justo después de terminar E&M y antes de Oscilaciones.
+- [ ] Módulo 0: repaso nuevo "Funciones elementales y sus gráficas"
+- [ ] Módulo 0: repaso nuevo "Geometría analítica 2D y 3D"
+- [ ] Módulo 0: repaso nuevo "Aproximaciones lineales y de orden 2"
+- [ ] Módulo 0: repaso nuevo "Kit mínimo de integrales para empezar"
+- [ ] Módulo 0: repaso nuevo "Conjuntos y conteo básico"
+- [ ] Módulo 0: repaso nuevo "Unidades SI, prefijos y órdenes de magnitud"
+- [ ] Módulo 0: diagnóstico general ampliado con los temas nuevos
+- [ ] Cálculo Integral: diagnóstico ampliado (10-12) + página `nivelacion`
+- [ ] Cálculo Vectorial: diagnóstico ampliado (10-12) + página `nivelacion`
+- [ ] E&M: diagnóstico ampliado (10-12) + página `nivelacion`
+
 ## Paso 3.4 — Oscilaciones y Ondas (`oscilaciones/`)
 - [ ] Presentación (`index`)
-- [ ] Mini-diagnóstico (`diagnostico`)
+- [ ] Mini-diagnóstico ampliado (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
+- [ ] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
 - [ ] P1 Números complejos y fasores
 - [ ] P2 EDO lineales de 2.º orden
 - [ ] U01 Osciladores libres y amortiguados
@@ -105,7 +119,8 @@ sin marcar**.
 
 ## Paso 3.5 — Probabilidad y Estadística (`probabilidad/`)
 - [ ] Presentación (`index`)
-- [ ] Mini-diagnóstico (`diagnostico`)
+- [ ] Mini-diagnóstico ampliado (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
+- [ ] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
 - [ ] U01 Conceptos básicos, variables y escalas
 - [ ] U02 Datos de una variable
 - [ ] U03 Datos de dos variables y correlación
