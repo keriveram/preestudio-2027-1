@@ -34,7 +34,7 @@ sin marcar**.
 - [x] U2A Sustitución e integración por partes
 - [x] U2B Integrales trigonométricas y sustitución trigonométrica
 - [x] U2C Fracciones parciales, sustituciones especiales e impropias
-- [ ] U3A Área entre curvas y volúmenes
+- [x] U3A Área entre curvas y volúmenes
 - [ ] U3B Longitud de arco, superficies, masa, trabajo e intro a EDO
 - [ ] U4 Coordenadas polares
 - [ ] U5A Sucesiones y series: criterios

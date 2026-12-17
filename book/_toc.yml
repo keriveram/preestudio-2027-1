@@ -25,3 +25,4 @@ parts:
       - file: integral/u2a-sustitucion-partes
       - file: integral/u2b-trigonometricas
       - file: integral/u2c-fracciones-impropias
+      - file: integral/u3a-areas-volumenes
