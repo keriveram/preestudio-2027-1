@@ -79,9 +79,9 @@ sin marcar**.
 - [x] U10 Circuitos RL, LC y RLC
 - [x] U11 Materiales magnéticos
 - [x] U12 Ecuaciones de Maxwell
-- [ ] Formulario
-- [ ] Evaluación final
-- [ ] Referencias
+- [x] Formulario
+- [x] Evaluación final
+- [x] Referencias
 
 ## Paso 3.3b — Nivelación de entrada (ver `NIVELACION.md`)
 Hacer justo después de terminar E&M y antes de Oscilaciones.

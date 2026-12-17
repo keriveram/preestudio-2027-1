@@ -70,3 +70,6 @@ parts:
       - file: em/u10-circuitos-rl-lc-rlc
       - file: em/u11-materiales-magneticos
       - file: em/u12-maxwell
+      - file: em/formulario
+      - file: em/evaluacion-final
+      - file: em/referencias
