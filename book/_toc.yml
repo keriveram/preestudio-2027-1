@@ -135,3 +135,4 @@ parts:
       - file: analitica/u04-multiplicadores-disipacion
       - file: analitica/u05-lagrangiano-em
       - file: analitica/u06-simetrias-noether
+      - file: analitica/u07-calculo-variacional

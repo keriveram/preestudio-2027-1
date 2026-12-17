@@ -298,6 +298,9 @@ energía.
 > las ecuaciones de movimiento: con una ligadura $g=0$, la fuerza que la sostiene es $\lambda\nabla g$, perpendicular a la superficie, y su
 > valor sale de resolver las ecuaciones. Una partícula que resbala desde la cima de una esfera lisa se despega justo cuando $\lambda$
 > (la normal) llega a cero, en $\cos\theta=\frac23$.
+> Y en la [U07 de Analítica](../analitica/u07-calculo-variacional.ipynb) el "punto crítico" se busca entre **curvas**: si una curva se describe por sus
+> alturas en $N$ puntos, el funcional es una función de $N$ variables, y $\nabla J=\mathbf 0$ se vuelve, cuando $N\to\infty$, la ecuación de Euler. Las ligaduras
+> integrales se tratan con un multiplicador constante, como aquí.
 
 ## Ejercicios
 
