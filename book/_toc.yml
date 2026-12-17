@@ -130,3 +130,4 @@ parts:
       - file: analitica/diagnostico
       - file: analitica/nivelacion
       - file: analitica/u01-configuracion-ligaduras
+      - file: analitica/u02-trabajo-virtual
