@@ -36,7 +36,7 @@ sin marcar**.
 - [x] U2C Fracciones parciales, sustituciones especiales e impropias
 - [x] U3A Área entre curvas y volúmenes
 - [x] U3B Longitud de arco, superficies, masa, trabajo e intro a EDO
-- [ ] U4 Coordenadas polares
+- [x] U4 Coordenadas polares
 - [ ] U5A Sucesiones y series: criterios
 - [ ] U5B Series alternantes, de potencias y Taylor
 - [ ] Formulario
