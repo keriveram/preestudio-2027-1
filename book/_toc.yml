@@ -69,3 +69,4 @@ parts:
       - file: em/u09-induccion
       - file: em/u10-circuitos-rl-lc-rlc
       - file: em/u11-materiales-magneticos
+      - file: em/u12-maxwell

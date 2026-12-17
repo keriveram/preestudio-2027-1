@@ -78,7 +78,7 @@ sin marcar**.
 - [x] U09 Inducción: Faraday, Lenz e inductancia
 - [x] U10 Circuitos RL, LC y RLC
 - [x] U11 Materiales magnéticos
-- [ ] U12 Ecuaciones de Maxwell
+- [x] U12 Ecuaciones de Maxwell
 - [ ] Formulario
 - [ ] Evaluación final
 - [ ] Referencias
