@@ -127,3 +127,4 @@ parts:
   - caption: "Extra · Mecánica Analítica I (5.º semestre)"
     chapters:
       - file: analitica/index
+      - file: analitica/diagnostico
