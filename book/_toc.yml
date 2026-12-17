@@ -108,3 +108,4 @@ parts:
       - file: probabilidad/index
       - file: probabilidad/diagnostico
       - file: probabilidad/nivelacion
+      - file: probabilidad/u01-conceptos-variables

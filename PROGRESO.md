@@ -121,7 +121,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] Presentación (`index`)
 - [x] Mini-diagnóstico ampliado (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
 - [x] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
-- [ ] U01 Conceptos básicos, variables y escalas
+- [x] U01 Conceptos básicos, variables y escalas
 - [ ] U02 Datos de una variable
 - [ ] U03 Datos de dos variables y correlación
 - [ ] U04 Probabilidad

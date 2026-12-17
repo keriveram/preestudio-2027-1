@@ -182,3 +182,11 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     con problemas de varios pasos al estilo de FUENTES_UNAL y uno (A3) con los datos del Lab 11, que no reconstruye L ni C.
     En la presentación, U09 y U10 pasan de 3 h a 3.5 h, porque quedaron más largas. En "Para leer más" de U10 se quitó un
     libro que Orizo no tiene.
+44. **Arranque de Probabilidad.** La presentación, el diagnóstico (11 preguntas, 7 temas de NIVELACION.md) y la nivelación siguen
+    el formato de Oscilaciones. Libros propios: Ross, *A First Course in Probability* (solo probabilidad), y DeGroot,
+    *Probability and Statistics* (probabilidad e inferencia); títulos anotados en FUENTES_UNAL.md. Como ninguno de los dos trata
+    la estadística descriptiva con detalle, en U01-U03 se citan como lecturas estándar que no tiene Walpole-Myers-Myers y Devore.
+    Los datos de ejemplo que no son simulaciones con semilla se marcan como "datos inventados". En la U01, el muestreo (sesgo,
+    estratificado, observacional frente a experimento) y la resolución del instrumento ($\Delta/\sqrt{12}$) van como
+    PROFUNDIZACIÓN, porque el temario solo pide población, muestra, tipos de variables y escalas. Desde la tanda 5 se trabaja
+    en tandas de 4 casillas (pedido de Orizo).
