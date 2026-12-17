@@ -208,3 +208,9 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     incertidumbres tipo A y tipo B, y la media ponderada con incertidumbre interna y externa como PROFUNDIZACIÓN. El recuadro del
     Lab 7 usa solo los resultados resumidos en LAB_MEDICIONES_EM.md; los cinco ensayos del ejercicio 11 son números de ejemplo,
     marcados así en el enunciado, porque los ensayos individuales no están resumidos y no hizo falta abrir Drive.
+48. **Probabilidad U09-U10, formulario y evaluación (17 dic 2026).** U09 usa el Lab 9 (μ₀) como ejemplo de una prueba que
+    rechaza por un error sistemático. U10 junta regresión y propagación de incertidumbres en una sola unidad, como en el temario,
+    con conexiones recíprocas a Vectorial U01 (propagación) y U03 (mínimos cuadrados); la regresión ponderada va como
+    PROFUNDIZACIÓN con el Lab 5, y el ejercicio del μ₀ del Lab 9 dice "si el resto viniera del diámetro" porque el resumen no
+    desglosa esa incertidumbre. La simulación de descarga del ejercicio 11 usa datos sintéticos. La evaluación final tiene dos
+    partes de 60 min (A: U01-U06B; B: U07-U10) para cuadrar con las 2 h del índice, y el formulario trae una tabla de t.
