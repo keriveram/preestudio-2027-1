@@ -61,9 +61,9 @@ sin marcar**.
 - [x] Referencias
 
 ## Paso 3.3 — Electricidad y Magnetismo (`em/`)
-- [ ] Presentación (`index`)
-- [ ] Mini-diagnóstico (`diagnostico`)
-- [ ] U01 Ley de Coulomb y campo eléctrico
+- [x] Presentación (`index`)
+- [x] Mini-diagnóstico (`diagnostico`)
+- [x] U01 Ley de Coulomb y campo eléctrico
 - [ ] K1 Kit justo a tiempo: flujo
 - [ ] K2 Kit justo a tiempo: divergencia
 - [ ] U02 Ley de Gauss

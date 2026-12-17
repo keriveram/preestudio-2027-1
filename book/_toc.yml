@@ -50,3 +50,8 @@ parts:
       - file: vectorial/formulario
       - file: vectorial/evaluacion-final
       - file: vectorial/referencias
+  - caption: "Electricidad y Magnetismo"
+    chapters:
+      - file: em/index
+      - file: em/diagnostico
+      - file: em/u01-coulomb-campo
