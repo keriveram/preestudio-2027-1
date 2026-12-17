@@ -132,7 +132,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U08 Estimación e intervalos de confianza
 - [x] U09 Pruebas de hipótesis
 - [x] U10 Regresión lineal simple
-- [ ] Formulario
+- [x] Formulario
 - [ ] Evaluación final
 - [ ] Referencias
 

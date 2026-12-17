@@ -119,3 +119,4 @@ parts:
       - file: probabilidad/u08-estimacion-intervalos
       - file: probabilidad/u09-pruebas-hipotesis
       - file: probabilidad/u10-regresion
+      - file: probabilidad/formulario
