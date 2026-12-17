@@ -136,3 +136,4 @@ parts:
       - file: analitica/u05-lagrangiano-em
       - file: analitica/u06-simetrias-noether
       - file: analitica/u07-calculo-variacional
+      - file: analitica/u08-problemas-variacionales

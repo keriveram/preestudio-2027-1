@@ -45,6 +45,11 @@ $$
 Un cable colgante toma la forma $y=a\cosh\frac xa$. Como $1+\sinh^2u=\cosh^2u$, el integrando
 queda sin raíz: la longitud entre $-b$ y $b$ es $\int_{-b}^{b}\cosh\frac xa\,dx=2a\sinh\frac ba$.
 
+> 🔗 **Conexión con Mecánica Analítica I.** ¿Por qué un cable cuelga en forma de $\cosh$? En la
+> [U08 de Analítica](../analitica/u08-problemas-variacionales.ipynb) la integral de longitud se vuelve un **funcional**: la catenaria es la curva
+> que hace mínima la energía potencial $\int y\,ds$ con la longitud fija, y la curva más corta entre dos puntos sale de minimizar esta
+> misma $\int\sqrt{1+f'^2}\,dx$. La fórmula $2a\sinh\frac ba$ de este ejemplo es la que fija el parámetro $a$ de la cadena.
+
 **Casi todas las longitudes de arco dan integrales sin primitiva elemental** (el perímetro de
 una elipse, la longitud de $\sin x$). Por eso las funciones que sí salen son "de diseño", y en la
 práctica se usa Simpson.

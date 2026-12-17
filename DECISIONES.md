@@ -310,3 +310,10 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     Coulomb, porque ahí el multiplicador entra en la propia ecuación (la fricción vale $\mu\lambda$). La palabra "pológenas" del
     programa se trata como las fuerzas **poligénicas** de Lanczos (las que no salen de un potencial). El 🔵 muestra la deriva
     de la ligadura al integrar con multiplicadores, para justificar que se integre en coordenadas que cumplen las ligaduras.
+62. **U05-U08: convenciones y enlaces.** En la U05 los modos de la carga con resorte en un campo magnético usan los $\omega_\pm$
+    con signo de la U07 de E&M ($\omega_+>0$ lento, $\omega_-<0$ rápido), para que las dos páginas digan lo mismo. La nivelación y
+    la portada de Analítica decían que los potenciales $\phi$ y $\mathbf A$ estaban en la U12 de E&M, pero allí no aparecen: ahora
+    enlazan la U03 (potencial eléctrico) y la sección 5 de la U08 (potencial vectorial) de E&M, y el término $-\partial\mathbf A/\partial t$
+    se deduce en la U05 desde la ley de Faraday. En la carrera de la U08 la parábola es $x=Xy^2$ (sale en vertical, como la
+    cicloide, para que la comparación sea justa), y todas las curvas se parametrizan con $u^2$ para que el integrando
+    $ds/\sqrt{2gy}$ no sea singular en la salida; con un parámetro lineal la parábola le ganaba por error a la cicloide.

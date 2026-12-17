@@ -97,6 +97,11 @@ punta (un *cúspide*). La cicloide es famosa por dos propiedades de la mecánica
 descenso más rápido entre dos puntos (la *braquistócrona*) y un péndulo que oscila sobre ella
 tiene un período que no depende de la amplitud (la *tautócrona*).
 
+> 🔗 **Conexión con Mecánica Analítica I.** Las dos propiedades se demuestran en la
+> [U08 de Analítica](../analitica/u08-problemas-variacionales.ipynb), con la cicloide colgando hacia abajo: la ecuación de la curva más
+> rápida se integra justo con esta parametrización, $y=a(1-\cos t)$, y una simulación pone a competir una bolita por la cicloide contra
+> una por la recta y otra por una parábola.
+
 ## 3. Tangentes y concavidad · 🟢 NÚCLEO
 
 Si $x'(t)\neq0$, la regla de la cadena $\frac{dy}{dt}=\frac{dy}{dx}\frac{dx}{dt}$ da la pendiente
