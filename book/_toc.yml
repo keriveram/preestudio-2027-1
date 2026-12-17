@@ -39,3 +39,4 @@ parts:
       - file: vectorial/diagnostico
       - file: vectorial/u01-derivadas-parciales
       - file: vectorial/u02-gradiente-cadena
+      - file: vectorial/u03-maximos-lagrange

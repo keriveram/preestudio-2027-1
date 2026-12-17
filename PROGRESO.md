@@ -48,7 +48,7 @@ sin marcar**.
 - [x] Mini-diagnóstico (`diagnostico`)
 - [x] U01 Funciones de varias variables y derivadas parciales
 - [x] U02 Gradiente, derivada direccional y regla de la cadena
-- [ ] U03 Máximos, mínimos y multiplicadores de Lagrange
+- [x] U03 Máximos, mínimos y multiplicadores de Lagrange
 - [ ] U04 Integrales dobles
 - [ ] U05 Integrales triples y cambio de variables
 - [ ] U06 Campos vectoriales e integrales de línea
