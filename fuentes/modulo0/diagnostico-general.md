@@ -3,7 +3,7 @@
 Este diagnóstico mira **qué tan frescos** están los prerrequisitos de las cinco materias. No es
 una nota: es un mapa de qué repasar antes de empezar.
 
-- Son **24 preguntas**, 3 por tema. Tómate unos **20-25 minutos**, sin calculadora salvo para
+- Son **36 preguntas**: 3 por cada tema clásico y 2 por cada tema de nivelación. Tómate unos **35-40 minutos**, sin calculadora salvo para
   las cuentas numéricas, y sin buscar nada: el objetivo es ver qué recuerdas hoy.
 - Si no sabes una, déjala en blanco. Una respuesta adivinada esconde lo que hay que repasar.
 - Al final pulsa **Calificar**: verás tus aciertos por tema y un enlace al mini-repaso de cada
@@ -11,7 +11,7 @@ una nota: es un mapa de qué repasar antes de empezar.
 - Las respuestas numéricas aceptan coma o punto (`0,25` o `0.25`) y expresiones como `1/4`,
   `pi/2` o `sqrt(2)`.
 
-```{diagnostico} Diagnóstico general (24 preguntas)
+```{diagnostico} Diagnóstico general (36 preguntas)
 @tema limites | Límites | modulo0/repasos/limites.html | Integral (Riemann, impropias, series), Vectorial
 @tema derivadas | Derivadas | modulo0/repasos/derivadas.html | Todas
 @tema trigonometria | Trigonometría | modulo0/repasos/trigonometria.html | Integral (sustitución trigonométrica), Oscilaciones, E&M
@@ -20,6 +20,15 @@ una nota: es un mapa de qué repasar antes de empezar.
 @tema complejos | Números complejos | modulo0/repasos/complejos.html | Oscilaciones (fasores), E&M (corriente alterna)
 @tema newton | Newton y energía | modulo0/repasos/newton-energia.html | E&M, Oscilaciones
 @tema lineal | Sistemas lineales y valores propios | modulo0/repasos/sistemas-valores-propios.html | Oscilaciones (modos normales), Vectorial
+@tema funciones | Funciones elementales y gráficas | modulo0/repasos/funciones-elementales.html | Integral, Probabilidad
+@tema geometria | Geometría analítica 2D y 3D | modulo0/repasos/geometria-analitica.html | Vectorial, E&M
+@tema aproximaciones | Aproximaciones lineales y de orden 2 | modulo0/repasos/aproximaciones.html | Oscilaciones, E&M
+@tema integrales | Kit mínimo de integrales | modulo0/repasos/kit-integrales.html | E&M, Vectorial, Probabilidad
+@tema conteo | Conjuntos y conteo | modulo0/repasos/conjuntos-conteo.html | Probabilidad
+@tema unidades | Unidades SI y órdenes de magnitud | modulo0/repasos/unidades-si.html | E&M, Oscilaciones
+@nivel 0.85 | Listo para empezar: ve directo a las unidades y haz solo los repasos marcados, si hay alguno.
+@nivel 0.6 | Repasa los temas marcados (≈ 1-3 h en total) y después empieza con Cálculo Integral.
+@nivel 0 | Haz con calma los mini-repasos marcados (≈ 4-6 h, unos tres días) antes de empezar las materias. No es grave: es justo para eso que está el Módulo 0.
 
 ? [limites] Calcula $\displaystyle\lim_{x\to 0}\frac{\sin(3x)}{x}$.
 = 3
@@ -149,6 +158,66 @@ una nota: es un mapa de qué repasar antes de empezar.
 - [ ] $A$ tiene inversa. :: Una matriz es invertible si y solo si su determinante no es cero.
 - [ ] $A$ es la matriz cero. :: Por ejemplo $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ tiene determinante 0.
 > $\det A = 0$ significa que las columnas son linealmente dependientes: hay un $\mathbf x\neq\mathbf 0$ con $A\mathbf x=\mathbf 0 = 0\cdot\mathbf x$.
+
+? [funciones] ¿Cuál es el rango de $\arctan x$?
+- [x] $\left(-\frac\pi2,\frac\pi2\right)$
+- [ ] $[0,\pi]$ :: Ese es el de $\arccos$.
+- [ ] todos los reales :: Ese es su dominio.
+- [ ] $[-1,1]$ :: Ese es el dominio de $\arcsin$ y $\arccos$.
+> $\arctan x$ se acerca a $\pm\frac\pi2$ sin alcanzarlos.
+
+? [funciones] Si $5e^{-t/2}=1$, ¿cuánto vale $t$? (Puedes escribir `2*ln(5)`.)
+= 2*ln(5)
+> $e^{-t/2}=\frac15\Rightarrow t=2\ln5\approx3.22$.
+
+? [geometria] En el espacio, la ecuación $x^2+y^2=4$ describe:
+- [x] un cilindro de radio 2 alrededor del eje $z$
+- [ ] una circunferencia de radio 2 :: En 3D, la variable que no aparece ($z$) queda libre.
+- [ ] una esfera de radio 2 :: Faltaría $z^2$.
+- [ ] un paraboloide :: El paraboloide es $z=x^2+y^2$.
+> La circunferencia del plano $xy$ se repite a toda altura.
+
+? [geometria] ¿Cuál es el radio de la circunferencia $x^2+y^2-6y=0$?
+= 3
+> Completando el cuadrado: $x^2+(y-3)^2=9$.
+
+? [aproximaciones] Para ángulos pequeños (en radianes), $1-\cos\theta$ es aproximadamente:
+- [x] $\frac{\theta^2}{2}$
+- [ ] $\theta$ :: El coseno es par: no tiene término lineal.
+- [ ] $0$ :: Es pequeño, pero su primer término no nulo es cuadrático.
+- [ ] $\theta^2$ :: Falta el $\frac12$.
+> $\cos\theta\approx1-\frac{\theta^2}2$.
+
+? [aproximaciones] Usa $(1+x)^n\approx1+nx$ para estimar $\frac{1}{\sqrt{1.04}}$.
+= 0.98 ~ 0.003
+> $(1+0.04)^{-1/2}\approx1-0.02$.
+
+? [integrales] Una varilla entre $x=0$ y $x=2$ m tiene densidad de carga $\lambda(x)=3x$ nC/m. ¿Cuál es su carga total, en nC?
+= 6
+> $Q=\int_0^23x\,dx=\frac32x^2\Big|_0^2=6$.
+
+? [integrales] ¿Cuánto vale $\int_0^\infty e^{-2x}\,dx$?
+= 1/2
+> $\left[-\frac12e^{-2x}\right]_0^\infty=\frac12$.
+
+? [conteo] ¿De cuántas maneras se escogen 2 delegados de un grupo de 8 personas (sin importar el orden)?
+= 28
+> $\binom82=\frac{8\cdot7}{2}=28$.
+
+? [conteo] En un curso de 30, 18 ven Integral, 12 ven E&M y 5 ven las dos. ¿Cuántos no ven ninguna?
+= 5
+> Al menos una: $18+12-5=25$; ninguna: $30-25=5$.
+
+? [unidades] ¿Cuántos microfaradios son $0.047$ mF?
+= 47
+> $1$ mF $=1000\ \mu$F.
+
+? [unidades] ¿Qué unidades tiene el producto $RC$ (resistencia por capacitancia)?
+- [x] segundos
+- [ ] voltios :: $\Omega\cdot\mathrm F=\frac VA\cdot\frac CV=\frac CA$.
+- [ ] amperios
+- [ ] es adimensional :: Aparece como $e^{-t/RC}$: tiene que tener las unidades de $t$.
+> $\frac{\mathrm C}{\mathrm A}=\mathrm s$: es la constante de tiempo del circuito RC.
 ```
 
 ## Después del diagnóstico
@@ -165,6 +234,12 @@ Si el botón no aparece (por ejemplo, en un visor sin JavaScript), estos son los
 | Números complejos | 16-18 | [Repaso de complejos](repasos/complejos.ipynb) |
 | Newton y energía | 19-21 | [Repaso de Newton y energía](repasos/newton-energia.ipynb) |
 | Sistemas lineales y valores propios | 22-24 | [Repaso de álgebra lineal](repasos/sistemas-valores-propios.ipynb) |
+| Funciones elementales | 25-26 | [Repaso de funciones](repasos/funciones-elementales.ipynb) |
+| Geometría analítica | 27-28 | [Repaso de geometría analítica](repasos/geometria-analitica.ipynb) |
+| Aproximaciones | 29-30 | [Repaso de aproximaciones](repasos/aproximaciones.ipynb) |
+| Kit de integrales | 31-32 | [Kit mínimo de integrales](repasos/kit-integrales.ipynb) |
+| Conjuntos y conteo | 33-34 | [Repaso de conjuntos y conteo](repasos/conjuntos-conteo.ipynb) |
+| Unidades SI | 35-36 | [Repaso de unidades](repasos/unidades-si.ipynb) |
 
-Cada materia trae además un **mini-diagnóstico de 5 preguntas** con lo específico de ella, al
-comienzo de su sección. Hazlo justo antes de empezar esa materia.
+Cada materia trae además un **mini-diagnóstico de 10-12 preguntas** con lo específico de ella y una página
+**Antes de empezar** (nivelación), al comienzo de su sección. Hazlos justo antes de empezar esa materia.
