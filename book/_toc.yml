@@ -16,6 +16,12 @@ parts:
           - file: modulo0/repasos/complejos
           - file: modulo0/repasos/newton-energia
           - file: modulo0/repasos/sistemas-valores-propios
+          - file: modulo0/repasos/funciones-elementales
+          - file: modulo0/repasos/geometria-analitica
+          - file: modulo0/repasos/aproximaciones
+          - file: modulo0/repasos/kit-integrales
+          - file: modulo0/repasos/conjuntos-conteo
+          - file: modulo0/repasos/unidades-si
   - caption: "Cálculo Integral"
     chapters:
       - file: integral/index

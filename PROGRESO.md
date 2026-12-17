@@ -85,12 +85,12 @@ sin marcar**.
 
 ## Paso 3.3b — Nivelación de entrada (ver `NIVELACION.md`)
 Hacer justo después de terminar E&M y antes de Oscilaciones.
-- [ ] Módulo 0: repaso nuevo "Funciones elementales y sus gráficas"
-- [ ] Módulo 0: repaso nuevo "Geometría analítica 2D y 3D"
-- [ ] Módulo 0: repaso nuevo "Aproximaciones lineales y de orden 2"
-- [ ] Módulo 0: repaso nuevo "Kit mínimo de integrales para empezar"
-- [ ] Módulo 0: repaso nuevo "Conjuntos y conteo básico"
-- [ ] Módulo 0: repaso nuevo "Unidades SI, prefijos y órdenes de magnitud"
+- [x] Módulo 0: repaso nuevo "Funciones elementales y sus gráficas"
+- [x] Módulo 0: repaso nuevo "Geometría analítica 2D y 3D"
+- [x] Módulo 0: repaso nuevo "Aproximaciones lineales y de orden 2"
+- [x] Módulo 0: repaso nuevo "Kit mínimo de integrales para empezar"
+- [x] Módulo 0: repaso nuevo "Conjuntos y conteo básico"
+- [x] Módulo 0: repaso nuevo "Unidades SI, prefijos y órdenes de magnitud"
 - [ ] Módulo 0: diagnóstico general ampliado con los temas nuevos
 - [ ] Cálculo Integral: diagnóstico ampliado (10-12) + página `nivelacion`
 - [ ] Cálculo Vectorial: diagnóstico ampliado (10-12) + página `nivelacion`

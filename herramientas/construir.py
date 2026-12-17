@@ -41,6 +41,7 @@ Formato de las fuentes
 * Diagnóstico (calificación global por tema, con enlaces a repasos):
       ```{diagnostico} Título
       @tema clave | Nombre del tema | ruta/relativa/a/la/raiz.html | Materias que lo usan
+      @nivel 0.8 | Mensaje si la fracción de aciertos es ≥ 0.8 (opcional; el de mayor umbral que se cumpla)
       ? [clave] Enunciado...
       - [x] ...
       ```
@@ -80,11 +81,18 @@ INDICE = [
             "modulo0/repasos/complejos",
             "modulo0/repasos/newton-energia",
             "modulo0/repasos/sistemas-valores-propios",
+            "modulo0/repasos/funciones-elementales",
+            "modulo0/repasos/geometria-analitica",
+            "modulo0/repasos/aproximaciones",
+            "modulo0/repasos/kit-integrales",
+            "modulo0/repasos/conjuntos-conteo",
+            "modulo0/repasos/unidades-si",
         ]),
     ]),
     ("Cálculo Integral", [
         "integral/index",
         "integral/diagnostico",
+        "integral/nivelacion",
         "integral/u1a-primitivas-riemann",
         "integral/u1b-tfc-numerica",
         "integral/u2a-sustitucion-partes",
@@ -102,6 +110,7 @@ INDICE = [
     ("Cálculo Vectorial", [
         "vectorial/index",
         "vectorial/diagnostico",
+        "vectorial/nivelacion",
         "vectorial/u01-derivadas-parciales",
         "vectorial/u02-gradiente-cadena",
         "vectorial/u03-maximos-lagrange",
@@ -119,6 +128,7 @@ INDICE = [
     ("Electricidad y Magnetismo", [
         "em/index",
         "em/diagnostico",
+        "em/nivelacion",
         "em/u01-coulomb-campo",
         "em/kit1-flujo",
         "em/kit2-divergencia",
@@ -142,6 +152,7 @@ INDICE = [
     ("Oscilaciones y Ondas", [
         "oscilaciones/index",
         "oscilaciones/diagnostico",
+        "oscilaciones/nivelacion",
         "oscilaciones/p1-complejos-fasores",
         "oscilaciones/p2-edo-segundo-orden",
         "oscilaciones/u01-osciladores-libres",
@@ -162,6 +173,7 @@ INDICE = [
     ("Probabilidad y Estadística", [
         "probabilidad/index",
         "probabilidad/diagnostico",
+        "probabilidad/nivelacion",
         "probabilidad/u01-conceptos-variables",
         "probabilidad/u02-descriptiva-una-variable",
         "probabilidad/u03-dos-variables-correlacion",
@@ -246,6 +258,7 @@ _NS["ln"] = math.log
 def parsear_quiz(lineas: list[str], modo: str, titulo: str, origen: str) -> dict:
     preguntas: list[dict] = []
     temas: dict = {}
+    niveles: list = []
     actual = None
     ultimo = None  # 'texto' | 'opcion' | 'explicacion'
 
@@ -255,6 +268,10 @@ def parsear_quiz(lineas: list[str], modo: str, titulo: str, origen: str) -> dict
     for l in lineas:
         s = l.rstrip()
         if not s.strip():
+            continue
+        if s.startswith("@nivel "):
+            umbral, _, msg = s[7:].partition("|")
+            niveles.append({"min": float(umbral), "msg": a_html(msg.strip())})
             continue
         if s.startswith("@tema "):
             partes = [p.strip() for p in s[6:].split("|")] + ["", "", ""]
@@ -343,6 +360,8 @@ def parsear_quiz(lineas: list[str], modo: str, titulo: str, origen: str) -> dict
              "preguntas": salida}
     if temas:
         datos["temas"] = temas
+    if niveles:
+        datos["niveles"] = sorted(niveles, key=lambda n: -n["min"])
     return datos
 
 

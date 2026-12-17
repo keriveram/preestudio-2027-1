@@ -268,6 +268,11 @@
               "</td><td>" + r.bien + "/" + r.n + "</td><td>" + estado + (frac < 0.99 ? enlace : "") + "</td></tr>";
     });
     html += "</table>";
+    var fracTotal = entradas.length ? total / entradas.length : 0;
+    var nivel = (datos.niveles || []).filter(function (n) { return fracTotal >= n.min - 1e-9; })[0];
+    if (nivel) {
+      html += "<div class='pq-fb pq-info' style='display:block'><b>Veredicto:</b> " + nivel.msg + "</div>";
+    }
     if (repasar.length === 0) {
       html += "<p>🎉 Tienes los prerrequisitos frescos. Puedes pasar directo a las unidades.</p>";
     } else {
