@@ -21,7 +21,8 @@ con lo indispensable de cada idea.
 
 | Unidad | Tema | Tiempo | Prioridad |
 |---|---|---|---|
-| [Mini-diagnóstico](diagnostico.ipynb) | 5 preguntas de lo específico de esta materia | 10 min | — |
+| [Mini-diagnóstico](diagnostico.ipynb) | 11 preguntas de lo específico de esta materia, con veredicto | 15 min | — |
+| [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-4 h | 🟢 |
 | [U01](u01-derivadas-parciales.ipynb) | Funciones de varias variables y derivadas parciales | 2.5 h | 🟢 |
 | [U02](u02-gradiente-cadena.ipynb) | Gradiente, derivada direccional y regla de la cadena | 2.5 h | 🟢 |
 | [U03](u03-maximos-lagrange.ipynb) | Máximos, mínimos y multiplicadores de Lagrange | 2.5 h | 🟢 |
