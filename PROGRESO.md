@@ -102,7 +102,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
 - [x] P1 Números complejos y fasores
 - [x] P2 EDO lineales de 2.º orden
-- [ ] U01 Osciladores libres y amortiguados
+- [x] U01 Osciladores libres y amortiguados
 - [ ] U02 Oscilador forzado y resonancia
 - [ ] U03 Dos osciladores acoplados
 - [ ] U04 Dos osciladores amortiguados y forzados
