@@ -35,10 +35,10 @@ porque no están en el temario de Cálculo Integral.
 | [U07](u07-limite-continuo.ipynb) | Límite continuo: ecuación de onda | 3 h | 🟡 |
 | [U08A](u08a-series-fourier.ipynb) | Cuerda pulsada y series de Fourier desde cero | 3 h | 🟡 |
 | [U08B](u08b-paquetes-incertidumbre.ipynb) | Transformada de Fourier, paquetes e incertidumbre | 2.5 h | 🟡 |
-| [U09](u09-sonido.ipynb) | Cuerdas, tubos, membranas y sonido; reflexión e impedancia | 3 h | 🟡 |
-| [U10](u10-ondas-em.ipynb) | Ondas electromagnéticas: polarización e interferencia (**después de Maxwell en E&M**) | 3 h | 🟡 |
+| [U09](u09-sonido.ipynb) | Cuerdas, tubos, membranas y sonido; reflexión e impedancia | 3.5 h | 🟡 |
+| [U10](u10-ondas-em.ipynb) | Ondas electromagnéticas: polarización e interferencia (**después de Maxwell en E&M**) | 3.5 h | 🟡 |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
-| [Evaluación final](evaluacion-final.md) | Tipo parcial, con soluciones ocultas | 2 h | — |
+| [Evaluación final](evaluacion-final.md) | Tipo parcial en dos partes, con soluciones ocultas | 2 × 100 min | — |
 | [Referencias](referencias.md) | Dónde leer cada tema | — | — |
 
 🟢 = antes de empezar el semestre (es el material del primer parcial) · 🟡 = durante el semestre, una semana antes de

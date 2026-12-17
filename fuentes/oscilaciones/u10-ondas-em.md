@@ -612,6 +612,6 @@ $\ell_c\approx\lambda^2/\Delta\lambda$: sol $\sim1\ \mu$m, láser $\gtrsim0.4$ m
 
 - **Alonso-Finn**, vol. 2: los capítulos de **ondas electromagnéticas** (energía, polarización, reflexión) y de **interferencia** y **difracción** (dos fuentes, varias
   fuentes, redes).
-- **Serway**: el capítulo de ondas electromagnéticas y los de óptica ondulatoria (Young, redes de difracción, polarización), con muchos ejercicios numéricos.
+- **Apostol**, vol. 2: las proyecciones ortogonales y sus matrices (los polarizadores de la sección 2); **Stewart**: la suma de una serie geométrica finita (la de las $N$ rendijas).
 - Lecturas estándar que no tienes: Hecht, *Óptica*, los capítulos de polarización, interferencia y coherencia; Griffiths, *Introducción a la electrodinámica*, el
   capítulo de ondas electromagnéticas (conductores y guías de onda); Crawford, *Ondas* (Berkeley vol. 3), los capítulos de polarización e interferencia.
