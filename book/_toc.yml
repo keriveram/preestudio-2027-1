@@ -87,3 +87,4 @@ parts:
       - file: oscilaciones/index
       - file: oscilaciones/diagnostico
       - file: oscilaciones/nivelacion
+      - file: oscilaciones/p1-complejos-fasores

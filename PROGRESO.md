@@ -100,7 +100,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] Presentación (`index`)
 - [x] Mini-diagnóstico ampliado (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
 - [x] Nivelación de entrada (`nivelacion`, ver NIVELACION.md)
-- [ ] P1 Números complejos y fasores
+- [x] P1 Números complejos y fasores
 - [ ] P2 EDO lineales de 2.º orden
 - [ ] U01 Osciladores libres y amortiguados
 - [ ] U02 Oscilador forzado y resonancia
