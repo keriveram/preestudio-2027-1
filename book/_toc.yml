@@ -45,3 +45,4 @@ parts:
       - file: vectorial/u06-campos-integrales-linea
       - file: vectorial/u07-green
       - file: vectorial/u08-divergencia-rotacional
+      - file: vectorial/u09-integrales-superficie
