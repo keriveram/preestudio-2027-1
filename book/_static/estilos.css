@@ -39,8 +39,12 @@
   .sidebar-toggle, .theme-switch-button, .search-button { display: none !important; }
   .bd-main .bd-content .bd-article-container { max-width: 100% !important; padding: 0 !important; }
   .bd-article { font-size: 9.5pt; }
-  .formulario { column-count: 2; font-size: 8.8pt; }
-  .formulario h2 { font-size: 11pt; }
-  .formulario h3 { font-size: 10pt; }
+  .bd-article h1 { font-size: 15pt; margin: 0 0 0.3em; }
+  .formulario { column-count: 2; column-gap: 1.4em; font-size: 8.2pt; line-height: 1.3; }
+  .formulario p { margin: 0.18em 0; }
+  .formulario h2 { font-size: 10pt; margin: 0.45em 0 0.15em; }
+  .formulario h3 { font-size: 9pt; margin: 0.35em 0 0.1em; }
+  .formulario table { font-size: 8pt; margin: 0.2em 0; }
+  .formulario table td, .formulario table th { padding: 0.1em 0.4em; }
   a { color: inherit !important; text-decoration: none !important; }
 }

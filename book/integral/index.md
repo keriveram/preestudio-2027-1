@@ -27,7 +27,7 @@ de vacaciones. Polares y series (U4-U5) llegan al final del semestre.
 | [U3B](u3b-arco-masa-trabajo-edo.ipynb) | Longitud de arco, superficies, centros de masa, trabajo, EDO | 3 h | 🟢 |
 | [U4](u4-polares.ipynb) | Coordenadas polares | 2 h | 🟡 |
 | [U5A](u5a-sucesiones-series.ipynb) | Sucesiones y series: criterios de convergencia | 3 h | 🟡 |
-| [U5B](u5b-potencias-taylor.ipynb) | Series alternantes, de potencias y de Taylor | 3 h | 🟡 |
+| [U5B](u5b-potencias-taylor.ipynb) | Series alternantes, de potencias y de Taylor | 3.5 h | 🟡 |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
 | [Evaluación final](evaluacion-final.md) | Tipo parcial, con soluciones ocultas | 2 h | — |
 | [Referencias](referencias.md) | Dónde leer cada tema en tus libros | — | — |

@@ -30,3 +30,6 @@ parts:
       - file: integral/u4-polares
       - file: integral/u5a-sucesiones-series
       - file: integral/u5b-potencias-taylor
+      - file: integral/formulario
+      - file: integral/evaluacion-final
+      - file: integral/referencias

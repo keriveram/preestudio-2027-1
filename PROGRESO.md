@@ -39,9 +39,9 @@ sin marcar**.
 - [x] U4 Coordenadas polares
 - [x] U5A Sucesiones y series: criterios
 - [x] U5B Series alternantes, de potencias y Taylor
-- [ ] Formulario
-- [ ] Evaluación final
-- [ ] Referencias
+- [x] Formulario
+- [x] Evaluación final
+- [x] Referencias
 
 ## Paso 3.2 — Cálculo Vectorial (`vectorial/`)
 - [ ] Presentación (`index`)
