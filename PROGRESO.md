@@ -51,7 +51,7 @@ sin marcar**.
 - [x] U03 Máximos, mínimos y multiplicadores de Lagrange
 - [x] U04 Integrales dobles
 - [x] U05 Integrales triples y cambio de variables
-- [ ] U06 Campos vectoriales e integrales de línea
+- [x] U06 Campos vectoriales e integrales de línea
 - [ ] U07 Teorema de Green
 - [ ] U08 Divergencia y rotacional
 - [ ] U09 Superficies paramétricas e integrales de superficie
