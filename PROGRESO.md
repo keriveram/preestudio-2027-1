@@ -155,7 +155,7 @@ Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propi
 - [x] Nivelación de entrada (`nivelacion`, incluye mini-kit de EDO)
 - [x] U01 Espacio de configuración y ligaduras
 - [x] U02 Trabajo virtual y principio de D'Alembert
-- [ ] U03 Ecuaciones de Euler-Lagrange (flujo SymPy → animación)
+- [x] U03 Ecuaciones de Euler-Lagrange (flujo SymPy → animación)
 - [ ] U04 Multiplicadores de Lagrange y fuerzas no conservativas
 - [ ] U05 Lagrangiano electromagnético y fuerzas impulsivas
 - [ ] U06 Simetrías, Noether y gauge

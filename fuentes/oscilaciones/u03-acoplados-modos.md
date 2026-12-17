@@ -157,6 +157,10 @@ los modos.
 > varias variables (hessiana definida positiva, es decir, valores propios positivos) es la condición de que el equilibrio sea estable y de que todas
 > las $\omega_n^2$ sean positivas. Un valor propio negativo daría una $\omega$ imaginaria: un modo que crece en vez de oscilar.
 
+> 🔗 **Conexión con Mecánica Analítica I.** En la [U03 de Analítica](../analitica/u03-euler-lagrange.ipynb) estas ecuaciones salen de un solo escalar, el
+> lagrangiano $L=T-U$: cerca de un equilibrio, $T\approx\frac12\dot{\mathbf x}^TM\dot{\mathbf x}$ y $U\approx U_0+\frac12\mathbf x^TK\mathbf x$, y las ecuaciones de Euler-Lagrange dan
+> directamente $M\ddot{\mathbf x}=-K\mathbf x$, sin dibujar una sola fuerza. Allí se obtienen así los péndulos acoplados por un resorte y los modos del péndulo doble.
+
 ## 4. Pulsaciones e intercambio de energía · 🟢 NÚCLEO
 
 Vuelve al sistema simétrico, suelta la masa 1 desde $x_1=A$ con la masa 2 quieta en $x_2=0$. Entonces $C_1=C_2=\frac A2$:

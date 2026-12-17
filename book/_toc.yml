@@ -131,3 +131,4 @@ parts:
       - file: analitica/nivelacion
       - file: analitica/u01-configuracion-ligaduras
       - file: analitica/u02-trabajo-virtual
+      - file: analitica/u03-euler-lagrange
