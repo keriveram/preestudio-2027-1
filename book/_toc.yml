@@ -106,3 +106,4 @@ parts:
   - caption: "Probabilidad y Estadística"
     chapters:
       - file: probabilidad/index
+      - file: probabilidad/diagnostico
