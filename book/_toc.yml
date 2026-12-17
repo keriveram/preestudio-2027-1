@@ -116,3 +116,4 @@ parts:
       - file: probabilidad/u06a-modelos-discretos
       - file: probabilidad/u06b-modelos-continuos
       - file: probabilidad/u07-muestreo-tcl
+      - file: probabilidad/u08-estimacion-intervalos

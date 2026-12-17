@@ -200,3 +200,11 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     prerrequisitos (ese repaso ya apuntaba a la U04) y deja Bayes en cadena como PROFUNDIZACIÓN. U05 incluye la varianza de una
     suma de independientes y la estandarización, que el temario no nombra pero la U07 necesita, y la transformada inversa como
     PROFUNDIZACIÓN. Su recuadro 🔗 responde al de Integral U1B (función de área y valor promedio).
+47. **Probabilidad U06A-U08.** U06A agrega la geométrica (temario no la nombra) como PROFUNDIZACIÓN, por la falta de memoria y la
+    conexión con la serie geométrica de Integral U5A. U06B agrega la aproximación normal con corrección por continuidad y la densidad
+    conjunta (el blanco, en polares) como PROFUNDIZACIÓN, para responder los recuadros de Integral U2A y U2C, Vectorial U04 y
+    Oscilaciones U08B; trae la tabla de Φ completa dentro de un desplegable. U07 incluye Chebyshev y la ley de los grandes números
+    (prometida desde la U04) y la proporción muestral. U08 trae la demostración de E[s²]=σ² (prometida en la U02), el reporte con
+    incertidumbres tipo A y tipo B, y la media ponderada con incertidumbre interna y externa como PROFUNDIZACIÓN. El recuadro del
+    Lab 7 usa solo los resultados resumidos en LAB_MEDICIONES_EM.md; los cinco ensayos del ejercicio 11 son números de ejemplo,
+    marcados así en el enunciado, porque los ensayos individuales no están resumidos y no hizo falta abrir Drive.

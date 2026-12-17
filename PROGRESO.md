@@ -129,7 +129,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U06A Modelos discretos
 - [x] U06B Modelos continuos
 - [x] U07 Muestreo y teorema central del límite
-- [ ] U08 Estimación e intervalos de confianza
+- [x] U08 Estimación e intervalos de confianza
 - [ ] U09 Pruebas de hipótesis
 - [ ] U10 Regresión lineal simple
 - [ ] Formulario
