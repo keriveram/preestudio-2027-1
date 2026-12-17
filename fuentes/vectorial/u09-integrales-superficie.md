@@ -52,6 +52,11 @@ los nombres se intercambian; la tabla de la [U05](u05-triples-cambio-variables.i
 convenciones). Es la parametrización esférica de la U05 con $\rho=a$ fijo: **se congela una coordenada**
 y las otras dos recorren la superficie. Igual con el cilindro ($r=a$ fijo).
 
+> 🔗 **Conexión con Mecánica Analítica I.** Una partícula obligada a moverse sobre una superficie tiene exactamente dos grados
+> de libertad, y los parámetros $(u,v)$ de una parametrización son sus **coordenadas generalizadas** (la
+> [U01 de Analítica](../analitica/u01-configuracion-ligaduras.ipynb)). Su rapidez sale con los mismos vectores $\mathbf r_u$ y $\mathbf r_v$ de la
+> sección 2: $v^2=|\mathbf r_u|^2\dot u^2+2\,\mathbf r_u\cdot\mathbf r_v\,\dot u\dot v+|\mathbf r_v|^2\dot v^2$.
+
 ### Ejemplo 1
 
 Parametriza la parte del paraboloide $z=4-x^2-y^2$ que está sobre el plano $xy$.

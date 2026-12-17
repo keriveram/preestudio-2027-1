@@ -129,3 +129,4 @@ parts:
       - file: analitica/index
       - file: analitica/diagnostico
       - file: analitica/nivelacion
+      - file: analitica/u01-configuracion-ligaduras
