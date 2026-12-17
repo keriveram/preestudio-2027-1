@@ -105,7 +105,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U01 Osciladores libres y amortiguados
 - [x] U02 Oscilador forzado y resonancia
 - [x] U03 Dos osciladores acoplados
-- [ ] U04 Dos osciladores amortiguados y forzados
+- [x] U04 Dos osciladores amortiguados y forzados
 - [ ] U05 N osciladores acoplados
 - [ ] U06 Redes forzadas
 - [ ] U07 Límite continuo: ecuación de onda
