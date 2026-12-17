@@ -63,3 +63,4 @@ parts:
       - file: em/u04-conductores-capacitancia
       - file: em/u05-dielectricos
       - file: em/u06-corriente-circuitos-dc
+      - file: em/u07-campo-magnetico-lorentz
