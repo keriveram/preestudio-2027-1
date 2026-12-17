@@ -138,3 +138,5 @@ parts:
       - file: analitica/u07-calculo-variacional
       - file: analitica/u08-problemas-variacionales
       - file: analitica/u09-hamilton-legendre
+      - file: analitica/u10-ecuaciones-hamilton
+      - file: analitica/u10-ecuaciones-hamilton
