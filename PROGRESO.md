@@ -50,7 +50,7 @@ sin marcar**.
 - [x] U02 Gradiente, derivada direccional y regla de la cadena
 - [x] U03 Máximos, mínimos y multiplicadores de Lagrange
 - [x] U04 Integrales dobles
-- [ ] U05 Integrales triples y cambio de variables
+- [x] U05 Integrales triples y cambio de variables
 - [ ] U06 Campos vectoriales e integrales de línea
 - [ ] U07 Teorema de Green
 - [ ] U08 Divergencia y rotacional

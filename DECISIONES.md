@@ -97,3 +97,8 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 22. **Ejecución de cuadernos por IPC**: `herramientas/construir.py` lanza cada núcleo con
     transporte IPC (sockets locales en una carpeta temporal) en vez de TCP, con 60 s por celda y
     hasta 3 intentos. Con TCP el cliente se quedaba a veces esperando mensajes que nunca llegaban.
+23. **Notación de coordenadas esféricas**: en Cálculo Vectorial se usa la de Stewart y
+    Marsden-Tromba, $(\rho,\theta,\phi)$ con $\theta$ el ángulo azimutal y $\phi$ el polar, porque es
+    la del curso. En E&M y Oscilaciones se usa la de física, $(r,\theta,\phi)$ con $\theta$ polar y
+    $\phi$ azimutal (Purcell, Griffiths). La U05 de Vectorial trae una tabla que compara las dos.
+    Para no chocar con $\rho$, la densidad de masa en esféricas se llama $\delta$.

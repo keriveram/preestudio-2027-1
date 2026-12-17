@@ -41,3 +41,4 @@ parts:
       - file: vectorial/u02-gradiente-cadena
       - file: vectorial/u03-maximos-lagrange
       - file: vectorial/u04-integrales-dobles
+      - file: vectorial/u05-triples-cambio-variables
