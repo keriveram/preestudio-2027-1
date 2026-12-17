@@ -317,3 +317,13 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     se deduce en la U05 desde la ley de Faraday. En la carrera de la U08 la parábola es $x=Xy^2$ (sale en vertical, como la
     cicloide, para que la comparación sea justa), y todas las curvas se parametrizan con $u^2$ para que el integrando
     $ds/\sqrt{2gy}$ no sea singular en la salida; con un parámetro lineal la parábola le ganaba por error a la cicloide.
+63. **U10-U14: nombres de archivo y verificación.** Las fuentes son `u10-ecuaciones-hamilton`, `u11-fuerza-central`, `u12-kepler`,
+    `u13-dispersion` y `u14-sistemas-rotantes` (los tres primeros ya estaban enlazados desde U01-U09). U14 enlaza a
+    `u15-cuerpo-rigido`: la U15 debe usar ese nombre (o actualizar los enlaces de U14). Cada derivación y resultado final se
+    comprobó con SymPy/mpmath antes del commit (ecuaciones de Hamilton, separatriz, Liouville, Hamilton-Jacobi, $T=dA/dE$,
+    Binet, cuadraturas, Kepler, Laplace-Runge-Lenz, virial, precesión, Rutherford, ángulos lab/CM, fuerzas ficticias,
+    lagrangiano rotante, Foucault, Larmor, puntos de Lagrange); no apareció ningún error de fondo. Se corrigieron al escribir:
+    el signo de la corrección $\varepsilon/r^2$ en la precesión (con $V=-k/r-\varepsilon/r^2$ el perihelio avanza), el cociente
+    $v_p/v_a$ de la Tierra ($1.034$) y varios números de ejemplo. En U12 y U14 los ángulos de los pericentros y del plano de
+    Foucault se miden con el ángulo desenrollado sobre la trayectoria densa (con `arctan2` solo se perdía el giro completo).
+    `construir.py` regenera `_toc.yml`: no se debe editar a mano (duplicó las entradas de U10 y U11).
