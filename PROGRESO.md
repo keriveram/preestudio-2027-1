@@ -134,7 +134,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U10 Regresión lineal simple
 - [x] Formulario
 - [x] Evaluación final
-- [ ] Referencias
+- [x] Referencias
 
 ## Paso 4 — Integración con el material real de la UNAL (`referencias_unal/`)
 Hacer después de terminar las cinco materias. En cada casilla: aplicar los ajustes de
