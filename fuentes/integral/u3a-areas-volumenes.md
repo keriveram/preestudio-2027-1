@@ -355,6 +355,67 @@ $V=\pi\int_0^h(2Ry-y^2)\,dy=\pi\left(Rh^2-\frac{h^3}{3}\right)$. Con $h=R$: $\fr
 
 </details>
 
+**11 ★★.** *(Tipo banco: halla el parámetro.)* Halla $m>0$ tal que la región entre la parábola
+$y=x^2$ y la recta $y=mx$ tenga área $36$.
+
+<details>
+<summary>Pista 1</summary>
+
+Se cortan en $x=0$ y $x=m$. Calcula el área como función de $m$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+$\int_0^m\left(mx-x^2\right)dx=\frac{m^3}2-\frac{m^3}3=\frac{m^3}6=36$, así que $m^3=216$ y $m=6$.
+
+</details>
+
+**12 ★★★.** *(Tipo banco.)* ¿Qué recta horizontal $y=c$ divide la región entre $y=x^2$ y $y=4$
+en dos partes de igual área?
+
+<details>
+<summary>Pista 1</summary>
+
+Integra en $y$: a la altura $y$ la región va de $x=-\sqrt y$ a $x=\sqrt y$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+El área total es $\frac{32}3$ (ejercicio 1). El área bajo $y=c$ es $\int_0^c2\sqrt y\,dy$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+$\int_0^c2\sqrt y\,dy=\frac43c^{3/2}=\frac{16}3$, así que $c^{3/2}=4$ y
+$c=4^{2/3}=2\sqrt[3]2\approx2.52$. La recta queda más arriba que la mitad de la altura ($c=2$),
+porque la región es más ancha arriba.
+
+</details>
+
+**13 ★★.** *(Tipo banco: eje desplazado.)* Gira la región bajo $y=x^2$, $0\le x\le1$, alrededor de
+la recta vertical $x=2$. Calcula el volumen.
+
+<details>
+<summary>Pista 1</summary>
+
+Cascarones: el radio es la distancia a la recta, $2-x$, y la altura $x^2$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+$V=2\pi\int_0^1(2-x)x^2\,dx=2\pi\left(\frac23-\frac14\right)=\frac{5\pi}6\approx2.62$.
+Si hubieras usado $x$ como radio (giro alrededor del eje $y$), habrías obtenido $\frac\pi2$.
+
+</details>
+
 ## Errores comunes
 
 - **Integrar $f-g$ cuando las curvas se cruzan:** las partes se cancelan y no da el área. Parte

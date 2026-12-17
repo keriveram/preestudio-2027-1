@@ -231,3 +231,16 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     recuadro 🔗 con E&M responde a los enlaces que ya iban de E&M U03 (silla y Earnshaw) y E&M U08 (Helmholtz) hacia
     Vectorial. Revisión de conexiones: los demás pares Vectorial↔E&M ya eran recíprocos; faltaba la vuelta de E&M U06 a
     Vectorial U10 (Kirchhoff, ejercicio 7), que se agregó en la sección de continuidad. La U03 pasa de 2.5 h a 3 h.
+52. **Paso 4, casilla de Cálculo Integral (17 dic 2026).** Nueva página `integral/u4b-parametricas` (U4B, 2 h, 🟡) después de
+    polares; la U4 conserva su nombre para no romper enlaces. Contenido: eliminar el parámetro, cicloide deducida de la rueda,
+    tangentes y concavidad, área $\int y\,x'\,dt$ con la regla del signo, longitud (circunferencia y arco de cicloide $8a$),
+    superficies (🔵), simulación de la rueda con punto a distancia $d$ del eje, 11 ejercicios (tres tipo banco) y quiz de 6.
+    Conexiones recíprocas nuevas con Vectorial U06 (y Green en U07) y con Oscilaciones U10 (polarización). Se agregó al índice,
+    formulario y referencias de Integral. Ejercicios tipo banco donde faltaban: U1B 9-10 (hallar $a$, cálculo por áreas, TFC
+    con función definida por una integral), U2A 11-12 (función por propiedades $f(3x)=5f(x)$, simetría $f(a-x)$), U3A 11-13
+    (hallar $m$, recta $y=c$ que divide en áreas iguales, giro alrededor de $x=2$), U5A 13 (verdadero o falso con
+    contraejemplos) y U5B 14 (Taylor en $\pi$ y en $\pi/3$ con cota del error). El volumen alrededor de recta desplazada y la
+    pelota que rebota ya estaban (U3A ejemplo con $y=-1$ y toro; U5A 10). Evaluación final: A2 pasa a función por
+    propiedades y "halle $k$" (la integral de A2 anterior repetía el ejercicio 6 de U2A), B1 empieza con "halle $m$" y gira
+    alrededor de $x=3$, B4 suma un verdadero o falso, y entra B7 de paramétricas (lazo de $x=t^2$, $y=t^3-3t$). Puntajes de
+    la parte B rebalanceados para seguir sumando 50.

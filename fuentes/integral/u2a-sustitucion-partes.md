@@ -384,6 +384,48 @@ La vida media es $\tau$ (y la semivida es $\tau\ln2$, que es menor).
 
 </details>
 
+**11 ★★.** *(Tipo banco: función definida por propiedades.)* $f$ es continua, cumple
+$f(3x)=5f(x)$ para todo $x$ y $\int_0^1f(x)\,dx=2$. Calcula $\int_0^3f(x)\,dx$ y
+$\int_0^{1/3}f(x)\,dx$. No necesitas saber quién es $f$.
+
+<details>
+<summary>Pista 1</summary>
+
+En $\int_0^3f(u)\,du$ haz $u=3x$: los límites pasan a $0$ y $1$ y aparece $f(3x)$.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+Con $u=3x$, $du=3\,dx$: $\int_0^3f(u)\,du=3\int_0^1f(3x)\,dx=3\cdot5\int_0^1f(x)\,dx=30$.
+Con la misma sustitución en $[0,1]$: $\int_0^1f(u)\,du=3\int_0^{1/3}f(3x)\,dx=15\int_0^{1/3}f(x)\,dx$,
+así que $\int_0^{1/3}f=\frac2{15}$.
+(Sí existe tal $f$: $f(x)=Cx^p$ con $3^p=5$, o sea $p=\log_35\approx1.465$, y $C=2(p+1)$.)
+
+</details>
+
+**12 ★★★.** (a) Demuestra que si $f$ es continua en $[0,a]$, entonces
+$\int_0^af(x)\,dx=\int_0^af(a-x)\,dx$. (b) Úsalo para calcular
+$\displaystyle I=\int_0^{\pi/2}\frac{\sin x}{\sin x+\cos x}\,dx$ sin buscar una primitiva.
+
+<details>
+<summary>Pista 1</summary>
+
+(a) Sustitución $u=a-x$. (b) Con $a=\frac\pi2$, $\sin\left(\frac\pi2-x\right)=\cos x$. Escribe
+$I$ de las dos maneras y súmalas.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) Con $u=a-x$, $du=-dx$ y los límites se intercambian: $\int_0^af(a-x)\,dx=\int_a^0f(u)(-du)=\int_0^af(u)\,du$.
+(b) La propiedad da $I=\int_0^{\pi/2}\frac{\cos x}{\cos x+\sin x}\,dx$. Sumando las dos formas,
+$2I=\int_0^{\pi/2}1\,dx=\frac\pi2$, así que $I=\frac\pi4$.
+
+</details>
+
 ## Errores comunes
 
 - **No cambiar el $dx$:** en $\int\cos(3x)\,dx$ con $u=3x$, $dx=\frac{du}{3}$, no $du$.

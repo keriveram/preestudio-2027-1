@@ -35,6 +35,7 @@ parts:
       - file: integral/u3a-areas-volumenes
       - file: integral/u3b-arco-masa-trabajo-edo
       - file: integral/u4-polares
+      - file: integral/u4b-parametricas
       - file: integral/u5a-sucesiones-series
       - file: integral/u5b-potencias-taylor
       - file: integral/formulario

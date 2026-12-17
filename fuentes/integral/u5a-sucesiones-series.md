@@ -486,6 +486,32 @@ $R_{31}\approx0.00050$, justo en el borde).
 
 </details>
 
+**13 ★★.** *(Tipo banco: verdadero o falso.)* Justifica cada una o da un contraejemplo.
+(a) Si $a_n\to0$, entonces $\sum a_n$ converge.
+(b) Si $a_n>0$ y $\sum a_n$ converge, entonces $\sum a_n^2$ converge.
+(c) Si $\sum a_n$ y $\sum b_n$ divergen, entonces $\sum(a_n+b_n)$ diverge.
+(d) Si $a_n>0$ y $\frac{a_{n+1}}{a_n}<1$ para todo $n$, entonces $\sum a_n$ converge.
+
+<details>
+<summary>Pista 1</summary>
+
+Para (a) y (d) piensa en la armónica. Para (b): si $a_n\to0$, a partir de algún $n$ se cumple
+$a_n<1$; ¿qué pasa con $a_n^2$ comparado con $a_n$?
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) **Falso**: $a_n=\frac1n$.
+(b) **Verdadero**: como $\sum a_n$ converge, $a_n\to0$, así que $a_n<1$ desde algún $n$ y ahí
+$0<a_n^2<a_n$. Por comparación, $\sum a_n^2$ converge.
+(c) **Falso**: $a_n=1$ y $b_n=-1$; la suma es $\sum0=0$.
+(d) **Falso**: con $a_n=\frac1n$ la razón es $\frac{n}{n+1}<1$ siempre, pero tiende a $1$. El
+criterio de la razón pide que el **límite** sea menor que 1.
+
+</details>
+
 ## Errores comunes
 
 - **"Los términos tienden a 0, luego la serie converge."** Falso: armónica, $\sum\ln(1+\frac1n)$.

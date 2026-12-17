@@ -11,7 +11,7 @@ las series, que permiten escribir funciones como "polinomios infinitos".
 
 **Qué pesa más al comienzo del semestre.** El primer parcial suele ser la integral definida,
 el teorema fundamental y las técnicas de integración (U1A-U2C). Por eso van primero en el plan
-de vacaciones. Polares y series (U4-U5) llegan al final del semestre.
+de vacaciones. Polares, paramétricas y series (U4-U5) llegan al final del semestre.
 
 ## Unidades
 
@@ -27,6 +27,7 @@ de vacaciones. Polares y series (U4-U5) llegan al final del semestre.
 | [U3A](u3a-areas-volumenes.ipynb) | Área entre curvas y volúmenes | 2.5 h | 🟢 |
 | [U3B](u3b-arco-masa-trabajo-edo.ipynb) | Longitud de arco, superficies, centros de masa, trabajo, EDO | 3 h | 🟢 |
 | [U4](u4-polares.ipynb) | Coordenadas polares | 2 h | 🟡 |
+| [U4B](u4b-parametricas.ipynb) | Curvas paramétricas: tangentes, área, longitud, cicloide | 2 h | 🟡 |
 | [U5A](u5a-sucesiones-series.ipynb) | Sucesiones y series: criterios de convergencia | 3 h | 🟡 |
 | [U5B](u5b-potencias-taylor.ipynb) | Series alternantes, de potencias y de Taylor | 3.5 h | 🟡 |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
@@ -42,4 +43,5 @@ de vacaciones. Polares y series (U4-U5) llegan al final del semestre.
 - 🔗 **Probabilidad:** densidades, esperanza y varianza son integrales; la exponencial y la
   normal usan integrales impropias (U2C).
 - 🔗 **E&M:** el circuito RC es una EDO separable (U3B).
-- 🔗 **Cálculo Vectorial:** integrales dobles en polares (U4).
+- 🔗 **Cálculo Vectorial:** integrales dobles en polares (U4); curvas parametrizadas e integrales
+  de línea (U4B).

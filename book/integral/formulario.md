@@ -73,6 +73,12 @@ $x=r\cos\theta$, $y=r\sin\theta$, $r^2=x^2+y^2$. Área $\frac12\int r^2\,d\theta
 
 Cónica con foco en el origen: $r=\frac{p}{1+e\cos\theta}$ (elipse $e<1$, parábola $e=1$, hipérbola $e>1$).
 
+## Paramétricas
+
+$\frac{dy}{dx}=\frac{y'(t)}{x'(t)}$, $\frac{d^2y}{dx^2}=\frac{\frac{d}{dt}(dy/dx)}{x'(t)}$. Área $\int y\,x'\,dt$ ($x$ creciendo). Arco $\int\sqrt{x'^2+y'^2}\,dt$. Superficie $2\pi\int y\sqrt{x'^2+y'^2}\,dt$.
+
+Cicloide $x=a(t-\sin t)$, $y=a(1-\cos t)$: un arco tiene área $3\pi a^2$ y longitud $8a$.
+
 ## Series
 
 Geométrica: $\sum_{n\ge0}ar^n=\frac a{1-r}$ si $|r|<1$. Serie $p$: $\sum\frac1{n^p}$ converge $\iff p>1$.

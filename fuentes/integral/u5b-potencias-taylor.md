@@ -499,6 +499,40 @@ Igualando partes reales e imaginarias salen las dos identidades.
 
 </details>
 
+**14 ★★.** *(Tipo banco: Taylor con centro distinto de 0.)* (a) Polinomio de Taylor de grado 2 de
+$\cos x$ alrededor de $a=\pi$; úsalo para estimar $\cos3$. (b) Polinomio de grado 2 de $\sin x$
+alrededor de $a=\frac\pi3$; úsalo para estimar $\sin1$. Acota el error de cada estimación.
+
+<details>
+<summary>Pista 1</summary>
+
+Evalúa la función y sus dos primeras derivadas en el centro: $\cos\pi=-1$, $-\sin\pi=0$,
+$-\cos\pi=1$. Las potencias son de $(x-\pi)$, no de $x$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Para el error usa el término siguiente: todas las derivadas de seno y coseno están acotadas por
+1, así que $|R_n|\le\frac{|x-a|^{n+1}}{(n+1)!}$. En (a) el término cúbico vale cero, así que el
+polinomio de grado 2 también es el de grado 3.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) $\cos x\approx-1+\frac{(x-\pi)^2}{2}$. Con $x-\pi=-0.14159$: $\cos3\approx-0.989976$ (el valor
+real es $-0.989992$). Como el término cúbico es cero, el error es como mucho
+$\frac{0.1416^4}{24}\approx1.7\times10^{-5}$.
+(b) $\sin x\approx\frac{\sqrt3}2+\frac12\left(x-\frac\pi3\right)-\frac{\sqrt3}4\left(x-\frac\pi3\right)^2$.
+Con $x-\frac\pi3=-0.04720$: $\sin1\approx0.841462$ (real $0.841471$), con error a lo más
+$\frac{0.0472^3}{6}\approx1.8\times10^{-5}$.
+Centrar cerca del punto que te interesa da muy buena precisión con pocos términos.
+
+</details>
+
 ## Errores comunes
 
 - **Olvidar revisar los extremos** del intervalo de convergencia. El criterio de la razón no dice

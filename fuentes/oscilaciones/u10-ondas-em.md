@@ -77,6 +77,10 @@ acuerdo, así que aquí solo se dice el sentido en el dibujo.
 
 Es exactamente lo que verías con dos osciladores perpendiculares: con $\delta=\frac\pi2$ son las figuras de Lissajous con frecuencias iguales.
 
+> 🔗 **Conexión con Cálculo Integral.** La punta de $\mathbf E$ recorre una **curva paramétrica**
+> con parámetro $t$. Eliminar el parámetro (con $\cos^2+\sin^2=1$) muestra que es una elipse, y
+> el área que encierra sale de $\int x\,y'\,dt$: ver la [U4B de Integral](../integral/u4b-parametricas.ipynb).
+
 > 🔗 **Conexión con Álgebra Lineal.** Una polarización se describe con el vector de dos fasores $(E_{0x},\ E_{0y}e^{i\delta})$, el **vector de Jones**. Un polarizador lineal
 > en la dirección $\hat{\mathbf u}$ es la **proyección** sobre $\hat{\mathbf u}$: la matriz $\hat{\mathbf u}\hat{\mathbf u}^{\mathsf T}$, que cumple $P^2=P$. Poner dos polarizadores iguales seguidos es lo mismo que uno.
 

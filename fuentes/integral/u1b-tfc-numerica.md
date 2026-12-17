@@ -441,6 +441,57 @@ largo**.
 
 </details>
 
+**9 ★★.** *(Tipo banco.)* (a) Halla todos los $a>0$ tales que $\int_0^a\left(x^2-2x\right)dx=0$, e
+interpreta el resultado con áreas. (b) Sin buscar primitivas, calcula
+$\displaystyle\int_{-2}^{2}\left(\sqrt{4-x^2}+x^3\cos x\right)dx$.
+
+<details>
+<summary>Pista 1</summary>
+
+(a) Calcula la integral como función de $a$ e iguala a cero. (b) ¿Qué figura dibuja
+$y=\sqrt{4-x^2}$? ¿Qué simetría tiene $x^3\cos x$?
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+(a) $\frac{a^3}3-a^2=a^2\left(\frac a3-1\right)=0$: $a=3$. Entre $0$ y $2$ la parábola está bajo el
+eje (área $\frac43$ con signo negativo) y entre $2$ y $3$ está encima (área $\frac43$): se cancelan.
+(b) La primera es medio círculo de radio 2: $\frac12\pi\cdot4=2\pi$. La segunda es impar en un
+intervalo simétrico: $0$. Total $2\pi$.
+
+</details>
+
+**10 ★★★.** *(Tipo banco: TFC con una función definida por una integral.)* Halla una función
+continua $f$ y una constante $c>0$ tales que, para todo $x>0$,
+
+$$
+6+\int_c^x\frac{f(t)}{t^2}\,dt=2\sqrt x .
+$$
+
+<details>
+<summary>Pista 1</summary>
+
+Deriva los dos lados respecto a $x$: el TFC te da $f$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Para $c$, pon $x=c$: la integral de $c$ a $c$ vale cero.
+
+</details>
+
+<details>
+<summary>Solución completa</summary>
+
+Derivando: $\frac{f(x)}{x^2}=\frac{1}{\sqrt x}$, así que $f(x)=x^{3/2}$. Con $x=c$:
+$6=2\sqrt c$, y $c=9$. Comprobación: $\int_9^x t^{-1/2}\,dt=2\sqrt x-6$ ✓.
+
+</details>
+
 ## Errores comunes
 
 - **Aplicar el TFC a funciones discontinuas.** $\int_{-1}^{1}\frac{dx}{x^2}\neq\big[-\frac1x\big]_{-1}^{1}=-2$

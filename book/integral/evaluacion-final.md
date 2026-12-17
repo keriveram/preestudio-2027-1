@@ -30,15 +30,20 @@ definida y calcúlala. (c) Calcula $\int_0^3|x-1|\,dx$.
 
 </details>
 
-**A2 (8 pts).** $\displaystyle\int_0^1x^2e^{-x}\,dx$.
+**A2 (8 pts).** (a) $f$ es continua, $f(2x)=3f(x)$ para todo $x$ y $\int_0^1f(x)\,dx=4$.
+Calcula $\int_0^2f(x)\,dx$ y $\int_0^{1/2}f(x)\,dx$. (b) Halla $k$ tal que
+$\int_0^kx\,e^x\,dx=1$. Justifica que es el único valor positivo.
 
 <details>
 <summary>Solución</summary>
 
-Partes dos veces ($u=x^2$, luego $u=x$), o la tabla de partes:
-$\int x^2e^{-x}dx=-e^{-x}(x^2+2x+2)+C$. Entre 0 y 1: $-5e^{-1}+2=2-\frac5e\approx0.161$.
+(a) Con $u=2x$: $\int_0^2f(u)\,du=2\int_0^1f(2x)\,dx=6\int_0^1f=24$. En $[0,1]$:
+$\int_0^1f(u)\,du=2\int_0^{1/2}f(2x)\,dx=6\int_0^{1/2}f$, así que $\int_0^{1/2}f=\frac46=\frac23$.
+(b) Por partes, $\int x\,e^x\,dx=(x-1)e^x+C$, y $\int_0^kx\,e^x\,dx=(k-1)e^k+1=1$ da $k=1$. Es
+único porque la función $G(k)=\int_0^kx\,e^x\,dx$ tiene $G'(k)=k\,e^k>0$ para $k>0$: es
+creciente y solo pasa una vez por el valor 1.
 
-*Unidad:* [U2A](u2a-sustitucion-partes.ipynb).
+*Unidades:* [U2A](u2a-sustitucion-partes.ipynb), [U1B](u1b-tfc-numerica.ipynb).
 
 </details>
 
@@ -107,24 +112,24 @@ $$
 
 ---
 
-## Parte B · Aplicaciones, polares y series (50 puntos)
+## Parte B · Aplicaciones, polares, paramétricas y series (50 puntos)
 
-**B1 (10 pts).** $R$ es la región entre $y=x^2$ y $y=2x$. (a) Área de $R$. (b) Volumen al girar
-$R$ alrededor del eje $x$. (c) Volumen al girar $R$ alrededor del eje $y$.
+**B1 (8 pts).** (a) Halla $m>0$ tal que la región $R$ entre $y=x^2$ y $y=mx$ tenga área
+$\frac43$. Con ese $m$: (b) volumen al girar $R$ alrededor del eje $x$; (c) volumen al girar $R$
+alrededor de la recta $x=3$.
 
 <details>
 <summary>Solución</summary>
 
-Se cortan en $x=0$ y $x=2$, con $2x\ge x^2$ entre ellos.
-(a) $\int_0^2(2x-x^2)\,dx=4-\frac83=\frac43$.
+(a) Se cortan en $x=0$ y $x=m$: $\int_0^m(mx-x^2)\,dx=\frac{m^3}6=\frac43$, así que $m=2$.
 (b) Arandelas: $\pi\int_0^2\left(4x^2-x^4\right)dx=\pi\left(\frac{32}3-\frac{32}5\right)=\frac{64\pi}{15}$.
-(c) Cascarones: $2\pi\int_0^2x(2x-x^2)\,dx=2\pi\left(\frac{16}{3}-4\right)=\frac{8\pi}3$.
+(c) Cascarones con radio $3-x$: $2\pi\int_0^2(3-x)(2x-x^2)\,dx=2\pi\left[3x^2-\frac53x^3+\frac{x^4}4\right]_0^2=2\pi\cdot\frac83=\frac{16\pi}3$.
 
 *Unidad:* [U3A](u3a-areas-volumenes.ipynb).
 
 </details>
 
-**B2 (8 pts).** Un tinto a 90 °C se deja en un cuarto a 20 °C. A los 10 minutos está a 60 °C.
+**B2 (6 pts).** Un tinto a 90 °C se deja en un cuarto a 20 °C. A los 10 minutos está a 60 °C.
 Con la ley de enfriamiento de Newton, ¿cuándo llega a 40 °C? (Puedes dejar la respuesta con
 logaritmos.)
 
@@ -157,22 +162,24 @@ Los tres pedazos dan $2\pi$, $2\sqrt3$ y $-2\sqrt3$: $A=\frac12\cdot2\pi=\pi$.
 
 </details>
 
-**B4 (8 pts).** ¿Convergen? Justifica: (a) $\sum\frac{n^2}{n^4+1}$; (b) $\sum_{n\ge2}\frac{(-1)^n}{\ln n}$
-(¿absoluta o condicionalmente?); (c) $\sum\frac{n!}{10^n}$.
+**B4 (8 pts).** (a) ¿Converge $\sum_{n\ge2}\frac{(-1)^n}{\ln n}$? ¿Absoluta o condicionalmente?
+(b) ¿Converge $\sum\frac{n!}{10^n}$? Justifica. (c) Verdadero o falso, con justificación o
+contraejemplo: "si $\sum|a_n|$ diverge, entonces $\sum a_n$ diverge".
 
 <details>
 <summary>Solución</summary>
 
-(a) Converge: comparación en el límite con $\frac{1}{n^2}$.
-(b) Converge por Leibniz ($\frac1{\ln n}$ decrece a 0), pero $\frac{1}{\ln n}>\frac1n$ y
+(a) Converge por Leibniz ($\frac1{\ln n}$ decrece a 0), pero $\frac{1}{\ln n}>\frac1n$ y
 $\sum\frac1n$ diverge: **condicional**.
-(c) Diverge: la razón es $\frac{n+1}{10}\to\infty$ (el factorial gana).
+(b) Diverge: la razón es $\frac{n+1}{10}\to\infty$ (el factorial gana).
+(c) **Falso**: la serie del inciso (a), o $\sum\frac{(-1)^n}{n}$, converge aunque la de valores
+absolutos diverja. Lo cierto es lo contrario: si $\sum|a_n|$ converge, $\sum a_n$ converge.
 
 *Unidades:* [U5A](u5a-sucesiones-series.ipynb), [U5B](u5b-potencias-taylor.ipynb).
 
 </details>
 
-**B5 (8 pts).** Intervalo de convergencia de $\displaystyle\sum_{n\ge1}\frac{(x+1)^n}{n\,2^n}$.
+**B5 (6 pts).** Intervalo de convergencia de $\displaystyle\sum_{n\ge1}\frac{(x+1)^n}{n\,2^n}$.
 
 <details>
 <summary>Solución</summary>
@@ -184,7 +191,7 @@ diverge. En $x=-3$: $\sum\frac{(-1)^n}{n}$, converge. Intervalo: $[-3,1)$.
 
 </details>
 
-**B6 (8 pts).** (a) Escribe la serie de Maclaurin de $\sin(x^2)$. (b) Úsala para calcular
+**B6 (6 pts).** (a) Escribe la serie de Maclaurin de $\sin(x^2)$. (b) Úsala para calcular
 $\int_0^1\sin(x^2)\,dx$ con error menor que $0.001$ y justifica la cota del error.
 
 <details>
@@ -196,6 +203,27 @@ alternante con términos decrecientes, así que $\frac13-\frac1{42}=0.3095$ ya t
 que $\frac1{1320}\approx0.00076<0.001$. (Con tres términos, $0.31028$; el valor real es $0.310268$.)
 
 *Unidad:* [U5B](u5b-potencias-taylor.ipynb).
+
+</details>
+
+**B7 (8 pts).** La curva $x=t^2$, $y=t^3-3t$. (a) Halla los puntos con tangente horizontal y
+con tangente vertical. (b) La curva se corta a sí misma: ¿en qué punto y para qué valores de $t$?
+(c) Calcula el área del lazo que se forma. (d) Plantea, sin calcularla, la longitud del lazo.
+
+<details>
+<summary>Solución</summary>
+
+(a) $x'=2t$, $y'=3t^2-3$. Horizontal: $t=\pm1$, en $(1,-2)$ y $(1,2)$. Vertical: $t=0$, en
+$(0,0)$.
+(b) $x(t)=x(-t)$, así que el cruce necesita $y(t)=y(-t)=-y(t)$, o sea $y=0$: $t=\pm\sqrt3$, en
+el punto $(3,0)$.
+(c) El lazo es $-\sqrt3\le t\le\sqrt3$:
+$\int_{-\sqrt3}^{\sqrt3}(t^3-3t)\,2t\,dt=4\left[\frac{t^5}5-t^3\right]_0^{\sqrt3}=4\left(\frac{9\sqrt3}5-3\sqrt3\right)=-\frac{24\sqrt3}5$.
+El signo dice el sentido de recorrido; el área es $\frac{24\sqrt3}5\approx8.31$.
+(d) $L=\int_{-\sqrt3}^{\sqrt3}\sqrt{4t^2+(3t^2-3)^2}\,dt=\int_{-\sqrt3}^{\sqrt3}\sqrt{9t^4-14t^2+9}\,dt$
+($\approx10.74$ con calculadora).
+
+*Unidad:* [U4B](u4b-parametricas.ipynb).
 
 </details>
 

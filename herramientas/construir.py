@@ -101,6 +101,7 @@ INDICE = [
         "integral/u3a-areas-volumenes",
         "integral/u3b-arco-masa-trabajo-edo",
         "integral/u4-polares",
+        "integral/u4b-parametricas",
         "integral/u5a-sucesiones-series",
         "integral/u5b-potencias-taylor",
         "integral/formulario",

@@ -47,6 +47,11 @@ $\mathbf r(t)=(\cos t,\sin t,ct)$ sube mientras gira. $\mathbf r'=(-\sin t,\cos 
 $|\mathbf r'|=\sqrt{1+c^2}$ y una vuelta mide $2\pi\sqrt{1+c^2}$. Es la trayectoria de una carga
 en un campo magnético uniforme cuando tiene velocidad a lo largo del campo.
 
+> 🔗 **Conexión con Cálculo Integral.** Las curvas planas parametrizadas, con sus tangentes
+> $\frac{dy}{dx}=\frac{y'}{x'}$, el área $\int y\,x'\,dt$ y la longitud de la cicloide, están
+> en la [U4B de Integral](../integral/u4b-parametricas.ipynb). Aquí se usa lo mismo en forma
+> vectorial y en tres dimensiones.
+
 ## 2. Campos vectoriales · 🟢 NÚCLEO
 
 Un campo vectorial en el plano es $\mathbf F(x,y)=(P(x,y),\,Q(x,y))$. Se dibuja con flechas en una
