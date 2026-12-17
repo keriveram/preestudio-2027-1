@@ -30,7 +30,7 @@ sin marcar**.
 - [x] Presentación (`index`)
 - [x] Mini-diagnóstico (`diagnostico`)
 - [x] U1A Primitivas, sumatorias y sumas de Riemann
-- [ ] U1B Integral definida, TFC e integración numérica
+- [x] U1B Integral definida, TFC e integración numérica
 - [ ] U2A Sustitución e integración por partes
 - [ ] U2B Integrales trigonométricas y sustitución trigonométrica
 - [ ] U2C Fracciones parciales, sustituciones especiales e impropias

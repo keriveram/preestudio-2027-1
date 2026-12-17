@@ -21,3 +21,4 @@ parts:
       - file: integral/index
       - file: integral/diagnostico
       - file: integral/u1a-primitivas-riemann
+      - file: integral/u1b-tfc-numerica
