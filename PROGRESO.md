@@ -55,7 +55,7 @@ sin marcar**.
 - [x] U07 Teorema de Green
 - [x] U08 Divergencia y rotacional
 - [x] U09 Superficies paramétricas e integrales de superficie
-- [ ] U10 Teoremas de Stokes y Gauss
+- [x] U10 Teoremas de Stokes y Gauss
 - [ ] Formulario
 - [ ] Evaluación final
 - [ ] Referencias
