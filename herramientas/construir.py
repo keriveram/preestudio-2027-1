@@ -146,6 +146,7 @@ INDICE = [
         "em/u10-circuitos-rl-lc-rlc",
         "em/u11-materiales-magneticos",
         "em/u12-maxwell",
+        "em/laboratorio",
         "em/formulario",
         "em/evaluacion-final",
         "em/referencias",

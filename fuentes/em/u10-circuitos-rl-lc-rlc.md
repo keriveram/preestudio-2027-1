@@ -286,7 +286,7 @@ montaje para decidir si el generador alcanza a explicarlo solo.
 (b) $\Delta f=\frac{f_0}{Q}=\frac{82.5}{4.75}\approx17.4$ kHz.
 (c) $0.49R=50$ Ω da $R\approx100$ Ω. Si la resistencia del montaje era mucho mayor, 50 Ω no alcanzan y hay que sumar la
 resistencia de la bobina (que a 80 kHz crece por el efecto piel) y las pérdidas. La página
-«Lo que hicimos en el lab», al final del curso, simula la curva con distintas resistencias totales.
+[Lo que hicimos en el lab](laboratorio.ipynb) simula la curva con distintas resistencias totales.
 
 </details>
 

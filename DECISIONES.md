@@ -253,3 +253,10 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     (U08 7 reescrito en cadena con $b$ general y el coeficiente de Taylor; conserva el número 7 porque Vectorial U03 lo
     cita). El condensador aislado ya estaba (U04 7). Ejercicios con números del laboratorio: U03 11, U05 9, U06 10-12, U08 10,
     U10 9. En U06 11 (paralelo del Lab 6) se dice que el informe no lo explica y se da la explicación más probable.
+54. **Paso 4, página de cierre `em/laboratorio` (17 dic 2026).** Se escribió como fuente (`fuentes/em/laboratorio.md` →
+    cuaderno), no como `.md` suelto en `book/`, porque lleva simulación. Va en el índice después de U12 y antes del
+    formulario. Recorre las 12 prácticas en cuatro bloques (electrostática, circuitos DC, magnetismo, circuitos en el tiempo),
+    cada una con idea física, montaje, resultado y lección de medición, y enlace a su unidad. La simulación es la curva de
+    potencia y el desfase del RLC con $f_0=82.5$ kHz y $Q=7.07R/R_{\text{tot}}$, con deslizador de $R_{\text{tot}}/R$ (1.49 reproduce la
+    $Q\approx4.75$ medida); no usa los $L$, $C$, $R$ del informe. Termina con los hilos entre prácticas, un quiz de 4 preguntas y 4
+    tarjetas. El ejercicio 9 de U10 ahora enlaza a la página.

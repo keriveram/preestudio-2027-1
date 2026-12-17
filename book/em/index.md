@@ -38,6 +38,7 @@ kit es un repaso de 30 minutos.
 | [U10](u10-circuitos-rl-lc-rlc.ipynb) | Circuitos RL, LC y RLC | 2.5 h | 🟡 |
 | [U11](u11-materiales-magneticos.ipynb) | Materiales magnéticos | 2 h | 🟡 |
 | [U12](u12-maxwell.ipynb) | Ecuaciones de Maxwell | 3 h | 🟡 |
+| [Lo que hicimos en el lab](laboratorio.ipynb) | Las 12 prácticas de Mediciones Electromagnéticas, explicadas | 1.5 h | — |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
 | [Evaluación final](evaluacion-final.md) | Tipo parcial, con soluciones ocultas | 2 h | — |
 | [Referencias](referencias.md) | Dónde leer cada tema | — | — |
