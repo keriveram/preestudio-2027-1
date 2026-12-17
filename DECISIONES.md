@@ -175,3 +175,5 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     TEMARIO tenía como NÚCLEO o P y FUENTES_UNAL pide pasar a P. El recuadro 🧪 usa la resistencia interna de 50 Ω del Lab 10 como
     acople con los coaxiales de 50 Ω. El sentido de giro de la polarización circular se describe en el dibujo, sin los nombres
     derecha e izquierda, porque las convenciones de los libros chocan.
+42. **U07: se completaron las pistas plegadas** de los ejercicios que solo tenían solución (de 2 a 15 pistas, al menos una por
+    ejercicio y dos en los ★★ y ★★★ largos), a pedido de Orizo, para que quede al nivel de las demás unidades.

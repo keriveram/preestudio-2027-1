@@ -345,6 +345,13 @@ interact(dibujar_grupo, wp=FloatSlider(min=0, max=4, step=0.1, value=1.5, descri
 **1 ★.** Una cuerda de $0.5$ m con $\mu=10$ g/m y tensión $100$ N está fija en los dos extremos. Halla la velocidad de las ondas y las tres primeras frecuencias.
 
 <details>
+<summary>Pista 1</summary>
+
+La velocidad es $v=\sqrt{T/\mu}$, con $\mu$ en kg/m. Con los dos extremos fijos caben medias longitudes de onda enteras: $L=n\frac{\lambda}2$.
+
+</details>
+
+<details>
 <summary>Solución completa</summary>
 
 $v=\sqrt{100/0.01}=100$ m/s; $f_n=\frac{n\cdot100}{2\cdot0.5}=100\,n$ Hz: $100$, $200$, $300$ Hz.
@@ -352,6 +359,13 @@ $v=\sqrt{100/0.01}=100$ m/s; $f_n=\frac{n\cdot100}{2\cdot0.5}=100\,n$ Hz: $100$,
 </details>
 
 **2 ★.** Comprueba que $y=A\sin kx\cos\omega t$ cumple la ecuación de onda solo si $\omega=vk$.
+
+<details>
+<summary>Pista 1</summary>
+
+Deriva dos veces respecto a $t$ y dos veces respecto a $x$. Las dos segundas derivadas son múltiplos de la misma $y$.
+
+</details>
 
 <details>
 <summary>Solución completa</summary>
@@ -383,6 +397,20 @@ se **entorchan** (un alambre enrollado encima) para ganar masa sin perder flexib
 primera vez a su forma inicial? (c) ¿Cuándo tiene la forma inicial pero invertida y reflejada respecto al centro?
 
 <details>
+<summary>Pista 1</summary>
+
+La solución de d'Alembert parte el pulso en dos mitades que viajan a $\pm v$. En un extremo fijo, cada mitad rebota invertida.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Una mitad que va hacia la izquierda recorre $0.1$ m hasta la pared y vuelve. Para (b) y (c), piensa cuánto tarda una mitad en ir a una pared y volver a donde empezó.
+
+</details>
+
+<details>
 <summary>Solución completa</summary>
 
 (a) Cada mitad avanzó $vt=0.2$ m: la de la derecha está en $0.3$ m; la de la izquierda llegó a la pared en $1$ ms y volvió invertida, y está en $0.1$ m (abajo).
@@ -392,6 +420,13 @@ y como en un espejo.
 </details>
 
 **5 ★★ ⏭️** *(repite la tabla de la sección 3).* Una cuerda de $1$ m con $v=200$ m/s, fija en un extremo y libre en el otro. ¿Cuáles son sus tres primeras frecuencias?
+
+<details>
+<summary>Pista 1</summary>
+
+Usa la fila fijo-libre de la tabla: en el extremo libre hay un vientre, así que caben cuartos de longitud de onda impares, $L=(2n-1)\frac\lambda4$.
+
+</details>
 
 <details>
 <summary>Solución completa</summary>
@@ -424,6 +459,20 @@ fuerza el primero a $2$ rad/s. (a) Con Klein-Gordon, halla $\kappa$ y la longitu
 no coinciden exactamente?
 
 <details>
+<summary>Pista 1</summary>
+
+Klein-Gordon con $\omega<\omega_p$ da $k$ imaginario: $\kappa=\frac{\sqrt{\omega_p^2-\omega^2}}v$. La longitud de penetración es $1/\kappa$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+Un $\kappa$ por masa se pasa a por metro dividiendo entre la separación $a$. El continuo supone que la amplitud cambia poco de una masa a la siguiente: compara $\kappa a$ con $1$.
+
+</details>
+
+<details>
 <summary>Solución completa</summary>
 
 (a) $\kappa=\frac{\sqrt{19.6-4}}{1.5}=2.63$ m⁻¹, penetración $0.38$ m. (b) $1.24/0.5=2.47$ m⁻¹. Difieren un $6\,\%$ porque $\kappa a\approx1.3$ no es pequeño: la amplitud cambia mucho de una masa a
@@ -433,6 +482,20 @@ la siguiente y el continuo ya no es una buena aproximación.
 
 **8 ★★★ (la ionosfera otra vez).** Con $f_p=9$ MHz, una señal de $20$ MHz atraviesa la ionosfera. Para el plasma, $\omega^2=\omega_p^2+c^2k^2$. Calcula $v_f/c$ y $v_g/c$ y comprueba
 que $v_fv_g=c^2$. ¿Contradice la relatividad que $v_f>c$?
+
+<details>
+<summary>Pista 1</summary>
+
+Despeja $k$ de la relación de dispersión. Luego $v_f=\omega/k$ y $v_g=d\omega/dk$; deriva $\omega^2=\omega_p^2+c^2k^2$ implícitamente: $2\omega\,d\omega=2c^2k\,dk$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+De la derivada implícita sale $v_g=\frac{c^2k}{\omega}=\frac{c^2}{v_f}$. Para la pregunta de relatividad, piensa qué parte de la onda lleva un mensaje.
+
+</details>
 
 <details>
 <summary>Solución completa</summary>
@@ -446,6 +509,20 @@ infinita no llevan información; un mensaje es un cambio de la envolvente y viaj
 ($\omega=2\omega_0\sin\frac{ka}2$), calcula $v_g$ y explica por qué un pulso hecho de ondas cortas se queda atrás.
 
 <details>
+<summary>Pista 1</summary>
+
+Escribe $A$ y $B$ con las dos ondas y calcula $\frac{A-B}2$ y $\frac{A+B}2$. Para la cadena, $v_g=\frac{d\omega}{dk}$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+$\frac{d}{dk}\Big(2\omega_0\sin\frac{ka}2\Big)=a\omega_0\cos\frac{ka}2$. Mira cómo cambia con $k$ y qué vale en el borde de la zona, $ka=\pi$.
+
+</details>
+
+<details>
 <summary>Solución completa</summary>
 
 Con $A=k_1x-\omega_1t$ y $B=k_2x-\omega_2t$: $\frac{A-B}2=\frac{\Delta k}2x-\frac{\Delta\omega}2t$ y $\frac{A+B}2=\bar kx-\bar\omega t$. Para la cadena, $v_g=a\omega_0\cos\frac{ka}2$, que disminuye con $k$ y vale $0$ en el corte.
@@ -455,6 +532,20 @@ Las componentes de onda corta avanzan más despacio que las largas, y la cola de
 
 **10 ★★★ (🔵, túnel).** Una cuerda con Klein-Gordon solo en un tramo de largo $d$ (péndulos solo ahí) y cuerda normal a los dos lados. Se manda una onda de frecuencia
 $\omega<\omega_p$. Estima qué fracción de la amplitud alcanza a pasar si $\kappa d=3$, y cuánto si se duplica $d$. ¿Qué se parece a esto en mecánica cuántica?
+
+<details>
+<summary>Pista 1</summary>
+
+Dentro del tramo la frecuencia está por debajo de $\omega_p$, así que la onda no oscila en $x$: decae como $e^{-\kappa x}$.
+
+</details>
+
+<details>
+<summary>Pista 2</summary>
+
+La amplitud que llega al otro borde es, en orden de magnitud, $e^{-\kappa d}$. Compara $e^{-3}$ con $e^{-6}$. Para la cuántica, piensa en una partícula frente a una barrera de energía mayor que la suya.
+
+</details>
 
 <details>
 <summary>Solución completa</summary>
