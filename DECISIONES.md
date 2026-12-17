@@ -195,3 +195,8 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     pocos datos, y pide decir qué regla se usó. La asimetría ($g$) y los cambios de unidades van como PROFUNDIZACIÓN; el temario
     pide la forma solo de modo cualitativo. El recuadro 🧪 usa el Lab 8 (lecturas del magnetómetro con perturbaciones de la casa)
     como ejemplo de atípicos, sin afirmar que allí se hicieran histogramas.
+46. **Probabilidad U03-U05.** U03 lleva la paradoja de Simpson y Spearman como PROFUNDIZACIÓN y presenta $r$ también como coseno
+    del ángulo entre vectores de desviaciones (Cauchy-Schwarz). U04 enlaza el mini-repaso de conjuntos y conteo del Módulo 0 en los
+    prerrequisitos (ese repaso ya apuntaba a la U04) y deja Bayes en cadena como PROFUNDIZACIÓN. U05 incluye la varianza de una
+    suma de independientes y la estandarización, que el temario no nombra pero la U07 necesita, y la transformada inversa como
+    PROFUNDIZACIÓN. Su recuadro 🔗 responde al de Integral U1B (función de área y valor promedio).

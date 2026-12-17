@@ -125,7 +125,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] U02 Datos de una variable
 - [x] U03 Datos de dos variables y correlación
 - [x] U04 Probabilidad
-- [ ] U05 Variables aleatorias
+- [x] U05 Variables aleatorias
 - [ ] U06A Modelos discretos
 - [ ] U06B Modelos continuos
 - [ ] U07 Muestreo y teorema central del límite
