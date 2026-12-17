@@ -76,7 +76,7 @@ sin marcar**.
 - [x] K4 Kit justo a tiempo: rotacional y circulación
 - [x] U08 Biot-Savart y ley de Ampère
 - [x] U09 Inducción: Faraday, Lenz e inductancia
-- [ ] U10 Circuitos RL, LC y RLC
+- [x] U10 Circuitos RL, LC y RLC
 - [ ] U11 Materiales magnéticos
 - [ ] U12 Ecuaciones de Maxwell
 - [ ] Formulario
