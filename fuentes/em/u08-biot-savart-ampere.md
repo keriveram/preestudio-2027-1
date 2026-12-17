@@ -343,7 +343,8 @@ $$
 orden 4 y el campo es uniforme a menos del 1 % en buena parte de la región central.
 (d) Con $b<a$ el coeficiente es negativo: el campo es máximo en el centro y cae hacia los lados. Con $b>a$ es positivo: el
 centro es un mínimo local entre dos picos, uno en cada espira. Helmholtz es la frontera entre los dos casos. Es la misma
-cuenta del Taylor de segundo orden de [Integral U5B](../integral/u5b-potencias-taylor.ipynb), y estas bobinas son las que se usan
+cuenta del Taylor de segundo orden de [Integral U5B](../integral/u5b-potencias-taylor.ipynb) (en varias variables, la
+sección 2 de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb)), y estas bobinas son las que se usan
 para producir campos uniformes, por ejemplo en el experimento de $e/m$. Tu bobina del Lab 9 era una sola espira múltiple: su
 campo en el eje cae desde el centro como el caso $b\to0$.
 

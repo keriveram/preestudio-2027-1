@@ -222,7 +222,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     FUENTES_UNAL.md (decisión 26). Revisado punto por punto: energía en U01 (sección 3) y U02 (sección 2); método matricial
     en U03 con conexión con Álgebra Lineal; U08A arranca con la cuerda pulsada; U09 trae impedancia, tubos y membranas con
     Bessel como NÚCLEO y los ejercicios del tubo de órgano y del diapasón de 500 Hz; U10 tiene polarización, Young y N rendijas
-    como NÚCLEO, con línea, conductores y guías como PROFUNDIZACIÓN (decisión de la línea 174); U02 tiene el recuadro 🧪 del
+    como NÚCLEO, con línea, conductores y guías como PROFUNDIZACIÓN (decisión 41); U02 tiene el recuadro 🧪 del
     Lab 11 sin copiar los valores incoherentes de L, C y R.
 51. **Paso 4, casilla de Cálculo Vectorial (17 dic 2026).** Taylor de segundo orden en varias variables entra como sección 2
     (NÚCLEO) de la U03, antes del criterio de la segunda derivada, que lo usa; las secciones siguientes se renumeraron (nadie
@@ -266,3 +266,26 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     ecuación en $\alpha=x+iy$; cruza con Oscilaciones, complejos y Taylor) y C2 (40 %) barra sobre rieles que carga un condensador
     a través de $R$ (energía disipada independiente de $R$). No repite los problemas de cavidad, resorte ni Helmholtz que ya están
     en U02, U03, U07 y U08. Todos los números se verificaron en Python.
+
+## Revisión del trabajo de Duet (17 dic 2026, noche)
+
+56. **Qué se revisó.** Los 39 commits de Duet desde las 13:30 (U06-U10, formulario, evaluación y referencias de Oscilaciones;
+    Probabilidad completa; las siete casillas del Paso 4). Cada casilla marcada tiene su fuente y su cuaderno; los cuadernos
+    son JSON válido, se ejecutaron sin errores y su botón de Colab apunta a su ruta; las 109 páginas están en `_toc.yml`;
+    `jupyter-book build --all book` termina sin advertencias; los quices de ocho páginas (Oscilaciones U06, U09, U10,
+    Probabilidad diagnóstico, U05, U10, Integral U4B y `em/laboratorio`) se calificaron en el navegador. Se miraron todas las
+    figuras nuevas (ejes con números y etiquetas) y se comprobaron cuentas sueltas (cadena finita de U06, $r$ y $t$ de U09,
+    A3 de la evaluación de Oscilaciones, binomial frente a Poisson y normal de Probabilidad). Lab 11: ninguna página presenta
+    como correctos los $L$, $C$, $R$ del informe. FUENTES_UNAL: U08A arranca con la cuerda pulsada, U09 trae membranas con
+    Bessel e impedancia como NÚCLEO, U10 termina en polarización e interferencia, e Integral tiene la U4B de paramétricas.
+    Las decisiones 33-55 no contradicen CLAUDE.md; el único cambio de temario (U10) es el que pide FUENTES_UNAL.
+57. **Qué se corrigió.** Faltaban tres recuadros 🔗 de vuelta: E&M U10 → Oscilaciones U06 (escalera LC), Oscilaciones U10 →
+    E&M U12 (la ecuación de onda sale de Maxwell) y E&M U08 → Vectorial U03 (Helmholtz y el Taylor de 2.º orden). En la
+    decisión 50, "decisión de la línea 174" pasó a "decisión 41". La U06 que Claude Code tenía sin subir se descartó: la de
+    Duet ya estaba en la rama y es más completa (cadena finita con fórmulas cerradas y resonancias).
+58. **Qué quedó pendiente.** (a) Para el Cierre: algunos recuadros 🔗 nombran una segunda página que no enlaza de vuelta
+    (Oscilaciones U07 → Integral U5B y Vectorial U02; U08A → Integral U5A; U08B → Vectorial U04; U09 → Vectorial U08; y otros
+    más viejos de los kits de E&M hacia Vectorial U10). Son menciones secundarias; se deciden en la revisión final.
+    (b) Libros: el sitio toma "French" como *Newtonian Mechanics* (propio) y cita *Vibraciones y ondas* como lectura
+    estándar que no tienes. Si Orizo tiene *Vibraciones y ondas*, basta cambiar esa línea en los "Para leer más" de
+    Oscilaciones.

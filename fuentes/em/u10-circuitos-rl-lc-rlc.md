@@ -31,6 +31,9 @@ No es una analogía vaga: las ecuaciones son **idénticas**.
 > $\omega_0=1/\sqrt{LC}$, $\gamma=R/L$, $Q=\omega_0L/R$. Allá se estudia a fondo (energía, factor de calidad, potencia absorbida); aquí basta
 > con reconocer la ecuación. En el laboratorio de Oscilaciones, los osciladores más fáciles de medir son justamente
 > estos circuitos.
+> Y si se encadenan muchos LC en escalera (bobinas en serie, condensadores a tierra), el circuito se vuelve una red de
+> osciladores acoplados que deja pasar las frecuencias bajas y bloquea las altas: el filtro pasa-bajos de la
+> [U06 de Oscilaciones](../oscilaciones/u06-redes-forzadas.ipynb).
 
 ## 1. Circuito RL · 🟢 NÚCLEO
 

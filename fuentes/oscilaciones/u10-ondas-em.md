@@ -16,6 +16,11 @@ La segunda idea es la **interferencia**. Dos ondas que llegan al mismo punto se 
 oposición, se anulan. Con luz, eso pinta franjas brillantes y oscuras en una pared, y la distancia entre franjas mide la longitud de onda, que es diez mil veces
 más pequeña que un pelo. Ese experimento, el de Young, fue la prueba de que la luz es una onda.
 
+> 🔗 **Conexión con E&M.** La ecuación de onda de esta unidad sale de las ecuaciones de Maxwell en el vacío, en la
+> [U12 de E&M](../em/u12-maxwell.ipynb): el rotacional de la ley de Faraday combinado con la corrección de Maxwell a la ley de Ampère da
+> $\nabla^2\mathbf E=\mu_0\varepsilon_0\,\partial_t^2\mathbf E$, con $c=1/\sqrt{\mu_0\varepsilon_0}$. Allá se deduce; aquí se usa, y la U12 de E&M remite de vuelta a esta unidad para la
+> polarización, la interferencia y las líneas de transmisión.
+
 ## 1. Ondas planas y esféricas · 🟢 NÚCLEO
 
 En tres dimensiones, una **onda plana** que viaja en la dirección del vector de onda $\mathbf k$ es
