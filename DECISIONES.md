@@ -260,3 +260,9 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     potencia y el desfase del RLC con $f_0=82.5$ kHz y $Q=7.07R/R_{\text{tot}}$, con deslizador de $R_{\text{tot}}/R$ (1.49 reproduce la
     $Q\approx4.75$ medida); no usa los $L$, $C$, $R$ del informe. Termina con los hilos entre prácticas, un quiz de 4 preguntas y 4
     tarjetas. El ejercicio 9 de U10 ahora enlaza a la página.
+55. **Paso 4, evaluación final de E&M en formato de complemento (17 dic 2026).** Se conservan las Partes A y B (tipo parcial,
+    con reloj) y se agrega una Parte C de 50 puntos en el formato de los complementos: C1 (60 %) protón en el plano de un anillo
+    cargado con $\mathbf B$ perpendicular (Taylor del campo en el eje, $\nabla\cdot\mathbf E=0$ para el campo en el plano, Earnshaw y la
+    ecuación en $\alpha=x+iy$; cruza con Oscilaciones, complejos y Taylor) y C2 (40 %) barra sobre rieles que carga un condensador
+    a través de $R$ (energía disipada independiente de $R$). No repite los problemas de cavidad, resorte ni Helmholtz que ya están
+    en U02, U03, U07 y U08. Todos los números se verificaron en Python.

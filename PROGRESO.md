@@ -144,7 +144,7 @@ cuadernos tocados, compilar, anotar en DECISIONES.md qué cambió, commit y push
 - [x] Cálculo Vectorial: Taylor de 2.º orden en varias variables (NÚCLEO) y revisión de conexiones con E&M
 - [x] E&M: recuadros 🧪 del laboratorio en U01-U10 (los que se escribieron sin el archivo) y problemas tipo complemento (cavidad, condensador aislado, carga + resorte en B, Helmholtz)
 - [x] E&M: página de cierre `em/laboratorio` — "Lo que hicimos en el lab, explicado" (12 prácticas + hilos entre prácticas + simulación RLC con R interna)
-- [ ] E&M: evaluación final con formato de complemento (2-3 problemas largos, uno que cruce materias)
+- [x] E&M: evaluación final con formato de complemento (2-3 problemas largos, uno que cruce materias)
 - [x] Oscilaciones: ajustes del curso real (energía, método matricial, cuerda pulsada antes de Fourier, Bessel, impedancia, U10 con polarización e interferencia como NÚCLEO) y recuadro 🧪 Lab 11 en U02
 - [x] Probabilidad: ejemplos con resultados reales del laboratorio en U08 y U10
 

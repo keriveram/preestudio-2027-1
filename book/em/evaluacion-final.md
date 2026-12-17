@@ -1,15 +1,17 @@
 # Evaluación final · Electricidad y Magnetismo
 
-Simulacro en dos partes, como los parciales del semestre. Hazlo **con reloj** (calculadora sí, para los números), con el
+Simulacro en tres partes. Las dos primeras son como los parciales del semestre: hazlas **con reloj** (calculadora sí, para los números), con el
 [formulario](formulario.md) a la mano y sin mirar las soluciones hasta terminar cada parte. Las soluciones están plegadas
 debajo de cada problema.
 
 - **Parte A** (U01-U06: electrostática, dieléctricos y circuitos DC): 110 minutos, 50 puntos.
 - **Parte B** (U07-U12: magnetismo, inducción, circuitos RLC y Maxwell): 110 minutos, 50 puntos.
+- **Parte C** (complemento para la casa, en el formato de los complementos de parcial de la UNAL): dos problemas largos
+  que cruzan con Oscilaciones y Taylor, 50 puntos, sin reloj.
 
 **Cómo leer el resultado.** Con 35 o más en una parte, esa parte está lista. Entre 25 y 35, repasa las unidades de los
 problemas que fallaste (cada solución dice cuál). Con menos de 25, vuelve a esas unidades y repite sus ejercicios ★★. La
-Parte A es la del primer parcial; si vas corto de tiempo, prioriza A2, A3 y A5.
+Parte C se califica igual, pero importa más entender cada inciso que la nota. La Parte A es la del primer parcial; si vas corto de tiempo, prioriza A2, A3 y A5.
 
 ---
 
@@ -205,5 +207,88 @@ las placas (con el mismo borde) darían circulaciones distintas: $\mu_0I$ y $0$.
 (b) $S=10^3$ W/m²; $E_0=\sqrt{\frac{2S}{c\varepsilon_0}}=868$ V/m; $B_0=\frac{E_0}{c}=2.9\ \mu$T.
 
 *Unidad:* [U12](u12-maxwell.ipynb).
+
+</details>
+
+---
+
+## Parte C · Complemento para la casa (50 puntos)
+
+Así eran los complementos de los parciales de E&M en la UNAL: dos problemas largos, con incisos encadenados y pesos de
+60 % y 40 %, para hacer en casa con calma. No tienen reloj; calcula unas tres horas. Cada inciso usa el anterior, así que
+si uno se te traba, mira solo su parte de la solución y sigue.
+
+**C1 (30 pts, 60 %). Un protón atrapado por un anillo y un campo magnético.** Un anillo de radio $a$ con carga $Q>0$ uniforme
+está en el plano $xy$, centrado en el origen. Un protón (carga $q$, masa $m$) puede moverse **solo en el plano del anillo**, cerca
+del centro, y hay un campo uniforme $\mathbf B=B\hat{\mathbf z}$.
+
+- (a) (4 pts) Halla el campo del anillo sobre el eje $z$ y desarróllalo en Taylor alrededor de $z=0$ hasta el primer término
+  que no se anula. ¿Hasta qué $|z|/a$ ese término tiene un error menor que el 1 %?
+- (b) (6 pts) Cerca del centro no hay carga, así que $\nabla\cdot\mathbf E=0$. Usa eso (o Gauss con un cilindro pequeño alrededor del
+  eje) para mostrar que en el plano del anillo $E_\rho\approx-\frac{kQ\rho}{2a^3}$.
+- (c) (4 pts) Explica por qué el centro es estable para el protón en el plano e inestable a lo largo del eje. ¿Se podría
+  atrapar el protón en las tres dimensiones solo con cargas en reposo?
+- (d) (8 pts) Con el campo magnético, escribe las ecuaciones de movimiento en $x$ y $y$, pásalas a $\alpha=x+iy$ y halla las dos
+  frecuencias $\omega_\pm$ en términos de $\omega_0^2=\frac{kQq}{2ma^3}$ y $\omega_c=\frac{qB}m$.
+- (e) (5 pts) Con $Q=1$ nC, $a=1$ cm y $B=0.2$ T, calcula $\omega_0$, $\omega_c$ y $\omega_\pm$ ($q=1.602\times10^{-19}$ C, $m=1.673\times10^{-27}$ kg).
+- (f) (3 pts) El protón sale del centro con $v_0=10^4$ m/s hacia $+x$. ¿Cuánto se aleja como máximo del centro? ¿Sigue valiendo
+  la aproximación lineal de (a)-(b)?
+- (g) (opcional) Grafica la trayectoria en Python con la función de la sección 6 de la [U07](u07-campo-magnetico-lorentz.ipynb).
+
+<details>
+<summary>Solución</summary>
+
+(a) $E_z=\frac{kQz}{(a^2+z^2)^{3/2}}=\frac{kQz}{a^3}\left(1+\frac{z^2}{a^2}\right)^{-3/2}\approx\frac{kQz}{a^3}\left(1-\frac{3z^2}{2a^2}\right)$. El primer término no nulo es
+$\frac{kQz}{a^3}$, y su error relativo es $\approx\frac{3z^2}{2a^2}<0.01$ si $\frac{|z|}a<0.082$. Es el Taylor de
+[Integral U5B](../integral/u5b-potencias-taylor.ipynb).
+(b) En cilíndricas, $\frac1\rho\frac{\partial(\rho E_\rho)}{\partial\rho}+\frac{\partial E_z}{\partial z}=0$, con $\frac{\partial E_z}{\partial z}\approx\frac{kQ}{a^3}$ cerca del centro. Integrando,
+$\rho E_\rho=-\frac{kQ\rho^2}{2a^3}$, así que $E_\rho=-\frac{kQ\rho}{2a^3}$. Con Gauss: lo que sale por las tapas de un cilindro de radio $\rho$ y
+alto $2h$, $2\pi\rho^2\frac{kQh}{a^3}$, tiene que entrar por la pared, $2\pi\rho\,2h\,E_\rho$; da lo mismo.
+(c) En el plano, $F_\rho=qE_\rho<0$: fuerza hacia el centro, como un resorte de constante $\frac{kQq}{2a^3}$. En el eje, $F_z=qE_z$
+tiene el signo de $z$: lo empuja hacia afuera. No se puede atrapar en 3D solo con cargas en reposo (teorema de Earnshaw):
+como $\nabla\cdot\mathbf E=0$, si el campo empuja hacia el centro en unas direcciones, empuja hacia afuera en otras. Por eso aquí se
+impone el plano.
+(d) $m\ddot x=-m\omega_0^2x+qB\dot y$ y $m\ddot y=-m\omega_0^2y-qB\dot x$. Con $\alpha=x+iy$: $\ddot\alpha+i\omega_c\dot\alpha+\omega_0^2\alpha=0$, y con
+$\alpha=e^{i\omega t}$, $\omega_\pm=-\frac{\omega_c}2\pm\sqrt{\omega_0^2+\frac{\omega_c^2}4}$: el mismo problema del resorte en un campo de la U07.
+(e) $\omega_0=\sqrt{\frac{8.99\times10^9\cdot10^{-9}\cdot1.602\times10^{-19}}{2\cdot1.673\times10^{-27}\cdot10^{-6}}}\approx2.07\times10^7$ rad/s, $\omega_c\approx1.92\times10^7$ rad/s,
+$\sqrt{\omega_0^2+\omega_c^2/4}\approx2.28\times10^7$ rad/s, así que $\omega_+\approx1.33\times10^7$ rad/s (antihorario) y $\omega_-\approx-3.24\times10^7$ rad/s (horario).
+(f) Con $\alpha(0)=0$ y $\dot\alpha(0)=v_0$: $\alpha=\frac{iv_0}{\omega_--\omega_+}\left(e^{i\omega_+t}-e^{i\omega_-t}\right)$. La distancia máxima es $\frac{2v_0}{\omega_+-\omega_-}=\frac{2\times10^4}{4.57\times10^7}\approx0.44$ mm,
+que es $0.044a$: menor que el $0.08a$ de (a), así que la aproximación lineal vale.
+
+*Unidades:* [U01](u01-coulomb-campo.ipynb), [U02](u02-gauss.ipynb), [U07](u07-campo-magnetico-lorentz.ipynb); cruza con
+[Oscilaciones U03](../oscilaciones/u03-acoplados-modos.ipynb) y los complejos del [mini-repaso](../modulo0/repasos/complejos.ipynb).
+
+</details>
+
+**C2 (20 pts, 40 %). Una barra que carga un condensador.** Una barra de masa $m$ y largo $\ell$ desliza sin fricción sobre dos rieles
+horizontales en un campo vertical uniforme $B$. Los rieles están unidos por una resistencia $R$ en serie con un condensador $C$,
+descargado al comienzo. En $t=0$ la barra tiene velocidad $v_0$.
+
+- (a) (4 pts) Escribe la ecuación del circuito y la de movimiento de la barra.
+- (b) (6 pts) Muestra que la corriente decae exponencialmente y halla su constante de tiempo $\tau$.
+- (c) (4 pts) Halla la velocidad final de la barra y la carga final del condensador. ¿Por qué la barra no se detiene, como en el
+  problema B5 con una resistencia sola?
+- (d) (4 pts) Haz el balance de energía: cinética inicial, cinética final, energía en el condensador y energía disipada en $R$.
+  Muestra que la energía disipada **no depende de $R$** e interprétalo.
+- (e) (2 pts) Números: $m=0.1$ kg, $\ell=0.5$ m, $B=1$ T, $C=0.2$ F, $R=0.5$ Ω y $v_0=2$ m/s.
+
+<details>
+<summary>Solución</summary>
+
+(a) La fem es $B\ell v$: $B\ell v-\frac qC=RI$ con $I=\dot q$. La fuerza sobre la barra frena: $m\dot v=-B\ell I$.
+(b) Derivando la del circuito: $B\ell\dot v-\frac IC=R\dot I$, y con $\dot v=-\frac{B\ell I}m$ queda $R\dot I=-\left(\frac{B^2\ell^2}m+\frac1C\right)I$. Entonces
+$I=\frac{B\ell v_0}Re^{-t/\tau}$ con $\tau=\frac{RmC}{m+B^2\ell^2C}$: es la $RC$ de la U06 con una capacitancia efectiva, la del condensador en serie con
+la "capacitancia" $\frac m{B^2\ell^2}$ de la barra.
+(c) $q_f=\int_0^\infty I\,dt=\frac{B\ell v_0}R\tau=\frac{B\ell v_0mC}{m+B^2\ell^2C}$, y de $m\Delta v=-B\ell q_f$: $v_f=\frac{mv_0}{m+B^2\ell^2C}$. La corriente se detiene cuando
+la fem de la barra iguala el voltaje del condensador, $B\ell v_f=\frac{q_f}C$, y desde ahí no hay fuerza: la barra sigue con $v_f$.
+Con una resistencia sola nada frena la corriente mientras la barra se mueva.
+(d) Con $X=B^2\ell^2C$: $K_f=\frac12mv_0^2\frac{m^2}{(m+X)^2}$ y $U_C=\frac{q_f^2}{2C}=\frac12mv_0^2\frac{mX}{(m+X)^2}$, que suman $\frac12mv_0^2\frac m{m+X}$. Lo disipado es
+$\frac12mv_0^2\frac X{m+X}$, sin $R$. Una $R$ grande da corriente pequeña durante más tiempo y una $R$ pequeña lo contrario; el
+total disipado es el mismo. Es la misma pérdida de cuando se conectan dos condensadores: la fija la conservación de la carga
+(aquí, del momento), no la resistencia.
+(e) $X=0.05$ kg, $\tau\approx0.067$ s, $v_f\approx1.33$ m/s, $q_f\approx0.133$ C, $K_f\approx0.089$ J, $U_C\approx0.044$ J y disipado $\approx0.067$ J, que suman
+los $0.200$ J iniciales.
+
+*Unidades:* [U04](u04-conductores-capacitancia.ipynb), [U06](u06-corriente-circuitos-dc.ipynb), [U09](u09-induccion.ipynb).
 
 </details>
