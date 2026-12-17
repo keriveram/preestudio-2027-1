@@ -1,0 +1,96 @@
+# Decisiones
+
+Registro de las decisiones tomadas sin consultar, con su razón. Lo más reciente va al final de
+cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisión.
+
+## Proceso
+
+1. **No existía `CLAUDE.md`** en el repositorio cuando empezó el trabajo (solo había un README
+   de una línea). Tomé como guía las instrucciones del mensaje inicial y creé `CLAUDE.md` con
+   un resumen del flujo de trabajo, para que una sesión futura que reciba "sigue" sepa qué hacer.
+2. **Rama de trabajo**: todo se desarrolla y se sube a `claude/relaxed-einstein-2shn7s`. El
+   sitio se publica desde `main` (ver "Despliegue"), así que para verlo en línea hay que fusionar
+   esa rama en `main`.
+
+## Herramientas
+
+3. **Jupyter Book 1.x (basado en Sphinx), no Jupyter Book 2.** JB1 trae el botón "Abrir en
+   Colab" (`launch_buttons.colab_url`), la barra lateral con secciones y es estable con
+   cuadernos que ya traen sus salidas. JB2 (MyST-MD, Node.js) no ofrece el botón de Colab de la
+   misma manera.
+4. **Fuente en Markdown, cuadernos generados.** Cada unidad se escribe en `fuentes/<materia>/<página>.md`
+   (Markdown con bloques ```` ```{code-cell} ```` y bloques ```` ```{quiz} ````). El script
+   `herramientas/construir.py` convierte cada fuente en `book/<materia>/<página>.ipynb`, agrega
+   la celda de configuración y el botón de Colab, **ejecuta el cuaderno de principio a fin** y
+   guarda las salidas. Así el diff de cada unidad es legible y la ejecución queda verificada.
+   No edites los `.ipynb` a mano: se sobrescriben.
+5. **El sitio no ejecuta cuadernos al compilar** (`execute_notebooks: "off"`): usa las salidas
+   guardadas. Razón: compilación rápida en GitHub Actions y en el computador, y el resultado
+   visto en el sitio es exactamente el que se verificó localmente.
+6. **Quices con un motor propio en JavaScript** (en vez de `jupyterquiz`). Razones: (a) en
+   Colab no hay que instalar nada; (b) el diagnóstico necesita un puntaje global por tema con
+   enlaces a los mini-repasos, cosa que `jupyterquiz` no hace; (c) acepta respuestas numéricas
+   con coma decimal y fracciones (`0,5`, `1/3`, `2*pi`). Las preguntas y respuestas van
+   codificadas en base64 dentro de la celda y de la salida, de modo que no se ven a simple
+   vista ni en Colab ni en el sitio. En los archivos fuente (`fuentes/`) sí están en claro:
+   son el material del autor, no el de estudio.
+7. **Simulaciones**: cada simulación tiene dos celdas. La primera define la función de dibujo y
+   la llama con valores por defecto (esa figura se ve en el sitio estático). La segunda llama a
+   `interact(...)` con deslizadores; su salida se borra al construir (en el sitio no hay kernel),
+   y en Colab o Jupyter aparecen los deslizadores al ejecutarla.
+8. **Recuadros de conexión** como citas de Markdown que empiezan por "🔗 **Conexión**". Se ven
+   como recuadro en el sitio (con estilo propio), en Jupyter y en Colab, cosa que no pasa con
+   las "admonitions" de MyST.
+9. **NÚCLEO / PROFUNDIZACIÓN** se marcan en los títulos de sección con 🟢 NÚCLEO y
+   🔵 PROFUNDIZACIÓN. Los ejercicios llevan ★ (fácil), ★★ (medio), ★★★ (difícil) y ⏭️ cuando
+   repiten técnica y se pueden saltar.
+10. **Enlaces entre páginas relativos** (`../vectorial/u08-....ipynb`): funcionan en el sitio y
+    en Jupyter local, y Sphinx avisa si alguno se rompe. En Colab no funcionan (Colab abre un
+    cuaderno aislado); para eso está el sitio. Los enlaces del diagnóstico a los mini-repasos
+    se generan en JavaScript y apuntan al sitio publicado cuando la página no se ve desde él.
+11. **Notación**: punto decimal en todo el sitio (coincide con lo que imprime Python); los
+    quices aceptan punto o coma. Unidades SI. Vectores en negrilla ($\mathbf E$) en el texto.
+12. **Mapa de conexiones** con Mermaid (`sphinxcontrib-mermaid`), que se dibuja en el navegador
+    y se edita como texto.
+
+## Despliegue
+
+13. **GitHub Actions**: el workflow compila el libro en cada push (sirve de verificación en
+    cualquier rama) y **solo publica en GitHub Pages desde `main`**. Para activarlo: en
+    *Settings → Pages* elegir *Source: GitHub Actions* y fusionar la rama de trabajo en `main`.
+14. URL prevista del sitio: `https://keriveram.github.io/preestudio-2027-1/`. Los botones de
+    Colab apuntan a `book/...ipynb` en la rama `main`.
+
+## Contenido y temarios
+
+15. **División en páginas**: las unidades largas del temario se partieron en dos o tres páginas
+    para que ninguna sea gigante (p. ej. Integral U2 → U2A, U2B, U2C; Integral U5 → U5A, U5B;
+    Probabilidad U6 → U6A discretos, U6B continuos; Oscilaciones U8 → U8A Fourier, U8B paquetes).
+    El detalle está en `TEMARIO.md`.
+16. **Cálculo Vectorial (supuesto)**: el catálogo del SIA solo lista los grandes temas. Lo
+    completé con el orden estándar de Stewart (Cálculo multivariable) y Marsden-Tromba:
+    funciones de varias variables → parciales → gradiente y cadena → extremos y Lagrange →
+    integrales dobles → triples y cambio de variables → campos e integrales de línea → Green →
+    divergencia y rotacional → integrales de superficie → Stokes y Gauss. Supuse que las curvas
+    parametrizadas se ven al comienzo de integrales de línea (como en Stewart), no al inicio del
+    curso, porque ya se ven vectores en Álgebra Lineal y Mecánica.
+17. **Electricidad y Magnetismo (supuesto)**: no hay programa oficial publicado. Usé el orden
+    del enunciado, al nivel de Purcell / Griffiths caps. 1-7, en SI. Supuse que el curso usa
+    las formas integral y diferencial desde temprano (de ahí el kit justo a tiempo). El kit son
+    cuatro páginas cortas: K1 flujo y K2 divergencia (antes de Gauss), K3 integral de línea y
+    gradiente (antes de potencial), K4 rotacional y circulación (antes de Biot-Savart/Ampère).
+    Circuitos RL/LC/RLC van en una unidad propia después de inducción.
+18. **Oscilaciones**: se agregaron dos páginas previas (P1 complejos y fasores, P2 EDO de 2.º
+    orden) porque Ecuaciones Diferenciales es de 5.º semestre. Las series de Fourier se
+    construyen desde cero en U8A. La U10 está marcada "después de ver Maxwell en E&M".
+19. **Probabilidad**: los "datos de física" son **simulados** con semillas fijas (péndulos,
+    tiempos de caída, conteos radiactivos, resistencias); no son mediciones reales y así se
+    indica en cada caso. Se usan `numpy` y `scipy.stats`.
+20. **Referencias**: solo a los libros que tienes (Stewart, Apostol 1 y 2, Spivak,
+    Marsden-Tromba, Ross, DeGroot, French, Kleppner-Kolenkow, Alonso-Finn), nombrando la sección
+    por su tema, sin números de página ni de capítulo. Cuando un tema no está en ninguno de
+    ellos (p. ej. E&M avanzado, Fourier), se mencionan Purcell, Griffiths o Crawford como
+    lecturas estándar que no tienes, sin precisar secciones.
+21. **Calendario supuesto**: el semestre 2027-1 empieza hacia la primera mitad de febrero de 2027,
+    así que hay unas **8 semanas** desde mediados de diciembre. El plan de la portada está en 8
+    semanas de ~15 h y trae una versión comprimida (solo NÚCLEO) por si hay menos tiempo.

@@ -1,0 +1,42 @@
+# CLAUDE.md — guía para trabajar en este repositorio
+
+Sitio de preestudio (Jupyter Book 1.x publicado en GitHub Pages) para cinco materias de Física
+UNAL Bogotá que se ven juntas en 2027-1: Cálculo Integral, Cálculo Vectorial, Electricidad y
+Magnetismo, Oscilaciones y Ondas, Probabilidad y Estadística.
+
+El objetivo es llegar a clase con la intuición armada y los prerrequisitos frescos, no
+reemplazar el curso. Todo el contenido es original: no subir PDFs ni material de otras personas.
+
+## Archivos de control (leer siempre primero)
+- `TEMARIO.md`: qué se cubre en cada unidad (NÚCLEO / PROFUNDIZACIÓN).
+- `PROGRESO.md`: lista de verificación de cada página del sitio.
+- `DECISIONES.md`: decisiones tomadas sin consultar y su razón. Anotar ahí cada nueva decisión.
+
+## Flujo de trabajo (autónomo, sin pedir aprobación)
+1. Si el usuario dice "sigue": leer `PROGRESO.md` y `DECISIONES.md` y continuar desde la primera
+   casilla sin marcar.
+2. Orden de construcción: Módulo 0 → Cálculo Integral → Cálculo Vectorial → E&M → Oscilaciones →
+   Probabilidad. Unidad por unidad.
+3. Después de cada unidad: construir y ejecutar su cuaderno sin errores, compilar el libro,
+   marcar la casilla en `PROGRESO.md`, commit y push a la rama de trabajo.
+
+## Cómo se construye
+- Fuentes de las unidades: `fuentes/<materia>/<página>.md`. Generados: `book/<materia>/<página>.ipynb`
+  (no editar a mano).
+- Construir y ejecutar una o varias fuentes:
+  `python herramientas/construir.py fuentes/integral/u1a-primitivas-riemann.md`
+  (sin argumentos construye todas).
+- Compilar el sitio: `jupyter-book build book` (salida en `book/_build/html`).
+- Entorno local de esta sesión: `source /home/user/venv-libro/bin/activate` (si no existe:
+  `pip install -r requirements.txt`).
+
+## Formato de las fuentes
+- Celdas de código: bloques ```` ```{code-cell} ```` (opcionalmente con `:tags: [hide-input]`,
+  `[interactivo]`, etc.). La celda `interactivo` lleva el `interact(...)`; su salida se borra.
+- Cortes de celda de Markdown: una línea con `+++`.
+- Quices: bloques ```` ```{quiz} ```` (formato descrito en `herramientas/construir.py`).
+- Pistas y soluciones: `<details><summary>Pista 1</summary>` … `</details>` con líneas en blanco
+  alrededor del contenido.
+- Conexiones entre materias: cita que empieza por `> 🔗 **Conexión ...**`, en las dos unidades.
+- Gráficas siempre con números en los ejes y etiquetas.
+- Referencias: nombrar la sección por su tema; nunca inventar números de página.

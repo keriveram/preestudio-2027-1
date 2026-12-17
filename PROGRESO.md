@@ -1,0 +1,125 @@
+# Progreso
+
+Lista de verificación de cada página del sitio. Una casilla se marca solo cuando la página:
+(1) existe, (2) su cuaderno se ejecutó de principio a fin sin errores, (3) el libro compila con
+ella y (4) se hizo commit y push.
+
+Si la sesión se corta: leer este archivo y `DECISIONES.md`, y seguir desde la **primera casilla
+sin marcar**.
+
+## Paso 1 — Planeación
+- [x] TEMARIO.md, PROGRESO.md, DECISIONES.md, CLAUDE.md
+
+## Paso 2 — Esqueleto
+- [ ] Configuración del Jupyter Book (`book/_config.yml`, `book/_toc.yml`), estilos y herramientas de construcción
+- [ ] Workflow de despliegue (`.github/workflows/deploy.yml`), `requirements.txt`, README
+- [ ] Portada: cómo usar el sitio, mapa de conexiones, plan de vacaciones por semanas
+- [ ] Módulo 0 — Diagnóstico general (`modulo0/diagnostico-general`)
+- [ ] Módulo 0 — Python mínimo (`modulo0/python-minimo`)
+- [ ] Módulo 0 — Índice de mini-repasos (`modulo0/repasos/index`)
+- [ ] Mini-repaso: límites
+- [ ] Mini-repaso: derivadas
+- [ ] Mini-repaso: trigonometría
+- [ ] Mini-repaso: álgebra
+- [ ] Mini-repaso: vectores
+- [ ] Mini-repaso: números complejos
+- [ ] Mini-repaso: Newton y energía
+- [ ] Mini-repaso: sistemas lineales y valores propios
+
+## Paso 3.1 — Cálculo Integral (`integral/`)
+- [ ] Presentación (`index`)
+- [ ] Mini-diagnóstico (`diagnostico`)
+- [ ] U1A Primitivas, sumatorias y sumas de Riemann
+- [ ] U1B Integral definida, TFC e integración numérica
+- [ ] U2A Sustitución e integración por partes
+- [ ] U2B Integrales trigonométricas y sustitución trigonométrica
+- [ ] U2C Fracciones parciales, sustituciones especiales e impropias
+- [ ] U3A Área entre curvas y volúmenes
+- [ ] U3B Longitud de arco, superficies, masa, trabajo e intro a EDO
+- [ ] U4 Coordenadas polares
+- [ ] U5A Sucesiones y series: criterios
+- [ ] U5B Series alternantes, de potencias y Taylor
+- [ ] Formulario
+- [ ] Evaluación final
+- [ ] Referencias
+
+## Paso 3.2 — Cálculo Vectorial (`vectorial/`)
+- [ ] Presentación (`index`)
+- [ ] Mini-diagnóstico (`diagnostico`)
+- [ ] U01 Funciones de varias variables y derivadas parciales
+- [ ] U02 Gradiente, derivada direccional y regla de la cadena
+- [ ] U03 Máximos, mínimos y multiplicadores de Lagrange
+- [ ] U04 Integrales dobles
+- [ ] U05 Integrales triples y cambio de variables
+- [ ] U06 Campos vectoriales e integrales de línea
+- [ ] U07 Teorema de Green
+- [ ] U08 Divergencia y rotacional
+- [ ] U09 Superficies paramétricas e integrales de superficie
+- [ ] U10 Teoremas de Stokes y Gauss
+- [ ] Formulario
+- [ ] Evaluación final
+- [ ] Referencias
+
+## Paso 3.3 — Electricidad y Magnetismo (`em/`)
+- [ ] Presentación (`index`)
+- [ ] Mini-diagnóstico (`diagnostico`)
+- [ ] U01 Ley de Coulomb y campo eléctrico
+- [ ] K1 Kit justo a tiempo: flujo
+- [ ] K2 Kit justo a tiempo: divergencia
+- [ ] U02 Ley de Gauss
+- [ ] K3 Kit justo a tiempo: integral de línea y gradiente
+- [ ] U03 Potencial eléctrico
+- [ ] U04 Conductores y capacitancia
+- [ ] U05 Dieléctricos
+- [ ] U06 Corriente, resistencia y circuitos DC
+- [ ] U07 Campo magnético y fuerza de Lorentz
+- [ ] K4 Kit justo a tiempo: rotacional y circulación
+- [ ] U08 Biot-Savart y ley de Ampère
+- [ ] U09 Inducción: Faraday, Lenz e inductancia
+- [ ] U10 Circuitos RL, LC y RLC
+- [ ] U11 Materiales magnéticos
+- [ ] U12 Ecuaciones de Maxwell
+- [ ] Formulario
+- [ ] Evaluación final
+- [ ] Referencias
+
+## Paso 3.4 — Oscilaciones y Ondas (`oscilaciones/`)
+- [ ] Presentación (`index`)
+- [ ] Mini-diagnóstico (`diagnostico`)
+- [ ] P1 Números complejos y fasores
+- [ ] P2 EDO lineales de 2.º orden
+- [ ] U01 Osciladores libres y amortiguados
+- [ ] U02 Oscilador forzado y resonancia
+- [ ] U03 Dos osciladores acoplados
+- [ ] U04 Dos osciladores amortiguados y forzados
+- [ ] U05 N osciladores acoplados
+- [ ] U06 Redes forzadas
+- [ ] U07 Límite continuo: ecuación de onda
+- [ ] U08A Series de Fourier desde cero
+- [ ] U08B Transformada de Fourier, paquetes e incertidumbre
+- [ ] U09 Ondas sonoras
+- [ ] U10 Ondas electromagnéticas
+- [ ] Formulario
+- [ ] Evaluación final
+- [ ] Referencias
+
+## Paso 3.5 — Probabilidad y Estadística (`probabilidad/`)
+- [ ] Presentación (`index`)
+- [ ] Mini-diagnóstico (`diagnostico`)
+- [ ] U01 Conceptos básicos, variables y escalas
+- [ ] U02 Datos de una variable
+- [ ] U03 Datos de dos variables y correlación
+- [ ] U04 Probabilidad
+- [ ] U05 Variables aleatorias
+- [ ] U06A Modelos discretos
+- [ ] U06B Modelos continuos
+- [ ] U07 Muestreo y teorema central del límite
+- [ ] U08 Estimación e intervalos de confianza
+- [ ] U09 Pruebas de hipótesis
+- [ ] U10 Regresión lineal simple
+- [ ] Formulario
+- [ ] Evaluación final
+- [ ] Referencias
+
+## Cierre
+- [ ] Revisión final: enlaces entre unidades, recuadros de conexión en ambos lados, compilación sin advertencias graves
