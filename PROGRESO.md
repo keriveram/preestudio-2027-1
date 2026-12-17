@@ -65,7 +65,7 @@ sin marcar**.
 - [x] Mini-diagnóstico (`diagnostico`)
 - [x] U01 Ley de Coulomb y campo eléctrico
 - [x] K1 Kit justo a tiempo: flujo
-- [ ] K2 Kit justo a tiempo: divergencia
+- [x] K2 Kit justo a tiempo: divergencia
 - [ ] U02 Ley de Gauss
 - [ ] K3 Kit justo a tiempo: integral de línea y gradiente
 - [ ] U03 Potencial eléctrico

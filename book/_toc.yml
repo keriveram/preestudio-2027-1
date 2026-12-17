@@ -56,3 +56,4 @@ parts:
       - file: em/diagnostico
       - file: em/u01-coulomb-campo
       - file: em/kit1-flujo
+      - file: em/kit2-divergencia
