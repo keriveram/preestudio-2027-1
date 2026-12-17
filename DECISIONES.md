@@ -214,3 +214,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     PROFUNDIZACIÓN con el Lab 5, y el ejercicio del μ₀ del Lab 9 dice "si el resto viniera del diámetro" porque el resumen no
     desglosa esa incertidumbre. La simulación de descarga del ejercicio 11 usa datos sintéticos. La evaluación final tiene dos
     partes de 60 min (A: U01-U06B; B: U07-U10) para cuadrar con las 2 h del índice, y el formulario trae una tabla de t.
+49. **Paso 4, casilla de Probabilidad (17 dic 2026).** No hubo que cambiar nada: por la decisión 26, la materia se escribió
+    ya con los ejemplos reales del laboratorio. U08 tiene el recuadro 🧪 del Lab 7 (media ponderada, χ² reducido, incertidumbre
+    externa) y U10 el del Lab 5 (regresión ponderada) y el ejercicio del μ₀ del Lab 9; U09 suma el Lab 9 como error sistemático.
+    Se revisó contra FUENTES_UNAL.md y LAB_MEDICIONES_EM.md y se marca la casilla sin reconstruir cuadernos.
