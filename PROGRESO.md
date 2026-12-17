@@ -32,7 +32,7 @@ sin marcar**.
 - [x] U1A Primitivas, sumatorias y sumas de Riemann
 - [x] U1B Integral definida, TFC e integración numérica
 - [x] U2A Sustitución e integración por partes
-- [ ] U2B Integrales trigonométricas y sustitución trigonométrica
+- [x] U2B Integrales trigonométricas y sustitución trigonométrica
 - [ ] U2C Fracciones parciales, sustituciones especiales e impropias
 - [ ] U3A Área entre curvas y volúmenes
 - [ ] U3B Longitud de arco, superficies, masa, trabajo e intro a EDO

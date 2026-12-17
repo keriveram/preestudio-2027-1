@@ -23,3 +23,4 @@ parts:
       - file: integral/u1a-primitivas-riemann
       - file: integral/u1b-tfc-numerica
       - file: integral/u2a-sustitucion-partes
+      - file: integral/u2b-trigonometricas
