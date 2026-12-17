@@ -17,7 +17,8 @@ de vacaciones. Polares y series (U4-U5) llegan al final del semestre.
 
 | Unidad | Tema | Tiempo | Prioridad |
 |---|---|---|---|
-| [Mini-diagnóstico](diagnostico.ipynb) | 5 preguntas de lo específico de esta materia | 10 min | — |
+| [Mini-diagnóstico](diagnostico.ipynb) | 11 preguntas de lo específico de esta materia, con veredicto | 15 min | — |
+| [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-4 h | 🟢 |
 | [U1A](u1a-primitivas-riemann.ipynb) | Primitivas, sumatorias y sumas de Riemann | 2.5 h | 🟢 |
 | [U1B](u1b-tfc-numerica.ipynb) | Integral definida, teorema fundamental, trapecio y Simpson | 3 h | 🟢 |
 | [U2A](u2a-sustitucion-partes.ipynb) | Sustitución e integración por partes | 3 h | 🟢 |

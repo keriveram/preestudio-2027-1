@@ -92,7 +92,7 @@ Hacer justo después de terminar E&M y antes de Oscilaciones.
 - [x] Módulo 0: repaso nuevo "Conjuntos y conteo básico"
 - [x] Módulo 0: repaso nuevo "Unidades SI, prefijos y órdenes de magnitud"
 - [x] Módulo 0: diagnóstico general ampliado con los temas nuevos
-- [ ] Cálculo Integral: diagnóstico ampliado (10-12) + página `nivelacion`
+- [x] Cálculo Integral: diagnóstico ampliado (10-12) + página `nivelacion`
 - [ ] Cálculo Vectorial: diagnóstico ampliado (10-12) + página `nivelacion`
 - [ ] E&M: diagnóstico ampliado (10-12) + página `nivelacion`
 
