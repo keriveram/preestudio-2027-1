@@ -145,7 +145,7 @@ cuadernos tocados, compilar, anotar en DECISIONES.md qué cambió, commit y push
 - [ ] E&M: recuadros 🧪 del laboratorio en U01-U10 (los que se escribieron sin el archivo) y problemas tipo complemento (cavidad, condensador aislado, carga + resorte en B, Helmholtz)
 - [ ] E&M: página de cierre `em/laboratorio` — "Lo que hicimos en el lab, explicado" (12 prácticas + hilos entre prácticas + simulación RLC con R interna)
 - [ ] E&M: evaluación final con formato de complemento (2-3 problemas largos, uno que cruce materias)
-- [ ] Oscilaciones: ajustes del curso real (energía, método matricial, cuerda pulsada antes de Fourier, Bessel, impedancia, U10 con polarización e interferencia como NÚCLEO) y recuadro 🧪 Lab 11 en U02
+- [x] Oscilaciones: ajustes del curso real (energía, método matricial, cuerda pulsada antes de Fourier, Bessel, impedancia, U10 con polarización e interferencia como NÚCLEO) y recuadro 🧪 Lab 11 en U02
 - [x] Probabilidad: ejemplos con resultados reales del laboratorio en U08 y U10
 
 ## Paso 5 — Materia extra: Mecánica Analítica I (`analitica/`, ver `referencias_unal/MECANICA_ANALITICA_I.md`)

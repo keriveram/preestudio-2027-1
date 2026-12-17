@@ -218,3 +218,9 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     ya con los ejemplos reales del laboratorio. U08 tiene el recuadro 🧪 del Lab 7 (media ponderada, χ² reducido, incertidumbre
     externa) y U10 el del Lab 5 (regresión ponderada) y el ejercicio del μ₀ del Lab 9; U09 suma el Lab 9 como error sistemático.
     Se revisó contra FUENTES_UNAL.md y LAB_MEDICIONES_EM.md y se marca la casilla sin reconstruir cuadernos.
+50. **Paso 4, casilla de Oscilaciones (17 dic 2026).** Tampoco hubo cambios: la materia se escribió con los ajustes de
+    FUENTES_UNAL.md (decisión 26). Revisado punto por punto: energía en U01 (sección 3) y U02 (sección 2); método matricial
+    en U03 con conexión con Álgebra Lineal; U08A arranca con la cuerda pulsada; U09 trae impedancia, tubos y membranas con
+    Bessel como NÚCLEO y los ejercicios del tubo de órgano y del diapasón de 500 Hz; U10 tiene polarización, Young y N rendijas
+    como NÚCLEO, con línea, conductores y guías como PROFUNDIZACIÓN (decisión de la línea 174); U02 tiene el recuadro 🧪 del
+    Lab 11 sin copiar los valores incoherentes de L, C y R.
