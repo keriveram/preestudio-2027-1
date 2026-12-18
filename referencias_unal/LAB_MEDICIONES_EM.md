@@ -1,8 +1,8 @@
 # Laboratorio de Mediciones Electromagnéticas (2026-2): qué se hizo y qué física había detrás
 
-Resumen de los 12 informes del grupo de Orizo (Mediciones Electromagnéticas 2016680, UNAL Bogotá, 2026-2). Lo escribió Claude a partir de los informes. Los números son los que reportó el grupo. No hay nombres de compañeros ni texto copiado de los informes.
+Resumen de los 12 informes de un grupo de laboratorio (Mediciones Electromagnéticas 2016680, UNAL Bogotá, 2026-2). Lo escribió Claude a partir de los informes. Los números son los que reportó el grupo. No hay nombres de compañeros ni texto copiado de los informes.
 
-**Para qué sirve:** el objetivo de Orizo es *entender qué fue todo lo que hicieron en el laboratorio*. Cada práctica midió algo que la teoría de E&M (y en parte la de Oscilaciones) explica. Úsalo así:
+**Para qué sirve:** el objetivo es *entender qué se hizo en cada práctica del laboratorio*. En el sitio los números aparecen como datos de ejemplo de un laboratorio, sin dar crédito a nadie. Cada práctica midió algo que la teoría de E&M (y en parte la de Oscilaciones) explica. Úsalo así:
 
 1. **Recuadros en las unidades.** En cada unidad relacionada (ver la columna "Unidad" abajo), agrega un recuadro con el formato
    `> 🧪 **Esto lo mediste en el Lab N (título)**`
@@ -87,7 +87,7 @@ Resumen de los 12 informes del grupo de Orizo (Mediciones Electromagnéticas 201
 - **Física detrás:** τ = RC a escala de microsegundos; el generador como fuente real con resistencia interna.
 - **Para el sitio:** en U06/U10, la relación t_{1/2} = τ ln 2, y que la resistencia interna del generador entra en serie. **Este dato explica parte de la Práctica 11.**
 
-### Práctica 11. Circuito RLC en serie: resonancia (la bitácora la escribió Orizo)
+### Práctica 11. Circuito RLC en serie: resonancia
 - **Qué hicieron:** con el generador sinusoidal hicieron un barrido de frecuencia y midieron con el osciloscopio el voltaje en la resistencia y el desfase respecto a la fuente; calcularon la potencia disipada.
 - **Resultado:** la resonancia experimental quedó en ≈ 82,5 kHz, con una potencia máxima de ≈ 29 mW; ahí el desfase es mínimo (≈ 4,5° a 83 kHz), es decir, corriente y voltaje casi en fase. Con el ancho de banda a media potencia salió Q ≈ 4,75, frente a 7,07 teórico. Diferencia atribuida a resistencias internas, tolerancias y pérdidas.
 - **Física detrás:** el RLC es un oscilador amortiguado y forzado: en resonancia X_L = X_C, la impedancia es mínima (Z = R) y Q = ω₀/Δω = (1/R)√(L/C).

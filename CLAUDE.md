@@ -8,7 +8,7 @@ El objetivo es llegar a clase con la intuición armada y los prerrequisitos fres
 reemplazar el curso. Todo el contenido es original: no subir PDFs ni material de otras personas.
 
 ## Archivos de control (leer siempre primero)
-- `TEMARIO.md`: qué se cubre en cada unidad (NÚCLEO / PROFUNDIZACIÓN).
+- `TEMARIO.md`: qué se cubre en cada unidad (NÚCLEO / PROFUNDIZACIÓN; en el sitio se llaman «Esencial» y «Para profundizar»).
 - `PROGRESO.md`: lista de verificación de cada página del sitio.
 - `DECISIONES.md`: decisiones tomadas sin consultar y su razón. Anotar ahí cada nueva decisión.
 
@@ -17,8 +17,8 @@ reemplazar el curso. Todo el contenido es original: no subir PDFs ni material de
   UNAL (clases de Oscilaciones, complementos de parcial de E&M, bancos de Cálculo Integral). **Manda
   sobre TEMARIO.md** en orden, énfasis y estilo. Trae ajustes concretos por materia.
 - `referencias_unal/LAB_MEDICIONES_EM.md`: las 12 prácticas del laboratorio de Mediciones
-  Electromagnéticas de Orizo, con resultados y la unidad del sitio a la que corresponde cada una.
-  Recuadros `> 🧪 **Esto lo mediste en el Lab N ...**` y página de cierre `em/laboratorio`.
+  Electromagnéticas de un grupo (usados como datos de ejemplo, sin nombres), con resultados y la unidad del sitio a la que corresponde cada una.
+  Recuadros `> **En el laboratorio, práctica N ...**` (datos de un grupo, en impersonal y sin nombres) y página de cierre `em/laboratorio`.
 - Las unidades escritas antes de que existieran estos archivos se revisan en el Paso 4 de `PROGRESO.md`.
 
 ## Nivelación de entrada
@@ -52,6 +52,12 @@ reemplazar el curso. Todo el contenido es original: no subir PDFs ni material de
 - Quices: bloques ```` ```{quiz} ```` (formato descrito en `herramientas/construir.py`).
 - Pistas y soluciones: `<details><summary>Pista 1</summary>` … `</details>` con líneas en blanco
   alrededor del contenido.
-- Conexiones entre materias: cita que empieza por `> 🔗 **Conexión ...**`, en las dos unidades.
+- Conexiones entre materias: cita que empieza por `> **Conexión ...**`, en las dos unidades.
 - Gráficas siempre con números en los ejes y etiquetas.
 - Referencias: nombrar la sección por su tema; nunca inventar números de página.
+- Tono: sobrio, de libro de texto. Sin emojis ni tono de chat; el material es para cualquier
+  estudiante, así que nada de planes, materias o archivos personales. Se conservan ★ (dificultad)
+  y ✓ (comprobaciones). Marcas en el texto: «Esencial», «Para profundizar», «opcional»; en las
+  tablas de índice, la columna «Cuándo» con «Antes» / «Más adelante».
+- Ejercicios al estilo de los parciales de la UNAL: marcarlos *(Tipo parcial: …)* y escribir
+  enunciados propios, nunca copiados.

@@ -158,7 +158,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 38. **U08A arranca con la cuerda pulsada y sus coeficientes** (como pide FUENTES_UNAL.md) y después generaliza a la serie de Fourier.
     Incluye como NÚCLEO el tren de pulsos rectangulares y la forma exponencial con el espectro, porque son las clases 12 y 13 del curso
     real; Parseval queda como PROFUNDIZACIÓN. El recuadro de laboratorio usa la onda cuadrada del generador del Lab 10 pasando por el RC.
-39. **U08B: la FFT es NÚCLEO y su ejemplo va con el código a la vista** (sin `hide-input`), para que Orizo lo copie y lo use con sus
+39. **U08B: la FFT es NÚCLEO y su ejemplo va con el código a la vista** (sin `hide-input`), para que se pueda copiar y lo use con sus
     propias grabaciones; el ejemplo sintetiza la cuerda de la U08A pulsada en L/4 y la FFT muestra el armónico que falta. El aliasing
     entra como NÚCLEO dentro de la sección de la FFT, porque sin él la FFT se lee mal. La incertidumbre cuántica es PROFUNDIZACIÓN, como
     dice TEMARIO.md. El recuadro de laboratorio usa el Lab 11 (Q y ancho de banda) para mostrar que Δω·τ = 1.
@@ -176,12 +176,12 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     acople con los coaxiales de 50 Ω. El sentido de giro de la polarización circular se describe en el dibujo, sin los nombres
     derecha e izquierda, porque las convenciones de los libros chocan.
 42. **U07: se completaron las pistas plegadas** de los ejercicios que solo tenían solución (de 2 a 15 pistas, al menos una por
-    ejercicio y dos en los ★★ y ★★★ largos), a pedido de Orizo, para que quede al nivel de las demás unidades.
+    ejercicio y dos en los ★★ y ★★★ largos), para que quede al nivel de las demás unidades.
 43. **Cierre de Oscilaciones.** El formulario sigue el formato del de E&M (una página imprimible, por bloques de unidades). La
     evaluación final tiene dos partes de 100 minutos y 50 puntos: A = U01-U05 (el primer parcial del curso real) y B = U06-U10,
     con problemas de varios pasos al estilo de FUENTES_UNAL y uno (A3) con los datos del Lab 11, que no reconstruye L ni C.
     En la presentación, U09 y U10 pasan de 3 h a 3.5 h, porque quedaron más largas. En "Para leer más" de U10 se quitó un
-    libro que Orizo no tiene.
+    libro poco accesible.
 44. **Arranque de Probabilidad.** La presentación, el diagnóstico (11 preguntas, 7 temas de NIVELACION.md) y la nivelación siguen
     el formato de Oscilaciones. Libros propios: Ross, *A First Course in Probability* (solo probabilidad), y DeGroot,
     *Probability and Statistics* (probabilidad e inferencia); títulos anotados en FUENTES_UNAL.md. Como ninguno de los dos trata
@@ -189,7 +189,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     Los datos de ejemplo que no son simulaciones con semilla se marcan como "datos inventados". En la U01, el muestreo (sesgo,
     estratificado, observacional frente a experimento) y la resolución del instrumento ($\Delta/\sqrt{12}$) van como
     PROFUNDIZACIÓN, porque el temario solo pide población, muestra, tipos de variables y escalas. Desde la tanda 5 se trabaja
-    en tandas de 4 casillas (pedido de Orizo).
+    en tandas de 4 casillas (por pedido).
 45. **Probabilidad U02: convención de cuartiles.** A mano, los cuartiles son las medianas de las dos mitades (sin la mediana si
     $n$ es impar), la regla de Tukey; el texto avisa que `np.percentile` interpola y puede dar valores un poco distintos con
     pocos datos, y pide decir qué regla se usó. La asimetría ($g$) y los cambios de unidades van como PROFUNDIZACIÓN; el temario
@@ -207,7 +207,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     (prometida desde la U04) y la proporción muestral. U08 trae la demostración de E[s²]=σ² (prometida en la U02), el reporte con
     incertidumbres tipo A y tipo B, y la media ponderada con incertidumbre interna y externa como PROFUNDIZACIÓN. El recuadro del
     Lab 7 usa solo los resultados resumidos en LAB_MEDICIONES_EM.md; los cinco ensayos del ejercicio 11 son números de ejemplo,
-    marcados así en el enunciado, porque los ensayos individuales no están resumidos y no hizo falta abrir Drive.
+    marcados así en el enunciado, porque los ensayos individuales no están resumidos y no hizo falta abrir los informes originales.
 48. **Probabilidad U09-U10, formulario y evaluación (17 dic 2026).** U09 usa el Lab 9 (μ₀) como ejemplo de una prueba que
     rechaza por un error sistemático. U10 junta regresión y propagación de incertidumbres en una sola unidad, como en el temario,
     con conexiones recíprocas a Vectorial U01 (propagación) y U03 (mínimos cuadrados); la regresión ponderada va como
@@ -287,16 +287,15 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     (Oscilaciones U07 → Integral U5B y Vectorial U02; U08A → Integral U5A; U08B → Vectorial U04; U09 → Vectorial U08; y otros
     más viejos de los kits de E&M hacia Vectorial U10). Son menciones secundarias; se deciden en la revisión final.
     (b) Libros: el sitio toma "French" como *Newtonian Mechanics* (propio) y cita *Vibraciones y ondas* como lectura
-    estándar que no tienes. Si Orizo tiene *Vibraciones y ondas*, basta cambiar esa línea en los "Para leer más" de
+    estándar que no tienes. Si se quiere citar *Vibraciones y ondas*, basta cambiar esa línea en los "Para leer más" de
     Oscilaciones.
 
 ## Paso 5: Mecánica Analítica I
 
 59. **Arranque de la sección `analitica/`.** Va al final del índice como "Extra · Mecánica Analítica I (5.º semestre)", con
     una línea en la portada y en el README que aclara que no hace parte del plan de vacaciones. Las unidades se marcan 🟢
-    (Capítulo 1, primer parcial) o 🟡 (el resto), como en las demás materias. Libros: Goldstein (3.ª ed., en inglés) está
-    en el Drive de Orizo, así que se cita como propio, por tema y sin números de sección; de los libros que Orizo tiene
-    sirven Kleppner-Kolenkow y Alonso-Finn (fuerza central, cuerpo rígido, sistemas rotantes), French (*Newtonian
+    (Capítulo 1, primer parcial) o 🟡 (el resto), como en las demás materias. Libros: Goldstein (3.ª ed., en inglés) se cita
+    por tema y sin números de sección; de los libros ya citados en las otras materias sirven Kleppner-Kolenkow y Alonso-Finn (fuerza central, cuerpo rígido, sistemas rotantes), French (*Newtonian
     Mechanics*) y Apostol o Marsden-Tromba para la parte matemática. Marion, Hand-Finch, Chow y Lanczos, que trae la
     bibliografía del programa, se nombran como lecturas que no tiene. SymPy se agregó a `requirements.txt`.
 
@@ -381,7 +380,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
 69. **Cronómetro opcional para todas las evaluaciones (18 dic 2026).** Un único componente reutilizable en `book/_static/cronometro.js` y
     `cronometro.css`, registrado en `book/_config.yml` (`html_js_files` / `html_css_files`). Se usa con una línea de HTML en cualquier página:
     `<div class="cronometro" data-minutos="110" data-titulo="Parte A" data-id="em-A"></div>`; al cambiarlo se actualizan todas las evaluaciones.
-    Diseño **minimalista y plano** (a pedido de Orizo, tras una primera versión muy vistosa): panel oscuro, hora en blanco, esquinas apenas redondeadas
+    Diseño **minimalista y plano** (tras una primera versión muy vistosa): panel oscuro, hora en blanco, esquinas apenas redondeadas
     (4 px), sin sombras ni degradados ni bordes; la hora solo se pone **roja en los últimos 5 min** (y al pasarse). La hora usa la fuente de siete segmentos **DSEG7 Classic Bold** (SIL OFL 1.1, de npm `dseg`; archivo en `book/_static/fonts/` con su licencia). Mientras corre o está en pausa se
     queda **fijo en una esquina de la pantalla** (se puede desactivar con «esquina: no») y se puede pausar en cualquier momento.
     Es **opcional**: la duración por defecto sale de la propia evaluación (Analítica 110 por parcial; E&M 110 por parte, la Parte C no lleva; Integral 90;
@@ -428,3 +427,16 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     por niveles de arriba abajo, con líneas en ángulo recto que no se cruzan y texto legible en celular y computador. Los colores salen de
     las variables del tema (sirve en modo claro y oscuro) y los estilos están en `estilos.css`. Las coordenadas salen de
     `herramientas/mapa_portada.py`; para cambiar el mapa, editar ese script y pegar su salida en la portada.
+74. **Recurso abierto para la comunidad (18 dic 2026).** El sitio deja de presentarse como un plan personal y pasa a ser un
+    cuaderno de estudio abierto que puede crecer con más materias. Cambios: (1) la portada describe los cuadernos en general,
+    el plan de 8 semanas se conserva como «Plan sugerido antes del semestre» con sus fechas, y la tabla de materias admite una
+    fila por materia nueva (Mecánica Analítica I es una fila normal); el mapa ya no marca materias «aprobadas», sino las
+    previas que se suponen vistas. (2) Tono sobrio: sin emojis; NÚCLEO → «Esencial», PROFUNDIZACIÓN → «Para profundizar»,
+    ⏭️ → «opcional», 🟢/🟡 de los índices → columna «Cuándo» (Antes / Más adelante); quices y diagnóstico sin emojis. Se
+    conservan ★ y ✓. (3) Botones «Abrir interactivo aquí» y «Abrir en Colab» como botones neutros con los colores del tema
+    (antes verde y la insignia amarilla de Colab); la clase `boton-lite` se mantiene porque `construir_lite.py` la usa para
+    quitar el botón dentro de JupyterLite. (4) Los resultados de laboratorio quedan como datos de ejemplo de «un grupo», en
+    impersonal y sin crédito. (5) «Tipo banco» y «tipo complemento» → «Tipo parcial»; cada página de referencias aclara que
+    imitan el estilo de bancos y parciales de la UNAL con enunciados propios. (6) Licencias: MIT para el código
+    (`LICENSE`) y CC BY-SA 4.0 para el contenido (`LICENSE-CONTENIDO.md`), a nombre de «los autores del proyecto». (7)
+    `CONTRIBUIR.md` explica cómo agregar una materia. El nombre del proyecto y del repositorio no cambia por ahora.

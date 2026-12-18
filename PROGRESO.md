@@ -149,7 +149,7 @@ cuadernos tocados, compilar, anotar en DECISIONES.md qué cambió, commit y push
 - [x] Probabilidad: ejemplos con resultados reales del laboratorio en U08 y U10
 
 ## Paso 5 — Materia extra: Mecánica Analítica I (`analitica/`, ver `referencias_unal/MECANICA_ANALITICA_I.md`)
-Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propia al final del sitio.
+Materia de semestres posteriores; va después del Paso 4. Sección propia en el sitio.
 - [x] Presentación (`index`)
 - [x] Diagnóstico (`diagnostico`, 10-12 preguntas, ver NIVELACION.md)
 - [x] Nivelación de entrada (`nivelacion`, incluye mini-kit de EDO)

@@ -1,6 +1,6 @@
 # Material real de cursos de la UNAL: qué enseña y cómo ajustar el sitio
 
-Resumen que escribió Claude del material que tiene Orizo en su Drive: clases, bancos de ejercicios y complementos de parcial de cursos de la UNAL Bogotá de años anteriores. No hay texto copiado, solo una descripción del contenido, el orden y el estilo. **Lo que diga este archivo manda sobre los temarios genéricos de TEMARIO.md** cuando se trate del orden, del énfasis o del estilo de los ejercicios.
+Resumen que escribió Claude de material de cursos que circula entre estudiantes: clases, bancos de ejercicios y complementos de parcial de cursos de la UNAL Bogotá de años anteriores. No hay texto copiado, solo una descripción del contenido, el orden y el estilo. **Lo que diga este archivo manda sobre los temarios genéricos de TEMARIO.md** cuando se trate del orden, del énfasis o del estilo de los ejercicios.
 
 Regla para todo el sitio: los ejercicios "tipo parcial" deben imitar el **estilo** descrito aquí (problemas largos de varios pasos, hallar parámetros, justificar), nunca copiar enunciados.
 
@@ -58,7 +58,7 @@ Los "complementos" son problemas para la casa que acompañaban cada parcial: **d
 - U04 o U05: el condensador aislado al que se le cambia la separación, con el balance de energía.
 - U07 u U08: una carga en un campo magnético combinada con un resorte (el movimiento ciclotrónico como caso límite), resuelta con α = x + iy, y una simulación de trayectorias con deslizadores de ω₀ y ω_c.
 - U08: bobinas de Helmholtz con la expansión de Taylor, y una gráfica de B(x) para varias separaciones b/R. Conecta con la Práctica 9 (bobina plana) del laboratorio.
-- En el Drive hay notas de clase de dos profesores de E&M para físicos de la UNAL, que no se resumieron aquí. El nivel coincide con Purcell / Griffiths caps. 1-7, así que se mantiene el supuesto del temario.
+- En ese material hay notas de clase de dos profesores de E&M para físicos de la UNAL, que no se resumieron aquí. El nivel coincide con Purcell / Griffiths caps. 1-7, así que se mantiene el supuesto del temario.
 
 ---
 
@@ -84,10 +84,10 @@ Cuatro bancos: (1) concepto de la integral, (2) técnicas de integración, (3) a
 
 ## Cálculo Vectorial
 
-En el Drive solo hay libros (Apostol vol. 2 y Marsden-Tromba), ningún material propio de la UNAL. **Se mantiene el TEMARIO.** Ajuste menor: como los parciales de E&M usan expansiones de Taylor de campos (Helmholtz), conviene que U02 o U03 incluya Taylor de primer y segundo orden en varias variables (el hessiano) como NÚCLEO, si no está.
+Para esta materia solo había libros (Apostol vol. 2 y Marsden-Tromba), ningún material propio de la UNAL. **Se mantiene el TEMARIO.** Ajuste menor: como los parciales de E&M usan expansiones de Taylor de campos (Helmholtz), conviene que U02 o U03 incluya Taylor de primer y segundo orden en varias variables (el hessiano) como NÚCLEO, si no está.
 
 ## Probabilidad y Estadística
 
-En el Drive hay diapositivas semanales de un curso de **Probabilidad (2015178)** del Depto. de Estadística (2020-II), que es otra asignatura, más formal que la 1000013, además de Ross y DeGroot con solucionario. **No cambies el temario por eso.** Úsalo como referencia de profundización en conteo, variables aleatorias y modelos. El aporte más útil para esta materia son los **resultados reales del laboratorio** (ver LAB_MEDICIONES_EM.md): regresión ponderada, χ² reducido, media ponderada e incertidumbre interna y externa. Úsalos como ejemplos en U08 y U10 en lugar de, o además de, los datos simulados.
+Hay diapositivas semanales de un curso de **Probabilidad (2015178)** del Depto. de Estadística (2020-II), que es otra asignatura, más formal que la 1000013, además de Ross y DeGroot con solucionario. **No cambies el temario por eso.** Úsalo como referencia de profundización en conteo, variables aleatorias y modelos. El aporte más útil para esta materia son los **resultados reales del laboratorio** (ver LAB_MEDICIONES_EM.md): regresión ponderada, χ² reducido, media ponderada e incertidumbre interna y externa. Úsalos como ejemplos en U08 y U10 en lugar de, o además de, los datos simulados.
 
-Los dos libros del Drive (títulos revisados el 17 dic 2026): Ross, *A First Course in Probability* (1998), que es un libro de probabilidad (conteo, condicional, variables aleatorias, modelos, teoremas límite), y DeGroot, *Probability and Statistics* (1986), que cubre además la inferencia (estimación, intervalos, pruebas, regresión), con su solucionario. Se citan así en las referencias de Probabilidad.
+Los dos libros de referencia (títulos revisados el 17 dic 2026): Ross, *A First Course in Probability* (1998), que es un libro de probabilidad (conteo, condicional, variables aleatorias, modelos, teoremas límite), y DeGroot, *Probability and Statistics* (1986), que cubre además la inferencia (estimación, intervalos, pruebas, regresión), con su solucionario. Se citan así en las referencias de Probabilidad.

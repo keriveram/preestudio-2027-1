@@ -1,6 +1,6 @@
-# Nivelación de entrada por materia (encargo de Orizo, 17 dic 2026)
+# Nivelación de entrada por materia (17 dic 2026)
 
-**Objetivo, en palabras de Orizo:** entrar a cada materia "sin que todo me parezca chino". El diagnóstico general y los mini-diagnósticos de 5 preguntas ya existen, pero no bastan: cada materia necesita una **puerta de entrada** que diga qué debe saber, lo evalúe y lo nivele, y le muestre el vocabulario y la notación de las primeras semanas.
+**Objetivo:** entrar a cada materia "sin que todo me parezca chino". El diagnóstico general y los mini-diagnósticos de 5 preguntas ya existen, pero no bastan: cada materia necesita una **puerta de entrada** que diga qué debe saber, lo evalúe y lo nivele, y le muestre el vocabulario y la notación de las primeras semanas.
 
 ## Qué agregar en cada materia
 
