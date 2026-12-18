@@ -43,7 +43,7 @@ curso: escribir $L$ con SymPy, obtener las ecuaciones de Euler-Lagrange simbóli
 | [U12](u12-kepler.ipynb) | Movimiento planetario: Kepler, Bertrand y virial | 2.5 h | 🟡 |
 | [U13](u13-dispersion.ipynb) | Dispersión, sección eficaz y Rutherford | 2 h | 🟡 |
 | [U14](u14-sistemas-rotantes.ipynb) | Sistemas rotantes y fuerzas ficticias | 2.5 h | 🟡 |
-| [U15](u15-tensor-inercia.ipynb) | Tensor de inercia y ecuaciones de Euler | 3 h | 🟡 |
+| [U15](u15-cuerpo-rigido.ipynb) | Tensor de inercia y ecuaciones de Euler | 3 h | 🟡 |
 | [U16](u16-trompo.ipynb) | Ángulos de Euler, trompo simétrico y giroscopio | 3 h | 🟡 |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
 | [Parcial 1](parcial-1.md) | Capítulo 1, con soluciones ocultas | 110 min | — |

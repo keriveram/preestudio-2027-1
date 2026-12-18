@@ -167,7 +167,7 @@ Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propi
 - [x] U12 Movimiento planetario, Kepler, Bertrand y virial
 - [x] U13 Dispersión y sección eficaz (Rutherford)
 - [x] U14 Sistemas rotantes y fuerzas ficticias
-- [ ] U15 Tensor de inercia y ecuaciones de Euler
+- [x] U15 Tensor de inercia y ecuaciones de Euler
 - [ ] U16 Ángulos de Euler, trompo y giroscopio
 - [ ] Formulario
 - [ ] Parcial 1 (Cap. 1)

@@ -143,3 +143,4 @@ parts:
       - file: analitica/u12-kepler
       - file: analitica/u13-dispersion
       - file: analitica/u14-sistemas-rotantes
+      - file: analitica/u15-cuerpo-rigido

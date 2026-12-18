@@ -327,3 +327,13 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     $v_p/v_a$ de la Tierra ($1.034$) y varios números de ejemplo. En U12 y U14 los ángulos de los pericentros y del plano de
     Foucault se miden con el ángulo desenrollado sobre la trayectoria densa (con `arctan2` solo se perdía el giro completo).
     `construir.py` regenera `_toc.yml`: no se debe editar a mano (duplicó las entradas de U10 y U11).
+64. **U15: convenciones y verificación.** Archivo `u15-cuerpo-rigido` (el enlace viejo `u15-tensor-inercia` en `construir.py` y en
+    `analitica/index.md` se cambió a este nombre). Convenciones declaradas en una tabla al inicio: ejes del espacio $S$ (inercial) y
+    del cuerpo $S'$ (constantes $I_{ij}$); $\boldsymbol\omega$ = del cuerpo respecto al espacio con componentes en el cuerpo; $I_1<I_2<I_3$
+    (eje 2 intermedio); ecuaciones de Euler $I_1\dot\omega_1-(I_2-I_3)\omega_2\omega_3=N_1$ (cíclicas) desde $\mathbf N=\dot{\mathbf L}_{\rm cuerpo}+\boldsymbol\omega\times\mathbf L$.
+    SymPy/SciPy verificaron: momentos de inercia por integración (caja, esfera, cilindro, disco, barra, cubo desde el vértice), Steiner,
+    $\mathbf L$ y torque de la mancuerna (el torque $\boldsymbol\omega\times\mathbf L$ es el opuesto al centrífugo), diagonalización del
+    ejemplo $(3,5,6)$, Euler desde $\dot{\mathbf L}+\boldsymbol\omega\times\mathbf L$, conservación de $T$ y $L^2$, solución del simétrico, las tres
+    frecuencias/tasas de linealización (medidas numéricamente: $\lambda=4.472$, $8.366$, $4.677$) y la solución exacta de la separatriz
+    ($\tanh$/sech, con $L^2=2TI_2$). Un error propio corregido antes del commit: el ángulo entre $\mathbf L$ y $\boldsymbol\omega$ en el ejercicio 4 es $13.8^\circ$, no $43^\circ$.
+    La simulación fija $I_1=1$, $I_3=2.4$ y deja $I_2\in[1.4,2.2]$ para cumplir la desigualdad triangular. La solución con funciones elípticas de Jacobi se menciona pero no se desarrolla.

@@ -209,7 +209,7 @@ INDICE = [
         "analitica/u12-kepler",
         "analitica/u13-dispersion",
         "analitica/u14-sistemas-rotantes",
-        "analitica/u15-tensor-inercia",
+        "analitica/u15-cuerpo-rigido",
         "analitica/u16-trompo",
         "analitica/formulario",
         "analitica/parcial-1",
