@@ -170,7 +170,7 @@ Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propi
 - [x] U15 Tensor de inercia y ecuaciones de Euler
 - [x] U16 Ángulos de Euler, trompo y giroscopio
 - [x] Formulario
-- [ ] Parcial 1 (Cap. 1)
+- [x] Parcial 1 (Cap. 1)
 - [ ] Parcial 2 (Cap. 2)
 - [ ] Parcial 3 (Caps. 3-4)
 - [ ] Referencias
