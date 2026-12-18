@@ -24,32 +24,48 @@ frescos.
 
 ## Mapa de conexiones
 
-```{mermaid}
-flowchart TD
-    CD["Cálculo Diferencial ✔"]:::ya
-    AL["Álgebra Lineal ✔"]:::ya
-    MN["Mecánica Newtoniana ✔"]:::ya
-    CI["Cálculo Integral"]
-    CV["Cálculo Vectorial"]
-    PE["Probabilidad y Estadística"]
-    EM["Electricidad y Magnetismo"]
-    OO["Oscilaciones y Ondas"]
-    LAB["Laboratorios"]:::lab
-
-    CD --> CI
-    CI -->|"integrales múltiples"| CV
-    CI -->|"densidades, impropias"| PE
-    CV ==>|"div, rot, Gauss, Stokes"| EM
-    MN --> EM
-    CI -->|"Fourier, Taylor"| OO
-    EM ==>|"LC, RLC, ondas EM"| OO
-    AL -->|"modos normales"| OO
-    MN --> OO
-    PE -->|"ajustes, errores"| LAB
-
-    classDef ya fill:#d1fae5,stroke:#059669,color:#064e3b
-    classDef lab fill:#fef3c7,stroke:#d97706,color:#78350f
-```
+<div class="mapa-contenedor">
+<svg class="mapa-materias" viewBox="0 0 380 448" role="img" aria-labelledby="mapa-titulo">
+<title id="mapa-titulo">Mapa de conexiones entre las materias</title>
+<defs><marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<path class="arista" d="M75,52 L75,95" marker-end="url(#flecha)"/>
+<path class="arista" d="M75,137 L75,185" marker-end="url(#flecha)"/>
+<text class="etiqueta" x="82" y="165" text-anchor="start"><tspan x="82" dy="0">integrales múltiples</tspan></text>
+<path class="arista" d="M125.0,116.0 L320,116.0 L320,185" marker-end="url(#flecha)"/>
+<text class="etiqueta" x="212.5" y="109.0" text-anchor="middle"><tspan x="212.5" dy="0">densidades, impropias</tspan></text>
+<path class="arista fuerte" d="M75,227 L75,275" marker-end="url(#flecha)"/>
+<text class="etiqueta" x="82" y="244" text-anchor="start"><tspan x="82" dy="0">div, rot,</tspan><tspan x="82" dy="13">Gauss, Stokes</tspan></text>
+<path class="arista" d="M180,227 L180,390" marker-end="url(#flecha)"/>
+<path class="arista" d="M180,296.0 L125.0,296.0" marker-end="url(#flecha)"/>
+<path class="arista fuerte" d="M75,317 L75,355 L150,355 L150,390" marker-end="url(#flecha)"/>
+<text class="etiqueta" x="82" y="333" text-anchor="start"><tspan x="82" dy="0">LC, RLC,</tspan><tspan x="82" dy="13">ondas EM</tspan></text>
+<path class="arista" d="M25.0,116.0 L12,116.0 L12,411.0 L130.0,411.0" marker-end="url(#flecha)"/>
+<text class="etiqueta" x="18" y="404.0" text-anchor="start"><tspan x="18" dy="0">Fourier, Taylor</tspan></text>
+<path class="arista" d="M320,227 L320,275" marker-end="url(#flecha)"/>
+<text class="etiqueta" x="313" y="246" text-anchor="end"><tspan x="313" dy="0">ajustes,</tspan><tspan x="313" dy="13">errores</tspan></text>
+<path class="arista" d="M287.0,411.0 L230.0,411.0" marker-end="url(#flecha)"/>
+<text class="etiqueta" x="258.5" y="392.0" text-anchor="middle"><tspan x="258.5" dy="0">modos</tspan><tspan x="258.5" dy="13">normales</tspan></text>
+<g class="nodo ya"><rect x="25.0" y="10" width="100" height="42" rx="7"/>
+<text x="75" y="27" text-anchor="middle"><tspan x="75">Cálculo</tspan><tspan x="75" dy="15">Diferencial ✔</tspan></text></g>
+<g class="nodo "><rect x="25.0" y="95" width="100" height="42" rx="7"/>
+<text x="75" y="112" text-anchor="middle"><tspan x="75">Cálculo</tspan><tspan x="75" dy="15">Integral</tspan></text></g>
+<g class="nodo "><rect x="25.0" y="185" width="100" height="42" rx="7"/>
+<text x="75" y="202" text-anchor="middle"><tspan x="75">Cálculo</tspan><tspan x="75" dy="15">Vectorial</tspan></text></g>
+<g class="nodo ya"><rect x="130.0" y="185" width="100" height="42" rx="7"/>
+<text x="180" y="202" text-anchor="middle"><tspan x="180">Mecánica</tspan><tspan x="180" dy="15">Newtoniana ✔</tspan></text></g>
+<g class="nodo "><rect x="270.0" y="185" width="100" height="42" rx="7"/>
+<text x="320" y="202" text-anchor="middle"><tspan x="320">Probabilidad y</tspan><tspan x="320" dy="15">Estadística</tspan></text></g>
+<g class="nodo "><rect x="25.0" y="275" width="100" height="42" rx="7"/>
+<text x="75" y="292" text-anchor="middle"><tspan x="75">Electricidad y</tspan><tspan x="75" dy="15">Magnetismo</tspan></text></g>
+<g class="nodo lab"><rect x="270.0" y="275" width="100" height="42" rx="7"/>
+<text x="320" y="300.5" text-anchor="middle">Laboratorios</text></g>
+<g class="nodo "><rect x="130.0" y="390" width="100" height="42" rx="7"/>
+<text x="180" y="407" text-anchor="middle"><tspan x="180">Oscilaciones</tspan><tspan x="180" dy="15">y Ondas</tspan></text></g>
+<g class="nodo ya"><rect x="287.0" y="390" width="86" height="42" rx="7"/>
+<text x="330" y="407" text-anchor="middle"><tspan x="330">Álgebra</tspan><tspan x="330" dy="15">Lineal ✔</tspan></text></g>
+</svg>
+<p class="mapa-leyenda">En verde con ✔, las materias ya aprobadas. La línea gruesa marca las conexiones que más pesan.</p>
+</div>
 
 Las conexiones que más importan al empezar el semestre:
 
