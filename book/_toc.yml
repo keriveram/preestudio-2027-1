@@ -144,3 +144,4 @@ parts:
       - file: analitica/u13-dispersion
       - file: analitica/u14-sistemas-rotantes
       - file: analitica/u15-cuerpo-rigido
+      - file: analitica/u16-trompo

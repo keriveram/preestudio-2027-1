@@ -337,3 +337,13 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     frecuencias/tasas de linealización (medidas numéricamente: $\lambda=4.472$, $8.366$, $4.677$) y la solución exacta de la separatriz
     ($\tanh$/sech, con $L^2=2TI_2$). Un error propio corregido antes del commit: el ángulo entre $\mathbf L$ y $\boldsymbol\omega$ en el ejercicio 4 es $13.8^\circ$, no $43^\circ$.
     La simulación fija $I_1=1$, $I_3=2.4$ y deja $I_2\in[1.4,2.2]$ para cumplir la desigualdad triangular. La solución con funciones elípticas de Jacobi se menciona pero no se desarrolla.
+65. **U16: convenciones y verificación.** Convención $z\!-\!x\!-\!z$ (Goldstein/Landau/Marion), con $R=R_Z(\phi)R_X(\theta)R_Z(\psi)$ de cuerpo a espacio
+    (matrices activas antihorarias; equivale a $\phi$ en $Z$, $\theta$ en la línea de nodos, $\psi$ en $e_3$), $\hat Z$ hacia arriba, $\theta$ desde la vertical,
+    $V=Mg\ell\cos\theta$ e $I_1$ respecto al punto fijo; todo declarado en una tabla al inicio. SymPy verificó: ortogonalidad de $R$, $\hat e_3$ y línea de nodos,
+    $\boldsymbol\omega$ en cuerpo y espacio desde $R^T\dot R$ y $\dot RR^T$ (las componentes de Landau), el determinante $-\sin\theta$, $T$ del simétrico,
+    $p_\phi=L_Z$ y $p_\psi=L_3$, $\ddot\theta$, $E'=\frac12 I_1\dot\theta^2+U_{\rm ef}$, la precesión estacionaria, la factorización $f(u)=(1-u)^2[\beta(1+u)-b_\psi^2]$
+    del trompo dormido y el trompo libre en ángulos de Euler ($\dot\phi=L/I_1$, $\dot\psi=-\Omega_b$, coherente con U15). Comprobaciones numéricas: las raíces de la cúbica
+    coinciden con el rango de $\theta$ integrado, $E'$ se conserva a $10^{-11}$, las ecuaciones de Euler de la U15 con el torque del peso reproducen las de Lagrange ($10^{-8}$),
+    el umbral del trompo dormido ($\omega_c=4$ en las unidades de la simulación) y la precesión de los equinoccios ($50.6''$/año). Dos errores propios corregidos al
+    revisar: la frontera ondulado/lazos con $\dot\phi_0>0$ (hay un segundo caso de cúspides en $\dot\phi_0=0.2$) y el umbral de la simulación (el deslizador de $\omega_3$ baja hasta $3$ para poder verlo).
+    El tipo de camino (cúspides/lazos/ondulado) se calcula desde $u^*=b_\phi/b_\psi$ y los puntos de retorno de la cúbica.
