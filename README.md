@@ -1,22 +1,26 @@
 # Preestudio 2027-1 · Física UNAL Bogotá
 
-Sitio de estudio (Jupyter Book) para adelantar en vacaciones las cinco materias de 2027-1:
-Cálculo Integral, Cálculo Vectorial, Electricidad y Magnetismo, Oscilaciones y Ondas, y
-Probabilidad y Estadística Fundamental, más una sección extra de Mecánica Analítica I (5.º semestre). Una portada con el plan semanal y el mapa de conexiones,
-un Módulo 0 común (diagnóstico, Python mínimo, mini-repasos) y una sección por materia; cada
-unidad es un cuaderno con simulaciones (botón **Abrir en Colab**), ejercicios con pistas
-plegadas y un quiz que se califica solo.
+Cuadernos de estudio abiertos (Jupyter Book) para materias de los primeros semestres de Física,
+siguiendo los programas de la Universidad Nacional de Colombia, sede Bogotá. Hoy cubre Cálculo
+Integral, Cálculo Vectorial, Electricidad y Magnetismo, Oscilaciones y Ondas, Probabilidad y
+Estadística Fundamental y Mecánica Analítica I, y está pensado para crecer con más materias.
+Tiene una portada con un plan sugerido y el mapa de conexiones, un Módulo 0 común (diagnóstico,
+Python mínimo, mini-repasos) y una sección por materia; cada unidad es un cuaderno con
+simulaciones que corren en el navegador, ejercicios con pistas plegadas y un quiz que se
+califica solo.
 
 - **Sitio publicado:** <https://keriveram.github.io/preestudio-2027-1/> (cuando esté activado
   GitHub Pages; ver abajo).
 - **Qué cubre:** [`TEMARIO.md`](TEMARIO.md) · **Avance:** [`PROGRESO.md`](PROGRESO.md) ·
-  **Decisiones tomadas:** [`DECISIONES.md`](DECISIONES.md)
+  **Decisiones tomadas:** [`DECISIONES.md`](DECISIONES.md) · **Cómo agregar una materia:**
+  [`CONTRIBUIR.md`](CONTRIBUIR.md)
 
 ## Usarlo sin instalar nada
 
 - Leer en el sitio web (funciona en el celular; los quices se califican en el navegador).
-- Para mover los deslizadores: botón **Abrir en Colab** de cada unidad → ejecutar primero la
-  celda ⚙️ *Configuración* → ejecutar las demás en orden.
+- Para mover los deslizadores: botón **Abrir interactivo aquí** de cada unidad (corre en el
+  navegador) o **Abrir en Colab**; ejecutar primero la celda *Configuración* y después las demás
+  en orden.
 
 ## Correrlo en tu computador
 
@@ -83,3 +87,16 @@ de verificación) y **publica solo desde `main`**. Para activarlo una vez:
 2. Fusiona la rama de trabajo en `main` (o haz push a `main`).
 
 Todo el contenido es original; no se incluyen PDFs ni material de otras personas.
+
+## Licencia
+
+Hay dos licencias, una para el código y otra para el contenido:
+
+- **Código** (`herramientas/`, los scripts y estilos de `book/_static/`, el workflow): licencia
+  MIT, en [`LICENSE`](LICENSE). Se puede usar, copiar y modificar para cualquier fin, siempre que
+  se conserve el aviso de la licencia.
+- **Contenido** (textos, cuadernos, ejercicios, quices y figuras de `fuentes/` y `book/`):
+  licencia Creative Commons Atribución-CompartirIgual 4.0 (CC BY-SA 4.0), en
+  [`LICENSE-CONTENIDO.md`](LICENSE-CONTENIDO.md). Se puede copiar, adaptar y compartir, también
+  en otros cursos, siempre que se cite la fuente y lo que se derive se comparta con la misma
+  licencia.
