@@ -382,7 +382,7 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     `cronometro.css`, registrado en `book/_config.yml` (`html_js_files` / `html_css_files`). Se usa con una línea de HTML en cualquier página:
     `<div class="cronometro" data-minutos="110" data-titulo="Parte A" data-id="em-A"></div>`; al cambiarlo se actualizan todas las evaluaciones.
     Diseño **minimalista y plano** (a pedido de Orizo, tras una primera versión muy vistosa): panel oscuro, hora en blanco, esquinas apenas redondeadas
-    (4 px), sin sombras ni degradados ni bordes; la hora solo se pone **roja en los últimos 5 min** (y al pasarse). Mientras corre o está en pausa se
+    (4 px), sin sombras ni degradados ni bordes; la hora solo se pone **roja en los últimos 5 min** (y al pasarse). La hora usa la fuente de siete segmentos **DSEG7 Classic Bold** (SIL OFL 1.1, de npm `dseg`; archivo en `book/_static/fonts/` con su licencia). Mientras corre o está en pausa se
     queda **fijo en una esquina de la pantalla** (se puede desactivar con «esquina: no») y se puede pausar en cualquier momento.
     Es **opcional**: la duración por defecto sale de la propia evaluación (Analítica 110 por parcial; E&M 110 por parte, la Parte C no lleva; Integral 90;
     Oscilaciones 100; Vectorial 100; Probabilidad 60) y se puede cambiar (−/+ de 5 min o escribiendo el número). Sin ruido salvo dos avisos: a 5 min del final

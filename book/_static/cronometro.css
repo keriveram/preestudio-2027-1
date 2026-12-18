@@ -1,3 +1,10 @@
+/* Tipografía de siete segmentos: DSEG7 Classic (Keshikan), licencia SIL OFL 1.1; ver fonts/DSEG-LICENSE.txt */
+@font-face {
+  font-family: "DSEG7";
+  src: url("fonts/DSEG7Classic-Bold.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
 /* Cronómetro de evaluaciones · diseño plano y minimalista.
    Pantalla oscura con la hora en blanco; solo se pone roja en los últimos 5 minutos.
    Sin sombras, sin degradados y sin bordes: igual en tema claro y oscuro. */
@@ -29,10 +36,10 @@
 .cr-estado-txt { white-space: nowrap; }
 
 .cr-digitos {
-  margin: 2px 0 10px; line-height: 1.05; color: var(--cr-hora);
-  font-size: clamp(2.4rem, 13vw, 3.6rem); font-weight: 500;
-  font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1, "zero" 0;
-  letter-spacing: .01em;
+  margin: 6px 0 12px; line-height: 1.1; color: var(--cr-hora);
+  font-family: "DSEG7", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: clamp(2rem, 10.5vw, 3.1rem); font-weight: 700; letter-spacing: .02em;
+  white-space: nowrap;
 }
 .cr-cuerpo[data-estado="pausa"] .cr-digitos { opacity: .45; }
 .cr-cuerpo[data-estado="terminado"] .cr-digitos { opacity: .85; }
@@ -84,14 +91,14 @@
 .cr-cuerpo.cr-flota {
   position: fixed; z-index: 1000; right: 16px; bottom: 16px; width: 252px; padding: 8px 10px 10px;
 }
-.cr-flota .cr-digitos { font-size: 2.3rem; margin-bottom: 8px; }
+.cr-flota .cr-digitos { font-size: 1.85rem; margin: 4px 0 10px; }
 .cr-flota .cr-config, .cr-flota .cr-resultado { display: none; }
 .cr-flota .cr-tecla { min-height: 34px; padding: 0 10px; font-size: .8rem; }
 
 @media (max-width: 520px) {
   .cronometro { max-width: none; }
   .cr-cuerpo.cr-flota { right: 8px; bottom: 8px; width: 190px; }
-  .cr-flota .cr-digitos { font-size: 2rem; }
+  .cr-flota .cr-digitos { font-size: 1.6rem; }
   .cr-flota .cr-reiniciar { display: none; }
 }
 @media print { .cronometro { display: none; } }
