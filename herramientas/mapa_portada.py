@@ -6,15 +6,15 @@ A, B, C = 75, 180, 320          # centros de columna
 Y = [10, 95, 185, 275, 390]     # parte de arriba de cada nivel
 
 nodos = {
- "CD": (A, 0, ["Cálculo", "Diferencial ✔"], "ya"),
+ "CD": (A, 0, ["Cálculo", "Diferencial"], "ya"),
  "CI": (A, 1, ["Cálculo", "Integral"], ""),
  "CV": (A, 2, ["Cálculo", "Vectorial"], ""),
- "MN": (B, 2, ["Mecánica", "Newtoniana ✔"], "ya"),
+ "MN": (B, 2, ["Mecánica", "Newtoniana"], "ya"),
  "PE": (C, 2, ["Probabilidad y", "Estadística"], ""),
  "EM": (A, 3, ["Electricidad y", "Magnetismo"], ""),
  "LAB": (C, 3, ["Laboratorios"], "lab"),
  "OO": (B, 4, ["Oscilaciones", "y Ondas"], ""),
- "AL": (C + 10, 4, ["Álgebra", "Lineal ✔"], "ya"),
+ "AL": (C + 10, 4, ["Álgebra", "Lineal"], "ya"),
 }
 def caja(k):
     x, n, _, _ = nodos[k]

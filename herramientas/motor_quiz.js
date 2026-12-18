@@ -1,4 +1,4 @@
-/* Motor de quices autocalificados del preestudio 2027-1.
+/* Motor de quices autocalificados de los cuadernos.
  * Funciona en el sitio estático (Jupyter Book), en Jupyter y en Colab, sin kernel.
  * Los datos llegan codificados en base64 para que las respuestas no se vean a simple vista.
  * Uso: PQuiz.montar(idDelContenedor, datosBase64, rutaRelativaALaRaizDelSitio)
@@ -179,11 +179,11 @@
     entrada.mostrar = function (ok, elegidas, final) {
       var html = "";
       if (ok) {
-        html = "✅ <b>¡Correcto!</b>";
+        html = "<b>Correcto.</b>";
         if (p.explicacion) { html += "<br>" + p.explicacion; }
         fb.className = "pq-fb pq-bien";
       } else {
-        html = "❌ <b>No todavía.</b>";
+        html = "<b>Todavía no.</b>";
         var fbs = [];
         (elegidas || []).forEach(function (k) { if (p.opciones[k].fb) { fbs.push(p.opciones[k].fb); } });
         if (p.tipo === "numero" && p.fb) { fbs.push(p.fb); }
@@ -260,9 +260,9 @@
       if (!r) { return; }
       var frac = r.bien / r.n;
       var estado;
-      if (frac >= 0.99) { estado = "✅ Listo"; }
-      else if (frac >= 0.5) { estado = "🟡 Repaso rápido"; repasar.push(clave); }
-      else { estado = "🔴 Repasar con calma"; repasar.push(clave); }
+      if (frac >= 0.99) { estado = "Listo"; }
+      else if (frac >= 0.5) { estado = "Repaso rápido"; repasar.push(clave); }
+      else { estado = "Repasar con calma"; repasar.push(clave); }
       var enlace = info.url ? " — <a href='" + urlTema(datos, info.url) + "'>ir al repaso</a>" : "";
       html += "<tr><td>" + info.nombre + (info.materias ? "<br><span class='pq-ayuda'>Lo usan: " + info.materias + "</span>" : "") +
               "</td><td>" + r.bien + "/" + r.n + "</td><td>" + estado + (frac < 0.99 ? enlace : "") + "</td></tr>";
@@ -274,9 +274,9 @@
       html += "<div class='pq-fb pq-info' style='display:block'><b>Veredicto:</b> " + nivel.msg + "</div>";
     }
     if (repasar.length === 0) {
-      html += "<p>🎉 Tienes los prerrequisitos frescos. Puedes pasar directo a las unidades.</p>";
+      html += "<p>Los prerrequisitos están frescos: se puede pasar directo a las unidades.</p>";
     } else {
-      html += "<p><b>Plan sugerido:</b> haz primero los repasos marcados con 🔴, luego los 🟡. " +
+      html += "<p><b>Plan sugerido:</b> haz primero los repasos marcados «Repasar con calma» y luego los de «Repaso rápido». " +
               "Cada mini-repaso toma 20-40 minutos. Después vuelve a presentar este diagnóstico.</p>";
     }
     zona.innerHTML = html;
@@ -300,7 +300,7 @@
     datos._aciertos = 0;
     datos._resueltas = 0;
     var modo = datos.modo || "quiz";
-    cont.appendChild(el("div", "pq-titulo", (modo === "diagnostico" ? "🩺 " : "📝 ") + (datos.titulo || "Quiz")));
+    cont.appendChild(el("div", "pq-titulo", (datos.titulo || "Quiz")));
     if (modo === "quiz") {
       cont.appendChild(el("div", "pq-nota", "Responde y pulsa <i>Comprobar</i>. Tras dos intentos fallidos puedes ver la respuesta."));
     } else {

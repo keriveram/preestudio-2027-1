@@ -11,7 +11,7 @@ La configuración de JupyterLite está en lite/jupyter_lite_config.json.
 
 Dentro de JupyterLite las rutas relativas del Markdown se resuelven contra lite/files/, así que la copia de
 cada cuaderno se adapta (el .ipynb de book/ no se toca):
-  * se quita el botón «▶ Abrir interactivo aquí» (ya estás en el modo interactivo; queda Colab);
+  * se quita el botón «Abrir interactivo aquí» (ya estás en el modo interactivo; queda Colab);
   * los enlaces a otros cuadernos pasan a /<repo>/lite/notebooks/index.html?path=<ruta>.ipynb y los
     enlaces a páginas .md del libro, a /<repo>/<ruta>.html. JupyterLite deja intactas las rutas que
     empiezan por «/», por eso se usan rutas absolutas del sitio.

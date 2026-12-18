@@ -59,12 +59,14 @@
 }
 
 /* Botón "▶ Abrir interactivo aquí" (JupyterLite del propio sitio) */
-a.boton-lite {
+a.boton-lite, a.boton-colab {
   display: inline-block; vertical-align: middle; margin-right: 0.5em;
-  padding: 0.25em 0.8em; border-radius: 4px; font-weight: 600; font-size: 0.95em;
-  background: #2e7d32; color: #fff !important; text-decoration: none !important;
+  padding: 0.2em 0.8em; border-radius: 4px; font-size: 0.92em;
+  border: 1px solid var(--pst-color-border); background: var(--pst-color-surface);
+  color: var(--pst-color-text-base) !important; text-decoration: none !important;
 }
-a.boton-lite:hover { background: #1b5e20; }
+a.boton-lite { font-weight: 600; }
+a.boton-lite:hover, a.boton-colab:hover { border-color: var(--pst-color-primary); color: var(--pst-color-primary) !important; }
 
 /* Mapa de materias de la portada (SVG hecho a mano, por niveles).
    Los colores salen de las variables del tema para que sirva en modo claro y oscuro. */

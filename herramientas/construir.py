@@ -8,7 +8,7 @@ Uso:
     python herramientas/construir.py --solo-indice        # solo regenera book/_toc.yml
 
 Cada fuente `fuentes/<ruta>.md` produce `book/<ruta>.ipynb`:
-  * agrega los botones "▶ Abrir interactivo aquí" (JupyterLite del sitio, en lite/) y
+  * agrega los botones "Abrir interactivo aquí" (JupyterLite del sitio, en lite/) y
     "Abrir en Colab" debajo del título;
   * agrega una celda de configuración oculta (librerías y motor de quices);
   * convierte los bloques {quiz} y {diagnostico} en celdas autocalificadas;
@@ -192,7 +192,7 @@ INDICE = [
         "probabilidad/evaluacion-final",
         "probabilidad/referencias",
     ]),
-    ("Extra · Mecánica Analítica I (5.º semestre)", [
+    ("Mecánica Analítica I", [
         "analitica/index",
         "analitica/diagnostico",
         "analitica/nivelacion",
@@ -460,7 +460,7 @@ def parsear_fuente(texto: str, origen: str) -> list[dict]:
 # ---------------------------------------------------------------------------
 # Celda de configuración
 # ---------------------------------------------------------------------------
-CONFIG = '''#@title ⚙️ Configuración: ejecuta esta celda primero (no necesitas leerla)
+CONFIG = '''#@title Configuración: ejecuta esta celda primero (no necesitas leerla)
 # Carga numpy, matplotlib e ipywidgets y define el motor de los quices.
 # Sirve en el modo interactivo del sitio (JupyterLite/Pyodide), en Colab y en Jupyter.
 import sys
@@ -500,7 +500,7 @@ def mostrar_quiz(datos):
 '''
 
 
-AVISO_INTERACTIVO = ("# ▶ Deslizadores: pulsa «▶ Abrir interactivo aquí» (arriba de la página) y ejecuta "
+AVISO_INTERACTIVO = ("# Deslizadores: pulsa «Abrir interactivo aquí» (arriba de la página) y ejecuta "
                      "las celdas en orden.\n# Alternativa: Colab o Jupyter. En la página estática no aparecen.\n")
 
 
@@ -518,7 +518,7 @@ def celda_config(pagina: str) -> nbformat.NotebookNode:
 
 def celda_quiz(datos: dict) -> nbformat.NotebookNode:
     b64 = base64.b64encode(json.dumps(datos, ensure_ascii=False).encode("utf-8")).decode("ascii")
-    titulo = "🩺 Diagnóstico" if datos["modo"] == "diagnostico" else "📝 Quiz"
+    titulo = "Diagnóstico" if datos["modo"] == "diagnostico" else "Quiz"
     c = new_code_cell(f'#@title {titulo}: ejecuta esta celda para responder\nmostrar_quiz("{b64}")')
     c.metadata = {"tags": ["remove-input"], "cellView": "form", "jupyter": {"source_hidden": True}}
     return c
@@ -531,13 +531,13 @@ def url_lite(pagina: str) -> str:
 
 def boton_colab(pagina: str) -> str:
     url = f"https://colab.research.google.com/github/{REPO}/blob/{RAMA}/book/{pagina}.ipynb"
-    return f"[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)]({url})"
+    return f'<a class="boton-colab" href="{url}" target="_blank" rel="noopener">Abrir en Colab</a>'
 
 
 def botones(pagina: str) -> str:
     """Botón principal (JupyterLite en el propio sitio) y Colab como alternativa."""
     return (f'<a class="boton-lite" href="{url_lite(pagina)}" target="_blank" rel="noopener">'
-            f"▶ Abrir interactivo aquí</a> {boton_colab(pagina)}")
+            f"Abrir interactivo aquí</a> {boton_colab(pagina)}")
 
 
 def construir_cuaderno(fuente: Path) -> tuple[nbformat.NotebookNode, str]:
