@@ -6,7 +6,7 @@ arco) y el [repaso de trigonometría](../modulo0/repasos/trigonometria.ipynb).
 típicas (círculos, cardioides, rosas, espirales), calcular áreas y longitudes en polares y leer
 una órbita de Kepler escrita como $r(\theta)$.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Hay figuras que se describen mejor diciendo **qué tan lejos** está cada punto de un centro y
 **en qué dirección**: la órbita de un planeta alrededor del Sol, el patrón de radiación de una
@@ -24,7 +24,7 @@ $$
 
 Esa misma fórmula, leída con $\theta$ dependiendo del tiempo, es la **segunda ley de Kepler**.
 
-## 1. Coordenadas polares y conversión · 🟢 NÚCLEO
+## 1. Coordenadas polares y conversión · Esencial
 
 $$
 x=r\cos\theta,\qquad y=r\sin\theta;\qquad\qquad r^2=x^2+y^2,\qquad\tan\theta=\frac yx .
@@ -49,7 +49,7 @@ $r^2=2r\sin\theta$, es decir, $x^2+y^2=2y$, o sea $x^2+(y-1)^2=1$: un **círculo
 centrado en $(0,1)$** que pasa por el origen. El truco de multiplicar por $r$ sirve casi siempre
 que aparecen $r\cos\theta$ o $r\sin\theta$.
 
-## 2. Gráficas de curvas polares · 🟢 NÚCLEO
+## 2. Gráficas de curvas polares · Esencial
 
 Una curva polar $r=f(\theta)$ se dibuja como un radar: para cada dirección $\theta$, marcas el
 punto a distancia $f(\theta)$. Estrategia práctica:
@@ -98,7 +98,7 @@ vuelve a pasar por los mismos pétalos**. Por eso, para recorrerla una sola vez,
 $0\le\theta\le\pi$. Con $k$ par no pasa: $r=\cos2\theta$ necesita todo $[0,2\pi]$ y tiene 4
 pétalos.
 
-## 3. Área en polares · 🟢 NÚCLEO
+## 3. Área en polares · Esencial
 
 Corta la región entre $\theta=\alpha$ y $\theta=\beta$ en tajadas de ángulo $\Delta\theta$. Cada
 tajada es casi un sector circular de radio $r(\theta_i)$, con área $\frac12r(\theta_i)^2\Delta\theta$.
@@ -199,7 +199,7 @@ Cosas para probar: con $k=1$ la "rosa" es un círculo (¿cuál?); el caracol con
 cardioide y su área llega a $\frac{3\pi}2\approx4.712$ en $\theta_{\text{fin}}=2\pi$; con $b<1$
 aparece el lazo interno y el área barrida lo cuenta dos veces.
 
-## 4. Longitud de arco en polares · 🟢 NÚCLEO
+## 4. Longitud de arco en polares · Esencial
 
 Una curva polar es una curva paramétrica con parámetro $\theta$:
 $x=r(\theta)\cos\theta$, $y=r(\theta)\sin\theta$. Derivando y sumando los cuadrados (los términos
@@ -224,7 +224,7 @@ $$
 
 El valor absoluto importa: sin él, la integral de $0$ a $2\pi$ daría $0$.
 
-## 5. Tangentes en polares · 🔵 PROFUNDIZACIÓN
+## 5. Tangentes en polares · Para profundizar
 
 Con $x(\theta)=r\cos\theta$ y $y(\theta)=r\sin\theta$, la pendiente es
 
@@ -238,7 +238,7 @@ $$
   $\tan\theta_0$: la curva llega al origen tangente a la recta $\theta=\theta_0$. Así se ve en
   las rosas: cada pétalo nace tangente a las rectas donde $\cos k\theta=0$.
 
-## 6. Cónicas en polares y órbitas · 🔵 PROFUNDIZACIÓN
+## 6. Cónicas en polares y órbitas · Para profundizar
 
 Con un **foco** en el origen, todas las cónicas tienen la misma forma polar:
 
@@ -255,7 +255,7 @@ $a=\frac{r_{\min}+r_{\max}}{2}=\frac{p}{1-e^2}$.
 Esta es exactamente la forma de las órbitas bajo una fuerza $\propto1/r^2$: resolviendo las
 ecuaciones de Newton en polares sale $r(\theta)$ con esta forma, con el Sol en un foco.
 
-> 🔗 **Conexión con Mecánica.** El área barrida por el radio que va del Sol al planeta cumple
+> **Conexión con Mecánica.** El área barrida por el radio que va del Sol al planeta cumple
 > $\frac{dA}{dt}=\frac12r^2\frac{d\theta}{dt}$: es la fórmula de esta unidad con $\theta(t)$. Como
 > el momento angular $L=mr^2\dot\theta$ se conserva en una fuerza central,
 > $\frac{dA}{dt}=\frac{L}{2m}$ es constante: **áreas iguales en tiempos iguales** (segunda ley de
@@ -304,7 +304,7 @@ interact(dibujar_orbita, e=FloatSlider(value=0.6, min=0, max=0.85, step=0.05),
          sectores=IntSlider(value=8, min=4, max=16));
 ```
 
-> 🔗 **Conexión con Cálculo Vectorial.** La fórmula $\frac12\int r^2\,d\theta$ es el caso más
+> **Conexión con Cálculo Vectorial.** La fórmula $\frac12\int r^2\,d\theta$ es el caso más
 > simple de una integral doble en polares: el elemento de área es $dA=r\,dr\,d\theta$ (un
 > "rectángulo polar" de lados $dr$ y $r\,d\theta$), y
 > $\int_\alpha^\beta\int_0^{r(\theta)}r\,dr\,d\theta=\frac12\int_\alpha^\beta r(\theta)^2\,d\theta$.
@@ -325,7 +325,7 @@ $\theta=\frac{3\pi}4$.
 
 </details>
 
-**2 ★ ⏭️** *(salta si el ejemplo 1 te salió sin dudar).* Escribe $r=6\cos\theta$ en
+**2 ★ · opcional** *(salta si el ejemplo 1 te salió sin dudar).* Escribe $r=6\cos\theta$ en
 cartesianas e identifica la curva; escribe la recta $x=3$ en polares.
 
 <details>
@@ -406,7 +406,7 @@ total $\frac\pi2$.
 
 </details>
 
-**6 ★ ⏭️** *(salta si hiciste el 5).* Área total de la rosa $r=\cos4\theta$. ¿Ves un patrón con
+**6 ★ · opcional** *(salta si hiciste el 5).* Área total de la rosa $r=\cos4\theta$. ¿Ves un patrón con
 el ejemplo 3 y el ejercicio 5?
 
 <details>
@@ -506,7 +506,7 @@ Comprobación numérica: Simpson con 20 subintervalos ya da $21.256$.
 
 </details>
 
-**11 ★★ 🔵.** Encuentra los puntos de la cardioide $r=1+\cos\theta$ con tangente horizontal.
+**11 ★★ · para profundizar.** Encuentra los puntos de la cardioide $r=1+\cos\theta$ con tangente horizontal.
 
 <details>
 <summary>Pista 1</summary>
@@ -526,7 +526,7 @@ también $\frac{dx}{d\theta}=0$: es el pico de la cardioide, no una tangente hor
 
 </details>
 
-**12 ★★★ 🔵.** Un cometa sigue la órbita $r=\frac{2}{1+0.8\cos\theta}$ con $r$ en unidades
+**12 ★★★ · para profundizar.** Un cometa sigue la órbita $r=\frac{2}{1+0.8\cos\theta}$ con $r$ en unidades
 astronómicas (UA) y el Sol en el origen. Halla su distancia mínima y máxima al Sol, el semieje
 mayor y, con la tercera ley de Kepler ($T^2=a^3$ con $T$ en años y $a$ en UA), su periodo.
 
@@ -596,7 +596,7 @@ $T=a^{3/2}\approx13.1$ años.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Conversión</summary>
+<summary>Conversión</summary>
 
 $x=r\cos\theta$, $y=r\sin\theta$, $r^2=x^2+y^2$, $\tan\theta=\frac yx$ mirando el cuadrante.
 Para pasar una ecuación polar a cartesiana, multiplica por $r$.
@@ -604,7 +604,7 @@ Para pasar una ecuación polar a cartesiana, multiplica por $r$.
 </details>
 
 <details>
-<summary>🃏 Curvas típicas</summary>
+<summary>Curvas típicas</summary>
 
 $r=2a\cos\theta$: círculo por el origen. $r=a(1+\cos\theta)$: cardioide. $r=\cos k\theta$: $k$
 pétalos ($k$ impar) o $2k$ ($k$ par). $r=a\theta$: espiral.
@@ -612,7 +612,7 @@ pétalos ($k$ impar) o $2k$ ($k$ par). $r=a\theta$: espiral.
 </details>
 
 <details>
-<summary>🃏 Área en polares</summary>
+<summary>Área en polares</summary>
 
 $A=\frac12\int_\alpha^\beta r^2\,d\theta$; entre curvas $\frac12\int(r_{\text{ext}}^2-r_{\text{int}}^2)\,d\theta$.
 Dibuja para no recorrer la curva dos veces.
@@ -620,14 +620,14 @@ Dibuja para no recorrer la curva dos veces.
 </details>
 
 <details>
-<summary>🃏 Longitud en polares</summary>
+<summary>Longitud en polares</summary>
 
 $L=\int_\alpha^\beta\sqrt{r^2+r'^2}\,d\theta$. Cardioide $r=1+\cos\theta$: $L=8$.
 
 </details>
 
 <details>
-<summary>🃏 Cónicas y Kepler</summary>
+<summary>Cónicas y Kepler</summary>
 
 $r=\frac p{1+e\cos\theta}$ con foco en el origen: elipse $e<1$, parábola $e=1$, hipérbola $e>1$.
 $\frac{dA}{dt}=\frac12r^2\dot\theta=\frac{L}{2m}$: áreas iguales en tiempos iguales.

@@ -6,7 +6,7 @@
 como onda) del **rango reactivo** (decae exponencialmente sin propagarse), calcular la constante de decaimiento, reconocer una cadena como **filtro**
 (pasa-bajos, pasa-banda) mecánico o eléctrico, y explicar por qué en el rango reactivo no se transmite energía.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U05 dejamos la cadena oscilar sola y encontramos sus modos. Ahora la **forzamos**: movemos la primera masa con una frecuencia $\omega$ que escogemos
 nosotros y preguntamos qué hace el resto. La respuesta depende de dónde cae $\omega$ respecto a la banda de frecuencias propias de la cadena,
@@ -20,7 +20,7 @@ $0<\omega\le2\omega_0$:
 Así funciona un **filtro**: deja pasar las frecuencias de su banda y frena las demás. Es lo que hace una red de bobinas y condensadores en un equipo de
 sonido, y es la misma física por la que la ionosfera refleja las ondas de radio AM y deja pasar las de FM.
 
-## 1. Forzar una cadena por un extremo · 🟢 NÚCLEO
+## 1. Forzar una cadena por un extremo · Esencial
 
 Tomamos la cadena de la U05: $N$ masas $m$ unidas por resortes $k$, con $\omega_0^2=k/m$. La pared de la derecha está fija ($x_{N+1}=0$), pero la de la izquierda
 ahora es un **pistón** que movemos nosotros:
@@ -86,7 +86,7 @@ La aproximación vale lejos de la pared derecha. Cada masa se mueve en **oposici
 exponencialmente**. El número $1/\kappa$ es la **longitud de penetración** (en número de masas). Cuanto más por encima del corte se fuerce, más grande es $\kappa$ y
 más rápido muere la perturbación. Aquí no hay resonancias: $\sinh$ nunca se anula.
 
-> 🔗 **Conexión con la U02.** Un solo oscilador forzado muy por encima de su frecuencia natural se mueve en **oposición** a la fuerza y con amplitud
+> **Conexión con la U02.** Un solo oscilador forzado muy por encima de su frecuencia natural se mueve en **oposición** a la fuerza y con amplitud
 > pequeña ($\approx F_0/m\omega^2$). La cadena hace lo mismo masa por masa: cada una está "forzada demasiado rápido" por su vecina, responde en contrafase y con menos
 > amplitud, y le pasa a la siguiente una fuerza todavía menor. El decaimiento exponencial es esa reducción repetida.
 
@@ -157,7 +157,7 @@ interact(dibujar_red_forzada, w=FloatSlider(min=0.05, max=3.0, step=0.01, value=
 4. Sube $\gamma$ hasta $0.3$ con $\omega=1.5$ y $N=40$: las resonancias se borran y la amplitud va bajando suavemente hacia la derecha. Así se comporta una cadena
    **muy larga** con fricción: la onda viaja desde el pistón y se va apagando, sin que la reflexión en la pared alcance a volver.
 
-## 2. Una cadena con dos cortes: péndulos acoplados · 🟢 NÚCLEO
+## 2. Una cadena con dos cortes: péndulos acoplados · Esencial
 
 Cuelga cada masa de un hilo de largo $\ell$ y únelas con resortes. Ahora cada masa siente, además de los resortes, la fuerza de restitución de su péndulo,
 $-\frac{mg}{\ell}x_j$. Con $\omega_p^2=g/\ell$:
@@ -229,7 +229,7 @@ interact(dibujar_pendulos, w=FloatSlider(min=0.05, max=3.2, step=0.01, value=1.0
 2. Pon $\omega_p=0$: vuelves a la cadena de la sección 1, con banda $[0,2]$ y un solo corte.
 3. Sube $\omega_p$ hasta $2$: la banda se angosta en términos relativos ($[2,2.83]$). Un filtro pasa-banda estrecho deja pasar solo un rango pequeño de frecuencias.
 
-## 3. Filtros mecánicos y eléctricos · 🟢 NÚCLEO
+## 3. Filtros mecánicos y eléctricos · Esencial
 
 La cadena de la sección 1 deja pasar las frecuencias bajas y frena las altas: es un **filtro pasa-bajos**. Cuantas más masas, más brusco el corte, porque en el
 rango reactivo cada masa adicional multiplica la amplitud por $e^{-\kappa}$.
@@ -251,7 +251,7 @@ $$
 Por encima de $\omega_c$, el voltaje decae de nodo en nodo y casi no llega señal a la salida. Así se construyen los filtros de **crossover** de un parlante (los
 graves van al woofer, los agudos al tweeter) y los filtros que limpian el ruido de alta frecuencia de una fuente de poder.
 
-> 🔗 **Conexión con E&M.** En la [U10 de E&M](../em/u10-circuitos-rl-lc-rlc.ipynb) viste que un circuito LC solo oscila con $\omega=1/\sqrt{LC}$. La escalera es una **red** de
+> **Conexión con E&M.** En la [U10 de E&M](../em/u10-circuitos-rl-lc-rlc.ipynb) viste que un circuito LC solo oscila con $\omega=1/\sqrt{LC}$. La escalera es una **red** de
 > circuitos LC acoplados: tiene una banda de frecuencias propias, $0<\omega\le2/\sqrt{LC}$, en vez de una sola, igual que pasar de un oscilador a $N$. En el límite de
 > muchas secciones pequeñas, la escalera es una **línea de transmisión** (un cable coaxial), que veremos en la [U10](u10-ondas-em.ipynb).
 
@@ -272,10 +272,10 @@ ax.legend(fontsize=8, loc="lower left"); plt.tight_layout(); plt.show()
 Por debajo del corte se ven los picos de los modos (con un amortiguamiento moderado para que no sean infinitos); un filtro real se diseña con una
 resistencia de carga a la salida que los suaviza (sección 4). Por encima del corte, la señal cae más órdenes de magnitud cuantas más secciones hay.
 
-**Pasa-altos** (🔵 PROFUNDIZACIÓN). Si se intercambian los papeles (condensadores en serie y bobinas a tierra), la relación de dispersión se invierte:
+**Pasa-altos** (para profundizar). Si se intercambian los papeles (condensadores en serie y bobinas a tierra), la relación de dispersión se invierte:
 $\omega=\frac{1}{2\sqrt{LC}\,\sin(ka/2)}$, y la banda queda en $\omega\ge\frac1{2\sqrt{LC}}$. Las frecuencias bajas son ahora las que decaen. El ejercicio 9 lo deduce.
 
-## 4. ¿Quién se lleva la energía? Impedancia de la cadena · 🔵 PROFUNDIZACIÓN
+## 4. ¿Quién se lleva la energía? Impedancia de la cadena · Para profundizar
 
 Imagina una cadena **infinita** hacia la derecha (o tan larga y con tanta fricción que nada se refleja). En el rango dispersivo, la solución es una onda que se
 aleja del pistón, $x_j=A\cos(\omega t-j\theta)$. El pistón empuja la primera masa a través del primer resorte con la fuerza $F=k(x_0-x_1)$, y entrega la potencia
@@ -350,7 +350,7 @@ cerca del corte, la caída es lenta; la longitud de penetración $1/\kappa$ dive
 
 </details>
 
-**4 ★★ ⏭️** *(repite la técnica del ejercicio 3).* Con $\omega=3\omega_0$, halla $\kappa$ y la razón entre amplitudes de masas vecinas.
+**4 ★★ · opcional** *(repite la técnica del ejercicio 3).* Con $\omega=3\omega_0$, halla $\kappa$ y la razón entre amplitudes de masas vecinas.
 
 <details>
 <summary>Solución completa</summary>
@@ -372,7 +372,7 @@ $2\sin\frac\theta2=1$ da $\theta=\frac\pi3$. El denominador es $\sin\frac{4\pi}3
 <details>
 <summary>Solución completa</summary>
 
-(a) $A_j=A\frac{\sin((4-j)\pi/3)}{\sin(4\pi/3)}$: $A_1=0$, $A_2=-A$, $A_3=-A$. (b) ¡La masa que está pegada al pistón no se mueve! Su ecuación pide $-\omega_0^2A_1=\omega_0^2(A_2-2A_1+A)$; con
+(a) $A_j=A\frac{\sin((4-j)\pi/3)}{\sin(4\pi/3)}$: $A_1=0$, $A_2=-A$, $A_3=-A$. (b) La masa que está pegada al pistón no se mueve. Su ecuación pide $-\omega_0^2A_1=\omega_0^2(A_2-2A_1+A)$; con
 $A_1=0$ queda $A_2=-A$: el resorte de la izquierda la jala con $kA\cos\omega t$ y el de la derecha con $kA_2\cos\omega t=-kA\cos\omega t$, y las dos fuerzas se cancelan. Es una
 **antirresonancia**: el resto de la cadena oscila justo de forma que el punto forzado queda quieto. El absorbedor dinámico de la U04 usa la misma idea.
 
@@ -411,7 +411,7 @@ necesita para un corte de $3$ kHz? (c) ¿Qué resistencia de carga conviene pone
 
 </details>
 
-**9 ★★★ (🔵, pasa-altos).** Una escalera con condensadores $C$ en serie y bobinas $L$ de cada nodo a tierra. (a) Escribe la ley de nodos y deduce
+**9 ★★★ (para profundizar, pasa-altos).** Una escalera con condensadores $C$ en serie y bobinas $L$ de cada nodo a tierra. (a) Escribe la ley de nodos y deduce
 $C(\ddot V_{j-1}-2\ddot V_j+\ddot V_{j+1})=V_j/L$. (b) Con $V_j\propto e^{i(j\theta-\omega t)}$, obtén $\omega=\frac1{2\sqrt{LC}\sin(\theta/2)}$. (c) ¿Dónde está la banda y qué frecuencias decaen?
 
 <details>
@@ -429,7 +429,7 @@ $\sin\frac\theta2\le1$, la banda es $\omega\ge\frac1{2\sqrt{LC}}$. Por debajo de
 
 </details>
 
-**10 ★★★ (🔵, en Python).** Usa `respuesta_cadena` con $N=30$ y $\gamma=0.05$ para graficar la amplitud de la última masa contra $\omega$. Luego cambia la pared fija por una
+**10 ★★★ (para profundizar, en Python).** Usa `respuesta_cadena` con $N=30$ y $\gamma=0.05$ para graficar la amplitud de la última masa contra $\omega$. Luego cambia la pared fija por una
 "terminación adaptada": agrega a la última masa un amortiguador que haga que $Z$ valga $\sqrt{km}$ (en unidades $\omega_0=1$, un término $+i\omega$ en el último elemento de la
 diagonal). ¿Qué pasa con los picos de resonancia en la banda de paso?
 
@@ -499,35 +499,35 @@ $\sqrt{km}\,e^{i\theta/2}$, que depende de la frecuencia; el valor $\sqrt{km}$ f
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Cadena forzada por un extremo</summary>
+<summary>Cadena forzada por un extremo</summary>
 
 $x_0=A\cos\omega t$, $x_{N+1}=0$. Estado estacionario $x_j=A_j\cos\omega t$ con $-\omega^2A_j=\omega_0^2(A_{j+1}-2A_j+A_{j-1})$. La frecuencia la pone el pistón.
 
 </details>
 
 <details>
-<summary>🃏 Rango dispersivo</summary>
+<summary>Rango dispersivo</summary>
 
 $\omega<2\omega_0$: $\omega=2\omega_0\sin\frac\theta2$, $A_j=A\frac{\sin((N+1-j)\theta)}{\sin((N+1)\theta)}$. Se propaga; resonancias en los modos.
 
 </details>
 
 <details>
-<summary>🃏 Rango reactivo</summary>
+<summary>Rango reactivo</summary>
 
 $\omega>2\omega_0$: $\omega=2\omega_0\cosh\frac\kappa2$, $A_j\approx A(-1)^je^{-j\kappa}$. Decae en contrafase; penetración $1/\kappa$ masas; no transporta energía.
 
 </details>
 
 <details>
-<summary>🃏 Péndulos acoplados</summary>
+<summary>Péndulos acoplados</summary>
 
 $\omega^2=\omega_p^2+4\omega_0^2\sin^2\frac{ka}2$: banda $[\omega_p,\sqrt{\omega_p^2+4\omega_0^2}]$, pasa-banda. Onda larga: $\omega^2=\omega_p^2+v^2k^2$ (Klein-Gordon, plasma).
 
 </details>
 
 <details>
-<summary>🃏 Escalera LC e impedancia</summary>
+<summary>Escalera LC e impedancia</summary>
 
 $\ddot V_j=\frac1{LC}(V_{j+1}-2V_j+V_{j-1})$, corte $\omega_c=2/\sqrt{LC}$. Impedancia de la cadena $Z=\sqrt{km}\,e^{i\theta/2}$; de la escalera, $\sqrt{L/C}$; de la cuerda, $\sqrt{T\mu}$.
 
@@ -538,5 +538,5 @@ $\ddot V_j=\frac1{LC}(V_{j+1}-2V_j+V_{j-1})$, corte $\omega_c=2/\sqrt{LC}$. Impe
 - **Alonso-Finn**, vol. 2: el capítulo de **movimiento ondulatorio** (ondas en sólidos y la idea de impedancia) y el de **ondas electromagnéticas** (propagación en
   plasmas y la ionosfera).
 - **Apostol**, vol. 2: ecuaciones en diferencias lineales con coeficientes constantes, la versión discreta de las EDO de la [P2](p2-edo-segundo-orden.ipynb).
-- Lecturas estándar que no tienes: Crawford, *Ondas* (Berkeley vol. 3), el capítulo de ondas viajeras en sistemas forzados (de ahí vienen los nombres
+- Otras lecturas estándar: Crawford, *Ondas* (Berkeley vol. 3), el capítulo de ondas viajeras en sistemas forzados (de ahí vienen los nombres
   "rango dispersivo" y "rango reactivo", y el ejemplo de la ionosfera); French, *Vibraciones y ondas*, la parte de redes de osciladores forzados.

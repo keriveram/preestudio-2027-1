@@ -6,7 +6,7 @@
 variables, hallar sus extremos absolutos en una región cerrada y acotada, y resolver problemas de
 optimización con restricciones usando multiplicadores de Lagrange.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la cima de una montaña el terreno es plano en todas las direcciones: $\nabla f=\mathbf 0$. Pero
 el terreno también es plano en el fondo de un valle y en un **paso de montaña** (un punto de
@@ -22,7 +22,7 @@ nivel de la función es **tangente** a la restricción, así que sus gradientes 
 En física, los puntos críticos de la energía potencial son las **posiciones de equilibrio**: los
 mínimos son estables, los máximos y las sillas no.
 
-## 1. Puntos críticos · 🟢 NÚCLEO
+## 1. Puntos críticos · Esencial
 
 Si $f$ tiene un máximo o mínimo **local** en un punto interior donde es diferenciable, ahí
 $\nabla f=\mathbf 0$ (si no, habría una dirección para subir o bajar). Los puntos con $\nabla f=\mathbf 0$
@@ -33,7 +33,7 @@ o donde $\nabla f$ no existe se llaman **puntos críticos**. Ser crítico es nec
 $f(x,y)=x^2+y^2-2x-6y+14$. $\nabla f=(2x-2,\ 2y-6)=\mathbf 0$ en $(1,3)$. Completando cuadrados,
 $f=(x-1)^2+(y-3)^2+4\ge4$: es un mínimo (absoluto) con valor 4.
 
-## 2. Taylor de segundo orden en varias variables · 🟢 NÚCLEO
+## 2. Taylor de segundo orden en varias variables · Esencial
 
 En la [U01](u01-derivadas-parciales.ipynb) el plano tangente aproximó $f$ cerca de $\mathbf a$ con las primeras
 derivadas. El paso siguiente agrega la curvatura, igual que el polinomio de Taylor de grado 2 de una variable,
@@ -90,14 +90,14 @@ plt.tight_layout(); plt.show()
 En un **punto crítico** el término del gradiente desaparece y solo queda la forma cuadrática: eso es lo que usa el
 criterio de la sección siguiente.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** El potencial de una carga, $V\propto\frac1r$, alrededor del punto
+> **Conexión con Electricidad y Magnetismo.** El potencial de una carga, $V\propto\frac1r$, alrededor del punto
 > $(1,0,0)$ da $\frac1r\approx1-h+h^2-\frac12\left(k^2+l^2\right)$ con $\mathbf h=(h,k,l)$ (ejercicio 14). La hessiana es
 > $\mathrm{diag}(2,-1,-1)$, de traza cero: la traza de la hessiana es $\nabla^2V$, que vale $0$ donde no hay carga. Por eso un
 > potencial electrostático no tiene mínimos en el vacío, y no hay equilibrio estable para una carga: es el teorema de Earnshaw de
 > la [U03 de E&M](../em/u03-potencial.ipynb), y el punto de silla de dos cargas iguales de su simulación. El mismo desarrollo, en
 > una variable, es el de las bobinas de Helmholtz del ejercicio 7 de la [U08 de E&M](../em/u08-biot-savart-ampere.ipynb).
 
-## 3. Criterio de la segunda derivada · 🟢 NÚCLEO
+## 3. Criterio de la segunda derivada · Esencial
 
 En un punto crítico $\mathbf a$, Taylor de segundo orden (sección 2) dice que
 
@@ -154,13 +154,13 @@ for i, (nombre, Z) in enumerate(casos):
 plt.tight_layout(); plt.show()
 ```
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Cerca de un mínimo de la energía potencial
+> **Conexión con Oscilaciones y Ondas.** Cerca de un mínimo de la energía potencial
 > $U(x_1,x_2)$, Taylor da $U\approx U_0+\frac12\mathbf x^TK\mathbf x$, donde $K$ es la hessiana de $U$:
 > la **matriz de rigidez**. Que el equilibrio sea estable es que $K$ tenga valores propios
 > positivos, y esos valores propios (con las masas) dan las frecuencias de los **modos normales**
 > de la [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb).
 
-## 4. Extremos absolutos en regiones cerradas y acotadas · 🟢 NÚCLEO
+## 4. Extremos absolutos en regiones cerradas y acotadas · Esencial
 
 > **Teorema del valor extremo.** Una función continua en una región **cerrada y acotada**
 > alcanza un máximo y un mínimo absolutos.
@@ -184,7 +184,7 @@ $f=x^2-xy+y^2-x-y$ en el cuadrado $[0,2]\times[0,2]$.
 
 Máximo absoluto $2$ en $(2,0)$ y $(0,2)$; mínimo absoluto $-1$ en $(1,1)$.
 
-## 5. Multiplicadores de Lagrange · 🟢 NÚCLEO
+## 5. Multiplicadores de Lagrange · Esencial
 
 Problema: extremos de $f(x,y)$ **sobre la curva** $g(x,y)=c$.
 
@@ -278,7 +278,7 @@ interact(dibujar_lagrange, objetivo=Dropdown(options=list(OBJETIVOS)),
          t=IntSlider(value=20, min=0, max=360, step=1));
 ```
 
-## 6. Dos restricciones y el significado de λ · 🔵 PROFUNDIZACIÓN
+## 6. Dos restricciones y el significado de λ · Para profundizar
 
 Con dos restricciones $g=c_1$, $h=c_2$ (una curva en el espacio), el gradiente de $f$ tiene que
 estar en el plano de $\nabla g$ y $\nabla h$:
@@ -294,7 +294,7 @@ es la **fuerza de ligadura** (la normal que mantiene una cuenta sobre un alambre
 estadística el inverso de la temperatura aparece como el multiplicador de la restricción de
 energía.
 
-> 🔗 **Conexión con Mecánica Analítica I.** En la [U04 de Analítica](../analitica/u04-multiplicadores-disipacion.ipynb) este $\lambda$ entra en
+> **Conexión con Mecánica Analítica I.** En la [U04 de Analítica](../analitica/u04-multiplicadores-disipacion.ipynb) este $\lambda$ entra en
 > las ecuaciones de movimiento: con una ligadura $g=0$, la fuerza que la sostiene es $\lambda\nabla g$, perpendicular a la superficie, y su
 > valor sale de resolver las ecuaciones. Una partícula que resbala desde la cima de una esfera lisa se despega justo cuando $\lambda$
 > (la normal) llega a cero, en $\cos\theta=\frac23$.
@@ -302,7 +302,7 @@ energía.
 > alturas en $N$ puntos, el funcional es una función de $N$ variables, y $\nabla J=\mathbf 0$ se vuelve, cuando $N\to\infty$, la ecuación de Euler. Las ligaduras
 > integrales se tratan con un multiplicador constante, como aquí.
 
-> 🔗 **Conexión con Probabilidad.** Minimizar $S(a,b)$ para ajustar una recta es este problema de extremos de dos variables; la fórmula de mínimos cuadrados de la [U10 de Probabilidad](../probabilidad/u10-regresion.ipynb) es la misma cuenta.
+> **Conexión con Probabilidad.** Minimizar $S(a,b)$ para ajustar una recta es este problema de extremos de dos variables; la fórmula de mínimos cuadrados de la [U10 de Probabilidad](../probabilidad/u10-regresion.ipynb) es la misma cuenta.
 
 ## Ejercicios
 
@@ -332,7 +332,7 @@ $(1,1)$: $D=27>0$, $f_{xx}>0$, mínimo local con $f=-1$.
 
 </details>
 
-**3 ★ ⏭️** *(salta si el 1 te salió sin dudar).* Clasifica el punto crítico de $f=xy-x^2-y^2$.
+**3 ★ · opcional** *(salta si el 1 te salió sin dudar).* Clasifica el punto crítico de $f=xy-x^2-y^2$.
 
 <details>
 <summary>Solución completa</summary>
@@ -450,7 +450,7 @@ $2\begin{pmatrix}\sum x_i^2&\sum x_i\\\sum x_i&n\end{pmatrix}$, con $D>0$: es un
 
 </details>
 
-**11 ★★★ 🔵.** Valores máximo y mínimo de $z$ sobre la curva intersección del plano $x+y+z=1$
+**11 ★★★ · para profundizar.** Valores máximo y mínimo de $z$ sobre la curva intersección del plano $x+y+z=1$
 con el cilindro $x^2+y^2=1$.
 
 <details>
@@ -461,7 +461,7 @@ $z=1-2x$: máximo $1+\sqrt2$ en $x=y=-\frac1{\sqrt2}$; mínimo $1-\sqrt2$ en $x=
 
 </details>
 
-**12 ★★ 🔵.** En el ejercicio 6, calcula $\lambda$ en el máximo y comprueba que
+**12 ★★ · para profundizar.** En el ejercicio 6, calcula $\lambda$ en el máximo y comprueba que
 $\lambda\approx\frac{df^*}{dc}$ si la restricción es $x^2+y^2=c$.
 
 <details>
@@ -559,14 +559,14 @@ el potencial sube en una dirección y baja en otra, y no hay mínimo. Es el teor
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Puntos críticos</summary>
+<summary>Puntos críticos</summary>
 
 $\nabla f=\mathbf 0$ (o no existe). Necesario para un extremo local interior, no suficiente.
 
 </details>
 
 <details>
-<summary>🃏 Taylor de segundo orden</summary>
+<summary>Taylor de segundo orden</summary>
 
 $f(\mathbf a+\mathbf h)\approx f(\mathbf a)+\nabla f\cdot\mathbf h+\frac12\mathbf h^TH\mathbf h$, con la hessiana $H$ de segundas derivadas en $\mathbf a$. En un punto
 crítico queda solo la forma cuadrática.
@@ -574,14 +574,14 @@ crítico queda solo la forma cuadrática.
 </details>
 
 <details>
-<summary>🃏 Criterio de la segunda derivada</summary>
+<summary>Criterio de la segunda derivada</summary>
 
 $D=f_{xx}f_{yy}-f_{xy}^2$. $D>0$: mínimo si $f_{xx}>0$, máximo si $f_{xx}<0$. $D<0$: silla. $D=0$: no decide.
 
 </details>
 
 <details>
-<summary>🃏 Hessiana y valores propios</summary>
+<summary>Hessiana y valores propios</summary>
 
 $f\approx f(\mathbf a)+\frac12\mathbf h^TH\mathbf h$. Valores propios de $H$ positivos: mínimo; negativos:
 máximo; mezclados: silla.
@@ -589,14 +589,14 @@ máximo; mezclados: silla.
 </details>
 
 <details>
-<summary>🃏 Extremos absolutos</summary>
+<summary>Extremos absolutos</summary>
 
 Región cerrada y acotada: críticos interiores + extremos en la frontera + esquinas; comparar.
 
 </details>
 
 <details>
-<summary>🃏 Lagrange</summary>
+<summary>Lagrange</summary>
 
 $\nabla f=\lambda\nabla g$, $g=c$. Gradientes paralelos = curva de nivel tangente a la restricción.
 $\lambda=\frac{df^*}{dc}$.

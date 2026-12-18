@@ -5,7 +5,7 @@
 por secciones transversales, discos, arandelas y cascarones cilíndricos, eligiendo el método
 que simplifica la cuenta.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Todas las aplicaciones de la integral siguen la misma receta, la de las sumas de Riemann:
 
@@ -19,7 +19,7 @@ masa, el centro de masa y el trabajo. Lo único que cambia es la forma del pedaz
 pensar en el **pedazo típico** (y no a memorizar fórmulas), todas las aplicaciones son el mismo
 problema.
 
-## 1. Área entre curvas · 🟢 NÚCLEO
+## 1. Área entre curvas · Esencial
 
 Si $f(x)\ge g(x)$ en $[a,b]$, el pedazo típico es un rectángulo vertical de altura $f(x)-g(x)$ y
 ancho $dx$:
@@ -59,7 +59,7 @@ $$
 
 En $x$ habría que partir la región en dos, porque la curva de abajo cambia en $x=1$.
 
-## 2. Volúmenes por secciones transversales · 🟢 NÚCLEO
+## 2. Volúmenes por secciones transversales · Esencial
 
 Si al cortar un sólido perpendicularmente al eje $x$ la sección tiene área $A(x)$, el pedazo
 típico es una lámina de volumen $A(x)\,dx$:
@@ -88,7 +88,7 @@ $$
 V=\int_{-r}^{r}4(r^2-x^2)\,dx=\frac{16r^3}{3} .
 $$
 
-## 3. Sólidos de revolución: discos y arandelas · 🟢 NÚCLEO
+## 3. Sólidos de revolución: discos y arandelas · Esencial
 
 Al girar la región bajo $y=f(x)$ alrededor del eje $x$, cada sección es un **disco** de radio
 $f(x)$. Si entre la región y el eje hay un hueco, es una **arandela** de radio exterior $R(x)$ e
@@ -114,7 +114,7 @@ $$
 V=\pi\int_0^1\big[(x+1)^2-(x^2+1)^2\big]\,dx=\pi\int_0^1(2x-x^2-x^4)\,dx=\pi\left(1-\frac13-\frac15\right)=\frac{7\pi}{15}.
 $$
 
-## 4. Cascarones cilíndricos · 🟢 NÚCLEO
+## 4. Cascarones cilíndricos · Esencial
 
 Al girar alrededor del eje $y$ la región bajo $y=f(x)$ (con $0\le a\le x\le b$), un rectángulo
 vertical delgado barre un **cilindro hueco** de radio $x$, altura $f(x)$ y grosor $dx$. Si lo
@@ -183,7 +183,7 @@ interact(dibujar_revolucion, solido=list(SOLIDOS), angulo=IntSlider(value=270, m
          x_disco=FloatSlider(min=0.02, max=0.98, step=0.02, value=0.6));
 ```
 
-## 5. Elegir el método · 🔵 PROFUNDIZACIÓN
+## 5. Elegir el método · Para profundizar
 
 - **Principio de Cavalieri:** si dos sólidos tienen secciones de igual área a cada altura,
   tienen el mismo volumen (una pila de monedas recta o inclinada). Es la fórmula $V=\int A$.
@@ -204,7 +204,7 @@ Se cortan en $x=\pm2$: $\int_{-2}^{2}(4-x^2)\,dx=16-\frac{16}3=\frac{32}{3}$.
 
 </details>
 
-**2 ★ ⏭️** *(salta si hiciste el 1 y el ejemplo 1).* Área entre $y=\sqrt x$ y $y=x$.
+**2 ★ · opcional** *(salta si hiciste el 1 y el ejemplo 1).* Área entre $y=\sqrt x$ y $y=x$.
 
 <details>
 <summary>Solución completa</summary>
@@ -262,7 +262,7 @@ $\pi\int_0^h\frac{r^2}{h^2}x^2\,dx=\frac{\pi r^2h}{3}$.
 
 </details>
 
-**6 ★★ ⏭️** *(salta si hiciste el 5).* Volumen al girar $y=\sqrt x$, $0\le x\le4$, alrededor del
+**6 ★★ · opcional** *(salta si hiciste el 5).* Volumen al girar $y=\sqrt x$, $0\le x\le4$, alrededor del
 eje $x$.
 
 <details>
@@ -355,7 +355,7 @@ $V=\pi\int_0^h(2Ry-y^2)\,dy=\pi\left(Rh^2-\frac{h^3}{3}\right)$. Con $h=R$: $\fr
 
 </details>
 
-**11 ★★.** *(Tipo banco: halla el parámetro.)* Halla $m>0$ tal que la región entre la parábola
+**11 ★★.** *(Tipo parcial: halla el parámetro.)* Halla $m>0$ tal que la región entre la parábola
 $y=x^2$ y la recta $y=mx$ tenga área $36$.
 
 <details>
@@ -372,7 +372,7 @@ $\int_0^m\left(mx-x^2\right)dx=\frac{m^3}2-\frac{m^3}3=\frac{m^3}6=36$, así que
 
 </details>
 
-**12 ★★★.** *(Tipo banco.)* ¿Qué recta horizontal $y=c$ divide la región entre $y=x^2$ y $y=4$
+**12 ★★★.** *(Tipo parcial.)* ¿Qué recta horizontal $y=c$ divide la región entre $y=x^2$ y $y=4$
 en dos partes de igual área?
 
 <details>
@@ -398,7 +398,7 @@ porque la región es más ancha arriba.
 
 </details>
 
-**13 ★★.** *(Tipo banco: eje desplazado.)* Gira la región bajo $y=x^2$, $0\le x\le1$, alrededor de
+**13 ★★.** *(Tipo parcial: eje desplazado.)* Gira la región bajo $y=x^2$, $0\le x\le1$, alrededor de
 la recta vertical $x=2$. Calcula el volumen.
 
 <details>
@@ -456,35 +456,35 @@ Si hubieras usado $x$ como radio (giro alrededor del eje $y$), habrías obtenido
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 La receta de todas las aplicaciones</summary>
+<summary>La receta de todas las aplicaciones</summary>
 
 Rebanar, aproximar el pedazo típico, sumar, pasar al límite (integral).
 
 </details>
 
 <details>
-<summary>🃏 Área entre curvas</summary>
+<summary>Área entre curvas</summary>
 
 $\int_a^b(\text{arriba}-\text{abajo})\,dx$ o $\int_c^d(\text{derecha}-\text{izquierda})\,dy$; partir donde se cruzan.
 
 </details>
 
 <details>
-<summary>🃏 Discos y arandelas</summary>
+<summary>Discos y arandelas</summary>
 
 $V=\pi\int(R^2-r^2)\,dx$, radios medidos desde el eje de giro.
 
 </details>
 
 <details>
-<summary>🃏 Cascarones</summary>
+<summary>Cascarones</summary>
 
 $V=2\pi\int(\text{radio})(\text{altura})\,dx$; el rectángulo típico es paralelo al eje de giro.
 
 </details>
 
 <details>
-<summary>🃏 Volumen por secciones</summary>
+<summary>Volumen por secciones</summary>
 
 $V=\int_a^bA(x)\,dx$; ejemplo: pirámide $\frac{L^2h}{3}$.
 

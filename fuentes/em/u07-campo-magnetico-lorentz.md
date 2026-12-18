@@ -6,7 +6,7 @@ movimiento circular uniforme ([mini-repaso de Newton](../modulo0/repasos/newton-
 **Al terminar podrás:** calcular la fuerza magnética sobre cargas y corrientes, describir el movimiento ciclotrónico
 y el de campos cruzados, y hallar el torque sobre una espira a partir de su momento magnético.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Dos alambres paralelos con corriente se atraen, aunque cada uno sea eléctricamente neutro. Una brújula se
 desvía junto a un cable con corriente. Hay una segunda fuerza entre cargas, que solo aparece cuando **se
@@ -24,14 +24,14 @@ magnético no hace trabajo**. Puede cambiar la dirección de una carga, nunca su
 teslas ($1$ T $=1$ N·s/(C·m)); el de la Tierra es de unos $3\times10^{-5}$ T en Bogotá, un imán de nevera $\sim10^{-2}$ T, un
 resonador de resonancia magnética $1.5$-$3$ T.
 
-> 🧪 **Esto lo mediste en el Lab 8 (campo terrestre con el celular).** Durante 24 h el magnetómetro del celular dio en Bogotá
+> **En el laboratorio, práctica 8 (campo terrestre con el celular).** Durante 24 h el magnetómetro del celular dio en Bogotá
 > $|\mathbf B|=(30.01\pm0.57)\ \mu$T con una inclinación de $(26.8\pm2.9)°$, de acuerdo con el modelo geomagnético WMM2025
 > (29.88 μT y 26.4°). La componente vertical salió negativa: el campo apunta hacia adentro de la Tierra, porque Bogotá está al
-> norte del ecuador magnético. Para tener escala: la Tierra da unas decenas de μT, la bobina de 15 espiras del Lab 9 casi
+> norte del ecuador magnético. Para tener escala: la Tierra da unas decenas de μT, la bobina de 15 espiras de la práctica 9 casi
 > 100 μT con medio amperio, un imán de nevera unos mT junto a su superficie y un resonador de hospital de 1.5 a 3 T. Las
-> variaciones de hasta 5 μT que viste eran del entorno de la casa; la variación diaria del campo terrestre es de 10 a 50 nT.
+> variaciones de hasta 5 μT eran del entorno donde se midió; la variación diaria del campo terrestre es de 10 a 50 nT.
 
-## 1. Movimiento en un campo uniforme · 🟢 NÚCLEO
+## 1. Movimiento en un campo uniforme · Esencial
 
 Si $\mathbf v\perp\mathbf B$, la fuerza $qvB$ es perpendicular a $\mathbf v$ y de magnitud constante: la carga describe un **círculo**.
 Igualando con la fuerza centrípeta, $qvB=\frac{mv^2}{r}$:
@@ -56,7 +56,7 @@ Iones de carga $q$ acelerados por una diferencia de potencial $V$ entran en un c
 dan $r=\frac1B\sqrt{\frac{2mV}{q}}$. Iones de distinta masa caen en puntos distintos; así se separan isótopos (y así se midió
 que el neón tiene dos isótopos, de masas 20 y 22).
 
-## 2. Campos cruzados · 🟢 NÚCLEO
+## 2. Campos cruzados · Esencial
 
 **Selector de velocidades.** Si $\mathbf E\perp\mathbf B$ y la carga se mueve perpendicular a los dos, la fuerza eléctrica y la
 magnética se oponen. Pasan sin desviarse solo las partículas con
@@ -73,7 +73,7 @@ detiene... y vuelve a empezar, un poco más allá. La trayectoria es una **ciclo
 avanza con velocidad $\mathbf v_d=\frac{\mathbf E\times\mathbf B}{B^2}$, **perpendicular a $\mathbf E$**, sin importar su carga ni su masa. Es lo que se ve en la
 simulación.
 
-## 3. Fuerza sobre corrientes · 🟢 NÚCLEO
+## 3. Fuerza sobre corrientes · Esencial
 
 Una corriente son cargas en movimiento. Un trozo de alambre $d\mathbf l$ con corriente $I$ contiene una carga $dq$ que
 se mueve con $\mathbf v$, y $dq\,\mathbf v=I\,d\mathbf l$. Entonces:
@@ -88,7 +88,7 @@ Un alambre de $0.5$ m con $3$ A, perpendicular a un campo de $0.2$ T: $F=ILB=0.3
 entre dos puntos, en un campo uniforme siente la misma fuerza que un alambre recto entre esos dos puntos (porque
 $\int d\mathbf l$ es el desplazamiento). En particular, **una espira cerrada en un campo uniforme siente fuerza neta cero**.
 
-## 4. Torque sobre una espira y momento magnético · 🟢 NÚCLEO
+## 4. Torque sobre una espira y momento magnético · Esencial
 
 Aunque la fuerza neta sea cero, sobre una espira hay **torque**. Para una espira rectangular de lados $a$ y $b$ con
 corriente $I$, en un campo $\mathbf B$ que forma un ángulo $\theta$ con la normal: los dos lados de largo $a$ sienten fuerzas $IaB$
@@ -109,7 +109,7 @@ Es exactamente lo mismo que el dipolo eléctrico en un campo de la U01: $\boldsy
 **motor eléctrico**: un conmutador invierte la corriente cada media vuelta para que el torque siga en el mismo
 sentido.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Una brújula (o una espira) ligeramente desviada de $\mathbf B$ siente un torque
+> **Conexión con Oscilaciones y Ondas.** Una brújula (o una espira) ligeramente desviada de $\mathbf B$ siente un torque
 > restaurador $\tau\approx-\mu B\theta$ para ángulos pequeños ($\sin\theta\approx\theta$, la serie de Taylor de la
 > [U5B de Integral](../integral/u5b-potencias-taylor.ipynb)): oscila como un péndulo con $\omega=\sqrt{\mu B/I_{\text{rot}}}$, el oscilador de la
 > [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb). Midiendo ese período se mide $B$.
@@ -175,7 +175,7 @@ interact(dibujar_lorentz, v0=FloatSlider(min=0, max=3, step=0.1, value=1.0, desc
    $q\,v\hat{\mathbf x}\times B\hat{\mathbf z}=-qvB\,\hat{\mathbf y}$ y la eléctrica $+qE\,\hat{\mathbf y}$: se cancelan y la partícula sigue en línea recta. Con $E=-1$ las dos
    fuerzas apuntan hacia $-\hat{\mathbf y}$ y se suman. Cambia la rapidez a $1.5$ con $E=1$: ya no pasa derecho.
 
-## 5. Efecto Hall · 🔵 PROFUNDIZACIÓN
+## 5. Efecto Hall · Para profundizar
 
 Una lámina conductora de ancho $w$ y espesor $t$ lleva una corriente $I$ en un campo $\mathbf B$ perpendicular a la lámina. Los
 portadores se desvían hacia un borde por $\mathbf v_d\times\mathbf B$ y se acumulan ahí, hasta que el campo eléctrico transversal que
@@ -190,9 +190,9 @@ tipo p ¡son positivos!: los "huecos"); (2) con $n$ conocido, mide $B$: así fun
 celulares. Para el cobre ($n=8.5\times10^{28}$ m⁻³), con $I=10$ A, $B=1$ T y $t=0.1$ mm: $V_H=7\ \mu$V. En un semiconductor,
 con $n$ un millón de veces menor, son voltios.
 
-## 6. Una carga con resorte en un campo magnético · 🔵 PROFUNDIZACIÓN
+## 6. Una carga con resorte en un campo magnético · Para profundizar
 
-Este es uno de los problemas favoritos de los complementos de parcial, porque mezcla tres cosas: la fuerza de Lorentz, un
+Este es un problema típico de parcial, porque mezcla tres cosas: la fuerza de Lorentz, un
 oscilador y los números complejos. Una partícula de masa $m$ y carga $q$ está atada al origen por un resorte de constante $k$
 y hay un campo uniforme $\mathbf B=B\hat{\mathbf z}$. Con $\omega_0=\sqrt{k/m}$ y $\omega_c=\frac{qB}m$:
 
@@ -227,7 +227,7 @@ Con un campo débil ($\omega_c\ll\omega_0$), $\omega_\pm\approx\pm\omega_0-\frac
 explica el efecto Zeeman en los átomos. El método de las raíces de $e^{i\omega t}$ es el de los modos normales de
 [Oscilaciones U03](../oscilaciones/u03-acoplados-modos.ipynb).
 
-> 🔗 **Conexión con Mecánica Analítica I.** En la [U05 de Analítica](../analitica/u05-lagrangiano-em.ipynb) este mismo problema sale del lagrangiano
+> **Conexión con Mecánica Analítica I.** En la [U05 de Analítica](../analitica/u05-lagrangiano-em.ipynb) este mismo problema sale del lagrangiano
 > $L=\frac12mv^2-\frac12m\omega_0^2r^2+q\mathbf v\cdot\mathbf A$. En cilíndricas $\varphi$ es cíclica, y lo que se conserva no es el momento angular $mr^2\dot\varphi$ sino
 > $mr^2\dot\varphi+\frac12qBr^2$: los dos modos circulares $\omega_\pm$ salen de una sola ecuación, la de $r$.
 
@@ -265,7 +265,7 @@ interact(resorte_en_B, w0=FloatSlider(value=2.0, min=0.0, max=3.0, step=0.05),
          t_fin=FloatSlider(value=40.0, min=5.0, max=100.0, step=5.0));
 ```
 
-> 🔗 **Conexión con Mecánica Analítica I (trompo).** Un momento magnético $\boldsymbol\mu=\gamma\mathbf L$ en un campo $\mathbf B$ cumple $\dot{\mathbf L}=\boldsymbol\mu\times\mathbf B$, la misma estructura del trompo: precesa con la frecuencia de Larmor $\omega_L=\gamma B$ ([U16 de Analítica](../analitica/u16-trompo.ipynb)).
+> **Conexión con Mecánica Analítica I (trompo).** Un momento magnético $\boldsymbol\mu=\gamma\mathbf L$ en un campo $\mathbf B$ cumple $\dot{\mathbf L}=\boldsymbol\mu\times\mathbf B$, la misma estructura del trompo: precesa con la frecuencia de Larmor $\omega_L=\gamma B$ ([U16 de Analítica](../analitica/u16-trompo.ipynb)).
 
 ## Ejercicios
 
@@ -287,7 +287,7 @@ $v=\sqrt{2K/m}=\sqrt{2\cdot1.6\times10^{-13}/1.67\times10^{-27}}=1.38\times10^7$
 
 </details>
 
-**3 ★ ⏭️** *(repite el Ejemplo 3).* Un alambre de $20$ cm con $5$ A forma $30°$ con un campo de $0.5$ T. ¿Qué fuerza siente?
+**3 ★ · opcional** *(repite el Ejemplo 3).* Un alambre de $20$ cm con $5$ A forma $30°$ con un campo de $0.5$ T. ¿Qué fuerza siente?
 
 <details>
 <summary>Solución completa</summary>
@@ -341,7 +341,7 @@ entre las des; el magnético solo la hace volver.
 
 </details>
 
-**8 ★★★ ⏭️.** Comprueba la deriva $\mathbf E\times\mathbf B$: busca una solución de $m\dot{\mathbf v}=q(\mathbf E+\mathbf v\times\mathbf B)$ con velocidad constante. Luego
+**8 ★★★ · opcional.** Comprueba la deriva $\mathbf E\times\mathbf B$: busca una solución de $m\dot{\mathbf v}=q(\mathbf E+\mathbf v\times\mathbf B)$ con velocidad constante. Luego
 interpreta la cicloide como esa deriva más un círculo.
 
 <details>
@@ -360,7 +360,7 @@ punto en el borde de una rueda que rueda).
 
 </details>
 
-**9 ★★★ (tipo complemento: carga con resorte en un campo).** Para la partícula de la sección 6: (a) deduce las tres
+**9 ★★★ (tipo parcial: carga con resorte en un campo).** Para la partícula de la sección 6: (a) deduce las tres
 ecuaciones de movimiento a partir de $m\ddot{\mathbf r}=-k\mathbf r+q\dot{\mathbf r}\times\mathbf B$; (b) deduce la ecuación para $\alpha=x+iy$ y sus
 frecuencias $\omega_\pm$; (c) con $\omega_0=4$ rad/s y $\omega_c=6$ rad/s calcula $\omega_\pm$ y di en qué sentido gira cada círculo;
 (d) muestra que $\omega_+\omega_-=-\omega_0^2$ y $\omega_++\omega_-=-\omega_c$, y explica qué dicen esas relaciones en los dos límites.
@@ -433,35 +433,35 @@ y queda solo el ciclotrónico, $-\omega_c$).
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Lorentz</summary>
+<summary>Lorentz</summary>
 
 $\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B)$. La parte magnética es $\perp\mathbf v$: no hace trabajo.
 
 </details>
 
 <details>
-<summary>🃏 Ciclotrón</summary>
+<summary>Ciclotrón</summary>
 
 $r=\frac{mv}{|q|B}$, $\omega_c=\frac{|q|B}{m}$ (no depende de $v$). Con $v_\parallel$: hélice.
 
 </details>
 
 <details>
-<summary>🃏 Campos cruzados</summary>
+<summary>Campos cruzados</summary>
 
 Selector: $v=E/B$. Deriva: $\mathbf v_d=\frac{\mathbf E\times\mathbf B}{B^2}$, igual para cualquier carga.
 
 </details>
 
 <details>
-<summary>🃏 Corrientes</summary>
+<summary>Corrientes</summary>
 
 $d\mathbf F=I\,d\mathbf l\times\mathbf B$; recto: $\mathbf F=I\mathbf L\times\mathbf B$. Espira cerrada en campo uniforme: $\mathbf F=0$.
 
 </details>
 
 <details>
-<summary>🃏 Momento magnético</summary>
+<summary>Momento magnético</summary>
 
 $\boldsymbol\mu=NIA\,\hat{\mathbf n}$; $\boldsymbol\tau=\boldsymbol\mu\times\mathbf B$; $U=-\boldsymbol\mu\cdot\mathbf B$. Hall: $V_H=\frac{IB}{nqt}$.
 
@@ -473,5 +473,5 @@ $\boldsymbol\mu=NIA\,\hat{\mathbf n}$; $\boldsymbol\tau=\boldsymbol\mu\times\mat
   movimiento en campos magnéticos, fuerza y torque sobre corrientes, efecto Hall).
 - **Kleppner-Kolenkow**: en el capítulo de **leyes de Newton**, los ejemplos de movimiento de cargas en campos
   eléctricos y magnéticos.
-- Lecturas estándar que no tienes: Purcell, el capítulo del campo magnético; Griffiths, la sección sobre la
+- Otras lecturas estándar: Purcell, el capítulo del campo magnético; Griffiths, la sección sobre la
   fuerza de Lorentz (incluye la cicloide).

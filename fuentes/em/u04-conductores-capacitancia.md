@@ -6,7 +6,7 @@
 superficie, calcular la capacitancia de condensadores de placas, esféricos y cilíndricos, combinarlos en serie
 y en paralelo, y calcular la energía que almacenan.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Un **conductor** (un metal) tiene cargas libres, los electrones de conducción, que se mueven en cuanto sienten
 un campo. Si se pone un metal en un campo externo, los electrones se corren hasta que el campo que producen
@@ -22,7 +22,7 @@ está a un mismo potencial, y un par de conductores con cargas opuestas guarda e
 entre ellos. Ese par es un **condensador**, el primer componente de circuitos de este curso y el "resorte"
 del circuito oscilante LC.
 
-## 1. Conductores en equilibrio · 🟢 NÚCLEO
+## 1. Conductores en equilibrio · Esencial
 
 Cinco consecuencias de $\mathbf E=\mathbf 0$ adentro:
 
@@ -52,11 +52,11 @@ potencial, $\frac{kQ_1}{R_1}=\frac{kQ_2}{R_2}$. Entonces $\frac{\sigma_1}{\sigma
 superficial 10 veces mayor.** Por eso la carga se concentra en las puntas, el aire se ioniza cerca de ellas
 (efecto corona) y los pararrayos son puntudos.
 
-> 🧪 **Esto lo mediste en el Lab 3 (blindaje).** Dentro del electrodo en forma de anillo de la cubeta mediste
+> **En el laboratorio, práctica 3 (blindaje).** Dentro del electrodo en forma de anillo de la cubeta se midió
 > $V=(19.69\pm0.02)$ V en todos los puntos y un campo prácticamente nulo, aunque afuera, junto al anillo, el campo llegaba a
 > 132 V/m. Es el blindaje de esta sección: el interior de un conductor hueco es una equipotencial, como en una jaula de Faraday.
 
-## 2. Capacitancia · 🟢 NÚCLEO
+## 2. Capacitancia · Esencial
 
 Dos conductores con cargas $+Q$ y $-Q$ tienen una diferencia de potencial $\Delta V$ proporcional a $Q$ (si se duplica la
 carga, se duplica el campo y la integral). La constante es la **capacitancia**:
@@ -87,12 +87,12 @@ efectivas de miles de m² por gramo y separaciones de nanómetros.
 Un coaxial típico (RG-58) tiene $a=0.45$ mm y $b=1.5$ mm (con aire, para simplificar):
 $\frac CL=\frac{2\pi\varepsilon_0}{\ln(1.5/0.45)}=\frac{5.56\times10^{-11}}{1.20}=46$ pF/m. (Con su dieléctrico real, unas 2.3 veces más: U05.)
 
-## 3. Serie y paralelo · 🟢 NÚCLEO
+## 3. Serie y paralelo · Esencial
 
 - **Paralelo** (mismo $\Delta V$, las cargas se suman): $C_{\text{eq}}=C_1+C_2+\cdots$. Es como juntar las áreas.
 - **Serie** (misma $Q$, los voltajes se suman): $\dfrac1{C_{\text{eq}}}=\dfrac1{C_1}+\dfrac1{C_2}+\cdots$. Es como aumentar la separación.
 
-¡Al revés que las resistencias (U06)! En serie, $C_{\text{eq}}$ es **menor** que el más pequeño.
+Es al revés que con las resistencias (U06). En serie, $C_{\text{eq}}$ es **menor** que el más pequeño.
 
 ### Ejemplo 5
 
@@ -100,7 +100,7 @@ $C_1=2\ \mu$F en serie con el paralelo de $C_2=3\ \mu$F y $C_3=1\ \mu$F, conecta
 con $2\ \mu$F: $C_{\text{eq}}=\frac{2\cdot4}{2+4}=\frac43\ \mu$F. Carga total $Q=16\ \mu$C, que es la de $C_1$: $\Delta V_1=8$ V; el paralelo tiene
 $\Delta V=4$ V, así que $Q_2=12\ \mu$C y $Q_3=4\ \mu$C.
 
-## 4. Energía en un condensador · 🟢 NÚCLEO
+## 4. Energía en un condensador · Esencial
 
 Cargar un condensador cuesta trabajo: pasar $dq$ de una placa a la otra cuando ya tiene $q$ cuesta $\Delta V\,dq=\frac qC\,dq$.
 Integrando de $0$ a $Q$:
@@ -113,7 +113,7 @@ $$
 $\frac12kx^2$.) Para las placas paralelas: $U=\frac12\frac{\varepsilon_0A}{d}(Ed)^2=\frac{\varepsilon_0}{2}E^2\cdot(Ad)$, es decir, densidad de energía
 $\frac{\varepsilon_0}{2}E^2$ por el volumen entre las placas: la fórmula de la U03 para la **energía en el campo**.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** La energía $\frac{Q^2}{2C}$ hace el papel de la energía del resorte
+> **Conexión con Oscilaciones y Ondas.** La energía $\frac{Q^2}{2C}$ hace el papel de la energía del resorte
 > $\frac12kx^2$, con $Q$ como "posición" y $1/C$ como "constante del resorte". En la [U10](u10-circuitos-rl-lc-rlc.ipynb) el
 > condensador y la bobina forman el circuito LC, que es el oscilador de la
 > [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb).
@@ -190,14 +190,14 @@ interact(dibujar_condensador, L=FloatSlider(min=0.5, max=4.0, step=0.25, value=2
    bordes y en las caras exteriores, y el campo se escapa.
 3. Las equipotenciales nunca se cruzan con las placas: cada placa es una equipotencial (sección 1).
 
-> 🧪 **Esto lo mediste en el Lab 12 (condensador de placas paralelas).** Con placas circulares ajustables y un capacímetro
-> mediste $C$ para separaciones de 1 a 75 mm. La gráfica de $C$ contra $1/d$ salió recta, como pide $C=\varepsilon_0A/d$, y de la
-> pendiente sacaste $\varepsilon_0$ con un error de ≈ 17.7 %, que el grupo atribuyó a efectos de borde, capacitancias parásitas y
+> **En el laboratorio, práctica 12 (condensador de placas paralelas).** Con placas circulares ajustables y un capacímetro
+> se midió $C$ para separaciones de 1 a 75 mm. La gráfica de $C$ contra $1/d$ salió recta, como pide $C=\varepsilon_0A/d$, y de la
+> pendiente se obtuvo $\varepsilon_0$ con un error de ≈ 17.7 %, que el grupo atribuyó a efectos de borde, capacitancias parásitas y
 > falta de paralelismo. La simulación de arriba muestra el primero: cuando $d$ deja de ser pequeña frente al tamaño de las
 > placas, el campo se escapa por los bordes y $C$ ya no es $\varepsilon_0A/d$. Por eso los puntos de separación grande pesan más
 > en la desviación.
 
-## 5. Método de imágenes · 🔵 PROFUNDIZACIÓN
+## 5. Método de imágenes · Para profundizar
 
 Una carga $q$ a altura $h$ sobre un **plano conductor a tierra** ($V=0$). Adentro del conductor el campo es cero,
 y arriba hay que resolver Laplace con $V=0$ en el plano. Truco: el potencial de $q$ más una carga **imagen**
@@ -270,7 +270,7 @@ inelástico.
 
 </details>
 
-**6 ★★ ⏭️** *(repite el Ejemplo 5).* $C_1=4\ \mu$F y $C_2=12\ \mu$F en serie, conectados a $24$ V. Halla la carga y el voltaje de cada uno.
+**6 ★★ · opcional** *(repite el Ejemplo 5).* $C_1=4\ \mu$F y $C_2=12\ \mu$F en serie, conectados a $24$ V. Halla la carga y el voltaje de cada uno.
 
 <details>
 <summary>Solución completa</summary>
@@ -302,7 +302,7 @@ $\frac{\sigma}{2\varepsilon_0}$, así que $F=Q\frac{\sigma}{2\varepsilon_0}=\fra
 
 </details>
 
-**9 ★★★ ⏭️.** Con el método de imágenes, (a) halla el campo en el plano conductor y de ahí $\sigma(s)$. (b) Integra
+**9 ★★★ · opcional.** Con el método de imágenes, (a) halla el campo en el plano conductor y de ahí $\sigma(s)$. (b) Integra
 $\sigma$ sobre todo el plano y comprueba que da $-q$.
 
 <details>
@@ -370,7 +370,7 @@ Luego $\sigma=\varepsilon_0E_z$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Conductor en equilibrio</summary>
+<summary>Conductor en equilibrio</summary>
 
 $\mathbf E=0$ adentro; carga solo en la superficie; conductor equipotencial; afuera $\mathbf E\perp$ superficie con $E=\sigma/\varepsilon_0$;
 cavidad blindada.
@@ -378,28 +378,28 @@ cavidad blindada.
 </details>
 
 <details>
-<summary>🃏 Capacitancias</summary>
+<summary>Capacitancias</summary>
 
 $C=Q/\Delta V$. Placas $\frac{\varepsilon_0A}{d}$. Esférico $\frac{4\pi\varepsilon_0ab}{b-a}$. Esfera $4\pi\varepsilon_0R$. Cilíndrico $\frac{2\pi\varepsilon_0L}{\ln(b/a)}$.
 
 </details>
 
 <details>
-<summary>🃏 Serie y paralelo</summary>
+<summary>Serie y paralelo</summary>
 
 Paralelo: $C_1+C_2$ (mismo $\Delta V$). Serie: $\frac1{C}=\frac1{C_1}+\frac1{C_2}$ (misma $Q$).
 
 </details>
 
 <details>
-<summary>🃏 Energía</summary>
+<summary>Energía</summary>
 
 $U=\frac{Q^2}{2C}=\frac12C\Delta V^2=\frac12Q\Delta V$; densidad $\frac{\varepsilon_0}{2}E^2$.
 
 </details>
 
 <details>
-<summary>🃏 Imágenes</summary>
+<summary>Imágenes</summary>
 
 Carga $q$ a altura $h$ sobre un plano a tierra = $q$ más imagen $-q$ en $-h$ (válido solo arriba). Unicidad de Laplace.
 
@@ -411,5 +411,5 @@ Carga $q$ a altura $h$ sobre un plano a tierra = $q$ más imagen $-q$ en $-h$ (v
   **capacitancia** y la **energía del campo eléctrico**.
 - **Apostol**, vol. 2: las aplicaciones físicas de las integrales de superficie y del teorema de la divergencia
   (para el argumento de Gauss dentro del conductor).
-- Lecturas estándar que no tienes: Purcell, el capítulo de conductores y condensadores; Griffiths, las secciones
+- Otras lecturas estándar: Purcell, el capítulo de conductores y condensadores; Griffiths, las secciones
   sobre conductores y sobre el método de imágenes.

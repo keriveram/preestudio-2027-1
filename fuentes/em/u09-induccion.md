@@ -6,7 +6,7 @@
 corriente con la ley de Lenz, explicar la fem de movimiento con la fuerza de Lorentz, y calcular inductancias y la
 energía magnética $\frac12LI^2$.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Ørsted mostró en 1820 que una corriente produce un campo magnético. Durante diez años se buscó lo contrario:
 que un campo magnético produjera corriente. Faraday lo encontró en 1831, con una sorpresa: un imán **quieto** junto
@@ -22,7 +22,7 @@ el circuito, o porque cambia la corriente que produce el campo. El signo menos e
 inducida se opone al cambio que la produce. De aquí salen los generadores de todas las centrales eléctricas, los
 transformadores, los cargadores inalámbricos y las guitarras eléctricas.
 
-## 1. Flujo magnético y ley de Faraday · 🟢 NÚCLEO
+## 1. Flujo magnético y ley de Faraday · Esencial
 
 El flujo $\Phi_B$ se mide en webers ($1$ Wb $=1$ T·m²). Para una espira plana de área $A$ en un campo uniforme que forma un ángulo
 $\theta$ con la normal: $\Phi_B=BA\cos\theta$. Para una bobina de $N$ vueltas, la fem es $N$ veces la de una vuelta:
@@ -48,7 +48,7 @@ $$
 Una **fem alterna**. Con $N=100$ vueltas de $0.01$ m² en $0.5$ T girando a $60$ Hz: $\mathcal E_{\max}=NBA\omega=188$ V. Así funciona cada
 generador de una hidroeléctrica (con la turbina como manivela).
 
-## 2. Ley de Lenz · 🟢 NÚCLEO
+## 2. Ley de Lenz · Esencial
 
 **La corriente inducida produce un campo que se opone al cambio de flujo.** Si el flujo aumenta, la corriente inducida
 crea un campo en contra; si disminuye, crea un campo a favor, para "sostenerlo". Receta: (1) ¿hacia dónde apunta $\mathbf B$
@@ -68,7 +68,7 @@ abajo y crece. La corriente inducida crea un campo hacia **arriba**: vista desde
 ya pasó y se aleja por abajo, el flujo (hacia abajo) disminuye, la corriente se invierte y la espira **atrae** al
 imán hacia arriba: en los dos casos lo frena.
 
-## 3. Fem de movimiento · 🟢 NÚCLEO
+## 3. Fem de movimiento · Esencial
 
 Una barra de largo $\ell$ desliza con velocidad $v$ sobre dos rieles conectados por una resistencia $R$, en un campo $B$
 perpendicular al plano. Cada electrón de la barra se mueve con ella y siente la fuerza de Lorentz $q\mathbf v\times\mathbf B$, a lo largo
@@ -92,7 +92,7 @@ $$
 Este campo eléctrico **no es conservativo** (no viene de un potencial): por eso una fem inducida no se puede medir
 como "diferencia de potencial entre dos puntos". Es la tercera ecuación de Maxwell (U12).
 
-> 🔗 **Conexión con Cálculo Vectorial.** El paso de $\oint\mathbf E\cdot d\mathbf l=-\frac{d\Phi_B}{dt}$ a $\nabla\times\mathbf E=-\partial_t\mathbf B$ es otra vez el teorema de
+> **Conexión con Cálculo Vectorial.** El paso de $\oint\mathbf E\cdot d\mathbf l=-\frac{d\Phi_B}{dt}$ a $\nabla\times\mathbf E=-\partial_t\mathbf B$ es otra vez el teorema de
 > Stokes ([K4](kit4-rotacional.ipynb), [U10 de Vectorial](../vectorial/u10-stokes-gauss.ipynb)). Y la ley de Faraday da el ejemplo físico más
 > importante de un campo con rotacional no nulo que **no** es un gradiente
 > ([U06 de Vectorial](../vectorial/u06-campos-integrales-linea.ipynb)).
@@ -150,7 +150,7 @@ interact(dibujar_faraday, situacion=Dropdown(options=["imán que atraviesa la es
 3. Generador: la fem es máxima cuando el flujo es cero (la espira está paralela al campo) y es cero cuando el flujo es
    máximo. Están desfasados un cuarto de período: la derivada de un coseno es un seno.
 
-## 4. Inductancia · 🟢 NÚCLEO
+## 4. Inductancia · Esencial
 
 **Inductancia mutua.** Si la corriente $I_1$ de un circuito produce un flujo $\Phi_{21}$ por otro, $\Phi_{21}=MI_1$, con $M$ la inductancia
 mutua (en henrios, $1$ H $=1$ Wb/A). Cuando $I_1$ cambia, en el segundo circuito aparece $\mathcal E_2=-M\frac{dI_1}{dt}$. Es el principio del
@@ -180,11 +180,11 @@ $$
 
 Para el solenoide, $U_B=\frac12\frac{\mu_0N^2A}{\ell}\frac{B^2\ell^2}{\mu_0^2N^2}=\frac{B^2}{2\mu_0}(A\ell)$: densidad de energía $u_B=\frac{B^2}{2\mu_0}$, el análogo de $\frac{\varepsilon_0}{2}E^2$.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** $\frac12LI^2=\frac12L\dot q^2$ es la energía **cinética** del circuito (con $L$ como masa y $\dot q$
+> **Conexión con Oscilaciones y Ondas.** $\frac12LI^2=\frac12L\dot q^2$ es la energía **cinética** del circuito (con $L$ como masa y $\dot q$
 > como velocidad), y $\frac{q^2}{2C}$ la potencial (U04). Juntos dan el oscilador LC de la [U10](u10-circuitos-rl-lc-rlc.ipynb) y de la
 > [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb).
 
-## 5. Corrientes de Foucault · 🔵 PROFUNDIZACIÓN
+## 5. Corrientes de Foucault · Para profundizar
 
 En un bloque de metal (no un alambre) que se mueve en un campo no uniforme, o que está en un campo variable, la ley de
 Faraday induce corrientes en remolino dentro del metal: las **corrientes de Foucault** (*eddy currents*). Por Lenz, frenan
@@ -216,7 +216,7 @@ $\mathcal E=vB\ell=0.6$ V; $I=0.3$ A; $F=I\ell B=0.045$ N. (Potencia $Fv=0.18$ W
 
 </details>
 
-**3 ★ ⏭️** *(repite el Ejemplo 2).* ¿Con qué frecuencia debe girar una bobina de $50$ vueltas de $0.02$ m² en $0.4$ T para dar una fem
+**3 ★ · opcional** *(repite el Ejemplo 2).* ¿Con qué frecuencia debe girar una bobina de $50$ vueltas de $0.02$ m² en $0.4$ T para dar una fem
 máxima de $170$ V?
 
 <details>
@@ -285,7 +285,7 @@ $\int_0^\infty\frac{(B\ell v)^2}{R}dt=\frac{B^2\ell^2v_0^2}{R}\frac\tau2=\frac12
 
 </details>
 
-**8 ★★★ ⏭️.** Halla la autoinductancia de un **toroide** de sección rectangular (radios $a<b$, altura $h$, $N$ vueltas).
+**8 ★★★ · opcional.** Halla la autoinductancia de un **toroide** de sección rectangular (radios $a<b$, altura $h$, $N$ vueltas).
 
 <details>
 <summary>Solución completa</summary>
@@ -336,35 +336,35 @@ $B=\frac{\mu_0NI}{2\pi s}$ adentro (U08). Flujo por una vuelta: $\int_a^b\frac{\
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Faraday</summary>
+<summary>Faraday</summary>
 
 $\mathcal E=-N\frac{d\Phi_B}{dt}$, $\Phi_B=\iint\mathbf B\cdot d\mathbf a$. Cambia $B$, el área o el ángulo. Diferencial: $\nabla\times\mathbf E=-\partial_t\mathbf B$.
 
 </details>
 
 <details>
-<summary>🃏 Lenz</summary>
+<summary>Lenz</summary>
 
 La corriente inducida se opone al **cambio** de flujo (conservación de la energía): frena lo que se mueve.
 
 </details>
 
 <details>
-<summary>🃏 Movimiento y generador</summary>
+<summary>Movimiento y generador</summary>
 
 Barra: $\mathcal E=vB\ell$. Generador: $\mathcal E=NBA\omega\sin\omega t$.
 
 </details>
 
 <details>
-<summary>🃏 Inductancia</summary>
+<summary>Inductancia</summary>
 
 $\Phi=LI$, $\mathcal E_L=-L\,dI/dt$; solenoide $L=\mu_0N^2A/\ell$; mutua $\mathcal E_2=-M\,dI_1/dt$; transformador $V_2/V_1=N_2/N_1$.
 
 </details>
 
 <details>
-<summary>🃏 Energía magnética</summary>
+<summary>Energía magnética</summary>
 
 $U_B=\frac12LI^2$; densidad $u_B=\frac{B^2}{2\mu_0}$.
 
@@ -375,5 +375,5 @@ $U_B=\frac12LI^2$; densidad $u_B=\frac{B^2}{2\mu_0}$.
 - **Alonso-Finn**, vol. II: el capítulo de **campos electromagnéticos dependientes del tiempo** (ley de Faraday-Henry,
   inducción por movimiento, autoinducción e inducción mutua, energía del campo magnético).
 - **Marsden-Tromba**: en la sección del **teorema de Stokes**, la ley de Faraday como aplicación física.
-- Lecturas estándar que no tienes: Purcell, el capítulo de inducción electromagnética; Griffiths, las secciones
+- Otras lecturas estándar: Purcell, el capítulo de inducción electromagnética; Griffiths, las secciones
   sobre fuerza electromotriz, ley de Faraday e inductancia.

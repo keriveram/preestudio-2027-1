@@ -4,14 +4,14 @@
 **Al terminar podrás:** definir parámetro de impacto, ángulo de dispersión y sección eficaz diferencial; calcular el ángulo de deflexión de una fuerza central por cuadratura; deducir la fórmula de Rutherford; pasar de
 centro de masa a laboratorio, y analizar colisiones elásticas e inelásticas.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Gran parte de lo que sabemos de la estructura de la materia viene de **lanzar cosas contra otras cosas y ver cómo salen desviadas**: Rutherford contra una lámina de oro (el núcleo atómico), los aceleradores de partículas, el
 choque de un neutrón contra núcleos de un reactor. En esos experimentos nadie puede seguir una trayectoria individual: se lanza un haz uniforme y se **cuentan** las partículas que salen en cada dirección.
 La mecánica de fuerzas centrales de la [U11](u11-fuerza-central.ipynb) y la [U12](u12-kepler.ipynb) responde la pregunta de "dado el parámetro de impacto $b$ de una partícula, ¿a qué ángulo sale?", y la **sección eficaz** convierte esa respuesta en el
 número que se compara con lo medido. Es el mismo problema de Kepler con $E>0$: la hipérbola.
 
-## 1. Geometría de la dispersión y sección eficaz · 🟢 NÚCLEO
+## 1. Geometría de la dispersión y sección eficaz · Esencial
 
 Un haz uniforme de partículas con velocidad $v_\infty$ y energía $E=\frac12\mu v_\infty^2$ (en el sistema del centro de masa) se acerca a un centro dispersor. Cada partícula tiene un **parámetro de impacto** $b$, la distancia entre su línea de
 vuelo inicial y el centro, y sale con un **ángulo de dispersión** $\Theta(b)$ respecto a la dirección inicial. El momento angular es $\ell=\mu v_\infty b=b\sqrt{2\mu E}$.
@@ -34,7 +34,7 @@ $$
 
 La dispersión es **isótropa** y el total es el área geométrica de la esfera: una conclusión que se espera de una pelota. Con un potencial blando, el total puede ser infinito (sección 3).
 
-## 2. El ángulo de deflexión por cuadratura · 🟢 NÚCLEO
+## 2. El ángulo de deflexión por cuadratura · Esencial
 
 De la [U11](u11-fuerza-central.ipynb), sección 6, el ángulo barrido de $r=\infty$ a $r_{\min}$ y de nuevo a $\infty$ es $2\int_{r_{\min}}^\infty\frac{\ell\,dr/(\mu r^2)}{\sqrt{\frac2\mu[E-V_{\text{ef}}]}}$. Una partícula sin fuerza barre exactamente $\pi$ en el plano
 (pasa de un lado a otro), así que la desviación es $\pi$ menos el barrido:
@@ -46,7 +46,7 @@ $$
 con $r_{\min}$ la mayor raíz de $1-\frac{V}{E}-\frac{b^2}{r^2}=0$. Con $u=\frac1r$ se vuelve $\int_0^{u_{\max}}\frac{b\,du}{\sqrt{1-V/E-b^2u^2}}$. Para $V=0$, $u_{\max}=\frac1b$ y la integral vale $\frac\pi2$:
 $\Theta=0$. Dado $V(r)$, se calcula $\Theta(b)$ (a mano o numéricamente), se invierte a $b(\Theta)$ y se obtiene $\sigma$.
 
-## 3. Dispersión de Rutherford · 🟢 NÚCLEO
+## 3. Dispersión de Rutherford · Esencial
 
 Para el potencial de Coulomb **repulsivo**, $V=\frac kr$ con $k=\frac{Z_1Z_2e^2}{4\pi\varepsilon_0}>0$, la trayectoria es una hipérbola (la [U12](u12-kepler.ipynb) con $E>0$ y $k\to-k$). La excentricidad es
 
@@ -74,13 +74,13 @@ Es la **fórmula de Rutherford**. Propiedades:
 - **Distancia de máximo acercamiento.** En un choque frontal ($b=0$) la energía cinética se agota donde $\frac kr=E$: $d=\frac kE$. Si $d$ es mayor que el tamaño del núcleo, la fuerza es puramente coulombiana y la fórmula vale. Cuando Geiger y Marsden vieron partículas rebotar hacia atrás (a $\Theta>90°$) en una lámina de oro, la fórmula de Rutherford ajustó los conteos con precisión y reveló
   un núcleo de tamaño $\lesssim d$, mucho menor que el átomo (ejercicios 2 y 8).
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Con $k=\frac{Z_1Z_2e^2}{4\pi\varepsilon_0}$ todo viene de la [ley de Coulomb](../em/u01-coulomb-campo.ipynb). El potencial de Coulomb (alcance infinito) es la razón de que $\sigma_{\text{tot}}$ diverja; lo mismo ocurre con la
+> **Conexión con Electricidad y Magnetismo.** Con $k=\frac{Z_1Z_2e^2}{4\pi\varepsilon_0}$ todo viene de la [ley de Coulomb](../em/u01-coulomb-campo.ipynb). El potencial de Coulomb (alcance infinito) es la razón de que $\sigma_{\text{tot}}$ diverja; lo mismo ocurre con la
 > gravedad. En un plasma o en un metal, el **apantallamiento** (potencial de Yukawa $\frac ke^{-r/\lambda}/r$) corta el alcance y devuelve una sección total finita.
 
-> 🔗 **Conexión con Probabilidad y Estadística.** Contar partículas dispersadas en un detector es un proceso de **Poisson**: si en promedio llegan $N$ partículas, la fluctuación estadística es $\sqrt N$, y el error relativo de $\sigma$ medida es $\frac{1}{\sqrt N}$ (ver los
+> **Conexión con Probabilidad y Estadística.** Contar partículas dispersadas en un detector es un proceso de **Poisson**: si en promedio llegan $N$ partículas, la fluctuación estadística es $\sqrt N$, y el error relativo de $\sigma$ medida es $\frac{1}{\sqrt N}$ (ver los
 > [modelos discretos](../probabilidad/u06a-modelos-discretos.ipynb)). Para ver el $\sin^{-4}$ a $5\,\%$ hay que juntar $\gtrsim400$ cuentas por ángulo.
 
-## 4. Simulación: haz de partículas contra un dispersor · 🟢 NÚCLEO
+## 4. Simulación: haz de partículas contra un dispersor · Esencial
 
 Un haz uniforme (los parámetros de impacto $b_j$ se reparten con espaciado fijo, arriba y abajo) incide desde la izquierda sobre el centro. En unidades $\mu=k=1$ (para el potencial de Coulomb); $E$ ajustable. Las trayectorias de Coulomb se dibujan
 con la solución exacta (hipérbolas); los puntos de la derecha se calculan integrando numéricamente las ecuaciones de movimiento desde lejos, y la curva es la fórmula $\Theta(b)$ analítica. Con "esfera dura" se ve el caso isótropo.
@@ -171,7 +171,7 @@ interact(dispersion, pot=Dropdown(options=["repulsivo  V = +1/r", "atractivo  V 
 3. Cambia a atractivo: las trayectorias se curvan hacia el centro con el **mismo** $\Theta(b)$, pero en sentido contrario. Por eso Rutherford no distingue el signo de la carga.
 4. Con la esfera dura, todas las $b<R$ rebotan y las demás pasan sin desviarse; la gráfica de $\Theta(b)$ es un arco de coseno.
 
-## 5. Del centro de masa al laboratorio · 🟢 NÚCLEO
+## 5. Del centro de masa al laboratorio · Esencial
 
 Los cálculos anteriores usan la partícula relativa de masa $\mu$ ([U11](u11-fuerza-central.ipynb)): el ángulo $\Theta$ es el del **sistema del centro de masa** (CM). En el laboratorio el blanco $m_2$ está en reposo y el proyectil $m_1$ llega con velocidad $v_0$; el CM
 se mueve con $V_{\text{cm}}=\frac{m_1}{m_1+m_2}v_0$. En el CM, el proyectil tiene velocidad $\frac{m_2}{m_1+m_2}v_0$ antes y después (choque elástico: solo cambia la dirección). Sumando $V_{\text{cm}}$ a la velocidad de salida:
@@ -223,7 +223,7 @@ lab_cm()
 interact(lab_cm, rho=FloatSlider(min=0.1, max=4.0, step=0.1, value=1.0, description="ρ = m₁/m₂"));
 ```
 
-## 6. Colisiones elásticas e inelásticas · 🟢 NÚCLEO
+## 6. Colisiones elásticas e inelásticas · Esencial
 
 En una colisión **elástica** se conserva la energía cinética. En una **inelástica** parte se pierde (calor, deformación, excitación de un núcleo), pero siempre se conserva el momento total. Todo se ve mejor en el CM: las velocidades relativas antes y después son $u=v_1-v_2$ y $u'=-\varepsilon\,u$,
 donde $\varepsilon$ es el **coeficiente de restitución** ($\varepsilon=1$ elástica, $\varepsilon=0$ perfectamente inelástica, los dos cuerpos quedan pegados). Entonces:
@@ -235,7 +235,7 @@ $$
 La energía cinética del CM, $\frac12MV_{\text{cm}}^2$, **nunca** se pierde; solo se disipa la energía relativa $\frac12\mu u^2$. En el caso perfectamente inelástico con el blanco en reposo, la fracción perdida es $\frac{\Delta T}{T_0}=\frac{m_2}{m_1+m_2}$: si el proyectil es muy ligero ($m_1\ll m_2$) se disipa casi todo, y si es muy pesado ($m_1\gg m_2$), casi nada.
 El rango de la energía que se puede convertir en otras formas (un nuevo estado, una partícula) en un choque de partículas se llama **energía disponible en el CM** y es $\frac12\mu u^2$; por eso los colisionadores de partículas lanzan haces uno contra otro (CM en reposo) en lugar de contra un blanco fijo.
 
-## 7. Dos aspectos más · 🔵 PROFUNDIZACIÓN
+## 7. Dos aspectos más · Para profundizar
 
 **Sección eficaz en el laboratorio.** El número de partículas es el mismo en un elemento de ángulo sólido $d\Omega_{\text{cm}}$ del CM y en su imagen $d\Omega_{\text{lab}}$: $\sigma_{\text{lab}}(\theta)\,d\Omega_{\text{lab}}=\sigma_{\text{cm}}(\Theta)\,d\Omega_{\text{cm}}$. Con masas iguales, $\Theta=2\theta$ y
 $\sigma_{\text{lab}}(\theta)=4\cos\theta\;\sigma_{\text{cm}}(2\theta)$ (ejercicio 10). Para blancos mucho más pesados ($\rho\to0$) la diferencia es despreciable, que es lo que supone Rutherford con núcleos de oro.
@@ -288,7 +288,7 @@ $\frac{db}{d\Theta}=-\frac{k}{4E}\frac1{\sin^2\frac\Theta2}$. Entonces $\sigma=\
 
 </details>
 
-**5 ★★ ⏭️** *(es la fórmula de la sección 5)*. Deduce $\tan\theta_{\text{lab}}=\frac{\sin\Theta}{\rho+\cos\Theta}$ y comprueba que con masas iguales $\theta_{\text{lab}}=\frac\Theta2$.
+**5 ★★ · opcional** *(es la fórmula de la sección 5)*. Deduce $\tan\theta_{\text{lab}}=\frac{\sin\Theta}{\rho+\cos\Theta}$ y comprueba que con masas iguales $\theta_{\text{lab}}=\frac\Theta2$.
 
 <details>
 <summary>Solución completa</summary>
@@ -408,35 +408,35 @@ $\sigma_{\text{lab}}\,d\Omega_{\text{lab}}=\sigma_{\text{cm}}\,d\Omega_{\text{cm
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Sección eficaz</summary>
+<summary>Sección eficaz</summary>
 
 $\sigma(\Theta)=\frac{b}{\sin\Theta}\left|\frac{db}{d\Theta}\right|$, $dN=I\,n\,\sigma\,d\Omega$. Esfera dura: $b=R\cos\frac\Theta2$, $\sigma=\frac{R^2}4$, $\sigma_{\text{tot}}=\pi R^2$. Unidad: barn $=100$ fm².
 
 </details>
 
 <details>
-<summary>🃏 Ángulo de deflexión</summary>
+<summary>Ángulo de deflexión</summary>
 
 $\Theta(b)=\pi-2\int_{r_{\min}}^\infty\frac{b\,dr}{r^2\sqrt{1-V/E-b^2/r^2}}$, con $\ell=b\sqrt{2\mu E}$ y $E$ en el CM.
 
 </details>
 
 <details>
-<summary>🃏 Rutherford</summary>
+<summary>Rutherford</summary>
 
 $b=\frac k{2E}\cot\frac\Theta2$, $\sigma=\left(\frac k{4E}\right)^2\sin^{-4}\frac\Theta2$, $k=\frac{Z_1Z_2e^2}{4\pi\varepsilon_0}$. Igual para atractivo y repulsivo. $\sigma_{\text{tot}}=\infty$. Acercamiento frontal $d=k/E$. $\sigma(90°)=b(90°)^2$.
 
 </details>
 
 <details>
-<summary>🃏 Laboratorio y CM</summary>
+<summary>Laboratorio y CM</summary>
 
 $\tan\theta_{\text{lab}}=\frac{\sin\Theta}{\rho+\cos\Theta}$, $\rho=\frac{m_1}{m_2}$. $\rho=1$: $\theta=\Theta/2$. $\rho>1$: $\theta_{\max}=\arcsin\frac1\rho$. Energía al blanco: $\frac{4\rho}{(1+\rho)^2}\sin^2\frac\Theta2$ (máx. $1$ si $\rho=1$).
 
 </details>
 
 <details>
-<summary>🃏 Colisiones</summary>
+<summary>Colisiones</summary>
 
 Momento siempre se conserva. $\Delta T=\frac12\mu(1-\varepsilon^2)u^2$ ($u$ = velocidad relativa). Perfectamente inelástica con blanco en reposo: se pierde la fracción $\frac{m_2}{m_1+m_2}$. La energía del CM no se pierde.
 
@@ -444,6 +444,6 @@ Momento siempre se conserva. $\Delta T=\frac12\mu(1-\varepsilon^2)u^2$ ($u$ = ve
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el capítulo de fuerzas centrales, en las secciones de la **dispersión en un campo de fuerzas centrales**, la **sección eficaz de Rutherford** y la **transformación al sistema de laboratorio**.
+- **Goldstein**: el capítulo de fuerzas centrales, en las secciones de la **dispersión en un campo de fuerzas centrales**, la **sección eficaz de Rutherford** y la **transformación al sistema de laboratorio**.
 - **Marion y Hand-Finch**: el capítulo de movimiento en un campo central, en las secciones de **dispersión** y **sección eficaz**; el capítulo de colisiones, en las secciones de **colisiones elásticas e inelásticas** y **sistema de laboratorio frente a centro de masa**.
 - **Kleppner-Kolenkow**: el capítulo de colisiones, en las secciones del **centro de masa en una colisión** y de las **colisiones inelásticas**.

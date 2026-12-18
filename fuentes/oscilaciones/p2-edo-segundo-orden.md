@@ -6,7 +6,7 @@
 iniciales, hallar la respuesta a una fuerza sinusoidal con exponenciales complejas, reconocer la resonancia y simular cualquier oscilador en
 Python.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 La segunda ley de Newton, $m\ddot x=F$, es una ecuación diferencial de **segundo orden**: dice cuánto vale la aceleración en cada instante. Si la
 fuerza es lineal en $x$ y en $\dot x$ (un resorte, una fricción viscosa, una fuerza externa que solo depende de $t$), queda
@@ -20,7 +20,7 @@ la ecuación de **todo** el curso. Ecuaciones Diferenciales es de 5.º semestre,
 polinomio. Si $s$ sale complejo, P1 ya nos dijo qué significa: $e^{(\alpha+i\beta)t}$ es una oscilación que crece o decae. Toda la página es
 desarrollar esa idea.
 
-## 1. Linealidad y condiciones iniciales · 🟢 NÚCLEO
+## 1. Linealidad y condiciones iniciales · Esencial
 
 Escribe la ecuación como $L[x]=f(t)$ con el operador $L[x]=\ddot x+b\dot x+cx$ (dividimos por el coeficiente de $\ddot x$). $L$ es **lineal**:
 
@@ -34,11 +34,11 @@ Dos consecuencias que se usan todo el semestre:
 2. **Dos datos bastan.** Conocer $x(0)$ y $\dot x(0)$ determina la solución (la ecuación da $\ddot x(0)$, y con eso se avanza un paso, y otro...).
    Por eso la solución general tiene **dos constantes** $C_1,C_2$, que salen de un sistema $2\times2$ con las condiciones iniciales.
 
-> 🔗 **Conexión con Álgebra Lineal.** Las soluciones de $L[x]=0$ forman el **núcleo** de un operador lineal, un espacio vectorial de dimensión 2.
+> **Conexión con Álgebra Lineal.** Las soluciones de $L[x]=0$ forman el **núcleo** de un operador lineal, un espacio vectorial de dimensión 2.
 > Dos soluciones que no son proporcionales son una **base**, y las condiciones iniciales dan las coordenadas en esa base. El sistema para
 > $C_1,C_2$ tiene solución única si su determinante (el **wronskiano** $W=x_1\dot x_2-\dot x_1x_2$ en $t=0$) no es cero.
 
-## 2. La ecuación característica · 🟢 NÚCLEO
+## 2. La ecuación característica · Esencial
 
 Prueba $x=e^{st}$ en $\ddot x+b\dot x+cx=0$:
 
@@ -95,7 +95,7 @@ En forma de amplitud y fase (P1): $x=\frac{\sqrt{10}}{3}e^{-t}\cos(3t-18.4°)$. 
   [U06](u06-redes-forzadas.ipynb) y la [U07](u07-limite-continuo.ipynb) (con $x$ como variable espacial) y en los modos de una barra en voladizo de la
   [U09](u09-sonido.ipynb), que usan funciones hiperbólicas.
 
-## 3. La forma física: $\ddot x+\gamma\dot x+\omega_0^2x=0$ · 🟢 NÚCLEO
+## 3. La forma física: $\ddot x+\gamma\dot x+\omega_0^2x=0$ · Esencial
 
 Para una masa $m$ con resorte $k$ y fricción viscosa $-b\dot x$, dividiendo por $m$: $\gamma=b/m$ (amortiguamiento) y $\omega_0=\sqrt{k/m}$ (frecuencia
 natural). Las raíces son
@@ -193,7 +193,7 @@ interact(dibujar_raices, gamma=FloatSlider(min=0, max=12, step=0.1, value=1, des
 3. Con $\gamma=1$, la distancia de las raíces al origen es siempre $\omega_0$ ($|s|^2=\frac{\gamma^2}4+\omega_d^2=\omega_0^2$). La frecuencia $\omega_d$ es apenas menor que $\omega_0$
    cuando el amortiguamiento es débil.
 
-## 4. Ecuación no homogénea: la respuesta a una fuerza · 🟢 NÚCLEO
+## 4. Ecuación no homogénea: la respuesta a una fuerza · Esencial
 
 Con una fuerza externa, $L[x]=f(t)$. Por linealidad, si $x_p$ es **una** solución particular, todas son
 
@@ -253,7 +253,7 @@ $$
 La amplitud **crece linealmente** con el tiempo, sin límite. En la realidad siempre hay algo de fricción que la frena, y otra cosa que
 crece sin límite (la aproximación lineal deja de valer o el sistema se rompe).
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Un circuito RLC en serie con una fuente cumple $L\ddot q+R\dot q+\frac qC=\mathcal E(t)$: es esta misma
+> **Conexión con Electricidad y Magnetismo.** Un circuito RLC en serie con una fuente cumple $L\ddot q+R\dot q+\frac qC=\mathcal E(t)$: es esta misma
 > ecuación con $\gamma=R/L$ y $\omega_0=1/\sqrt{LC}$. La [U10 de E&M](../em/u10-circuitos-rl-lc-rlc.ipynb) usa los tres casos de la sección 3 para el RLC libre y la
 > receta $1/p(i\omega)$, con el nombre de **impedancia**, para el RLC forzado.
 
@@ -311,7 +311,7 @@ interact(dibujar_forzado, w=FloatSlider(min=0.2, max=6, step=0.1, value=2, descr
    transitorio y el estacionario, de frecuencias parecidas, interfieren.
 3. Con $\omega=6$ el atraso se acerca a $180°$: la masa va en contra de la fuerza y la amplitud es pequeña.
 
-## 5. Resolver numéricamente · 🔵 PROFUNDIZACIÓN
+## 5. Resolver numéricamente · Para profundizar
 
 Casi ninguna ecuación de la física real es lineal con coeficientes constantes (el péndulo sin la aproximación de ángulo pequeño, un resorte
 que se endurece, una fricción que va como $v^2$). Para esas, se resuelve en el computador. El primer paso es siempre el mismo: **pasar a un sistema
@@ -326,7 +326,7 @@ por un factor $1+\omega^2h^2$ (ejercicio 10), sin importar qué tan pequeño sea
 la $v$ nueva para $x$, y ya no se dispara. **Runge-Kutta de orden 4** (RK4) evalúa la aceleración cuatro veces por paso y es muchísimo más preciso; es
 lo que hace por dentro `scipy.integrate.solve_ivp`.
 
-> 🔗 **Conexión con Cálculo Integral.** En la [U3B de Integral](../integral/u3b-arco-masa-trabajo-edo.ipynb) usaste el método de Euler con el
+> **Conexión con Cálculo Integral.** En la [U3B de Integral](../integral/u3b-arco-masa-trabajo-edo.ipynb) usaste el método de Euler con el
 > enfriamiento de Newton y viste que con $kh>2$ la solución explota. Con un oscilador es peor: Euler gana energía con **cualquier** paso. Por eso
 > aquí se usa Euler-Cromer o RK4.
 
@@ -427,7 +427,7 @@ $C_1=2$; $\dot x(0)=C_2-3C_1=0$, así que $C_2=6$: $x=(2+6t)e^{-3t}$.
 
 </details>
 
-**4 ★★ ⏭️** *(repite el Ejemplo 3).* Resuelve $\ddot x+4\dot x+13x=0$ con $x(0)=0$, $\dot x(0)=3$.
+**4 ★★ · opcional** *(repite el Ejemplo 3).* Resuelve $\ddot x+4\dot x+13x=0$ con $x(0)=0$, $\dot x(0)=3$.
 
 <details>
 <summary>Solución completa</summary>
@@ -520,7 +520,7 @@ de período infinito.
 
 </details>
 
-**9 ★★ (con tus números del Lab 11).** El circuito RLC de la Práctica 11 tuvo su resonancia en $f_0\approx82.5$ kHz con $Q=\omega_0/\gamma\approx4.75$.
+**9 ★★ (datos de la práctica 11).** El circuito RLC de la Práctica 11 tuvo su resonancia en $f_0\approx82.5$ kHz con $Q=\omega_0/\gamma\approx4.75$.
 (a) Calcula $\gamma$ y di si el circuito libre es subamortiguado. (b) ¿Cuánto vale la frecuencia $f_d$ de la oscilación libre? (c) ¿En cuánto
 tiempo cae la amplitud de la oscilación libre a $1/e$, y cuántas oscilaciones caben en ese tiempo?
 
@@ -540,7 +540,7 @@ el osciloscopio: por eso en el laboratorio se midió la respuesta forzada, barri
 
 </details>
 
-**10 ★★★ (🔵).** Para $\ddot x=-\omega^2x$, el método de Euler da $x_{n+1}=x_n+hv_n$, $v_{n+1}=v_n-h\omega^2x_n$. (a) Muestra que $E_n=\omega^2x_n^2+v_n^2$ cumple
+**10 ★★★ (para profundizar).** Para $\ddot x=-\omega^2x$, el método de Euler da $x_{n+1}=x_n+hv_n$, $v_{n+1}=v_n-h\omega^2x_n$. (a) Muestra que $E_n=\omega^2x_n^2+v_n^2$ cumple
 $E_{n+1}=(1+\omega^2h^2)E_n$. (b) Con $h=T/100$, ¿por cuánto se multiplica la energía en 10 períodos?
 
 <details>
@@ -554,12 +554,12 @@ Desarrolla $\omega^2(x_n+hv_n)^2+(v_n-h\omega^2x_n)^2$: los términos cruzados s
 <summary>Solución completa</summary>
 
 (a) $\omega^2x_n^2+2h\omega^2x_nv_n+\omega^2h^2v_n^2+v_n^2-2h\omega^2x_nv_n+h^2\omega^4x_n^2=(1+\omega^2h^2)(\omega^2x_n^2+v_n^2)$. (b) $\omega h=2\pi/100$, y son 1000 pasos:
-$(1+0.00395)^{1000}\approx e^{3.94}\approx51$. ¡La energía se multiplica por 51 aunque el paso parezca pequeño! En forma matricial, el paso de Euler tiene valores
+$(1+0.00395)^{1000}\approx e^{3.94}\approx51$. La energía se multiplica por 51, aunque el paso parezca pequeño. En forma matricial, el paso de Euler tiene valores
 propios $1\pm i\omega h$, de módulo mayor que 1.
 
 </details>
 
-**11 ★★★ ⏭️.** Halla una solución particular de $\ddot x+3\dot x+2x=e^{-t}$. ¿Por qué no sirve $x_p=Ke^{-t}$?
+**11 ★★★ · opcional.** Halla una solución particular de $\ddot x+3\dot x+2x=e^{-t}$. ¿Por qué no sirve $x_p=Ke^{-t}$?
 
 <details>
 <summary>Pista 1</summary>
@@ -576,7 +576,7 @@ $\dot x_p=(1-t)e^{-t}$, $\ddot x_p=(t-2)e^{-t}$, y $(t-2)+3(1-t)+2t=1$ ✓.
 
 </details>
 
-**12 ★★★ (🔵, en Python).** Cambia la función `aceleracion` de la receta para simular el péndulo **sin** aproximar, $\ddot\theta=-\frac gL\sin\theta$, con $L=1$ m,
+**12 ★★★ (para profundizar, en Python).** Cambia la función `aceleracion` de la receta para simular el péndulo **sin** aproximar, $\ddot\theta=-\frac gL\sin\theta$, con $L=1$ m,
 $\theta(0)=60°$ y $\dot\theta(0)=0$. Mide el período (dos cruces seguidos por cero en el mismo sentido) y compáralo con $2\pi\sqrt{L/g}$.
 
 <details>
@@ -649,35 +649,35 @@ print("período:", np.mean(np.diff(cruces)), "s")
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ecuación característica</summary>
+<summary>Ecuación característica</summary>
 
 $\ddot x+b\dot x+cx=0$: prueba $e^{st}$ → $p(s)=s^2+bs+c=0$. Dos raíces → dos soluciones → dos constantes de las condiciones iniciales.
 
 </details>
 
 <details>
-<summary>🃏 Tres casos</summary>
+<summary>Tres casos</summary>
 
 Reales distintas: $C_1e^{s_1t}+C_2e^{s_2t}$. Doble: $(C_1+C_2t)e^{s_0t}$. Complejas $\alpha\pm i\beta$: $Ae^{\alpha t}\cos(\beta t+\varphi)$.
 
 </details>
 
 <details>
-<summary>🃏 Forma física</summary>
+<summary>Forma física</summary>
 
 $\ddot x+\gamma\dot x+\omega_0^2x=0$: $s=-\frac\gamma2\pm\sqrt{\frac{\gamma^2}4-\omega_0^2}$. Sub ($\gamma<2\omega_0$, oscila con $\omega_d$), crítico ($\gamma=2\omega_0$), sobre ($\gamma>2\omega_0$).
 
 </details>
 
 <details>
-<summary>🃏 Fuerza externa</summary>
+<summary>Fuerza externa</summary>
 
 $x=x_h+x_p$; condiciones iniciales a la suma. $f=Fe^{rt}$ → $x_p=\frac{F}{p(r)}e^{rt}$; seno o coseno con $r=i\omega$ y parte real. Si $p(r)=0$: $x_p=\frac{F}{p'(r)}te^{rt}$.
 
 </details>
 
 <details>
-<summary>🃏 Numérico</summary>
+<summary>Numérico</summary>
 
 Sistema $(\dot x,\dot v)=(v,F/m)$. Euler gana energía ($\times(1+\omega^2h^2)$ por paso); Euler-Cromer y RK4 no. En Python: `solve_ivp`.
 
@@ -693,4 +693,4 @@ Sistema $(\dot x,\dot v)=(v,F/m)$. Euler gana energía ($\times(1+\omega^2h^2)$ 
   [U03](u03-acoplados-modos.ipynb).
 - **Kleppner-Kolenkow**: el capítulo del **oscilador armónico** (oscilador amortiguado y forzado, con la solución por exponenciales complejas).
 - **Alonso-Finn**, vol. 1: el capítulo de **movimiento oscilatorio**, en las secciones de oscilaciones amortiguadas y forzadas.
-- Lecturas estándar que no tienes: Crawford, *Ondas* (Berkeley vol. 3), el primer capítulo.
+- Otras lecturas estándar: Crawford, *Ondas* (Berkeley vol. 3), el primer capítulo.

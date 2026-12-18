@@ -5,7 +5,7 @@ momento angular) y polares de la [U4 de Integral](../integral/u4-polares.ipynb).
 **Al terminar podrás:** reducir un problema de dos cuerpos a uno de un cuerpo con masa reducida, deducir la conservación de $\ell$ y la ley de las áreas, construir y leer el potencial efectivo, usar
 la ecuación de Binet y resolver el movimiento por cuadraturas.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Dos cuerpos que solo interactúan entre sí parecen un problema de 12 variables (posición y velocidad de cada uno en 3D). Pero seis las regala la conservación del momento total (el centro de masa se mueve en
 línea recta) y, de las seis que quedan, otras tres son el momento angular, que fija un **plano**. Lo que sobra es un problema de **una dimensión** para la distancia $r$, con una "energía potencial"
@@ -14,7 +14,7 @@ modificada, el **potencial efectivo**. Este es el esqueleto de toda la mecánica
 Es también el primer ejemplo grande en el que la formulación hamiltoniana de las dos unidades anteriores paga lo que costó: las coordenadas ignorables dejan de ser una curiosidad y reducen el problema
 de 4 variables $(r,\varphi,p_r,p_\varphi)$ a una sola gráfica.
 
-## 1. Reducción a un cuerpo: la masa reducida · 🟢 NÚCLEO
+## 1. Reducción a un cuerpo: la masa reducida · Esencial
 
 Dos masas $m_1$, $m_2$ con una energía potencial que solo depende de la distancia, $V(|\mathbf r_1-\mathbf r_2|)$. Se cambia a las coordenadas del **centro de masa** $\mathbf R$ y de la posición **relativa** $\mathbf r$:
 
@@ -32,7 +32,7 @@ $$
 $\mathbf R$ es cíclica: $M\ddot{\mathbf R}=0$, el centro de masa va en línea recta con velocidad constante y se puede escoger como origen. Lo que queda es **una** partícula de masa $\mu$ que se mueve
 en el potencial $V(r)$. Dos casos límite que conviene tener a mano: si $m_2\gg m_1$ (Sol y planeta), $\mu\approx m_1$ y el cuerpo pesado casi no se mueve; si $m_1=m_2=m$, $\mu=\frac m2$.
 
-## 2. Momento angular y ley de las áreas · 🟢 NÚCLEO
+## 2. Momento angular y ley de las áreas · Esencial
 
 Con $\mathbf R=0$, la partícula relativa se mueve en un **plano**, el perpendicular a $\boldsymbol\ell=\mu\,\mathbf r\times\dot{\mathbf r}$, que se conserva porque la fuerza es central ($\mathbf r\times\mathbf F=0$). En polares $(r,\varphi)$ del plano,
 
@@ -55,10 +55,10 @@ $$
 que es la **segunda ley de Kepler** y vale para *cualquier* fuerza central, no solo la gravitatoria. Una consecuencia: la partícula nunca invierte el sentido de giro, porque $\dot\varphi$
 tiene el signo de $\ell$. Si $\ell=0$ el movimiento es radial.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Dos masas unidas por un resorte de constante $k$ en una línea son el mismo problema, con $V=\frac12k(r-r_0)^2$: la variable relativa oscila con
+> **Conexión con Oscilaciones y Ondas.** Dos masas unidas por un resorte de constante $k$ en una línea son el mismo problema, con $V=\frac12k(r-r_0)^2$: la variable relativa oscila con
 > $\omega=\sqrt{k/\mu}=\sqrt{k\left(\frac1{m_1}+\frac1{m_2}\right)}$. Es el modo de "respiración" que aparece en los [osciladores acoplados](../oscilaciones/u03-acoplados-modos.ipynb) y en la vibración de una molécula diatómica (ejercicio 3).
 
-## 3. El potencial efectivo · 🟢 NÚCLEO
+## 3. El potencial efectivo · Esencial
 
 Las ecuaciones de Lagrange (o de Hamilton, [U10](u10-ecuaciones-hamilton.ipynb)) en $r$ y $\varphi$ son
 
@@ -92,7 +92,7 @@ Con $V=-\frac kr$ (gravitatorio o coulombiano atractivo), $V_{\text{ef}}=-\frac 
 > **Hamiltoniano.** La descripción de la [U09](u09-hamilton-legendre.ipynb) da lo mismo con más claridad: $H=\frac{p_r^2}{2\mu}+\frac{p_\varphi^2}{2\mu r^2}+V(r)$, con $p_\varphi=\ell$ **un parámetro**. Fijarlo es lo que
 > se hace al pasar de $(r,\varphi,p_r,p_\varphi)$ al retrato de fase $(r,p_r)$: el plano de fases de un problema de un solo grado de libertad con $H_\ell(r,p_r)=\frac{p_r^2}{2\mu}+V_{\text{ef}}(r)$.
 
-## 4. Simulación: potencial efectivo y órbita · 🟢 NÚCLEO
+## 4. Simulación: potencial efectivo y órbita · Esencial
 
 En unidades $\mu=k=1$. Elige el potencial, la energía $E$ y el momento angular $\ell$. A la izquierda: $V$ (punteada), la barrera centrífuga (rayada) y su suma $V_{\text{ef}}$, con la
 línea de energía y los puntos de retorno. A la derecha, la órbita en el plano, integrada numéricamente desde el punto de retorno interior $r_{\min}$ con $\dot r=0$.
@@ -166,7 +166,7 @@ interact(potencial_efectivo, pot=Dropdown(options=list(POTENCIALES), value="grav
 3. Cambia a $V=r^2/2$ con $\ell=1$ y $E=1.5$: la órbita es una elipse **centrada en el origen**, no con el centro en un foco. Ese contraste es el tema de la [U12](u12-kepler.ipynb).
 4. Baja $\ell$ con $E$ fijo: $r_{\min}$ se acerca al centro. En el límite $\ell\to0$ el movimiento es radial.
 
-## 5. La ecuación de Binet · 🟢 NÚCLEO
+## 5. La ecuación de Binet · Esencial
 
 Muchas veces interesa la **forma** de la órbita $r(\varphi)$ y no la dependencia en el tiempo. Se cambia a $u=\frac1r$ y se usa $\varphi$ como "tiempo": con $\dot\varphi=\frac{\ell u^2}{\mu}$,
 
@@ -196,7 +196,7 @@ Los casos $e=0$, $0<e<1$, $e=1$, $e>1$ son círculo, elipse, parábola e hipérb
 
 Para la fuerza del oscilador, $F=-kr$, la ecuación es $u''+u=\frac{\mu k}{\ell^2u^3}$: no lineal, pero la solución es una elipse centrada en el origen, $u^2=\frac{\cos^2\varphi}{a^2}+\frac{\sin^2\varphi}{b^2}$ (ejercicio 9).
 
-## 6. Solución por cuadraturas · 🟢 NÚCLEO
+## 6. Solución por cuadraturas · Esencial
 
 Tanto $t(r)$ como $\varphi(r)$ salen de integrar. De $\dot r=\pm\sqrt{\frac2\mu[E-V_{\text{ef}}(r)]}$ y $\dot\varphi=\frac\ell{\mu r^2}$:
 
@@ -209,10 +209,10 @@ Para $V=-\frac kr$ la segunda integral da $\varphi=\arccos\left[\frac{1}{e}\left
 que aparece en Hamilton-Jacobi (sección 8 de la [U10](u10-ecuaciones-hamilton.ipynb)): $W=\int p_r\,dr$ con $p_r=\sqrt{2\mu(E-V_{\text{ef}})}$.
 Cuando el tiempo no es necesario, Binet es más corto; cuando sí lo es (el período), las cuadraturas son el camino.
 
-> 🔗 **Conexión con Cálculo Vectorial.** El plano de movimiento es el perpendicular al vector constante $\boldsymbol\ell$, y la fórmula de Kepler $dA/dt=\ell/2\mu$ es el área barrida por el producto vectorial $\frac12\mathbf r\times d\mathbf r$, que se estudia
+> **Conexión con Cálculo Vectorial.** El plano de movimiento es el perpendicular al vector constante $\boldsymbol\ell$, y la fórmula de Kepler $dA/dt=\ell/2\mu$ es el área barrida por el producto vectorial $\frac12\mathbf r\times d\mathbf r$, que se estudia
 > en las [teorema de Green](../vectorial/u07-green.ipynb) ($A=\frac12\oint(x\,dy-y\,dx)$).
 
-## 7. Órbitas circulares y su estabilidad · 🔵 PROFUNDIZACIÓN
+## 7. Órbitas circulares y su estabilidad · Para profundizar
 
 Una órbita circular de radio $r_0$ exige $V_{\text{ef}}'(r_0)=0$, es decir, $\frac{\ell^2}{\mu r_0^3}=V'(r_0)$ (la fuerza central iguala a $\mu\omega^2r_0$). Es **estable** si $V_{\text{ef}}''(r_0)>0$. Para $V=-\frac kr$,
 $V_{\text{ef}}''(r_0)=\frac{k}{r_0^3}>0$ siempre: toda órbita circular de Kepler es estable. Una perturbación pequeña hace oscilar $r$ alrededor de $r_0$ con frecuencia $\omega_r=\sqrt{V_{\text{ef}}''(r_0)/\mu}$, y comparada con la
@@ -239,7 +239,7 @@ $dA=\frac12r^2d\varphi$, así que $\frac{dA}{dt}=\frac12r^2\dot\varphi=\frac{\el
 
 </details>
 
-**3 ★ ⏭️** *(es el oscilador de siempre con otra masa)*. Dos masas $m_1$ y $m_2$ unidas por un resorte de constante $k$ y longitud natural $\ell_0$, sobre una línea. Muestra que la distancia relativa oscila con $\omega=\sqrt{k/\mu}$. Para $m_1=m_2=m$, ¿cuánto vale?
+**3 ★ · opcional** *(es el oscilador de siempre con otra masa)*. Dos masas $m_1$ y $m_2$ unidas por un resorte de constante $k$ y longitud natural $\ell_0$, sobre una línea. Muestra que la distancia relativa oscila con $\omega=\sqrt{k/\mu}$. Para $m_1=m_2=m$, ¿cuánto vale?
 
 <details>
 <summary>Solución completa</summary>
@@ -283,7 +283,7 @@ $u''+u=\frac{\mu k}{\ell^2}$ tiene solución $u=\frac{\mu k}{\ell^2}(1+e\cos\var
 
 </details>
 
-**7 ★★ ⏭️** *(otra forma de usar Binet)*. Para la fuerza atractiva $F=-\frac{k}{r^3}$, ¿cuál es la ecuación de Binet? Distingue los casos $\ell^2>\mu k$ y $\ell^2<\mu k$.
+**7 ★★ · opcional** *(otra forma de usar Binet)*. Para la fuerza atractiva $F=-\frac{k}{r^3}$, ¿cuál es la ecuación de Binet? Distingue los casos $\ell^2>\mu k$ y $\ell^2<\mu k$.
 
 <details>
 <summary>Solución completa</summary>
@@ -377,42 +377,42 @@ Derivando $u^2$ dos veces con respecto a $\varphi$ y usando $u''u+u'^2$ se obtie
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Masa reducida</summary>
+<summary>Masa reducida</summary>
 
 $\mathbf r=\mathbf r_1-\mathbf r_2$, $\mu=\frac{m_1m_2}{m_1+m_2}$. $L=\frac12M\dot{\mathbf R}^2+\frac12\mu\dot{\mathbf r}^2-V(r)$: el centro de masa va en línea recta y la relativa es un problema de un cuerpo.
 
 </details>
 
 <details>
-<summary>🃏 Ley de las áreas</summary>
+<summary>Ley de las áreas</summary>
 
 $p_\varphi=\mu r^2\dot\varphi=\ell$ constante. $\frac{dA}{dt}=\frac\ell{2\mu}$ para **toda** fuerza central. El movimiento es plano y no invierte el sentido de giro.
 
 </details>
 
 <details>
-<summary>🃏 Potencial efectivo</summary>
+<summary>Potencial efectivo</summary>
 
 $V_{\text{ef}}=V+\frac{\ell^2}{2\mu r^2}$, $E=\frac12\mu\dot r^2+V_{\text{ef}}$. Retornos: $E=V_{\text{ef}}$. Mínimo de $V_{\text{ef}}$: órbita circular. Kepler: $r_0=\frac{\ell^2}{\mu k}$, $E_{\min}=-\frac{\mu k^2}{2\ell^2}$.
 
 </details>
 
 <details>
-<summary>🃏 Binet</summary>
+<summary>Binet</summary>
 
 $u=1/r$: $u''+u=-\frac{\mu}{\ell^2u^2}F(1/u)$. Para $F=-ku^2$: $u=\frac{\mu k}{\ell^2}(1+e\cos\varphi)$, $e=\sqrt{1+\frac{2E\ell^2}{\mu k^2}}$.
 
 </details>
 
 <details>
-<summary>🃏 Cuadraturas</summary>
+<summary>Cuadraturas</summary>
 
-$t=\int\frac{dr}{\sqrt{\frac2\mu(E-V_{\text{ef}})}}$, $\varphi=\int\frac{\ell\,dr/\mu r^2}{\sqrt{\frac2\mu(E-V_{\text{ef}})}}$. 🔵 Kepler: $\omega_r=\omega_\varphi$ (se cierra); oscilador: $\omega_r=2\omega_\varphi$.
+$t=\int\frac{dr}{\sqrt{\frac2\mu(E-V_{\text{ef}})}}$, $\varphi=\int\frac{\ell\,dr/\mu r^2}{\sqrt{\frac2\mu(E-V_{\text{ef}})}}$. *Para profundizar:* Kepler: $\omega_r=\omega_\varphi$ (se cierra); oscilador: $\omega_r=2\omega_\varphi$.
 
 </details>
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el capítulo del problema de fuerzas centrales, en las secciones de la **reducción a un cuerpo equivalente**, las **ecuaciones del movimiento y las integrales primeras**, el **potencial efectivo y la clasificación de las órbitas** y la **ecuación diferencial de la órbita** (Binet).
+- **Goldstein**: el capítulo del problema de fuerzas centrales, en las secciones de la **reducción a un cuerpo equivalente**, las **ecuaciones del movimiento y las integrales primeras**, el **potencial efectivo y la clasificación de las órbitas** y la **ecuación diferencial de la órbita** (Binet).
 - **Marion y Hand-Finch**: el capítulo de movimiento en un campo de fuerzas centrales, en las secciones de **energía y potencial efectivo** y de la **ecuación de la órbita**.
 - **Kleppner-Kolenkow**: el capítulo de fuerzas centrales y movimiento planetario, en las secciones de la **masa reducida** y del **movimiento en un campo central**.

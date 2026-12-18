@@ -7,7 +7,7 @@ interpretarlos como densidad de fuentes y de giro, usar las identidades
 $\nabla\times\nabla f=\mathbf 0$ y $\nabla\cdot(\nabla\times\mathbf F)=0$, decidir si un campo de
 $\mathbb R^3$ es conservativo y leer las ecuaciones de Maxwell en forma diferencial.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U07 aparecieron dos "derivadas" de un campo plano: $P_x+Q_y$ (cuánto **brota** por unidad
 de área) y $Q_x-P_y$ (cuánto **gira** por unidad de área). En el espacio son:
@@ -29,7 +29,7 @@ $$
 magnéticos), "un $\mathbf B$ variable hace girar a $\mathbf E$", "las corrientes hacen girar a
 $\mathbf B$". Esta unidad es para que esas frases tengan significado.
 
-## 1. El operador nabla y las definiciones · 🟢 NÚCLEO
+## 1. El operador nabla y las definiciones · Esencial
 
 Con $\nabla=\left(\frac{\partial}{\partial x},\frac{\partial}{\partial y},\frac{\partial}{\partial z}\right)$ y
 $\mathbf F=(P,Q,R)$:
@@ -55,7 +55,7 @@ es la divergencia de su gradiente: $\nabla^2f=\nabla\cdot\nabla f=f_{xx}+f_{yy}+
 
 El último dice qué mide el rotacional: **el doble de la velocidad angular local**.
 
-## 2. Qué significan · 🟢 NÚCLEO
+## 2. Qué significan · Esencial
 
 **Divergencia como flujo por unidad de volumen.** Para una cajita de lados $\Delta x,\Delta y,\Delta z$,
 el flujo neto por las caras $x=$ constante es
@@ -137,7 +137,7 @@ dibujar_div_rot()
 interact(dibujar_div_rot, campo=Dropdown(options=list(CAMPOS_DR)));
 ```
 
-## 3. Identidades · 🟢 NÚCLEO
+## 3. Identidades · Esencial
 
 Con Clairaut ($f_{xy}=f_{yx}$, etc.) se prueban dos identidades que se usan todo el tiempo:
 
@@ -178,7 +178,7 @@ $$
 Es la conservación de la carga escrita punto por punto. La misma ecuación, con la masa, describe
 un fluido; si el fluido es incompresible, $\nabla\cdot\mathbf v=0$.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Las cuatro ecuaciones de Maxwell en forma
+> **Conexión con Electricidad y Magnetismo.** Las cuatro ecuaciones de Maxwell en forma
 > diferencial son afirmaciones sobre divergencias y rotacionales. La ley de Gauss
 > $\nabla\cdot\mathbf E=\rho/\varepsilon_0$ llega con el [kit K2](../em/kit2-divergencia.ipynb); la
 > electrostática $\nabla\times\mathbf E=\mathbf 0$ es la razón de que exista $V$ con $\mathbf E=-\nabla V$;
@@ -186,7 +186,7 @@ un fluido; si el fluido es incompresible, $\nabla\cdot\mathbf v=0$.
 > y todo se junta en la [U12 de E&M](../em/u12-maxwell.ipynb). Las identidades de esta sección
 > son las que usarás para deducir de ahí la ecuación de onda de la luz.
 
-## 4. En coordenadas cilíndricas y esféricas · 🔵 PROFUNDIZACIÓN
+## 4. En coordenadas cilíndricas y esféricas · Para profundizar
 
 Con simetría, las fórmulas cartesianas son incómodas. En **esféricas** (notación de física: $r$,
 $\theta$ polar, $\phi$ azimutal; ver la tabla de la [U05](u05-triples-cambio-variables.ipynb)) y
@@ -206,7 +206,7 @@ tiene $\nabla\cdot=\frac1{r^2}\frac{d}{dr}(1)=0$, y $\frac{\hat{\mathbf s}}{s}$ 
 cargado) también tiene divergencia 0 fuera del eje. Las fórmulas completas, con el rotacional, están
 en cualquier tabla de E&M; no hace falta memorizarlas.
 
-> 🔗 **Conexión con otras materias.** El laplaciano (divergencia del gradiente) es el operador de la ecuación de onda circular y de Bessel en la [U09 de Oscilaciones](../oscilaciones/u09-sonido.ipynb) y de la ecuación de Laplace del potencial; la ley de Ampère en forma diferencial es un cálculo de rotacional ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)); y para un cuerpo que rota, $\nabla\times\mathbf v=2\boldsymbol\omega$ ([U14 de Analítica](../analitica/u14-sistemas-rotantes.ipynb)).
+> **Conexión con otras materias.** El laplaciano (divergencia del gradiente) es el operador de la ecuación de onda circular y de Bessel en la [U09 de Oscilaciones](../oscilaciones/u09-sonido.ipynb) y de la ecuación de Laplace del potencial; la ley de Ampère en forma diferencial es un cálculo de rotacional ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)); y para un cuerpo que rota, $\nabla\times\mathbf v=2\boldsymbol\omega$ ([U14 de Analítica](../analitica/u14-sistemas-rotantes.ipynb)).
 
 ## Ejercicios
 
@@ -219,7 +219,7 @@ $\nabla\cdot\mathbf F=y+z+x$. $\nabla\times\mathbf F=(R_y-Q_z,\ P_z-R_x,\ Q_x-P_
 
 </details>
 
-**2 ★ ⏭️** *(salta si el 1 te salió sin dudar).* Lo mismo para $\mathbf F=(x^2,y^2,z^2)$ y para
+**2 ★ · opcional** *(salta si el 1 te salió sin dudar).* Lo mismo para $\mathbf F=(x^2,y^2,z^2)$ y para
 $\mathbf G=(y,z,x)$.
 
 <details>
@@ -315,7 +315,7 @@ $\nabla r^{-3}=-3r^{-4}\frac{\mathbf r}r=-3r^{-5}\mathbf r$. Entonces $r^{-3}\cd
 
 </details>
 
-**10 ★★★ 🔵.** Dentro de una esfera con carga uniforme $\rho$, el campo es $\mathbf E=\frac{\rho}{3\varepsilon_0}\mathbf r$;
+**10 ★★★ · para profundizar.** Dentro de una esfera con carga uniforme $\rho$, el campo es $\mathbf E=\frac{\rho}{3\varepsilon_0}\mathbf r$;
 fuera, $\mathbf E=\frac{Q}{4\pi\varepsilon_0}\frac{\hat{\mathbf r}}{r^2}$. Calcula $\nabla\cdot\mathbf E$ en los dos casos y
 comprueba la ley de Gauss en forma diferencial.
 
@@ -373,14 +373,14 @@ Fuera: $\nabla\cdot\frac{\hat{\mathbf r}}{r^2}=0$, y ahí $\rho=0$ ✓.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Definiciones</summary>
+<summary>Definiciones</summary>
 
 $\nabla\cdot\mathbf F=P_x+Q_y+R_z$; $\nabla\times\mathbf F=(R_y-Q_z,\ P_z-R_x,\ Q_x-P_y)$; $\nabla^2f=f_{xx}+f_{yy}+f_{zz}$.
 
 </details>
 
 <details>
-<summary>🃏 Significado</summary>
+<summary>Significado</summary>
 
 Divergencia = flujo saliente por unidad de volumen (fuentes). Rotacional = circulación por unidad
 de área; vale el doble de la velocidad angular local.
@@ -388,7 +388,7 @@ de área; vale el doble de la velocidad angular local.
 </details>
 
 <details>
-<summary>🃏 Identidades</summary>
+<summary>Identidades</summary>
 
 $\nabla\times\nabla f=\mathbf 0$; $\nabla\cdot(\nabla\times\mathbf F)=0$. Recíprocas (sin agujeros): rotacional 0 ⇒
 gradiente; divergencia 0 ⇒ rotacional.
@@ -396,7 +396,7 @@ gradiente; divergencia 0 ⇒ rotacional.
 </details>
 
 <details>
-<summary>🃏 Coulomb y vórtice</summary>
+<summary>Coulomb y vórtice</summary>
 
 $\frac{\mathbf r}{r^3}$: divergencia 0 fuera del origen. $\frac{(-y,x,0)}{x^2+y^2}$: rotacional 0 fuera del eje.
 Toda la fuente (o el giro) está en la singularidad.
@@ -404,7 +404,7 @@ Toda la fuente (o el giro) está en la singularidad.
 </details>
 
 <details>
-<summary>🃏 Maxwell</summary>
+<summary>Maxwell</summary>
 
 $\nabla\cdot\mathbf E=\frac\rho{\varepsilon_0}$, $\nabla\cdot\mathbf B=0$, $\nabla\times\mathbf E=-\partial_t\mathbf B$,
 $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\varepsilon_0\partial_t\mathbf E$. Continuidad: $\partial_t\rho+\nabla\cdot\mathbf J=0$.

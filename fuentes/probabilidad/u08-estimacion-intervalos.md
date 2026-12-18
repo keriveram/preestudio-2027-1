@@ -11,7 +11,7 @@ laboratorio como $\bar x\pm$ incertidumbre con las cifras correctas, y combinar 
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En el laboratorio nunca reportas solo un número: reportas $g=(9.79\pm0.03)\ \text{m/s}^2$. El número central es una **estimación puntual** del parámetro, y
 el $\pm$ dice qué tanto confiar en ella. Esta unidad le da contenido preciso a ese $\pm$.
@@ -19,7 +19,7 @@ el $\pm$ dice qué tanto confiar en ella. Esta unidad le da contenido preciso a 
 La U07 dijo cómo se comporta $\bar X$ cuando se conoce $\mu$: cae a menos de $1.96\frac{\sigma}{\sqrt n}$ de $\mu$ el $95\,\%$ de las veces. Aquí se le da la
 vuelta: si $\bar x$ suele caer cerca de $\mu$, entonces $\mu$ suele estar cerca de $\bar x$. Esa inversión es un **intervalo de confianza**.
 
-## 1. Estimadores e insesgamiento · 🟢 NÚCLEO
+## 1. Estimadores e insesgamiento · Esencial
 
 Un **estimador** es una regla para calcular, con los datos, un número que aproxime un parámetro: $\bar X$ para $\mu$, $\hat p$ para $p$, $s^2$ para
 $\sigma^2$. Como depende de la muestra, es una variable aleatoria, y se le pueden pedir dos cosas:
@@ -40,7 +40,7 @@ Al dividir por $n-1$ queda $E[s^2]=\sigma^2$: **$s^2$ es insesgado**. Si se divi
 menos. El término que hace la diferencia es $E[\bar X^2]$: medir las desviaciones desde $\bar X$ y no desde $\mu$ las hace, en promedio, más pequeñas.
 (Curiosamente, $s$ sí tiene un pequeño sesgo hacia abajo como estimador de $\sigma$, porque la raíz no es lineal; con $n\ge10$ es despreciable.)
 
-## 2. Intervalo para la media con $\sigma$ conocida · 🟢 NÚCLEO
+## 2. Intervalo para la media con $\sigma$ conocida · Esencial
 
 Si los datos son normales, o $n$ es grande y vale el TCL, $P\left(-1.96\le\frac{\bar X-\mu}{\sigma/\sqrt n}\le1.96\right)=0.95$. Despejando $\mu$ de adentro:
 
@@ -107,7 +107,7 @@ interact(intervalos,
 
 Con más datos los intervalos se encogen como $\frac1{\sqrt n}$; con más confianza se alargan. Lo que no cambia es la fracción que falla: es la que fijaste.
 
-## 3. Intervalo para la media con $\sigma$ desconocida · 🟢 NÚCLEO
+## 3. Intervalo para la media con $\sigma$ desconocida · Esencial
 
 Es el caso de casi todo laboratorio: $\sigma$ se estima con los mismos datos. Por la U07, $\frac{\bar X-\mu}{s/\sqrt n}\sim t_{n-1}$ para datos normales, y el
 mismo despeje da
@@ -122,7 +122,7 @@ $$2.0090\pm2.776\cdot0.0038=2.009\pm0.011\ \text{s}.$$
 Con $1.96$ habría salido $\pm0.007$: un intervalo que se cree más preciso de lo que es. Con $n\ge30$ la diferencia entre $t$ y $z$ ya es pequeña, y por eso
 muchos libros usan $z$ con $s$ para muestras grandes. Si los datos no son normales y $n$ es pequeño, ni $t$ ni $z$ están garantizados.
 
-## 4. Intervalo para una proporción · 🟢 NÚCLEO
+## 4. Intervalo para una proporción · Esencial
 
 Con $\hat p\approx N\!\left(p,\frac{p(1-p)}n\right)$ (U07) y $p$ desconocida, se reemplaza $p$ por $\hat p$ en el error estándar:
 
@@ -131,7 +131,7 @@ $$\boxed{\ \hat p\pm z_{1-\alpha/2}\sqrt{\frac{\hat p(1-\hat p)}{n}}\ }\qquad\te
 **Ejemplo.** En una encuesta a $400$ estudiantes, $132$ trabajan: $\hat p=0.33$, error estándar $\sqrt{\frac{0.33\cdot0.67}{400}}=0.0235$, e intervalo del
 $95\,\%$ $0.33\pm0.046$, es decir entre el $28\,\%$ y el $38\,\%$.
 
-## 5. Intervalo para la varianza · 🟢 NÚCLEO
+## 5. Intervalo para la varianza · Esencial
 
 Para datos normales, $\frac{(n-1)s^2}{\sigma^2}\sim\chi^2_{n-1}$ (U07). Si $a$ y $b$ dejan $\frac\alpha2$ en cada cola de la $\chi^2_{n-1}$,
 $P\left(a\le\frac{(n-1)s^2}{\sigma^2}\le b\right)=1-\alpha$, y al despejar $\sigma^2$ (que está en el denominador, así que las desigualdades se voltean):
@@ -145,7 +145,7 @@ $\sigma$ va de $\sqrt{\frac{4\cdot7.25\times10^{-5}}{11.14}}=0.0051$ s a $\sqrt{
 queda determinada apenas dentro de un factor de $5$: estimar dispersiones pide muchos más datos que estimar medias. Además, este intervalo depende
 mucho de que los datos sean normales.
 
-## 6. Tamaño de muestra · 🟢 NÚCLEO
+## 6. Tamaño de muestra · Esencial
 
 Si quieres un margen de error $E$ con confianza $1-\alpha$, despeja $n$ de $E=z\frac{\sigma}{\sqrt n}$:
 
@@ -157,9 +157,9 @@ $p$, usa $p=0.5$, que es el peor caso: $p(1-p)$ es máximo ahí.
 **Ejemplo.** Para estimar el porcentaje de estudiantes que trabaja con un margen de $3$ puntos al $95\,\%$, sin idea previa:
 $n=\frac{1.96^2\cdot0.25}{0.03^2}=1067.1$, así que $1068$ encuestas. Con margen de $2$ puntos harían falta $2401$: la precisión cuesta caro.
 
-## 7. Reportar un resultado de laboratorio · 🟢 NÚCLEO
+## 7. Reportar un resultado de laboratorio · Esencial
 
-> 🔗 **Conexión con los laboratorios.** Esto es lo que haces en cada informe, ahora con su justificación:
+> **Conexión con los laboratorios.** Esto es lo que haces en cada informe, ahora con su justificación:
 >
 > 1. **Valor central:** $\bar x$, el estimador insesgado de $\mu$.
 > 2. **Incertidumbre estadística (tipo A):** $\frac{s}{\sqrt n}$, el error estándar estimado de la U07. Es la desviación estándar de $\bar x$, un intervalo
@@ -178,7 +178,7 @@ $$T=(2.0061\pm0.0015)\ \text{s}.$$
 La resolución casi no aporta: al sumar en cuadratura, la incertidumbre mayor domina. Escribir $2.00614\pm0.00154$ o $2.0\pm0.0015$ estaría mal: lo primero
 finge una precisión que no tienes en la incertidumbre, y lo segundo tira información del valor.
 
-## 8. Media ponderada, incertidumbre interna y externa · 🔵 PROFUNDIZACIÓN
+## 8. Media ponderada, incertidumbre interna y externa · Para profundizar
 
 A veces tienes varias mediciones $x_i$ de la misma cantidad, **cada una con su propia incertidumbre** $\sigma_i$. No conviene el promedio simple, porque le da
 el mismo peso a una medición mala que a una buena. El estimador de menor varianza es la **media ponderada** con pesos $w_i=\frac{1}{\sigma_i^2}$:
@@ -197,7 +197,7 @@ $1$, los datos se dispersan más de lo que dicen sus barras de error: las $\sigm
 externa**, $\sigma_{\text{ext}}=\sigma_{\text{int}}\sqrt{\chi^2_{\text{red}}}$, se basa en la dispersión observada. La regla práctica es **reportar la mayor de
 las dos** y, si $\chi^2_{\text{red}}$ es grande, buscar la causa.
 
-> 🧪 **Esto lo mediste en el Lab 7 (puente de Wheatstone).** Midieron cuatro resistencias con un puente de hilo, cinco ensayos cada una, y obtuvieron
+> **En el laboratorio, práctica 7 (puente de Wheatstone).** Midieron cuatro resistencias con un puente de hilo, cinco ensayos cada una, y obtuvieron
 > $R_A\approx(6530\pm100)\ \Omega$, $R_B\approx(8150\pm70)\ \Omega$, $R_C\approx(1740\pm30)\ \Omega$ y $R_D\approx(142\pm3)\ \Omega$. Los cinco ensayos se
 > dispersaban más de lo que decían sus incertidumbres: el $\chi^2$ reducido salió entre $3$ y $11$. La causa que encontraron es justo la que detecta esta
 > prueba: la posición de equilibrio en el hilo se determinaba con $0.3$ a $1$ cm de incertidumbre real, no con los $0.05$ cm de la regla. Con
@@ -240,7 +240,7 @@ $24.32\pm2.776\cdot\frac{0.15}{\sqrt5}=24.32\pm0.19$ cm, o $[24.13,\ 24.51]$ cm.
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 2).* Diez mediciones de un voltaje dan $\bar x=5.012$ V y $s=0.020$ V. Intervalo del $95\,\%$.
+**3 ★ · opcional** *(repite el ejercicio 2).* Diez mediciones de un voltaje dan $\bar x=5.012$ V y $s=0.020$ V. Intervalo del $95\,\%$.
 
 <details>
 <summary>Solución completa</summary>
@@ -366,7 +366,7 @@ el sesgo es $\frac{n-1}n\sigma^2-\sigma^2=-\frac{\sigma^2}n$. (c) Salen cerca de
 
 </details>
 
-**10 ★★.** **El puente de hilo (Lab 7).** En el equilibrio, $R_x=R_2\frac{L_3}{L_4}$, con $L_3+L_4=100$ cm. (a) Si la posición del equilibrio tiene
+**10 ★★.** **El puente de hilo (práctica 7).** En el equilibrio, $R_x=R_2\frac{L_3}{L_4}$, con $L_3+L_4=100$ cm. (a) Si la posición del equilibrio tiene
 incertidumbre $\delta$, demuestra que la incertidumbre relativa del cociente es $\delta\left(\frac1{L_3}+\frac1{L_4}\right)=\frac{100\,\delta}{L_3L_4}$.
 (b) Evalúala con el equilibrio en $50$, $20$ y $10$ cm, para $\delta=0.05$ cm y para $\delta=0.5$ cm. (c) ¿Dónde conviene que quede el equilibrio, y qué
 dice esto de elegir $R_2\approx R_x$?
@@ -389,7 +389,7 @@ incertidumbre real de medio centímetro en vez de $0.05$ cm, el error es diez ve
 </details>
 
 **11 ★★★.** **Media ponderada.** Cinco ensayos de una resistencia con el puente dan, en ohmios, $1712\pm10$, $1748\pm10$, $1735\pm15$, $1770\pm15$ y
-$1729\pm10$. (Son números de ejemplo con el mismo comportamiento que tus ensayos del Lab 7, no los de tu bitácora.) (a) Calcula $\bar x_w$ y
+$1729\pm10$. (Son números de ejemplo con el mismo comportamiento que los ensayos de la práctica 7, no los originales.) (a) Calcula $\bar x_w$ y
 $\sigma_{\text{int}}$. (b) Calcula $\chi^2$ y $\chi^2_{\text{red}}$. (c) Calcula $\sigma_{\text{ext}}$ y decide qué reportar. (d) Compara con el promedio simple
 y $\frac{s}{\sqrt5}$.
 
@@ -462,7 +462,7 @@ que otras.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Estimadores</summary>
+<summary>Estimadores</summary>
 
 Insesgado: $E[\hat\theta]=\theta$. $\bar X$, $\hat p$ y $s^2$ (con $n-1$) lo son. Error cuadrático medio $=$ varianza $+$ sesgo$^2$. Con $n$ en vez de $n-1$, el sesgo
 es $-\frac{\sigma^2}n$.
@@ -470,7 +470,7 @@ es $-\frac{\sigma^2}n$.
 </details>
 
 <details>
-<summary>🃏 Intervalos para la media</summary>
+<summary>Intervalos para la media</summary>
 
 $\sigma$ conocida: $\bar x\pm z\frac\sigma{\sqrt n}$. $\sigma$ desconocida: $\bar x\pm t_{n-1}\frac{s}{\sqrt n}$. $z_{0.975}=1.96$; $t_{0.975,4}=2.776$. El $95\,\%$ es la
 frecuencia con que el método acierta.
@@ -478,7 +478,7 @@ frecuencia con que el método acierta.
 </details>
 
 <details>
-<summary>🃏 Proporción y varianza</summary>
+<summary>Proporción y varianza</summary>
 
 $\hat p\pm z\sqrt{\frac{\hat p(1-\hat p)}n}$. Para $\sigma^2$: $\left[\frac{(n-1)s^2}{b},\ \frac{(n-1)s^2}{a}\right]$ con los percentiles de la $\chi^2_{n-1}$; asimétrico y sensible a la
 normalidad.
@@ -486,14 +486,14 @@ normalidad.
 </details>
 
 <details>
-<summary>🃏 Tamaño de muestra</summary>
+<summary>Tamaño de muestra</summary>
 
 $n=\left(\frac{z\sigma}E\right)^2$; para proporción $n=\frac{z^2p(1-p)}{E^2}$, con $p=0.5$ si no sabes nada. Redondear hacia arriba. Margen a la mitad, cuatro veces $n$.
 
 </details>
 
 <details>
-<summary>🃏 Reportar y ponderar</summary>
+<summary>Reportar y ponderar</summary>
 
 $u=\sqrt{u_A^2+u_B^2}$ con $u_A=\frac s{\sqrt n}$ y $u_B=\frac\Delta{\sqrt{12}}$; incertidumbre con $1$-$2$ cifras. Media ponderada con $w_i=\frac1{\sigma_i^2}$; si
 $\chi^2_{\text{red}}\gg1$, reportar $\sigma_{\text{ext}}=\sigma_{\text{int}}\sqrt{\chi^2_{\text{red}}}$.
@@ -503,7 +503,7 @@ $\chi^2_{\text{red}}\gg1$, reportar $\sigma_{\text{ext}}=\sigma_{\text{int}}\sqr
 ## Para leer más
 
 - **DeGroot**, *Probability and Statistics*: el capítulo de distribuciones muestrales de estimadores tiene los intervalos de confianza (con la $t$ y la
-  $\chi^2$) y el de estimación tiene el insesgamiento y el error cuadrático medio. Tienes su manual de soluciones para los ejercicios.
+  $\chi^2$) y el de estimación tiene el insesgamiento y el error cuadrático medio. Tiene manual de soluciones.
 - La documentación de SciPy, `scipy.stats.t.interval` y `scipy.stats.norm.interval`, que dan los extremos de un intervalo con una sola línea.
 - Para reportar incertidumbres, la *Guía para la expresión de la incertidumbre de medida* (GUM) del BIPM, que define las incertidumbres tipo A y
   tipo B y la regla de sumarlas en cuadratura. Es gratuita en el sitio del BIPM.

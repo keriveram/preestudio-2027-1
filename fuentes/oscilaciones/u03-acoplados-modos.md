@@ -7,7 +7,7 @@ producto (sección 2.4 de Antes de empezar).
 (el determinante secular), escribir cualquier movimiento como superposición de modos a partir de las condiciones iniciales, y explicar las
 pulsaciones y el intercambio de energía.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Cuelga dos péndulos iguales y únelos con un resorte suave. Aparta uno y suéltalo: oscila, pero poco a poco se va quedando quieto mientras el otro
 empieza a oscilar; luego la energía regresa. El movimiento de cada péndulo parece complicado. Sin embargo, hay dos formas muy simples de mover el
@@ -18,7 +18,7 @@ movimiento es una **suma** de los dos modos, y lo que se ve como intercambio de 
 Encontrar los modos es un problema de **valores y vectores propios**. El curso real dedica a esto dos clases: la primera con el sistema concreto y la
 segunda con el método matricial, que es el que sirve para tres, diez o mil osciladores.
 
-## 1. Las ecuaciones de movimiento · 🟢 NÚCLEO
+## 1. Las ecuaciones de movimiento · Esencial
 
 Dos masas $m$ entre dos paredes, unidas por tres resortes: $k$ a la izquierda, $\kappa$ en el medio (el **acople**) y $k$ a la derecha. Con $x_1$, $x_2$ los
 desplazamientos desde el equilibrio, el resorte del medio se estira $x_2-x_1$:
@@ -56,7 +56,7 @@ plt.tight_layout(); plt.show()
 Líneas punteadas: posiciones de equilibrio; flechas verdes: desplazamientos en un instante. En el modo 1 el resorte del medio (rojo) no cambia de
 largo; en el modo 2 se estira el doble de lo que se mueve cada masa.
 
-## 2. Los modos por simetría · 🟢 NÚCLEO
+## 2. Los modos por simetría · Esencial
 
 Suma y resta las dos ecuaciones:
 
@@ -79,7 +79,7 @@ $$
 Cuatro constantes, que salen de las cuatro condiciones iniciales ($x_1,x_2,\dot x_1,\dot x_2$ en $t=0$). Un **modo normal** es lo que pasa si solo una de las $C$ es distinta
 de cero: todas las coordenadas oscilan con la **misma frecuencia**, en fase o en oposición, con una razón de amplitudes fija (aquí $1:1$ y $1:-1$).
 
-## 3. El método matricial · 🟢 NÚCLEO
+## 3. El método matricial · Esencial
 
 La simetría no siempre se ve. El método general escribe el sistema con matrices:
 
@@ -147,23 +147,23 @@ $$
 Es la misma idea que calcular los coeficientes de Fourier de la cuerda pulsada en la [U08A](u08a-series-fourier.ipynb): proyectar la condición inicial sobre
 los modos.
 
-> 🔗 **Conexión con Álgebra Lineal.** Modos normales = vectores propios; frecuencias al cuadrado = valores propios; determinante secular =
+> **Conexión con Álgebra Lineal.** Modos normales = vectores propios; frecuencias al cuadrado = valores propios; determinante secular =
 > polinomio característico. Como $K$ y $M$ son simétricas (y $M$ es definida positiva), el **teorema espectral** garantiza que los $\omega^2$ son reales y
 > que hay una base de modos ortogonales (con peso $M$). La matriz de corrientes de malla de un circuito resistivo
 > ([U06 de E&M](../em/u06-corriente-circuitos-dc.ipynb)) tiene la misma estructura: simétrica y definida positiva.
 
-> 🔗 **Conexión con Cálculo Vectorial.** $K$ es la **hessiana** de la energía potencial: cerca de un mínimo, $U\approx U_0+\frac12\mathbf x^TK\mathbf x$, que es la
+> **Conexión con Cálculo Vectorial.** $K$ es la **hessiana** de la energía potencial: cerca de un mínimo, $U\approx U_0+\frac12\mathbf x^TK\mathbf x$, que es la
 > aproximación de Taylor de segundo orden de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb). El criterio de la segunda derivada en
 > varias variables (hessiana definida positiva, es decir, valores propios positivos) es la condición de que el equilibrio sea estable y de que todas
 > las $\omega_n^2$ sean positivas. Un valor propio negativo daría una $\omega$ imaginaria: un modo que crece en vez de oscilar.
 
-> 🔗 **Conexión con Mecánica Analítica I.** En la [U03 de Analítica](../analitica/u03-euler-lagrange.ipynb) estas ecuaciones salen de un solo escalar, el
+> **Conexión con Mecánica Analítica I.** En la [U03 de Analítica](../analitica/u03-euler-lagrange.ipynb) estas ecuaciones salen de un solo escalar, el
 > lagrangiano $L=T-U$: cerca de un equilibrio, $T\approx\frac12\dot{\mathbf x}^TM\dot{\mathbf x}$ y $U\approx U_0+\frac12\mathbf x^TK\mathbf x$, y las ecuaciones de Euler-Lagrange dan
 > directamente $M\ddot{\mathbf x}=-K\mathbf x$, sin dibujar una sola fuerza. Allí se obtienen así los péndulos acoplados por un resorte y los modos del péndulo doble.
 > Y la [U06 de Analítica](../analitica/u06-simetrias-noether.ipynb) explica los modos por simetría de la sección 2: el lagrangiano no cambia al intercambiar
 > $x_1\leftrightarrow x_2$, así que los modos son simétricos o antisimétricos.
 
-## 4. Pulsaciones e intercambio de energía · 🟢 NÚCLEO
+## 4. Pulsaciones e intercambio de energía · Esencial
 
 Vuelve al sistema simétrico, suelta la masa 1 desde $x_1=A$ con la masa 2 quieta en $x_2=0$. Entonces $C_1=C_2=\frac A2$:
 
@@ -244,7 +244,7 @@ interact(dibujar_acoplados, acople=FloatSlider(min=0.02, max=1.0, step=0.01, val
 3. Con $x_2(0)=0$ y $\kappa/k=0.02$ la transferencia tarda unos $160$ s; con $\kappa/k=1$ ya no se ven pulsaciones claras: las dos frecuencias están demasiado separadas.
 4. En el panel de energías, $E_1+E_2$ no es exactamente constante: la diferencia está guardada en el resorte del medio (verde).
 
-## 5. Otros sistemas con dos modos · 🔵 PROFUNDIZACIÓN
+## 5. Otros sistemas con dos modos · Para profundizar
 
 - **El péndulo doble** (dos masas iguales colgadas una de la otra): la energía cinética mezcla $\dot\theta_1$ y $\dot\theta_2$, así que aquí la matriz $M$ **no** es diagonal.
   Aun así el método es el mismo: $\det(K-\omega^2M)=0$ da $\omega^2=(2\mp\sqrt2)\frac gL$ (ejercicio 7).
@@ -253,7 +253,7 @@ interact(dibujar_acoplados, acople=FloatSlider(min=0.02, max=1.0, step=0.01, val
 - **Coordenadas normales como cambio de base.** Si $A$ es la matriz cuyas columnas son los modos, el cambio $\mathbf x=A\mathbf q$ diagonaliza a la vez $M$ y $K$, y la
   energía queda como suma de energías de osciladores independientes: $E=\sum_n\frac12\left(\mu_n\dot q_n^2+\mu_n\omega_n^2q_n^2\right)$. Por eso los modos no intercambian energía entre sí.
 
-> 🔗 **Conexión con Mecánica Analítica I (más ejemplos).** Los mismos modos y batidos reaparecen en cuatro unidades de la sección extra: dos masas unidas por un resorte se reducen a una sola con la masa reducida y un modo de "respiración" ([U11](../analitica/u11-fuerza-central.ipynb)); una órbita casi circular son dos osciladores cuya razón de frecuencias decide si la figura de Lissajous se cierra ([U12](../analitica/u12-kepler.ipynb)); el giro del plano del péndulo de Foucault es un batido entre dos modos circulares ([U14](../analitica/u14-sistemas-rotantes.ipynb)); y los ejes principales del tensor de inercia ([U15](../analitica/u15-cuerpo-rigido.ipynb)) salen de la misma diagonalización de una matriz simétrica que da los modos normales.
+> **Conexión con Mecánica Analítica I (más ejemplos).** Los mismos modos y batidos reaparecen en cuatro unidades de la sección extra: dos masas unidas por un resorte se reducen a una sola con la masa reducida y un modo de "respiración" ([U11](../analitica/u11-fuerza-central.ipynb)); una órbita casi circular son dos osciladores cuya razón de frecuencias decide si la figura de Lissajous se cierra ([U12](../analitica/u12-kepler.ipynb)); el giro del plano del péndulo de Foucault es un batido entre dos modos circulares ([U14](../analitica/u14-sistemas-rotantes.ipynb)); y los ejes principales del tensor de inercia ([U15](../analitica/u15-cuerpo-rigido.ipynb)) salen de la misma diagonalización de una matriz simétrica que da los modos normales.
 
 ## Ejercicios
 
@@ -321,7 +321,7 @@ $\omega_2=\sqrt{\frac1L\left(\frac1C+\frac2{C_c}\right)}$. Así funcionan los fi
 
 </details>
 
-**6 ★★ ⏭️** *(repite el ejercicio 1).* Con péndulos de $0.8$ m y $0.3$ kg y un resorte de $0.2$ N/m, ¿cuánto tarda la transferencia?
+**6 ★★ · opcional** *(repite el ejercicio 1).* Con péndulos de $0.8$ m y $0.3$ kg y un resorte de $0.2$ N/m, ¿cuánto tarda la transferencia?
 
 <details>
 <summary>Solución completa</summary>
@@ -389,7 +389,7 @@ Lissajous) nunca se cierra y llena un rectángulo girado $45°$.
 
 </details>
 
-**11 ★★★ (🔵, en Python).** Tres masas iguales entre dos paredes, con cuatro resortes iguales $k$. Usa `eigh` para hallar las frecuencias y los modos. Compara
+**11 ★★★ (para profundizar, en Python).** Tres masas iguales entre dos paredes, con cuatro resortes iguales $k$. Usa `eigh` para hallar las frecuencias y los modos. Compara
 con la fórmula $\omega_n=2\sqrt{k/m}\,\sin\frac{n\pi}{8}$, que se deduce en la [U05](u05-n-osciladores.ipynb).
 
 <details>
@@ -455,35 +455,35 @@ $\omega=0.765,\ 1.414,\ 1.848\,\sqrt{k/m}$, igual a la fórmula. Modos: $(1,\sqr
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Modo normal</summary>
+<summary>Modo normal</summary>
 
 Todo oscila con una sola frecuencia, en fase o en oposición, con razón de amplitudes fija. Movimiento general = suma de modos.
 
 </details>
 
 <details>
-<summary>🃏 Sistema simétrico</summary>
+<summary>Sistema simétrico</summary>
 
 $k$-$\kappa$-$k$: $\omega_1=\sqrt{k/m}$ con $(1,1)$; $\omega_2=\sqrt{(k+2\kappa)/m}$ con $(1,-1)$. Coordenadas normales $q_{1,2}=\frac{x_1\pm x_2}2$.
 
 </details>
 
 <details>
-<summary>🃏 Método matricial</summary>
+<summary>Método matricial</summary>
 
 $M\ddot{\mathbf x}=-K\mathbf x$; $\mathbf x=\mathbf a\cos\omega t$ → $(K-\omega^2M)\mathbf a=0$ → $\det(K-\omega^2M)=0$. En Python: `eigh(K, M)`.
 
 </details>
 
 <details>
-<summary>🃏 Condiciones iniciales</summary>
+<summary>Condiciones iniciales</summary>
 
 $\mathbf x(0)=\sum C_n\mathbf a_n$; $C_n=\frac{\mathbf a_n^TM\mathbf x(0)}{\mathbf a_n^TM\mathbf a_n}$ (ortogonalidad con peso $M$).
 
 </details>
 
 <details>
-<summary>🃏 Pulsaciones</summary>
+<summary>Pulsaciones</summary>
 
 $x_1=A\cos\frac{\Delta\omega t}{2}\cos\bar\omega t$, $x_2=A\sin\frac{\Delta\omega t}{2}\sin\bar\omega t$. Transferencia completa en $\pi/\Delta\omega$; acople débil: $\Delta\omega\approx\omega_1\kappa/k$.
 
@@ -496,5 +496,5 @@ $x_1=A\cos\frac{\Delta\omega t}{2}\cos\bar\omega t$, $x_2=A\sin\frac{\Delta\omeg
 - **Marsden-Tromba**: en el capítulo de máximos y mínimos, el **criterio de la segunda derivada** con la hessiana (la matriz $K$ de esta unidad).
 - **Kleppner-Kolenkow**: en el capítulo del **oscilador armónico**, los osciladores acoplados y los modos normales.
 - **Alonso-Finn**, vol. 1: en el capítulo de **movimiento oscilatorio**, la sección de osciladores acoplados.
-- Lecturas estándar que no tienes: French, *Vibraciones y ondas*, el capítulo de osciladores acoplados y modos normales; Crawford, *Ondas*, el
+- Otras lecturas estándar: French, *Vibraciones y ondas*, el capítulo de osciladores acoplados y modos normales; Crawford, *Ondas*, el
   capítulo de sistemas con dos grados de libertad.

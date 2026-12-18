@@ -5,7 +5,7 @@
 derivada total dan las mismas ecuaciones, enunciar y usar el teorema de Noether para traslaciones, rotaciones y simetrías mixtas, y obtener la
 conservación de la función energía $h$ de un lagrangiano que no depende del tiempo.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 ¿Por qué se conserva el momento lineal? Newton diría: por la tercera ley. Lagrange y Noether dan otra respuesta, más profunda: porque **el espacio es
 igual en todas partes**. Si mover todo el sistema un poco no cambia el lagrangiano, hay una cantidad que no cambia en el tiempo. Cada simetría continua
@@ -21,7 +21,7 @@ da una ley de conservación:
 La versión más simple ya se vio: si $L$ no tiene una coordenada, su momento se conserva. El teorema de Noether generaliza eso a simetrías que no
 coinciden con ninguna coordenada, y dice cómo construir la cantidad conservada.
 
-## 1. Coordenadas cíclicas · 🟢 NÚCLEO
+## 1. Coordenadas cíclicas · Esencial
 
 Si $\frac{\partial L}{\partial q_k}=0$, la ecuación de $q_k$ es $\frac{d}{dt}\frac{\partial L}{\partial\dot q_k}=0$: el **momento conjugado** $p_k=\frac{\partial L}{\partial\dot q_k}$ se conserva. Ejemplos de las unidades anteriores:
 
@@ -37,7 +37,7 @@ Que una coordenada sea cíclica depende de **las coordenadas que uno elija**. En
 conviene escoger coordenadas que se adapten a la simetría: el sistema se reduce, porque cada momento conservado es un número fijo y la coordenada
 cíclica sale de una integral al final. Con $p_\varphi=\ell_z$ fijo, la fuerza central queda como un problema de una sola variable, $r$ ([U11](u11-fuerza-central.ipynb)).
 
-## 2. Lagrangianos equivalentes e invariancia gauge · 🟢 NÚCLEO
+## 2. Lagrangianos equivalentes e invariancia gauge · Esencial
 
 Si $F(q,t)$ es cualquier función de las coordenadas y el tiempo, los lagrangianos $L$ y
 
@@ -56,7 +56,7 @@ Tres apariciones de esta libertad:
 - **Multiplicar $L$ por una constante** tampoco cambia las ecuaciones. Juntas, estas dos libertades dicen que $L$ no es una cantidad física medible, a
   diferencia de la energía: es una herramienta.
 
-## 3. El teorema de Noether · 🟢 NÚCLEO
+## 3. El teorema de Noether · Esencial
 
 Considera una familia de transformaciones de las coordenadas que depende de un parámetro $\varepsilon$, con
 
@@ -105,7 +105,7 @@ $$
 una mezcla de momento angular y lineal que ninguna coordenada cíclica habría mostrado. (Con las coordenadas $u=\varphi-z/c$ y $z$, la nueva $z$ sí sería cíclica:
 Noether ahorra encontrar esas coordenadas.)
 
-## 4. Energía: la simetría en el tiempo · 🟢 NÚCLEO
+## 4. Energía: la simetría en el tiempo · Esencial
 
 Para el tiempo no hay una coordenada que desplazar, pero sí una cuenta directa. Define la **función energía**
 
@@ -128,7 +128,7 @@ el teorema de Euler de las funciones homogéneas da $\sum\dot q_j\frac{\partial 
 
 La relación general entre $h$ y $E$, con $T=T_2+T_1+T_0$, se estudia en la [U09](u09-hamilton-legendre.ipynb), donde $h$ se vuelve el **hamiltoniano**.
 
-## 5. Simulación: romper una simetría · 🟢 NÚCLEO
+## 5. Simulación: romper una simetría · Esencial
 
 Un oscilador en el plano con $V=\frac12\,k(t)\left(x^2+(1+\varepsilon)\,y^2\right)$, con $k(t)=1+\delta\sin(1.3\,t)$ (en unidades con $m=1$ y $\omega_0=1$). Hay dos simetrías que se pueden romper por separado:
 
@@ -177,19 +177,19 @@ interact(dibujar_simetrias, eps=FloatSlider(min=0, max=0.6, step=0.01, value=0.3
 2. Con $\varepsilon=0.3$ y $\delta=0$, la energía sigue en $1$ pero $L_z$ oscila y **cambia de signo**: la órbita pasa de girar en un sentido a girar en el otro.
 3. Con $\varepsilon=0$ y $\delta=0.3$, al revés: $E$ cambia y $L_z$ sigue clavado en $1$. Las dos leyes de conservación son independientes, como sus simetrías.
 
-## 6. Simetrías discretas · 🟢 NÚCLEO
+## 6. Simetrías discretas · Esencial
 
 No todas las simetrías son continuas. Si $L$ no cambia al intercambiar dos coordenadas o al cambiar $x$ por $-x$, no hay ningún $\varepsilon$ pequeño y Noether no
 aplica: no aparece una cantidad conservada nueva. Pero la simetría sigue sirviendo, porque **clasifica** las soluciones: si el sistema empieza simétrico,
 sigue simétrico, y los modos de oscilación son simétricos o antisimétricos.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** En la sección 2 de la [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb), los modos de dos osciladores
+> **Conexión con Oscilaciones y Ondas.** En la sección 2 de la [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb), los modos de dos osciladores
 > iguales salieron sumando y restando las ecuaciones: eso es usar la simetría de intercambio $x_1\leftrightarrow x_2$ del lagrangiano. El modo en fase es
 > simétrico y el modo en oposición, antisimétrico. En la cadena de $N$ masas de la [U05 de Oscilaciones](../oscilaciones/u05-n-osciladores.ipynb), lejos de las paredes
 > cada masa ve lo mismo que su vecina. Si la cadena se cierra en un anillo, correr todo un sitio deja $L$ igual, y los modos son $e^{ij\theta}$, que esa traslación
 > solo multiplica por $e^{i\theta}$; las paredes combinan $e^{ij\theta}$ y $e^{-ij\theta}$ en los senos muestreados de esa unidad.
 
-## 7. Noether con derivada total: el centro de masa · 🔵 PROFUNDIZACIÓN
+## 7. Noether con derivada total: el centro de masa · Para profundizar
 
 Un cambio galileano, $x_i\to x_i+\varepsilon t$ (todas las partículas reciben la misma velocidad extra $\varepsilon$), no deja $L$ igual: $T$ cambia en $\varepsilon\sum_im_i\dot x_i=\varepsilon\frac{d}{dt}\sum_im_ix_i$.
 Es una derivada total, con $F=\sum_im_ix_i=MX$. Con $K_i=t$:
@@ -256,7 +256,7 @@ término $T_0=\frac12mR^2\omega^2\sin^2\theta$ que no es cuadrático en $\dot\th
 
 </details>
 
-**6 ★★ ⏭️** *(energía en un caso conocido).* En la Atwood con polea de masa de la [U03](u03-euler-lagrange.ipynb), usa la conservación de $h=E$ para hallar la rapidez después de que
+**6 ★★ · opcional** *(energía en un caso conocido).* En la Atwood con polea de masa de la [U03](u03-euler-lagrange.ipynb), usa la conservación de $h=E$ para hallar la rapidez después de que
 $m_1$ baja una distancia $d$ desde el reposo.
 
 <details>
@@ -367,35 +367,35 @@ uniforme); lo que no lo es es la elección del gauge simétrico, que tiene un or
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Coordenada cíclica</summary>
+<summary>Coordenada cíclica</summary>
 
 $\partial L/\partial q_k=0\Rightarrow p_k$ constante. Depende de las coordenadas: elige las que respeten la simetría (polares para fuerza central).
 
 </details>
 
 <details>
-<summary>🃏 Lagrangianos equivalentes</summary>
+<summary>Lagrangianos equivalentes</summary>
 
 $L$ y $L+\frac{dF(q,t)}{dt}$ dan las mismas ecuaciones. Ejemplos: gauge ($q\,d\chi/dt$), cambio galileano.
 
 </details>
 
 <details>
-<summary>🃏 Teorema de Noether</summary>
+<summary>Teorema de Noether</summary>
 
 $q_j\to q_j+\varepsilon K_j$ deja $L$ igual (o cambia en $\varepsilon\,dF/dt$) $\Rightarrow I=\sum p_jK_j\,(-F)$ se conserva. Traslación → $P$; rotación → $L_z$; hélice → $p_\varphi+cp_z$.
 
 </details>
 
 <details>
-<summary>🃏 Función energía</summary>
+<summary>Función energía</summary>
 
 $h=\sum\dot q_jp_j-L$, $\frac{dh}{dt}=-\frac{\partial L}{\partial t}$. Si $T$ es cuadrática y $V=V(q)$: $h=T+V$. Aro que gira: $h=T_2-T_0+V\neq E$.
 
 </details>
 
 <details>
-<summary>🃏 Simetrías discretas</summary>
+<summary>Simetrías discretas</summary>
 
 Intercambio, paridad, traslación de un sitio: no dan cantidades conservadas nuevas, pero clasifican soluciones (modos simétricos y antisimétricos, modos
 sinusoidales de una cadena).
@@ -404,8 +404,8 @@ sinusoidales de una cadena).
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el segundo capítulo, en las secciones de **teoremas de conservación y propiedades de simetría** y de la **función energía**; el
+- **Goldstein**: el segundo capítulo, en las secciones de **teoremas de conservación y propiedades de simetría** y de la **función energía**; el
   teorema de Noether en su forma general está en el capítulo de sistemas continuos.
 - **Kleppner-Kolenkow**: los capítulos de momento lineal y angular, para ver cómo se obtienen las mismas leyes con la tercera ley de Newton.
-- Lecturas estándar que no tienes: Landau y Lifshitz, *Mecánica*, el capítulo de las leyes de conservación, que las deduce todas de la homogeneidad e
+- Otras lecturas estándar: Landau y Lifshitz, *Mecánica*, el capítulo de las leyes de conservación, que las deduce todas de la homogeneidad e
   isotropía del espacio y del tiempo; Hand y Finch, el capítulo de simetrías.

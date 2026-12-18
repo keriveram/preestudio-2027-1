@@ -5,7 +5,7 @@
 **Al terminar podrás:** explicar qué es la polarización de un material aislante, usar la constante dieléctrica
 para calcular capacitancias y campos en medios, y aplicar la ley de Gauss para $\mathbf D$ con cargas libres.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En un **aislante** (vidrio, plástico, aceite, agua pura) las cargas no pueden viajar por el material, pero sí
 pueden **desplazarse un poquito** dentro de cada molécula. En un campo externo, cada átomo se estira un poco
@@ -23,7 +23,7 @@ $$
 Por eso todos los condensadores reales tienen un dieléctrico adentro: más capacitancia en menos espacio, y además
 el dieléctrico aguanta campos más fuertes que el aire antes de "romperse".
 
-## 1. Polarización · 🟢 NÚCLEO
+## 1. Polarización · Esencial
 
 La **polarización** $\mathbf P$ es el momento dipolar por unidad de volumen (unidades: C/m²). En la mayoría de los
 materiales, con campos no muy grandes, es proporcional al campo (**dieléctrico lineal**):
@@ -52,7 +52,7 @@ La **rigidez dieléctrica** es el campo máximo antes de que el material se ioni
 tiene $\kappa$ enorme porque sus moléculas son dipolos permanentes que se orientan; por eso disuelve tan bien la sal:
 la fuerza entre $\mathrm{Na^+}$ y $\mathrm{Cl^-}$ dentro del agua es 80 veces menor.
 
-## 2. Dieléctricos en condensadores · 🟢 NÚCLEO
+## 2. Dieléctricos en condensadores · Esencial
 
 Hay que distinguir dos casos, igual que en la U04:
 
@@ -78,12 +78,12 @@ $$
 Con $t=d$: $C=\kappa\varepsilon_0A/d$ ✓. Con $\kappa\to\infty$ (como un metal): $C=\frac{\varepsilon_0A}{d-t}$, como si las placas se acercaran $t$.
 Si en cambio el dieléctrico llena una fracción del **área** (franja de lado a lado), es un **paralelo**.
 
-> 🧪 **Esto lo mediste en el Lab 12 (dieléctricos).** Con papel, acrílico y vidrio entre las placas la capacitancia subió, en
-> el orden vidrio > acrílico > papel, como pide $C=\kappa C_0$. Pero las $\kappa$ que calculaste salieron **menores** que las de
+> **En el laboratorio, práctica 12 (dieléctricos).** Con papel, acrílico y vidrio entre las placas la capacitancia subió, en
+> el orden vidrio > acrílico > papel, como pide $C=\kappa C_0$. Pero las $\kappa$ calculadas salieron **menores** que las de
 > tabla. La razón más probable: entre la lámina y las placas quedaban capas de aire, y aire más dieléctrico son dos
 > condensadores en serie. El ejercicio 9 calcula cuánto baja la $\kappa$ aparente.
 
-## 3. El campo D y la ley de Gauss en medios · 🟢 NÚCLEO
+## 3. El campo D y la ley de Gauss en medios · Esencial
 
 La ley de Gauss sigue siendo $\oint\mathbf E\cdot d\mathbf a=Q_{\text{enc}}/\varepsilon_0$, pero ahora $Q_{\text{enc}}$ incluye las cargas ligadas, que no se
 conocen de antemano. El truco es definir el **desplazamiento eléctrico**
@@ -106,7 +106,7 @@ $E=\frac{q}{4\pi\kappa\varepsilon_0r^2}$. **Todas las fórmulas del vacío valen
 El coaxial de la U04 relleno de polietileno ($\kappa=2.3$): $C/L=2.3\cdot46\approx106$ pF/m, cerca de los $100$ pF/m que trae
 la hoja de datos del RG-58.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Las cargas ligadas dentro del material son $\rho_b=-\nabla\cdot\mathbf P$: donde los
+> **Conexión con Cálculo Vectorial.** Las cargas ligadas dentro del material son $\rho_b=-\nabla\cdot\mathbf P$: donde los
 > dipolos "divergen" (salen más cabezas que colas) queda carga negativa. Con el teorema de la divergencia de la
 > [U10 de Vectorial](../vectorial/u10-stokes-gauss.ipynb), la carga ligada total de un trozo neutro es cero, como debe ser.
 > El repaso intuitivo está en el [kit K2](kit2-divergencia.ipynb).
@@ -161,7 +161,7 @@ interact(dibujar_lamina, kappa=FloatSlider(min=1, max=10, step=0.5, value=4.0, d
    mal fabricado con una burbuja de aire, el campo se concentra en la burbuja y es ahí donde salta la chispa.
 3. Conectado: al aumentar $\kappa$ o $t$, la energía crece. Aislado: decrece. (Ejercicio 6.)
 
-## 4. Cargas ligadas y energía · 🔵 PROFUNDIZACIÓN
+## 4. Cargas ligadas y energía · Para profundizar
 
 En general, un material polarizado con $\mathbf P(\mathbf r)$ produce exactamente el mismo campo que dos distribuciones de
 carga:
@@ -199,7 +199,7 @@ máximo.
 
 </details>
 
-**3 ★ ⏭️** *(repite el Ejemplo 1).* Un condensador de $50$ pF a $200$ V se desconecta y se llena con un dieléctrico de
+**3 ★ · opcional** *(repite el Ejemplo 1).* Un condensador de $50$ pF a $200$ V se desconecta y se llena con un dieléctrico de
 $\kappa=4$. Halla $C$, $Q$, $\Delta V$ y $U$ antes y después.
 
 <details>
@@ -269,7 +269,7 @@ los cables de alta tensión.
 
 </details>
 
-**8 ★★★ ⏭️.** En la lámina de la simulación, halla $\sigma_b$ en función de la densidad libre $\sigma$ y comprueba con
+**8 ★★★ · opcional.** En la lámina de la simulación, halla $\sigma_b$ en función de la densidad libre $\sigma$ y comprueba con
 Gauss para $\mathbf E$ (contando cargas libres y ligadas) que el campo dentro de la lámina es $\sigma/(\kappa\varepsilon_0)$.
 
 <details>
@@ -280,7 +280,7 @@ pastillas con una tapa en el metal y la otra en la lámina: $EA=\frac{(\sigma-\s
 
 </details>
 
-**9 ★★ (Lab 12).** Unas placas separadas $d=2.0$ mm tienen entre ellas una lámina de espesor $t=1.8$ mm y $\kappa=4.0$; el resto
+**9 ★★ (práctica 12).** Unas placas separadas $d=2.0$ mm tienen entre ellas una lámina de espesor $t=1.8$ mm y $\kappa=4.0$; el resto
 es aire. (a) Muestra que $C=\frac{\varepsilon_0A}{(d-t)+t/\kappa}$. (b) Si alguien supone que la lámina llena todo el espacio, ¿qué $\kappa$
 aparente $C/C_0$ mide? ($C_0$ es la capacitancia con aire a la misma separación.) (c) Con $d$ fijo, ¿qué espesor de aire basta
 para que la $\kappa$ aparente sea la mitad de la real?
@@ -344,35 +344,35 @@ $\kappa$ aparente quede en la mitad. Por eso el contacto entre la lámina y las 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Qué hace un dieléctrico</summary>
+<summary>Qué hace un dieléctrico</summary>
 
 Se polariza ($\mathbf P$, dipolos por volumen); las cargas ligadas de las caras reducen $E$ en $\kappa$; $C=\kappa C_0$.
 
 </details>
 
 <details>
-<summary>🃏 Lineal</summary>
+<summary>Lineal</summary>
 
 $\mathbf P=\varepsilon_0\chi_e\mathbf E$, $\kappa=1+\chi_e$, $\varepsilon=\kappa\varepsilon_0$, $\mathbf D=\varepsilon_0\mathbf E+\mathbf P=\varepsilon\mathbf E$.
 
 </details>
 
 <details>
-<summary>🃏 Gauss en medios</summary>
+<summary>Gauss en medios</summary>
 
 $\oint\mathbf D\cdot d\mathbf a=Q_{\text{libre}}$, $\nabla\cdot\mathbf D=\rho_{\text{libre}}$. Si el medio llena todo: $\varepsilon_0\to\varepsilon$ en las fórmulas.
 
 </details>
 
 <details>
-<summary>🃏 Q fijo vs ΔV fijo</summary>
+<summary>Q fijo vs ΔV fijo</summary>
 
 Aislado: $E$, $\Delta V$ y $U$ bajan en $\kappa$. Conectado: $Q$ y $U$ suben en $\kappa$; $E$ igual.
 
 </details>
 
 <details>
-<summary>🃏 Cargas ligadas</summary>
+<summary>Cargas ligadas</summary>
 
 $\sigma_b=\mathbf P\cdot\hat{\mathbf n}$, $\rho_b=-\nabla\cdot\mathbf P$. Energía $u=\frac12\mathbf D\cdot\mathbf E$.
 
@@ -382,5 +382,5 @@ $\sigma_b=\mathbf P\cdot\hat{\mathbf n}$, $\rho_b=-\nabla\cdot\mathbf P$. Energ�
 
 - **Alonso-Finn**, vol. II: en el capítulo de **campos eléctricos estáticos**, la **polarización de la materia**,
   el **desplazamiento eléctrico** y la **susceptibilidad y permitividad**.
-- Lecturas estándar que no tienes: Purcell, el capítulo de campos eléctricos en la materia; Griffiths, el
+- Otras lecturas estándar: Purcell, el capítulo de campos eléctricos en la materia; Griffiths, el
   capítulo de campos eléctricos en la materia (polarización, cargas ligadas, $\mathbf D$).

@@ -1,6 +1,6 @@
 # Configuración del Jupyter Book (versión 1.x)
 title: "Preestudio 2027-1 · Física UNAL"
-author: "Preestudio autónomo"
+author: "Los autores del proyecto"
 copyright: "2026"
 logo: ""
 only_build_toc_files: true
@@ -25,7 +25,7 @@ html:
   use_edit_page_button: false
   home_page_in_navbar: false
   extra_footer: |
-    <p>Material de estudio original para preparar el semestre 2027-1. Los quices se califican solos en el navegador. Con «▶ Abrir interactivo aquí» cada cuaderno corre en tu navegador (JupyterLite, sin instalar nada; la primera carga tarda un poco); «Abrir en Colab» queda como alternativa.</p>
+    <p>Material de estudio original para materias de Física. Los quices se califican en el navegador. Con «Abrir interactivo aquí» cada cuaderno corre en el navegador (JupyterLite, sin instalar nada; la primera carga tarda un poco); «Abrir en Colab» queda como alternativa. Código bajo licencia MIT; textos, cuadernos y figuras bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.</p>
 
 parse:
   myst_enable_extensions:

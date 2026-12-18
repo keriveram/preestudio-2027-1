@@ -1,6 +1,6 @@
 # Referencias · Oscilaciones y Ondas
 
-Solo libros que tienes, más las lecturas estándar del curso que conviene conocer de nombre. Las secciones se nombran
+Libros de uso común en estos cursos, más las lecturas estándar del curso que conviene conocer de nombre. Las secciones se nombran
 por su tema (los números cambian entre ediciones y traducciones).
 
 ## La base del temario
@@ -11,12 +11,12 @@ por su tema (los números cambian entre ediciones y traducciones).
 
 ## Cómo usar cada libro
 
-- **Alonso-Finn, *Física*, vol. I y II.** El texto principal de los que tienes. El vol. I cubre las unidades P2-U05
+- **Alonso-Finn, *Física*, vol. I y II.** El texto principal de esta lista. El vol. I cubre las unidades P2-U05
   en el capítulo de **movimiento oscilatorio** (MAS, péndulos, amortiguamiento, forzamiento, osciladores acoplados,
   análisis de Fourier del movimiento periódico). El vol. II cubre U06-U10 en los capítulos de **movimiento
   ondulatorio**, **ondas electromagnéticas**, **interferencia** y **difracción**. Úsalo como **libro de lectura**.
 - **Kleppner-Kolenkow** y **French** (*Newtonian Mechanics*). El capítulo del **oscilador armónico** de K&K es la
-  mejor lectura que tienes para U01-U02 (amortiguado, forzado, $Q$) y trae los acoplados de U03. French, en
+  mejor lectura de esta lista para U01-U02 (amortiguado, forzado, $Q$) y trae los acoplados de U03. French, en
   **movimiento armónico simple**, da la energía del MAS y el péndulo.
 - **Apostol, *Calculus*, vol. 1 y 2.** El vol. 1 para los números complejos (P1) y las ecuaciones lineales de segundo
   orden (P2). El vol. 2 para **valores y vectores propios**, **operadores simétricos** y **sistemas de ecuaciones
@@ -27,7 +27,7 @@ por su tema (los números cambian entre ediciones y traducciones).
   parciales de la ecuación de onda.
 - **Documentación de NumPy y SciPy** (`numpy.fft`, `scipy.special`, `scipy.optimize`). Para entender las
   simulaciones de U08B y U09 y reusarlas en tus propios cálculos.
-- **Lecturas estándar que no tienes:** Crawford (*Ondas*, Berkeley vol. 3) y French (*Vibraciones y ondas*) son los
+- **Otras lecturas estándar:** Crawford (*Ondas*, Berkeley vol. 3) y French (*Vibraciones y ondas*) son los
   dos libros clásicos de este curso, y las notas de la profesora Guerrero siguen su estilo. Para U10, Hecht
   (*Óptica*) en polarización, interferencia y coherencia, y Griffiths (*Introducción a la electrodinámica*) en ondas
   electromagnéticas, conductores y guías. Si los consigues en la biblioteca de la U, Crawford es el que más se parece
@@ -63,3 +63,9 @@ por su tema (los números cambian entre ediciones y traducciones).
   de Fourier, la sección de integrales trigonométricas de Stewart sirve de entrenamiento.
 - **Interferencia (U10).** En Alonso-Finn vol. II, los problemas de dos rendijas y de redes son "tipo parcial". Dibuja
   siempre la diferencia de camino antes de escribir la fase.
+
+## Sobre los ejercicios
+
+Los ejercicios marcados *tipo parcial* imitan el estilo de los bancos de ejercicios y parciales
+que circulan en los cursos de la UNAL (qué se pregunta y con qué dificultad), con enunciados
+escritos para estos cuadernos. No son copias de exámenes reales.

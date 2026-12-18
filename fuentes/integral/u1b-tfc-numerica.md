@@ -5,7 +5,7 @@
 funciones definidas por integrales, distinguir desplazamiento de distancia, calcular valores
 promedio y aproximar integrales con las reglas del trapecio y de Simpson (con cota del error).
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Un tanque se llena con un caudal $f(t)$ (litros por minuto) que cambia con el tiempo. Llama
 $A(x)$ al volumen que entró entre $t=a$ y $t=x$: es el área bajo $f$ hasta $x$. ¿Qué tan rápido
@@ -23,7 +23,7 @@ la idea más útil de todo el cálculo.
 Y cuando no hay primitiva con fórmula (como la de $e^{-x^2}$), se usan **métodos numéricos**:
 trapecios o parábolas en lugar de rectángulos.
 
-## 1. La integral definida y sus propiedades · 🟢 NÚCLEO
+## 1. La integral definida y sus propiedades · Esencial
 
 Para $f$ integrable en $[a,b]$,
 
@@ -49,7 +49,7 @@ $\int_{-1}^{2}x\,dx$: un triángulo bajo el eje (área $\frac12$) y otro encima 
 resultado es $2-\frac12=\frac32$.
 $\int_0^3\sqrt{9-x^2}\,dx$: es un cuarto del círculo de radio 3, así que vale $\frac{9\pi}{4}$.
 
-## 2. Valor promedio y teorema del valor medio · 🟢 NÚCLEO
+## 2. Valor promedio y teorema del valor medio · Esencial
 
 El **valor promedio** de $f$ en $[a,b]$ es
 
@@ -66,12 +66,12 @@ El promedio de $\sin x$ en $[0,\pi]$ es $\frac1\pi\int_0^\pi\sin x\,dx=\frac{2}{
 En física: la velocidad promedio $\frac{1}{t_2-t_1}\int_{t_1}^{t_2}v\,dt=\frac{\Delta x}{\Delta t}$
 coincide con la definición de Mecánica.
 
-> 🔗 **Conexión con Probabilidad.** Si $X$ es una variable aleatoria con densidad $f$, la
+> **Conexión con Probabilidad.** Si $X$ es una variable aleatoria con densidad $f$, la
 > probabilidad de que caiga en $[a,b]$ es un área, $P(a\le X\le b)=\int_a^bf(x)\,dx$, y la media
 > es un "promedio ponderado" $E[X]=\int x\,f(x)\,dx$. Lo verás en la
 > [U05 de Probabilidad](../probabilidad/u05-variables-aleatorias.ipynb).
 
-## 3. El teorema fundamental del cálculo · 🟢 NÚCLEO
+## 3. El teorema fundamental del cálculo · Esencial
 
 Sea $f$ continua en $[a,b]$.
 
@@ -158,7 +158,7 @@ interact(dibujar_acumulacion, x=FloatSlider(min=0.05, max=7.0, step=0.05, value=
 Fíjate en que $A$ **decrece** cuando $x$ pasa por la zona donde $f<0$ (entre $\frac{7\pi}{6}$ y
 $\frac{11\pi}{6}$): el área con signo resta.
 
-## 4. Integración numérica: trapecio y Simpson · 🟢 NÚCLEO
+## 4. Integración numérica: trapecio y Simpson · Esencial
 
 Muchas integrales no tienen primitiva elemental ($e^{-x^2}$, $\frac{\sin x}{x}$,
 $\sqrt{1+x^4}$…) y en el laboratorio la función es una tabla de datos. Con $n$ subintervalos de
@@ -278,13 +278,13 @@ for th in [5, 10, 30, 60, 90, 120, 170]:
 
 A 10° el error de la aproximación de ángulos pequeños es del 0.2 %; a 60°, del 7 %.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** El péndulo es el primer oscilador de la
+> **Conexión con Oscilaciones y Ondas.** El péndulo es el primer oscilador de la
 > [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb). Allí se usa
 > $\sin\theta\approx\theta$; esta integral (calculada con Simpson) dice cuándo esa aproximación
 > deja de servir. La integración numérica también resuelve ecuaciones de movimiento que no
 > tienen solución con fórmula.
 
-## 5. Por qué funciona el teorema fundamental · 🔵 PROFUNDIZACIÓN
+## 5. Por qué funciona el teorema fundamental · Para profundizar
 
 Con $A(x)=\int_a^xf$, por aditividad $A(x+h)-A(x)=\int_x^{x+h}f$. Por el teorema del valor medio
 para integrales, esa integral vale $f(c_h)\,h$ para algún $c_h$ entre $x$ y $x+h$. Entonces
@@ -319,7 +319,7 @@ $\big[x^2+2\sqrt x\big]_1^4=(16+4)-(1+2)=17$.
 
 </details>
 
-**2 ★ ⏭️** *(salta si hiciste el 1).* Calcula $\displaystyle\int_0^{\pi/4}\sec^2x\,dx$.
+**2 ★ · opcional** *(salta si hiciste el 1).* Calcula $\displaystyle\int_0^{\pi/4}\sec^2x\,dx$.
 
 <details>
 <summary>Solución completa</summary>
@@ -441,7 +441,7 @@ largo**.
 
 </details>
 
-**9 ★★.** *(Tipo banco.)* (a) Halla todos los $a>0$ tales que $\int_0^a\left(x^2-2x\right)dx=0$, e
+**9 ★★.** *(Tipo parcial.)* (a) Halla todos los $a>0$ tales que $\int_0^a\left(x^2-2x\right)dx=0$, e
 interpreta el resultado con áreas. (b) Sin buscar primitivas, calcula
 $\displaystyle\int_{-2}^{2}\left(\sqrt{4-x^2}+x^3\cos x\right)dx$.
 
@@ -463,7 +463,7 @@ intervalo simétrico: $0$. Total $2\pi$.
 
 </details>
 
-**10 ★★★.** *(Tipo banco: TFC con una función definida por una integral.)* Halla una función
+**10 ★★★.** *(Tipo parcial: TFC con una función definida por una integral.)* Halla una función
 continua $f$ y una constante $c>0$ tales que, para todo $x>0$,
 
 $$
@@ -537,35 +537,35 @@ $6=2\sqrt c$, y $c=9$. Comprobación: $\int_9^x t^{-1/2}\,dt=2\sqrt x-6$ ✓.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 TFC, parte 1</summary>
+<summary>TFC, parte 1</summary>
 
 $\frac{d}{dx}\int_a^{x}f(t)\,dt=f(x)$, y con cadena $\frac{d}{dx}\int_a^{g(x)}f=f(g(x))\,g'(x)$.
 
 </details>
 
 <details>
-<summary>🃏 TFC, parte 2</summary>
+<summary>TFC, parte 2</summary>
 
 $\int_a^bf(x)\,dx=F(b)-F(a)$ para cualquier primitiva $F$ ($f$ continua en $[a,b]$).
 
 </details>
 
 <details>
-<summary>🃏 Valor promedio</summary>
+<summary>Valor promedio</summary>
 
 $f_{\text{prom}}=\frac{1}{b-a}\int_a^bf$, y si $f$ es continua existe $c$ con $f(c)=f_{\text{prom}}$.
 
 </details>
 
 <details>
-<summary>🃏 Desplazamiento y distancia</summary>
+<summary>Desplazamiento y distancia</summary>
 
 Desplazamiento $=\int v\,dt$; distancia $=\int|v|\,dt$.
 
 </details>
 
 <details>
-<summary>🃏 Trapecio y Simpson</summary>
+<summary>Trapecio y Simpson</summary>
 
 $T_n=\frac h2[f_0+2f_1+\dots+2f_{n-1}+f_n]$, error $\propto h^2$.
 $S_n=\frac h3[f_0+4f_1+2f_2+\dots+4f_{n-1}+f_n]$ ($n$ par), error $\propto h^4$.

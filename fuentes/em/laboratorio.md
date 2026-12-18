@@ -1,15 +1,15 @@
-# Lo que hicimos en el lab, explicado
+# Doce prácticas de laboratorio de E&M, explicadas
 
-**Tiempo estimado:** 1.5 h · **Para quién:** si hiciste Mediciones Electromagnéticas, esta página recorre tus 12 prácticas y
-dice qué física había detrás de cada una. Si no la hiciste, sirve igual: cada práctica es un experimento clásico de E&M.
+**Tiempo estimado:** 1.5 h · **Para quién:** esta página recorre las 12 prácticas de un curso típico de Mediciones
+Electromagnéticas y dice qué física hay detrás de cada una. Si no tomaste ese curso, sirve igual: cada práctica es un experimento clásico de E&M.
 **Al terminar podrás:** explicar en dos frases qué midió cada práctica y por qué salió como salió, reconocer cuándo una
 desviación es sistemática y no ruido, y ver los hilos que unen las prácticas entre sí y con el curso.
 
-Los números son los que reportó el grupo en sus informes. Cada práctica tiene cuatro partes: la **idea física**, el
+Los números son los que reportó un grupo de estudiantes en sus informes y se usan como datos de ejemplo. Cada práctica tiene cuatro partes: la **idea física**, el
 **montaje** en una frase, el **resultado** y la **lección de medición**, que es lo que la práctica enseña sobre medir y que
-sirve para el siguiente laboratorio. El enlace al final de cada una lleva a la unidad donde está la teoría y el recuadro 🧪.
+sirve para el siguiente laboratorio. El enlace al final de cada una lleva a la unidad donde está la teoría y el recuadro «En el laboratorio».
 
-## Electrostática: Prácticas 1 a 3 · 🟢 NÚCLEO
+## Electrostática: Prácticas 1 a 3 · Esencial
 
 ### Práctica 1. Fenómenos electrostáticos
 
@@ -43,7 +43,7 @@ sirve para el siguiente laboratorio. El enlace al final de cada una lleva a la u
 - **Lección de medición:** dos métodos independientes que coinciden son la mejor prueba de que ambos funcionan. Ver
   [U03](u03-potencial.ipynb) y el blindaje en la [U04](u04-conductores-capacitancia.ipynb).
 
-## Circuitos de corriente continua: Prácticas 4 a 7 · 🟢 NÚCLEO
+## Circuitos de corriente continua: Prácticas 4 a 7 · Esencial
 
 ### Práctica 4. Caracterización de elementos de circuito
 
@@ -92,15 +92,15 @@ sirve para el siguiente laboratorio. El enlace al final de cada una lleva a la u
   [U06](u06-corriente-circuitos-dc.ipynb), ejercicio 9, y la media ponderada en
   [Probabilidad U08](../probabilidad/u08-estimacion-intervalos.ipynb).
 
-## Magnetismo: Prácticas 8 y 9 · 🟢 NÚCLEO
+## Magnetismo: Prácticas 8 y 9 · Esencial
 
 ### Práctica 8. Campo magnético terrestre con el celular
 
 - **Idea física:** el campo magnético es un vector con tres componentes; su inclinación depende de la latitud magnética.
-- **Montaje:** el magnetómetro del celular durante 24 h en una casa de Bogotá, unas 200 lecturas por hora.
+- **Montaje:** el magnetómetro del celular durante 24 h en una casa en Bogotá, unas 200 lecturas por hora.
 - **Resultado:** $\mathbf B\approx(-0.16;\ 26.75;\ -13.5)\ \mu$T, con norma $(30.01\pm0.57)\ \mu$T e inclinación $(26.8\pm2.9)°$, de
   acuerdo con el modelo WMM2025 (29.88 μT y 26.4°). $B_z<0$: el campo apunta hacia adentro de la Tierra.
-- **Lección de medición:** las variaciones de hasta 5 μT eran del entorno de la casa; la variación diaria del campo
+- **Lección de medición:** las variaciones de hasta 5 μT eran del entorno donde se midió; la variación diaria del campo
   terrestre es de 10 a 50 nT, cientos de veces menor. Saber el tamaño de lo que buscas te dice si tu instrumento lo puede ver.
   Ver [U07](u07-campo-magnetico-lorentz.ipynb).
 
@@ -115,7 +115,7 @@ sirve para el siguiente laboratorio. El enlace al final de cada una lleva a la u
 - **Lección de medición:** restar el fondo funciona porque los campos se superponen. Ver
   [U08](u08-biot-savart-ampere.ipynb), con la gráfica del campo fuera del centro y el ejercicio 10.
 
-## Circuitos en el tiempo: Prácticas 10 y 11 · 🟢 NÚCLEO
+## Circuitos en el tiempo: Prácticas 10 y 11 · Esencial
 
 ### Práctica 10. Circuito RC con osciloscopio
 
@@ -141,7 +141,7 @@ sirve para el siguiente laboratorio. El enlace al final de cada una lleva a la u
   aquí solo se usan $f_0$ y $Q$ medidos. Ver [U10](u10-circuitos-rl-lc-rlc.ipynb), ejercicio 9, y la misma física desde el
   oscilador en [Oscilaciones U02](../oscilaciones/u02-forzado-resonancia.ipynb).
 
-## Simulación: la curva de resonancia de tu Práctica 11
+## Simulación: la curva de resonancia de la Práctica 11
 
 Con la amplitud de la fuente fija, la potencia en la resistencia $R$ del circuito es $P=I^2R$, con
 $I=\frac{V}{\sqrt{R_{\text{tot}}^2+\left(\omega L-\frac1{\omega C}\right)^2}}$. Escrita con $f_0$ y $Q$ queda
@@ -153,7 +153,7 @@ $$
 donde $P_{\text{ideal}}$ es el pico que tendrías si $R$ fuera la única resistencia, y el ángulo $\varphi$ que la corriente se atrasa respecto a la fuente cumple
 $\tan\varphi=Q\left(\frac f{f_0}-\frac{f_0}f\right)$. El deslizador agrega resistencia en serie, como múltiplo de $R$. Mira tres cosas: el pico baja
 (parte de la potencia se queda en el generador y en la bobina), la curva se ensancha y la frecuencia de resonancia **no se
-mueve**, porque $f_0=\frac1{2\pi\sqrt{LC}}$ no depende de $R$. Con $R_{\text{tot}}\approx1.49R$ obtienes la $Q\approx4.75$ que mediste.
+mueve**, porque $f_0=\frac1{2\pi\sqrt{LC}}$ no depende de $R$. Con $R_{\text{tot}}\approx1.49R$ obtienes la $Q\approx4.75$ medida.
 
 ```{code-cell}
 :tags: [hide-input]
@@ -192,10 +192,10 @@ resonancia_lab()
 interact(resonancia_lab, r_tot=FloatSlider(value=1.49, min=1.0, max=3.0, step=0.01, description="R_tot / R"));
 ```
 
-Prueba a llevar el deslizador a 1: es el circuito que dibujaste en el informe, sin resistencias escondidas. Con 1.49 tienes
-lo que mediste. El ancho de banda pasa de ≈ 11.7 kHz a ≈ 17.4 kHz.
+Prueba a llevar el deslizador a 1: es el circuito del informe, sin resistencias escondidas. Con 1.49 tienes
+lo que se midió. El ancho de banda pasa de ≈ 11.7 kHz a ≈ 17.4 kHz.
 
-## Hilos entre prácticas · 🔵 PROFUNDIZACIÓN
+## Hilos entre prácticas · Para profundizar
 
 Las doce prácticas parecen sueltas, pero tienen hilos que las cruzan. Son lo que vale la pena recordar del laboratorio.
 
@@ -217,7 +217,7 @@ Las doce prácticas parecen sueltas, pero tienen hilos que las cruzan. Son lo qu
 
 ## Quiz
 
-```{quiz} Lo que hicimos en el lab
+```{quiz} Las prácticas de laboratorio
 ? En la Práctica 5, el $\tau$ medido salió un 7.7 % alto tanto en la carga como en la descarga. ¿Qué indica eso?
 - [ ] Que el multímetro tenía mucho ruido :: El ruido sube unas medidas y baja otras; no da la misma desviación en los dos procesos.
 - [x] Que hay una causa sistemática, como una capacitancia real mayor que la nominal :: Eso es: ≈ 1.08 mF, dentro de la tolerancia del condensador.
@@ -241,7 +241,7 @@ Las doce prácticas parecen sueltas, pero tienen hilos que las cruzan. Son lo qu
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 ¿Por qué dos métodos que coinciden valen más que uno?</summary>
+<summary>¿Por qué dos métodos que coinciden valen más que uno?</summary>
 
 Porque sus errores sistemáticos son distintos. Si las líneas de campo (Práctica 2) y las equipotenciales (Práctica 3) dan el
 mismo campo en un 4 %, ninguno de los dos tiene un error grande escondido.
@@ -249,7 +249,7 @@ mismo campo en un 4 %, ninguno de los dos tiene un error grande escondido.
 </details>
 
 <details>
-<summary>🃏 ¿Cómo se reconoce un error sistemático?</summary>
+<summary>¿Cómo se reconoce un error sistemático?</summary>
 
 Se repite con el mismo signo y tamaño en todas las series o procesos: $\tau$ +7.7 % en carga y descarga, $\mu_0$ +20 % en las
 tres bobinas. El ruido, en cambio, sube unas medidas y baja otras.
@@ -257,14 +257,14 @@ tres bobinas. El ruido, en cambio, sube unas medidas y baja otras.
 </details>
 
 <details>
-<summary>🃏 ¿Dónde queda la resistencia interna del generador?</summary>
+<summary>¿Dónde queda la resistencia interna del generador?</summary>
 
 En serie con el circuito: $\tau=(R+R_{\text{int}})C$ en el RC y $R_{\text{tot}}=R+R_{\text{int}}+\dots$ en el RLC, donde baja la $Q$.
 
 </details>
 
 <details>
-<summary>🃏 ¿Qué une el RC y el RLC?</summary>
+<summary>¿Qué une el RC y el RLC?</summary>
 
 El RC es de primer orden: decae con una constante $\tau$. El RLC es de segundo orden: oscila, se amortigua y resuena. Es el
 oscilador del curso de Oscilaciones con otras letras.

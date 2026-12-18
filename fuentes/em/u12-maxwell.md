@@ -7,7 +7,7 @@ Faraday ([U09](u09-induccion.ipynb)); los kits [K2](kit2-divergencia.ipynb) y [K
 Maxwell en forma integral y diferencial y pasar de una a otra con Gauss y Stokes, y deducir la ecuación de onda con
 $c=1/\sqrt{\mu_0\varepsilon_0}$.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 A lo largo del curso se juntaron cuatro leyes:
 
@@ -25,7 +25,7 @@ pedido: campos que se sostienen el uno al otro y viajan por el vacío a una velo
 de laboratorio, $\varepsilon_0$ y $\mu_0$, y que resulta ser **la velocidad de la luz**. La luz es una onda electromagnética. Es una de
 las grandes unificaciones de la física.
 
-## 1. La corriente de desplazamiento · 🟢 NÚCLEO
+## 1. La corriente de desplazamiento · Esencial
 
 Un condensador se está cargando con corriente $I$. Se aplica Ampère a un círculo $C$ alrededor del cable. La ley dice
 que $\oint_C\mathbf B\cdot d\mathbf l=\mu_0I_{\text{enc}}$, donde $I_{\text{enc}}$ atraviesa **cualquier** superficie con borde $C$. Con un disco plano que corta el cable,
@@ -51,7 +51,7 @@ encerrado por un círculo de radio $s$ es la fracción $s^2/R^2$ del total. Amp�
 **igual que dentro de un alambre grueso**. Es un campo real y medible (aunque pequeño: con $I=1$ A y $R=5$ cm, en el borde,
 $4\ \mu$T).
 
-## 2. Las cuatro ecuaciones · 🟢 NÚCLEO
+## 2. Las cuatro ecuaciones · Esencial
 
 En el vacío, con cargas y corrientes:
 
@@ -69,7 +69,7 @@ $\nabla\times\mathbf H=\mathbf J_{\text{libre}}+\partial_t\mathbf D$.
 **Simetría.** Sin cargas ni corrientes, las ecuaciones son casi simétricas entre $\mathbf E$ y $\mathbf B$: un $\mathbf B$ variable produce $\mathbf E$ y un $\mathbf E$
 variable produce $\mathbf B$. El signo menos de Faraday (Lenz) es lo que hace posibles las ondas en lugar de una "explosión".
 
-## 3. De la forma integral a la diferencial · 🟢 NÚCLEO
+## 3. De la forma integral a la diferencial · Esencial
 
 El paso es siempre el mismo, con uno de los dos teoremas:
 
@@ -81,13 +81,13 @@ El paso es siempre el mismo, con uno de los dos teoremas:
 El argumento "si la integral es igual para toda región, los integrandos son iguales" requiere que los integrandos sean
 continuos: si en un punto fueran distintos, una región diminuta alrededor de ese punto daría integrales distintas.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Esta sección es la razón por la cual los teoremas de Gauss y de Stokes de la
+> **Conexión con Cálculo Vectorial.** Esta sección es la razón por la cual los teoremas de Gauss y de Stokes de la
 > [U10 de Vectorial](../vectorial/u10-stokes-gauss.ipynb) están en el curso: convierten las leyes que se miden en el laboratorio
 > (flujos y circulaciones) en ecuaciones locales (divergencias y rotacionales) que se pueden resolver. La identidad
 > $\nabla\times(\nabla\times\mathbf F)=\nabla(\nabla\cdot\mathbf F)-\nabla^2\mathbf F$ de la [U08](../vectorial/u08-divergencia-rotacional.ipynb) es la que da la ecuación de onda en la
 > sección siguiente.
 
-## 4. Ondas electromagnéticas · 🟢 NÚCLEO
+## 4. Ondas electromagnéticas · Esencial
 
 En el vacío ($\rho=0$, $\mathbf J=\mathbf 0$), se toma el rotacional de Faraday y se usa Ampère-Maxwell:
 
@@ -118,7 +118,7 @@ densidad $u=\varepsilon_0E^2$ (mitad eléctrica, mitad magnética) e intensidad 
 
 En un medio con $\varepsilon=\kappa\varepsilon_0$ y $\mu\approx\mu_0$, la velocidad es $v=c/\sqrt\kappa$: el **índice de refracción** es $n=\sqrt\kappa$ (a la frecuencia de la luz).
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** La ecuación de onda es la misma de la cuerda y del límite continuo de la
+> **Conexión con Oscilaciones y Ondas.** La ecuación de onda es la misma de la cuerda y del límite continuo de la
 > [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb). Las ondas electromagnéticas en detalle (polarización, líneas de
 > transmisión, medios conductores, guías de onda) son la [U10 de Oscilaciones](../oscilaciones/u10-ondas-em.ipynb), que está pensada
 > para después de esta unidad.
@@ -178,7 +178,7 @@ interact(dibujar_onda, kappa=FloatSlider(min=1, max=9, step=0.5, value=4.0, desc
    que apuntar hacia allá. Dentro del dieléctrico, $cB_y=nE_x$ con $n=\sqrt\kappa$: allí $B=E/v$, con $v=c/n$.
 3. La amplitud transmitida $t=\frac{2}{1+n}$ con $n=\sqrt\kappa$: la fórmula de Fresnel para incidencia normal, que se estudia en Oscilaciones.
 
-## 5. Energía y vector de Poynting · 🔵 PROFUNDIZACIÓN
+## 5. Energía y vector de Poynting · Para profundizar
 
 La densidad de energía del campo es $u=\frac{\varepsilon_0}{2}E^2+\frac{1}{2\mu_0}B^2$ (U03 y U09). Con las ecuaciones de Maxwell se demuestra el
 **teorema de Poynting**:
@@ -249,7 +249,7 @@ $B_y=\frac{k}{\omega}E_0\cos(kz-\omega t)=\frac{E_0}{c}\cos(kz-\omega t)$ ✓.
 
 </details>
 
-**6 ★★ ⏭️** *(repite la sección 3).* Pasa la ley de Gauss magnética de la forma integral a la diferencial y explica qué teorema usaste.
+**6 ★★ · opcional** *(repite la sección 3).* Pasa la ley de Gauss magnética de la forma integral a la diferencial y explica qué teorema usaste.
 
 <details>
 <summary>Solución completa</summary>
@@ -269,7 +269,7 @@ $\nabla\cdot\mathbf J=0$ siempre, falso al cargar un condensador.
 
 </details>
 
-**8 ★★★ ⏭️.** Teorema de Poynting en un alambre: un alambre de radio $a$, largo $L$ y resistencia $R$ lleva una corriente $I$. Calcula $\mathbf E$ y $\mathbf B$
+**8 ★★★ · opcional.** Teorema de Poynting en un alambre: un alambre de radio $a$, largo $L$ y resistencia $R$ lleva una corriente $I$. Calcula $\mathbf E$ y $\mathbf B$
 en su superficie, el vector de Poynting, y su flujo hacia adentro por la superficie lateral. Compara con $I^2R$.
 
 <details>
@@ -325,35 +325,35 @@ $S=\frac{IR}{L}\frac{I}{2\pi a}$. Flujo por la superficie lateral: $S\cdot2\pi a
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Las cuatro (diferencial)</summary>
+<summary>Las cuatro (diferencial)</summary>
 
 $\nabla\cdot\mathbf E=\rho/\varepsilon_0$; $\nabla\cdot\mathbf B=0$; $\nabla\times\mathbf E=-\partial_t\mathbf B$; $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\varepsilon_0\partial_t\mathbf E$.
 
 </details>
 
 <details>
-<summary>🃏 Desplazamiento</summary>
+<summary>Desplazamiento</summary>
 
 $I_d=\varepsilon_0\frac{d\Phi_E}{dt}$. Necesaria para que Ampère sea compatible con $\nabla\cdot\mathbf J+\partial_t\rho=0$.
 
 </details>
 
 <details>
-<summary>🃏 Integral ↔ diferencial</summary>
+<summary>Integral ↔ diferencial</summary>
 
 Superficies cerradas (Gauss): teorema de la divergencia. Curvas cerradas (Faraday, Ampère): Stokes.
 
 </details>
 
 <details>
-<summary>🃏 Ondas</summary>
+<summary>Ondas</summary>
 
 $\nabla^2\mathbf E=\mu_0\varepsilon_0\partial_t^2\mathbf E$; $c=1/\sqrt{\mu_0\varepsilon_0}$; transversal, $\mathbf E\perp\mathbf B$, $B=E/c$, en fase; $n=\sqrt\kappa$.
 
 </details>
 
 <details>
-<summary>🃏 Poynting</summary>
+<summary>Poynting</summary>
 
 $\mathbf S=\frac1{\mu_0}\mathbf E\times\mathbf B$; $\partial_tu+\nabla\cdot\mathbf S=-\mathbf J\cdot\mathbf E$; $\langle S\rangle=\frac12c\varepsilon_0E_0^2$.
 
@@ -365,5 +365,5 @@ $\mathbf S=\frac1{\mu_0}\mathbf E\times\mathbf B$; $\partial_tu+\nabla\cdot\math
   ecuaciones de Maxwell) y el de **ondas electromagnéticas** (ecuación de onda, energía y vector de Poynting).
 - **Marsden-Tromba**: en las aplicaciones del **teorema de Stokes y del teorema de Gauss**, la deducción de las ecuaciones
   de Maxwell en forma diferencial.
-- Lecturas estándar que no tienes: Purcell, el capítulo de ecuaciones de Maxwell y ondas electromagnéticas; Griffiths, el
+- Otras lecturas estándar: Purcell, el capítulo de ecuaciones de Maxwell y ondas electromagnéticas; Griffiths, el
   capítulo de electrodinámica (corriente de desplazamiento) y el de ondas electromagnéticas.

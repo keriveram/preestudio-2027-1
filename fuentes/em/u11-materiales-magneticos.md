@@ -5,7 +5,7 @@ de la [U08](u08-biot-savart-ampere.ipynb) y, como modelo, los dieléctricos de l
 **Al terminar podrás:** describir la magnetización de un material, usar el campo $\mathbf H$ y la susceptibilidad magnética,
 distinguir dia-, para- y ferromagnetismo, e interpretar un ciclo de histéresis.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Toda la materia está hecha de pequeños **momentos magnéticos**: cada electrón tiene uno por su movimiento orbital
 (una espira de corriente microscópica) y otro intrínseco, el **espín**. Casi siempre se cancelan entre sí y el material
@@ -23,7 +23,7 @@ parece no magnético. Pero en un campo externo pueden pasar tres cosas, y esa es
 Es la historia de los dieléctricos con una diferencia de signo posible: allí los dipolos siempre reducían el campo;
 aquí lo pueden reducir (dia) o reforzar (para y ferro).
 
-## 1. Magnetización y el campo H · 🟢 NÚCLEO
+## 1. Magnetización y el campo H · Esencial
 
 La **magnetización** $\mathbf M$ es el momento magnético por unidad de volumen (en A/m). Igual que la polarización producía
 cargas ligadas, la magnetización produce **corrientes ligadas** (o de magnetización): en un cilindro uniformemente
@@ -69,7 +69,7 @@ $F_z=\frac{\chi_mV}{2\mu_0}\frac{d(B^2)}{dz}$. Para el agua ($\chi_m<0$) el mate
 $16$ T y un gradiente grande, la fuerza sobre el agua de una rana iguala su peso: en 1997 se hizo levitar una rana viva
 en Nimega (Países Bajos). Todos somos diamagnéticos.
 
-## 2. Ferromagnetismo e histéresis · 🟢 NÚCLEO
+## 2. Ferromagnetismo e histéresis · Esencial
 
 En un ferromagneto, $M$ **no** es proporcional a $H$ y además depende de la historia. Si se parte de un trozo de hierro
 desmagnetizado (dominios orientados al azar) y se sube $H$, los dominios alineados con el campo crecen a costa de los
@@ -146,7 +146,7 @@ interact(dibujar_magnetismo, Hc=FloatSlider(min=0.05, max=3, step=0.05, value=1.
 3. A temperatura ambiente, un paramagneto con momentos de un magnetón de Bohr está **lejísimos** de saturarse incluso con
    $10$ T: $M$ es casi lineal en $B$ (ley de Curie, $\chi_m\propto1/T$). Solo cerca del cero absoluto se alinean todos.
 
-## 3. Corrientes de magnetización · 🔵 PROFUNDIZACIÓN
+## 3. Corrientes de magnetización · Para profundizar
 
 En general, un material con magnetización $\mathbf M(\mathbf r)$ produce exactamente el mismo campo que
 
@@ -206,7 +206,7 @@ frente a la atracción del núcleo).
 
 </details>
 
-**5 ★★★ ⏭️.** Un cilindro largo de radio $R$ tiene magnetización uniforme $\mathbf M=M\hat{\mathbf z}$ a lo largo de su eje. Halla las corrientes de
+**5 ★★★ · opcional.** Un cilindro largo de radio $R$ tiene magnetización uniforme $\mathbf M=M\hat{\mathbf z}$ a lo largo de su eje. Halla las corrientes de
 magnetización y el campo $\mathbf B$ dentro (lejos de los extremos). Halla también $\mathbf H$ adentro.
 
 <details>
@@ -269,35 +269,35 @@ $P=200\cdot5\times10^{-4}\cdot60=6$ W, que se convierten en calor (por eso los t
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Clasificación</summary>
+<summary>Clasificación</summary>
 
 Dia: $\chi_m<0$, todos, débil (Lenz). Para: $\chi_m>0$ pequeño, $\propto1/T$. Ferro: dominios, $\chi_m\gg1$, no lineal, histéresis.
 
 </details>
 
 <details>
-<summary>🃏 H y M</summary>
+<summary>H y M</summary>
 
 $\mathbf H=\mathbf B/\mu_0-\mathbf M$; $\oint\mathbf H\cdot d\mathbf l=I_{\text{libre}}$. Lineal: $\mathbf M=\chi_m\mathbf H$, $\mathbf B=\mu\mathbf H$, $\mu_r=1+\chi_m$.
 
 </details>
 
 <details>
-<summary>🃏 Solenoide con núcleo</summary>
+<summary>Solenoide con núcleo</summary>
 
 $H=nI$ siempre; $B=\mu_rnI\mu_0$; $L$ también se multiplica por $\mu_r$.
 
 </details>
 
 <details>
-<summary>🃏 Histéresis</summary>
+<summary>Histéresis</summary>
 
 Saturación $M_s$, remanencia $M_r$, coercitivo $H_c$. Blando (ciclo estrecho): núcleos. Duro (ancho): imanes. Área = pérdida por ciclo.
 
 </details>
 
 <details>
-<summary>🃏 Corrientes de magnetización</summary>
+<summary>Corrientes de magnetización</summary>
 
 $\mathbf J_m=\nabla\times\mathbf M$, $\mathbf K_m=\mathbf M\times\hat{\mathbf n}$. Imán de barra = solenoide con $K=M$. Curie $T_C$: ferro → para.
 
@@ -307,5 +307,5 @@ $\mathbf J_m=\nabla\times\mathbf M$, $\mathbf K_m=\mathbf M\times\hat{\mathbf n}
 
 - **Alonso-Finn**, vol. II: en el capítulo de **campos magnéticos estáticos**, la **magnetización de la materia**, el
   **campo magnetizante H**, la **susceptibilidad** y el **ferromagnetismo**.
-- Lecturas estándar que no tienes: Purcell, el capítulo de campos magnéticos en la materia; Griffiths, el capítulo de
+- Otras lecturas estándar: Purcell, el capítulo de campos magnéticos en la materia; Griffiths, el capítulo de
   campos magnéticos en la materia (magnetización, corrientes ligadas, $\mathbf H$).

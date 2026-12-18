@@ -58,7 +58,7 @@ Acción: $S=\int_{t_1}^{t_2}L\,dt$, $\delta S=0$ con extremos fijos $\iff$ Euler
 $H=T_2-T_0+V$; $H=E$ si $\mathbf r(q)$ no depende de $t$; se conserva si $\partial_tL=0$. Partícula cargada: $H=\frac{(\mathbf p-q\mathbf A)^2}{2m}+q\phi$. Relativista: $H=\sqrt{p^2c^2+m^2c^4}$.
 Ecuaciones de Hamilton: $\dot q_j=\dfrac{\partial H}{\partial p_j}$, $\dot p_j=-\dfrac{\partial H}{\partial q_j}$, $\dfrac{dH}{dt}=\dfrac{\partial H}{\partial t}$. Liouville: el área de fases se conserva.
 Péndulo: separatriz $p=\pm2m\ell\sqrt{g\ell}\cos\frac\theta2$, $E=mg\ell$. Corchetes: $\dot F=\{F,H\}+\partial_tF$, $\{q_i,p_j\}=\delta_{ij}$.
-🔵 $T=\frac{dA}{dE}$, $A=\oint p\,dq$ (oscilador: $A=\frac{2\pi E}\omega$). Hamilton-Jacobi: $\partial_tS+H(q,\partial_qS,t)=0$, $S=W(q,E)-Et$.
+*Para profundizar:* $T=\frac{dA}{dE}$, $A=\oint p\,dq$ (oscilador: $A=\frac{2\pi E}\omega$). Hamilton-Jacobi: $\partial_tS+H(q,\partial_qS,t)=0$, $S=W(q,E)-Et$.
 
 ## Capítulo 3 · Fuerza central y dispersión (U11-U13)
 
@@ -73,7 +73,7 @@ Binet ($u=1/r$): $u''+u=-\frac{\mu}{\ell^2u^2}F(1/u)$. Kepler $F=-k/r^2$: $u=\fr
 Elipse: $E=-\frac k{2a}$, $v^2=\frac k\mu\left(\frac2r-\frac1a\right)$, $T^2=\frac{4\pi^2\mu}ka^3$, $r_{\min,\max}=a(1\mp e)$, $\frac{v_p}{v_a}=\frac{1+e}{1-e}$. Escape: $v=\sqrt2\,v_{\rm circ}$.
 Bertrand: $\beta^2=\frac{\omega_r^2}{\omega_\varphi^2}=3+\frac{rf'}f$ ($f\propto r^n$: $\beta^2=3+n$); estable si $n>-3$; órbitas cerradas solo con $1/r^2$ y $r$.
 Precesión: $V=-\frac kr-\frac\varepsilon{r^2}$, $\gamma=\sqrt{1-\frac{2\mu\varepsilon}{\ell^2}}$, $\Delta\varphi=2\pi\left(\frac1\gamma-1\right)\approx\frac{2\pi\mu\varepsilon}{\ell^2}$. Mercurio (RG): $\frac{6\pi GM}{c^2a(1-e^2)}$.
-Virial: $2\langle T\rangle=-\langle\mathbf F\cdot\mathbf r\rangle$; $V\propto r^s$: $2\langle T\rangle=s\langle V\rangle$. Kepler: $\langle T\rangle=-E$. 🔵 $\mathbf A=\mathbf p\times\mathbf L-\mu k\hat{\mathbf r}$, $|\mathbf A|=\mu ke$; $nt=\psi-e\sin\psi$.
+Virial: $2\langle T\rangle=-\langle\mathbf F\cdot\mathbf r\rangle$; $V\propto r^s$: $2\langle T\rangle=s\langle V\rangle$. Kepler: $\langle T\rangle=-E$. *Para profundizar:* $\mathbf A=\mathbf p\times\mathbf L-\mu k\hat{\mathbf r}$, $|\mathbf A|=\mu ke$; $nt=\psi-e\sin\psi$.
 
 ### Dispersión (U13)
 
@@ -87,7 +87,7 @@ Laboratorio: $\tan\theta_{\rm lab}=\frac{\sin\Theta}{\rho+\cos\Theta}$, $\rho=\f
 
 $\left(\frac{d\mathbf A}{dt}\right)_S=\left(\frac{d\mathbf A}{dt}\right)_{S'}+\boldsymbol\omega\times\mathbf A$. $m\mathbf a'=\mathbf F-2m\boldsymbol\omega\times\mathbf v'-m\boldsymbol\omega\times(\boldsymbol\omega\times\mathbf r)-m\dot{\boldsymbol\omega}\times\mathbf r$.
 $L=\frac12m|\mathbf v'+\boldsymbol\omega\times\mathbf r|^2-V$; $\mathbf p=m(\mathbf v'+\boldsymbol\omega\times\mathbf r)$; $H=\frac{p^2}{2m}-\boldsymbol\omega\cdot\mathbf L+V$ (se conserva, no es $E$).
-Tierra: $\omega=7.29\times10^{-5}$ rad/s; desviación al este en caída libre $\frac13\omega g\cos\lambda\,t^3$; Foucault: $T_F=\frac{23.93\ \text{h}}{\sin\lambda}$. 🔵 Larmor: $\boldsymbol\Omega_L=-\frac q{2m}\mathbf B$.
+Tierra: $\omega=7.29\times10^{-5}$ rad/s; desviación al este en caída libre $\frac13\omega g\cos\lambda\,t^3$; Foucault: $T_F=\frac{23.93\ \text{h}}{\sin\lambda}$. *Para profundizar:* Larmor: $\boldsymbol\Omega_L=-\frac q{2m}\mathbf B$.
 
 ### Tensor de inercia y Euler (U15)
 

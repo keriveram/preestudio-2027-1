@@ -5,14 +5,14 @@
 **Al terminar podrás:** enunciar y deducir las tres leyes de Kepler a partir de la fuerza $1/r^2$, calcular períodos y velocidades con la ecuación de la energía, decidir cuándo una órbita circular es
 estable y con qué frecuencias oscila, enunciar el teorema de Bertrand, calcular la precesión causada por una perturbación y usar el teorema del virial.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 La [U11](u11-fuerza-central.ipynb) dejó una sola pregunta abierta: ¿por qué la fuerza del inverso del cuadrado es tan especial? Tiene tres rarezas. Sus órbitas ligadas son **cerradas** (la partícula pasa una y otra vez por los mismos puntos, sin
 rosetas). Sus órbitas son **cónicas** con el centro en un foco. Y su período depende solo del eje mayor. Ninguna otra fuerza central hace esto, salvo el oscilador armónico (con la elipse centrada).
 El teorema de Bertrand dice que no hay más. Detrás hay una simetría extra y oculta, el vector de Laplace-Runge-Lenz, que se conserva solo en estos dos casos. La unidad también estudia qué pasa cuando
 la fuerza se desvía un poco de $1/r^2$: la órbita ya no se cierra y el perihelio **precesa**, que fue la primera prueba de la relatividad general (Mercurio).
 
-## 1. Las tres leyes de Kepler · 🟢 NÚCLEO
+## 1. Las tres leyes de Kepler · Esencial
 
 Para una fuerza $F=-\frac{k}{r^2}$ (con $k=Gm_1m_2$ para la gravedad o $k=\frac{|q_1q_2|}{4\pi\varepsilon_0}$ para Coulomb atractivo) la [U11](u11-fuerza-central.ipynb) dio la órbita $r=\frac{p}{1+e\cos\varphi}$ con $p=\frac{\ell^2}{\mu k}$. De ahí salen:
 
@@ -34,10 +34,10 @@ $$
 
 La vis-viva se lee de $\frac12\mu v^2-\frac kr=-\frac{k}{2a}$. Para una órbita circular ($r=a$): $v^2=\frac k{\mu a}$. Para la parabólica ($a\to\infty$) da la velocidad de escape $v_{\text{esc}}=\sqrt{\frac{2k}{\mu r}}=\sqrt2\,v_{\text{circ}}$.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Con $k=\frac{e^2}{4\pi\varepsilon_0}$ el mismo cálculo describe el átomo de hidrógeno **clásico**: electrón en órbita elíptica alrededor del protón, con $E=-\frac{k}{2a}$ (el $-13.6$ eV del estado base es $-\frac{k}{2a_0}$ con
+> **Conexión con Electricidad y Magnetismo.** Con $k=\frac{e^2}{4\pi\varepsilon_0}$ el mismo cálculo describe el átomo de hidrógeno **clásico**: electrón en órbita elíptica alrededor del protón, con $E=-\frac{k}{2a}$ (el $-13.6$ eV del estado base es $-\frac{k}{2a_0}$ con
 > $a_0$ el radio de Bohr). La [Ley de Coulomb](../em/u01-coulomb-campo.ipynb) es la que pone $k$. Lo que el modelo clásico no explica es que solo ciertos valores de $a$ existan y que el electrón no irradie; ahí empieza la cuántica.
 
-## 2. El tiempo en la órbita: ecuación de Kepler · 🔵 PROFUNDIZACIÓN
+## 2. El tiempo en la órbita: ecuación de Kepler · Para profundizar
 
 La forma $r(\varphi)$ no da $\varphi(t)$. La cuadratura $t=\int\frac{dr}{\dot r}$ se simplifica con la **anomalía excéntrica** $\psi$, definida por $r=a(1-e\cos\psi)$:
 
@@ -49,7 +49,7 @@ $$
 que integra a la ecuación de arriba (ejercicio 8). La ecuación $\psi-e\sin\psi=nt$ no se despeja en $\psi$ con funciones elementales, pero se resuelve numéricamente con Newton en pocas
 iteraciones. Con $\psi$ en mano, $x=a(\cos\psi-e)$ y $y=b\sin\psi$ dan la posición.
 
-## 3. Órbitas circulares: estabilidad y frecuencias · 🟢 NÚCLEO
+## 3. Órbitas circulares: estabilidad y frecuencias · Esencial
 
 En una fuerza central atractiva de módulo $f(r)$, una órbita circular de radio $r_0$ cumple $\frac{\ell^2}{\mu r_0^3}=f(r_0)$. Si se perturba un poco, $r$ oscila alrededor de $r_0$ con
 $\omega_r^2=\frac{V_{\text{ef}}''(r_0)}{\mu}$ (la [U11](u11-fuerza-central.ipynb), sección 7), mientras el ángulo avanza con $\omega_\varphi=\frac{\ell}{\mu r_0^2}$. Usando $V'=f$ y $\frac{\ell^2}{\mu r_0^3}=f(r_0)$:
@@ -62,7 +62,7 @@ $$
 - **Ángulo entre pericentros.** Para órbitas casi circulares, $r$ completa un ciclo en el tiempo en que $\varphi$ avanza $\Delta\varphi_{\text{ap}}=\frac{2\pi}{\beta}$. La órbita se cierra solo si $\beta$ es racional.
 - **Ejemplos.** Kepler, $n=-2$: $\beta=1$ (una oscilación radial por vuelta, órbita cerrada). Oscilador, $n=1$: $\beta=2$ (dos por vuelta, la elipse centrada). Fuerza $n=-1$ (potencial logarítmico): $\beta=\sqrt2$ irracional, rosetas.
 
-## 4. Teorema de Bertrand · 🟢 NÚCLEO
+## 4. Teorema de Bertrand · Esencial
 
 ¿Para qué fuerzas centrales todas las órbitas **ligadas** son cerradas? La condición casi circular obliga a que $\beta$ sea racional, y como $\beta$ es una función continua de $r_0$ debe ser constante: la fuerza es una ley de potencias,
 $f\propto r^n$ con $\beta=\sqrt{3+n}$ racional. Pero que cierren las órbitas casi circulares no basta: hay que pedir lo mismo para todas las amplitudes. La conclusión, que Bertrand demostró en 1873, es:
@@ -134,10 +134,10 @@ interact(bertrand, n=FloatSlider(min=-2.5, max=3.0, step=0.25, value=-2.0, descr
 2. $n=-1$, $\beta=\sqrt2$: rosetas que no cierran, con $\approx255°$ entre pericentros si la órbita es casi circular ($f$ cercano a 1), pero distinto para $f$ lejos de 1.
 3. $n=-0.75$ da $\beta=\frac32$, racional: con $f=0.95$ el pericentro se repite cada $240°$ y la órbita cierra tras dos vueltas, pero con $f=0.5$ el ángulo entre pericentros baja a $\approx234°$ y la figura no cierra. Es lo que dice Bertrand: $\beta$ racional solo basta cerca del círculo.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Una órbita casi circular son *dos* osciladores desacoplados con frecuencias $\omega_r$ y $\omega_\varphi$; la figura que dibujan es una **curva de Lissajous** en el plano (ver la
+> **Conexión con Oscilaciones y Ondas.** Una órbita casi circular son *dos* osciladores desacoplados con frecuencias $\omega_r$ y $\omega_\varphi$; la figura que dibujan es una **curva de Lissajous** en el plano (ver la
 > [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb)). Se cierra si la razón $\omega_r/\omega_\varphi=\beta$ es racional: $\beta=1$ da una elipse y $\beta=2$ la elipse centrada con dos oscilaciones radiales por vuelta.
 
-## 5. Precesión: cuando la fuerza no es exactamente $1/r^2$ · 🟢 NÚCLEO
+## 5. Precesión: cuando la fuerza no es exactamente $1/r^2$ · Esencial
 
 Si se agrega a la gravedad un término $-\frac{2\varepsilon}{r^3}$ (potencial $V=-\frac kr-\frac\varepsilon{r^2}$, atractivo), el potencial efectivo sigue siendo de la forma "$-\frac kr+\frac{\text{cte}}{r^2}$" con una constante nueva, $\ell'^2=\ell^2-2\mu\varepsilon$. La ecuación de Binet queda
 
@@ -209,7 +209,7 @@ interact(precesion, e=FloatSlider(min=0.1, max=0.7, step=0.05, value=0.5, descri
 2. Con $\varepsilon=0.1$ ($\gamma=0.894$) el avance es $42.5°$ por órbita: las posiciones del pericentro dibujan una **roseta**. Con $\varepsilon=0.02$ el avance es $\approx7.4°$ y la aproximación $2\pi\mu\varepsilon/\ell^2=7.2°$ es razonable.
 3. El avance no depende de $e$ (en esta perturbación solo importa $\ell$): cambia $e$ y comprueba que el número de grados es el mismo.
 
-## 6. El teorema del virial · 🟢 NÚCLEO
+## 6. El teorema del virial · Esencial
 
 Para un sistema de partículas con **movimiento acotado**, el promedio temporal de $\frac{d}{dt}\sum\mathbf p_i\cdot\mathbf r_i$ es cero (la cantidad es acotada). Pero $\frac{d}{dt}\sum\mathbf p_i\cdot\mathbf r_i=2T+\sum\mathbf F_i\cdot\mathbf r_i$, y se obtiene
 
@@ -231,7 +231,7 @@ $$
 Se verifica con el movimiento exacto de Kepler: promediando en el tiempo, $\left\langle\frac1r\right\rangle=\frac1a$ y por eso $\langle V\rangle=-\frac ka=2E$; y para el oscilador, con $x=A\cos\omega t$, $y=B\sin\omega t$, las dos energías promedian lo mismo. Para el átomo de hidrógeno clásico, $E=-13.6$ eV implica $\langle T\rangle=+13.6$ eV y $\langle V\rangle=-27.2$ eV. Para un sistema ligado de gravedad, $E<0$ siempre y $\langle T\rangle=-E$ es positiva: **un sistema autogravitante que pierde energía se calienta**
 (sus constituyentes se mueven más rápido). Esa es la lógica con que se estima la masa de un cúmulo de galaxias a partir de las velocidades de sus miembros, como hizo Zwicky.
 
-## 7. El vector de Laplace-Runge-Lenz · 🔵 PROFUNDIZACIÓN
+## 7. El vector de Laplace-Runge-Lenz · Para profundizar
 
 Para $V=-\frac kr$ existe una constante del movimiento más, **vectorial**:
 
@@ -272,7 +272,7 @@ $E=\frac12\mu v^2-\frac kr=-\frac k{2a}$ da $v^2=\frac k\mu\left(\frac2r-\frac1a
 
 </details>
 
-**4 ★★ ⏭️** *(es una aplicación directa de la sección 6)*. En el átomo de hidrógeno clásico con $E=-13.6$ eV, ¿cuánto valen $\langle T\rangle$ y $\langle V\rangle$? ¿Cuál es el radio de la órbita circular (con $k=\frac{e^2}{4\pi\varepsilon_0}=2.307\times10^{-28}$ J·m)?
+**4 ★★ · opcional** *(es una aplicación directa de la sección 6)*. En el átomo de hidrógeno clásico con $E=-13.6$ eV, ¿cuánto valen $\langle T\rangle$ y $\langle V\rangle$? ¿Cuál es el radio de la órbita circular (con $k=\frac{e^2}{4\pi\varepsilon_0}=2.307\times10^{-28}$ J·m)?
 
 <details>
 <summary>Solución completa</summary>
@@ -409,42 +409,42 @@ $n=\beta^2-3$: $\beta=\frac12\Rightarrow n=-\frac{11}4$; $\beta=1\Rightarrow n=-
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Leyes de Kepler</summary>
+<summary>Leyes de Kepler</summary>
 
 Elipse con el centro de fuerza en un foco; $\frac{dA}{dt}=\frac{\ell}{2\mu}$; $T^2=\frac{4\pi^2\mu}{k}a^3$. Extremos: $a(1\mp e)$, $\frac{v_p}{v_a}=\frac{1+e}{1-e}$.
 
 </details>
 
 <details>
-<summary>🃏 Energía y vis-viva</summary>
+<summary>Energía y vis-viva</summary>
 
-$E=-\frac k{2a}$, $v^2=\frac k\mu\left(\frac2r-\frac1a\right)$. Escape: $v=\sqrt{2k/\mu r}=\sqrt2\,v_{\text{circ}}$. 🔵 Kepler: $nt=\psi-e\sin\psi$, $r=a(1-e\cos\psi)$.
+$E=-\frac k{2a}$, $v^2=\frac k\mu\left(\frac2r-\frac1a\right)$. Escape: $v=\sqrt{2k/\mu r}=\sqrt2\,v_{\text{circ}}$. *Para profundizar:* Kepler: $nt=\psi-e\sin\psi$, $r=a(1-e\cos\psi)$.
 
 </details>
 
 <details>
-<summary>🃏 Estabilidad y Bertrand</summary>
+<summary>Estabilidad y Bertrand</summary>
 
 $\beta^2=\frac{\omega_r^2}{\omega_\varphi^2}=3+\frac{rf'}{f}$ (para $f\propto r^n$: $3+n$). Estable si $n>-3$. Cierran todas las órbitas ligadas solo con $1/r^2$ ($\beta=1$) y $r$ ($\beta=2$).
 
 </details>
 
 <details>
-<summary>🃏 Precesión</summary>
+<summary>Precesión</summary>
 
 $V=-\frac kr-\frac\varepsilon{r^2}$: $u=\frac{\mu k}{\ell'^2}(1+e\cos\gamma\varphi)$, $\gamma=\sqrt{1-2\mu\varepsilon/\ell^2}$, $\Delta\varphi=2\pi(\frac1\gamma-1)\approx\frac{2\pi\mu\varepsilon}{\ell^2}$. Mercurio (RG): $\frac{6\pi GM}{c^2a(1-e^2)}$, $43''$ por siglo.
 
 </details>
 
 <details>
-<summary>🃏 Virial · Laplace-Runge-Lenz</summary>
+<summary>Virial · Laplace-Runge-Lenz</summary>
 
-$2\langle T\rangle=-\langle\mathbf F\cdot\mathbf r\rangle$; para $V\propto r^s$, $2\langle T\rangle=s\langle V\rangle$. Kepler: $\langle T\rangle=-E$, $\langle V\rangle=2E$. 🔵 $\mathbf A=\mathbf p\times\mathbf L-\mu k\hat{\mathbf r}$ constante, $|\mathbf A|=\mu ke$, apunta al perihelio.
+$2\langle T\rangle=-\langle\mathbf F\cdot\mathbf r\rangle$; para $V\propto r^s$, $2\langle T\rangle=s\langle V\rangle$. Kepler: $\langle T\rangle=-E$, $\langle V\rangle=2E$. *Para profundizar:* $\mathbf A=\mathbf p\times\mathbf L-\mu k\hat{\mathbf r}$ constante, $|\mathbf A|=\mu ke$, apunta al perihelio.
 
 </details>
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el capítulo de fuerzas centrales, en las secciones del **teorema del virial**, **condiciones para órbitas cerradas (teorema de Bertrand)**, **las leyes de Kepler**, **la ecuación de Kepler** y el **vector de Laplace-Runge-Lenz**.
+- **Goldstein**: el capítulo de fuerzas centrales, en las secciones del **teorema del virial**, **condiciones para órbitas cerradas (teorema de Bertrand)**, **las leyes de Kepler**, **la ecuación de Kepler** y el **vector de Laplace-Runge-Lenz**.
 - **Marion y Hand-Finch**: el capítulo de movimiento en un campo central, en las secciones de las **leyes de Kepler**, **estabilidad de órbitas circulares** y **órbitas casi circulares y precesión**.
 - **Kleppner-Kolenkow**: el capítulo de fuerzas centrales y movimiento planetario, en las secciones de las **leyes de Kepler** y del **cambio de órbita**.

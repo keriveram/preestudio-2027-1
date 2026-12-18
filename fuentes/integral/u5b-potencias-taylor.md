@@ -7,7 +7,7 @@ convergencia absoluta y condicional, hallar el radio e intervalo de convergencia
 potencias, escribir las series de Taylor de las funciones básicas y usarlas para aproximar,
 calcular límites e integrales, y para justificar aproximaciones físicas como $\sin\theta\approx\theta$.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Cerca de un punto, casi cualquier función suave se parece a un polinomio, y mientras más
 términos le pongas, mejor se parece. Por ejemplo, cerca de $x=0$:
@@ -30,7 +30,7 @@ Un "polinomio infinito" es una **serie de potencias**, y como toda serie puede c
 Por eso esta unidad empieza con dos herramientas que faltaban: las series alternantes y la
 convergencia absoluta.
 
-## 1. Series alternantes · 🟢 NÚCLEO
+## 1. Series alternantes · Esencial
 
 Una serie alternante cambia de signo en cada término: $b_1-b_2+b_3-b_4+\cdots$ con $b_n>0$.
 
@@ -53,7 +53,7 @@ Converge por Leibniz (en la sección 4 veremos por qué suma $\ln2$), aunque la 
 diverge. ¿Cuántos términos hacen falta para un error menor que $0.001$? Con $b_{N+1}=\frac1{N+1}<0.001$:
 unos 1000 términos. Converge, pero lentamente.
 
-## 2. Convergencia absoluta y condicional · 🟢 NÚCLEO
+## 2. Convergencia absoluta y condicional · Esencial
 
 - $\sum a_n$ es **absolutamente convergente** si $\sum|a_n|$ converge. Entonces $\sum a_n$
   también converge.
@@ -62,13 +62,13 @@ unos 1000 términos. Converge, pero lentamente.
 $\sum\frac{(-1)^{n}}{n^2}$ es absolutamente convergente; $\sum\frac{(-1)^{n-1}}n$ es condicional.
 Los criterios de la razón y la raíz, cuando dan $L<1$, prueban convergencia **absoluta**.
 
-**Por qué importa la diferencia (🔵).** Una serie absolutamente convergente se puede reordenar
+**Por qué importa la diferencia (para profundizar).** Una serie absolutamente convergente se puede reordenar
 como quieras y siempre suma lo mismo. Una condicionalmente convergente **no**: reordenando los
 términos de $1-\frac12+\frac13-\cdots$ se puede obtener cualquier número (teorema de Riemann).
 Si en un cálculo físico aparece una serie condicional (pasa al sumar la energía de una red
 infinita de cargas de signos alternos), el orden de la suma tiene significado físico.
 
-## 3. Series de potencias · 🟢 NÚCLEO
+## 3. Series de potencias · Esencial
 
 $$
 \sum_{n=0}^\infty c_n(x-a)^n=c_0+c_1(x-a)+c_2(x-a)^2+\cdots
@@ -95,7 +95,7 @@ $R=1$. Extremos: en $x=1$ queda la armónica (diverge); en $x=-1$ la armónica a
 - $\sum\frac{x^n}{n!}$: $\left|\frac{a_{n+1}}{a_n}\right|=\frac{|x|}{n+1}\to0<1$ para todo $x$: $R=\infty$.
 - $\sum n!\,x^n$: $\left|\frac{a_{n+1}}{a_n}\right|=(n+1)|x|\to\infty$ salvo en $x=0$: $R=0$.
 
-## 4. Derivar e integrar término a término · 🟢 NÚCLEO
+## 4. Derivar e integrar término a término · Esencial
 
 Dentro de su intervalo de convergencia, una serie de potencias se comporta como un polinomio:
 **se puede derivar e integrar término a término**, y el radio no cambia (los extremos sí pueden
@@ -116,7 +116,7 @@ $$
 - Derivando: $\frac1{(1-x)^2}=\sum_{n=1}^\infty nx^{n-1}$, que es la cuenta que da la media de la
   distribución geométrica en probabilidad.
 
-## 5. Series de Taylor y Maclaurin · 🟢 NÚCLEO
+## 5. Series de Taylor y Maclaurin · Esencial
 
 Si $f$ es igual a una serie de potencias cerca de $a$, derivando $n$ veces y evaluando en $a$ se
 ve que los coeficientes están obligados a ser
@@ -216,7 +216,7 @@ interact(dibujar_taylor, funcion=Dropdown(options=["sin x", "e^x", "ln(1+x)", "1
          grado=IntSlider(value=3, min=0, max=25));
 ```
 
-## 6. Taylor en la física · 🟢 NÚCLEO
+## 6. Taylor en la física · Esencial
 
 La receta es siempre la misma: identifica la cantidad pequeña (un ángulo, $v/c$, $h/R$,
 $d/r$), escribe la expresión como $f(\text{pequeña})$ y quédate con los primeros términos.
@@ -263,14 +263,14 @@ plt.title("Periodo del péndulo: exacto y aproximaciones de Taylor")
 plt.legend(fontsize=9); plt.show()
 ```
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** La
+> **Conexión con Oscilaciones y Ondas.** La
 > [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb) empieza linealizando:
 > $\sin\theta\approx\theta$ (Taylor de grado 1) y, en general, cualquier potencial cerca de un
 > mínimo se parece a una parábola, $U(x)\approx U(x_0)+\frac12U''(x_0)(x-x_0)^2$ (Taylor de grado 2
 > con $U'(x_0)=0$). Por eso **todo** sistema cerca del equilibrio estable oscila armónicamente,
 > con $\omega=\sqrt{U''(x_0)/m}$. La figura de arriba dice hasta dónde se puede confiar en eso.
 
-## 7. La fórmula de Euler · 🔵 PROFUNDIZACIÓN
+## 7. La fórmula de Euler · Para profundizar
 
 Si se acepta la serie de $e^x$ con $x=i\theta$ y se usa $i^2=-1$, $i^3=-i$, $i^4=1$:
 
@@ -283,13 +283,13 @@ $$
 Así $e^{i\theta}=\cos\theta+i\sin\theta$, y con $\theta=\pi$, $e^{i\pi}=-1$. Reordenar los
 términos es legítimo porque la serie converge absolutamente.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** La fórmula de Euler es la base de los fasores: una
+> **Conexión con Oscilaciones y Ondas.** La fórmula de Euler es la base de los fasores: una
 > oscilación $A\cos(\omega t+\phi)$ es la parte real de $Ae^{i\phi}e^{i\omega t}$, y derivar se
 > vuelve multiplicar por $i\omega$. Se desarrolla en el
 > [módulo P1 de Oscilaciones](../oscilaciones/p1-complejos-fasores.ipynb); si los complejos están
 > oxidados, empieza por el [repaso de complejos](../modulo0/repasos/complejos.ipynb).
 
-> 🔗 **Conexión con otras materias.** El $\sin\theta\approx\theta$ de las pequeñas oscilaciones (la brújula de la [U07 de E&M](../em/u07-campo-magnetico-lorentz.ipynb)) y la expansión de segundo orden que da la ecuación de onda en la [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb) son series de Taylor de esta unidad.
+> **Conexión con otras materias.** El $\sin\theta\approx\theta$ de las pequeñas oscilaciones (la brújula de la [U07 de E&M](../em/u07-campo-magnetico-lorentz.ipynb)) y la expansión de segundo orden que da la ecuación de onda en la [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb) son series de Taylor de esta unidad.
 
 ## Ejercicios
 
@@ -359,7 +359,7 @@ Intervalo $[-1,5)$.
 
 </details>
 
-**5 ★ ⏭️** *(salta si el 4 te salió bien).* Intervalo de convergencia de $\sum_{n\ge1}\frac{x^n}{n^2}$.
+**5 ★ · opcional** *(salta si el 4 te salió bien).* Intervalo de convergencia de $\sum_{n\ge1}\frac{x^n}{n^2}$.
 
 <details>
 <summary>Solución completa</summary>
@@ -479,7 +479,7 @@ El potencial de un dipolo cae como $\frac1{z^2}$, no como $\frac1z$: lo verás e
 
 </details>
 
-**12 ★★★ 🔵.** Usa la serie del ejemplo 7 para estimar $T/T_0$ a 60°. Compara con el valor
+**12 ★★★ · para profundizar.** Usa la serie del ejemplo 7 para estimar $T/T_0$ a 60°. Compara con el valor
 exacto $1.0732$. ¿Por qué la aproximación de dos términos es peor a 90°?
 
 <details>
@@ -491,7 +491,7 @@ $\theta_0^6$, ya no son pequeños: la serie converge más despacio y truncarla c
 
 </details>
 
-**13 ★★ 🔵.** A partir de $e^{i(a+b)}=e^{ia}e^{ib}$ deduce las fórmulas de $\cos(a+b)$ y $\sin(a+b)$.
+**13 ★★ · para profundizar.** A partir de $e^{i(a+b)}=e^{ia}e^{ib}$ deduce las fórmulas de $\cos(a+b)$ y $\sin(a+b)$.
 
 <details>
 <summary>Solución completa</summary>
@@ -501,7 +501,7 @@ Igualando partes reales e imaginarias salen las dos identidades.
 
 </details>
 
-**14 ★★.** *(Tipo banco: Taylor con centro distinto de 0.)* (a) Polinomio de Taylor de grado 2 de
+**14 ★★.** *(Tipo parcial: Taylor con centro distinto de 0.)* (a) Polinomio de Taylor de grado 2 de
 $\cos x$ alrededor de $a=\pi$; úsalo para estimar $\cos3$. (b) Polinomio de grado 2 de $\sin x$
 alrededor de $a=\frac\pi3$; úsalo para estimar $\sin1$. Acota el error de cada estimación.
 
@@ -580,14 +580,14 @@ Centrar cerca del punto que te interesa da muy buena precisión con pocos térmi
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Leibniz</summary>
+<summary>Leibniz</summary>
 
 $b_n$ decreciente, $b_n\to0$ ⇒ $\sum(-1)^{n-1}b_n$ converge y $|S-S_N|\le b_{N+1}$.
 
 </details>
 
 <details>
-<summary>🃏 Absoluta y condicional</summary>
+<summary>Absoluta y condicional</summary>
 
 $\sum|a_n|$ converge ⇒ $\sum a_n$ converge (absoluta). Si solo converge $\sum a_n$: condicional
 (no se puede reordenar).
@@ -595,7 +595,7 @@ $\sum|a_n|$ converge ⇒ $\sum a_n$ converge (absoluta). Si solo converge $\sum 
 </details>
 
 <details>
-<summary>🃏 Radio de convergencia</summary>
+<summary>Radio de convergencia</summary>
 
 Razón sobre $|c_n(x-a)^n|$ ⇒ $R$. Converge en $|x-a|<R$, diverge fuera, **extremos aparte**.
 Derivar e integrar término a término no cambia $R$.
@@ -603,7 +603,7 @@ Derivar e integrar término a término no cambia $R$.
 </details>
 
 <details>
-<summary>🃏 Las cinco series</summary>
+<summary>Las cinco series</summary>
 
 $e^x=\sum\frac{x^n}{n!}$; $\sin x=\sum\frac{(-1)^nx^{2n+1}}{(2n+1)!}$; $\cos x=\sum\frac{(-1)^nx^{2n}}{(2n)!}$;
 $\ln(1+x)=\sum\frac{(-1)^{n-1}x^n}{n}$; $(1+x)^k=\sum\binom knx^n$.
@@ -611,7 +611,7 @@ $\ln(1+x)=\sum\frac{(-1)^{n-1}x^n}{n}$; $(1+x)^k=\sum\binom knx^n$.
 </details>
 
 <details>
-<summary>🃏 Taylor y su error</summary>
+<summary>Taylor y su error</summary>
 
 $c_n=\frac{f^{(n)}(a)}{n!}$; $|R_n|\le\frac{M}{(n+1)!}|x-a|^{n+1}$. En física: identifica lo pequeño
 y quédate con el primer término que no se anula.

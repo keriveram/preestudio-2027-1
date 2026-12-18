@@ -10,7 +10,7 @@ Esta página es un **resumen para usar ya** en la [U08](u08-biot-savart-ampere.i
 está en la [U07](../vectorial/u07-green.ipynb) (teorema de Green), la [U08](../vectorial/u08-divergencia-rotacional.ipynb) (rotacional) y la
 [U10](../vectorial/u10-stokes-gauss.ipynb) (teorema de Stokes) de Cálculo Vectorial.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 El campo eléctrico estático tiene **circulación cero**: el trabajo alrededor de cualquier camino cerrado es nulo
 (K3). El campo magnético no: alrededor de un alambre con corriente, las líneas de $\mathbf B$ son círculos, y si uno
@@ -32,7 +32,7 @@ Imagina una ruedita de paletas puesta en el punto $P$, con el eje en la direcci�
 es el campo. Si la ruedita gira, el campo tiene rotacional en esa dirección. El rotacional es un **vector**: su
 dirección es el eje en que la ruedita gira más rápido (regla de la mano derecha) y su magnitud, cuánto.
 
-## 1. Cómo se calcula · 🟢 NÚCLEO
+## 1. Cómo se calcula · Esencial
 
 En cartesianas, con $\mathbf F=(F_x,F_y,F_z)$, se calcula como un determinante "formal":
 
@@ -59,7 +59,7 @@ sentido) y menos del lado lejano, y las dos cosas se cancelan exactamente: la ru
 girar sobre sí misma**. Ese es justamente el campo magnético de un alambre recto (U08): rotacional cero en todas
 partes **menos en el alambre**, donde está la corriente.
 
-## 2. El teorema de Stokes, sin demostración · 🟢 NÚCLEO
+## 2. El teorema de Stokes, sin demostración · Esencial
 
 Si se parte una superficie $S$ en muchas celdas pequeñas y se suma la circulación de cada una, los lados
 interiores se recorren dos veces en sentidos opuestos y se cancelan. Solo sobrevive el borde. Como la circulación
@@ -86,7 +86,7 @@ superficie.
 $\mathbf F=(-y,x,0)$ y $C$ el círculo de radio $R$ en el plano $xy$. Directo: en el círculo, $\mathbf F$ es tangente con magnitud $R$, así
 que $\oint=R\cdot2\pi R=2\pi R^2$. Con Stokes: $\nabla\times\mathbf F=(0,0,2)$ por el área $\pi R^2$ da $2\pi R^2$ ✓.
 
-> 🔗 **Conexión con Cálculo Vectorial.** En el plano, Stokes es el teorema de Green de la
+> **Conexión con Cálculo Vectorial.** En el plano, Stokes es el teorema de Green de la
 > [U07 de Vectorial](../vectorial/u07-green.ipynb): $\oint P\,dx+Q\,dy=\iint(Q_x-P_y)\,dA$. La versión en el espacio, con
 > superficies curvas y orientaciones, está en la [U10](../vectorial/u10-stokes-gauss.ipynb). Allá se demuestra; aquí basta con
 > la idea de las celdas que se cancelan.
@@ -154,7 +154,7 @@ interact(dibujar_ruedita, campo=Dropdown(options=list(CAMPOS_ROT)),
 4. Núcleo suave: el rotacional es positivo cerca del centro y negativo afuera (cambia de signo en $s=1$). Es como un
    alambre grueso con corriente en un sentido, rodeado de corriente de vuelta.
 
-> 🔗 **Conexión con Cálculo Vectorial (Maxwell).** Las ecuaciones de Maxwell en forma diferencial son afirmaciones sobre divergencias y rotacionales; la identidad de la [U08 de Vectorial](../vectorial/u08-divergencia-rotacional.ipynb) es la que permite deducir de ahí la ecuación de onda de la luz.
+> **Conexión con Cálculo Vectorial (Maxwell).** Las ecuaciones de Maxwell en forma diferencial son afirmaciones sobre divergencias y rotacionales; la identidad de la [U08 de Vectorial](../vectorial/u08-divergencia-rotacional.ipynb) es la que permite deducir de ahí la ecuación de onda de la luz.
 
 ## Ejercicios
 
@@ -199,7 +199,7 @@ divergencia (K2). Ahí está la corriente.
 
 </details>
 
-**5 ★★★ ⏭️.** Muestra que $\nabla\cdot(\nabla\times\mathbf F)=0$ para cualquier campo (con derivadas segundas continuas). Interprétalo:
+**5 ★★★ · opcional.** Muestra que $\nabla\cdot(\nabla\times\mathbf F)=0$ para cualquier campo (con derivadas segundas continuas). Interprétalo:
 ¿qué dice sobre el flujo del rotacional por una superficie **cerrada**?
 
 <details>
@@ -250,35 +250,35 @@ corregir la ley de Ampère (U12).
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Circulación</summary>
+<summary>Circulación</summary>
 
 $\Gamma=\oint_C\mathbf F\cdot d\mathbf l$: cuánto empuja el campo a lo largo de una vuelta. Para $\mathbf E$ estático, siempre $0$.
 
 </details>
 
 <details>
-<summary>🃏 Rotacional</summary>
+<summary>Rotacional</summary>
 
 Circulación por unidad de área (ruedita de paletas). $\nabla\times\mathbf F=(\partial_yF_z-\partial_zF_y,\ \partial_zF_x-\partial_xF_z,\ \partial_xF_y-\partial_yF_x)$.
 
 </details>
 
 <details>
-<summary>🃏 Stokes</summary>
+<summary>Stokes</summary>
 
 $\oint_C\mathbf F\cdot d\mathbf l=\iint_S(\nabla\times\mathbf F)\cdot d\mathbf a$, cualquier $S$ con borde $C$, mano derecha.
 
 </details>
 
 <details>
-<summary>🃏 Sorpresas</summary>
+<summary>Sorpresas</summary>
 
 Cizalla $(y,0)$: rotacional $-1$. Remolino $\frac{1}{s}\hat{\boldsymbol\phi}$: rotacional $0$ fuera del eje, circulación $2\pi c$ alrededor del eje.
 
 </details>
 
 <details>
-<summary>🃏 Identidades</summary>
+<summary>Identidades</summary>
 
 $\nabla\times\nabla f=\mathbf 0$; $\nabla\cdot(\nabla\times\mathbf F)=0$. En E&M: $\nabla\times\mathbf E=\mathbf 0$ (estática), $\nabla\times\mathbf B=\mu_0\mathbf J$.
 

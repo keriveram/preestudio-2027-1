@@ -21,7 +21,7 @@ Esta es la unidad donde más se pierden los signos, así que todo queda fijado a
 La regla de oro: **las ecuaciones de Euler están escritas en componentes sobre los ejes del cuerpo**, pero la derivada que aparece en $\dot{\mathbf L}=\mathbf N$ es la del *espacio*; el término $\boldsymbol\omega\times\mathbf L$ es justo la corrección de la [U14](u14-sistemas-rotantes.ipynb) por derivar en una base que gira.
 Los ángulos de Euler (y su orden de rotaciones) llegan en la [U16](u16-trompo.ipynb); aquí no hacen falta.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Una partícula tiene una masa. Un cuerpo rígido tiene, en cambio, **muchas** formas de resistirse a girar: una varilla gira fácil alrededor de su eje y difícil alrededor de un eje perpendicular. Esa "inercia rotacional" no es un número sino un objeto con
 direcciones, una matriz simétrica $3\times3$ que se llama *tensor de inercia*. Tiene tres consecuencias que sorprenden la primera vez:
@@ -30,7 +30,7 @@ direcciones, una matriz simétrica $3\times3$ que se llama *tensor de inercia*. 
 2. Hay tres ejes especiales, los **ejes principales**, que salen de diagonalizar la matriz (Álgebra Lineal); alrededor de ellos $\mathbf L\parallel\boldsymbol\omega$.
 3. Sin torques, el cuerpo no gira "como quiere": gira alrededor del eje de máximo o mínimo momento de inercia de forma estable, y alrededor del **intermedio** de forma inestable (tira al aire un libro cerrado con una liga y compruébalo).
 
-## 1. Cuerpo rígido: velocidad, energía y momento angular · 🟢 NÚCLEO
+## 1. Cuerpo rígido: velocidad, energía y momento angular · Esencial
 
 Un cuerpo es *rígido* si las distancias entre sus partículas no cambian: tiene $6$ grados de libertad (la posición del centro de masa y tres ángulos de orientación). El movimiento más general es una traslación del centro de masa más una rotación alrededor de él:
 cada punto, con posición $\mathbf r'$ medida desde el centro de masa, tiene la velocidad
@@ -61,7 +61,7 @@ $$
 
 Es simétrica ($I_{ij}=I_{ji}$) y definida positiva (con $T_{\rm rot}>0$ para todo $\boldsymbol\omega\ne0$). Cuando el origen es un punto **fijo** del cuerpo (la punta de un trompo), se usa ese punto en lugar del centro de masa y no hay término de traslación.
 
-> 🔗 **Conexión con Cálculo Integral y Vectorial.** $I_{ij}$ es una integral de volumen de $\rho\,(r^2\delta_{ij}-x_ix_j)$: los momentos de inercia de la tabla siguiente se calculan con las integrales triples de la [U05 de Vectorial](../vectorial/u05-triples-cambio-variables.ipynb) (cilíndricas y esféricas), igual que los centros de masa de la [U3B de Integral](../integral/u3b-arco-masa-trabajo-edo.ipynb) lo hacían en una dimensión.
+> **Conexión con Cálculo Integral y Vectorial.** $I_{ij}$ es una integral de volumen de $\rho\,(r^2\delta_{ij}-x_ix_j)$: los momentos de inercia de la tabla siguiente se calculan con las integrales triples de la [U05 de Vectorial](../vectorial/u05-triples-cambio-variables.ipynb) (cilíndricas y esféricas), igual que los centros de masa de la [U3B de Integral](../integral/u3b-arco-masa-trabajo-edo.ipynb) lo hacían en una dimensión.
 
 | Cuerpo (masa $M$, uniforme) | Ejes por el centro de masa | Momentos principales |
 |---|---|---|
@@ -74,7 +74,7 @@ Es simétrica ($I_{ij}=I_{ji}$) y definida positiva (con $T_{\rm rot}>0$ para to
 
 (Los seis resultados se comprueban integrando con SymPy, ejercicios 1, 2 y 10.)
 
-## 2. Steiner, ejes principales y elipsoide de inercia · 🟢 NÚCLEO
+## 2. Steiner, ejes principales y elipsoide de inercia · Esencial
 
 **Cambio de origen (Steiner generalizado).** Si $I^{\rm cm}$ es el tensor respecto al centro de masa y se calcula respecto a otro origen desplazado un vector $\mathbf a$, el tensor es
 
@@ -94,7 +94,7 @@ $$
 Hay una pista geométrica cómoda: los ejes de simetría de un cuerpo son ejes principales (un cuerpo con simetría de revolución alrededor de $\hat{\mathbf e}_3$ tiene $I_1=I_2$, y entonces cualquier eje perpendicular a $\hat{\mathbf e}_3$ es principal). Si dos momentos son iguales, el cuerpo es **simétrico** (peonza, cilindro);
 si $I_1=I_2=I_3$ es un **trompo esférico** (esfera, cubo: $\mathbf L\parallel\boldsymbol\omega$ siempre).
 
-> 🔗 **Conexión con Álgebra Lineal.** Hallar los ejes principales es diagonalizar una matriz simétrica $3\times3$: los $I_k$ son los valores propios (raíces de $\det(I-\lambda\mathbb 1)=0$) y los ejes los vectores propios, ortogonales entre sí. Es la misma operación que dará los modos normales en [Oscilaciones U03](../oscilaciones/u03-acoplados-modos.ipynb).
+> **Conexión con Álgebra Lineal.** Hallar los ejes principales es diagonalizar una matriz simétrica $3\times3$: los $I_k$ son los valores propios (raíces de $\det(I-\lambda\mathbb 1)=0$) y los ejes los vectores propios, ortogonales entre sí. Es la misma operación que dará los modos normales en [Oscilaciones U03](../oscilaciones/u03-acoplados-modos.ipynb).
 
 **Restricciones físicas.** Como $I_1+I_2=\sum m\,(x_1^2+x_2^2+2x_3^2)\ge\sum m\,(x_1^2+x_2^2)=I_3$, los momentos principales de un cuerpo real cumplen la **desigualdad triangular** $I_1+I_2\ge I_3$ (y las análogas), con igualdad para una lámina plana (ejercicio 5): por eso $I_3=I_1+I_2$ en un disco o una hoja.
 
@@ -109,7 +109,7 @@ $$
 
 $\mathbf L$ no es paralelo a $\boldsymbol\omega$ y, aunque $\omega$ es constante, **gira con el cuerpo**, así que el eje debe aplicar un torque $\mathbf N\ne0$ que se renueva en cada vuelta: es el *desbalanceo dinámico*. (Se comprueba que es el torque centrífugo opuesto: ejercicio 3.) Equilibrar una llanta es mover pesas hasta que $\mathbf L\parallel\boldsymbol\omega$, es decir, hasta que el eje de giro sea principal.
 
-## 3. Ecuaciones de Euler · 🟢 NÚCLEO
+## 3. Ecuaciones de Euler · Esencial
 
 Respecto al centro de masa (o a un punto fijo) $\dot{\mathbf L}=\mathbf N$ en el espacio. Como $I$ es constante solo en el cuerpo, se escribe $\mathbf L$ en los ejes del cuerpo y se usa la regla de la [U14](u14-sistemas-rotantes.ipynb) con $\boldsymbol\omega$ la rotación de esa base:
 
@@ -141,7 +141,7 @@ $$
 
 ($\mathbf L$ es constante **en el espacio**; en el cuerpo solo es constante su módulo.) Geométricamente, el vector $\boldsymbol\omega(t)$ (visto desde el cuerpo) tiene que quedarse en la **intersección** de dos elipsoides concéntricos: la curva que traza se llama *polhodia* (construcción de Poinsot). Con estas dos superficies se decide casi todo sin resolver nada.
 
-## 4. El cuerpo simétrico libre · 🟢 NÚCLEO
+## 4. El cuerpo simétrico libre · Esencial
 
 Sea $I_1=I_2\neq I_3$ y $\mathbf N=0$. La tercera ecuación da $\dot\omega_3=0$: $\omega_3$ es **constante**. Las dos primeras son entonces lineales, con $\Omega_b=\frac{I_3-I_1}{I_1}\,\omega_3$:
 
@@ -156,7 +156,7 @@ El vector $\boldsymbol\omega$ da vueltas **en el cuerpo** alrededor del eje 3 co
 - **Cilindro alargado** ($I_3<I_1$): $\Omega_b<0$ para $\omega_3>0$ (retrógrado). Un balón de rugby bien pateado cabecea al revés que un disco.
 - **La Tierra** achatada: $\frac{I_3-I_1}{I_1}=\frac1{304.5}$ (con $\frac{I_3-I_1}{I_3}=0.003273$), así que el eje de rotación debería bambolear en el cuerpo con período $304.5$ días siderales (Euler, 1765). Se observa un bamboleo de unos $430$ días (el de Chandler), más largo porque la Tierra no es rígida (océanos, manto elástico). El orden de magnitud es el correcto.
 
-## 5. Simulación: el teorema de la raqueta · 🟢 NÚCLEO
+## 5. Simulación: el teorema de la raqueta · Esencial
 
 **Teorema de la raqueta** (o del eje intermedio): la rotación libre alrededor del eje de momento principal **máximo** o **mínimo** es estable; alrededor del **intermedio** es inestable. Se ve con una raqueta, un libro cerrado con una liga o un celular, lanzado al aire con un giro rápido alrededor de cada uno de sus tres ejes.
 
@@ -244,7 +244,7 @@ interact(raqueta, eje=Dropdown(options=["1 (mínimo)", "2 (intermedio)", "3 (má
 4. Acerca $I_2$ a $I_1$ (o a $I_3$): $\lambda$ tiende a $0$ y el volteo se hace lento; en el límite es un cuerpo simétrico, estable.
 5. $T$ y $L^2$ se conservan hasta $\sim10^{-9}$ (están en el título): la integración es buena.
 
-## 6. La separatriz y el tiempo de un volteo · 🔵 PROFUNDIZACIÓN
+## 6. La separatriz y el tiempo de un volteo · Para profundizar
 
 La curva roja de la simulación es la trayectoria con $2T=L^2/I_2$, que sale de un polo del eje 2 y llega al opuesto en tiempo infinito. Para ella $\omega_3=\pm k\,\omega_1$ y la solución exacta es
 
@@ -256,7 +256,7 @@ con $W$ el valor asintótico de $\omega_2$, $\lambda=W\sqrt{\frac{(I_3-I_2)(I_2-
 Se verifica sustituyendo en las ecuaciones de Euler (ejercicio 9, con SymPy). El mismo $\lambda$ de la linealización aparece como la tasa de acercamiento a la silla: es la escala de tiempo de **un volteo**. Las otras órbitas se resuelven con **funciones elípticas de Jacobi**
 ($\operatorname{sn},\operatorname{cn},\operatorname{dn}$), cuyo período da el tiempo entre volteos; la separatriz es el límite en que ese período diverge. El efecto de volteos periódicos observado en el espacio se conoce como *efecto Dzhanibekov*.
 
-> 🔗 **Conexión con la U16.** Las ecuaciones de Euler de esta unidad, con el torque del peso como $\mathbf N$, describen el mismo movimiento que el lagrangiano en ángulos de Euler de la [U16](u16-trompo.ipynb): ahí se comprueba que ambas formulaciones dan las mismas ecuaciones del trompo.
+> **Conexión con la U16.** Las ecuaciones de Euler de esta unidad, con el torque del peso como $\mathbf N$, describen el mismo movimiento que el lagrangiano en ángulos de Euler de la [U16](u16-trompo.ipynb): ahí se comprueba que ambas formulaciones dan las mismas ecuaciones del trompo.
 
 ## Ejercicios
 
@@ -276,7 +276,7 @@ $\rho=M/\ell$ por unidad de longitud y la distancia al eje es $x$ en el cuerpo $
 
 </details>
 
-**2 ★ ⏭️** *(misma técnica que el ejercicio 1)*. Un disco delgado de radio $R$ y masa $M$: halla $I_z$ respecto a su eje y $I_x=I_y$ en su plano. Comprueba que $I_z=I_x+I_y$.
+**2 ★ · opcional** *(misma técnica que el ejercicio 1)*. Un disco delgado de radio $R$ y masa $M$: halla $I_z$ respecto a su eje y $I_x=I_y$ en su plano. Comprueba que $I_z=I_x+I_y$.
 
 <details>
 <summary>Solución completa</summary>
@@ -342,7 +342,7 @@ $(\boldsymbol\omega\times\mathbf L)_1=\omega_2L_3-\omega_3L_2=(I_3-I_2)\omega_2\
 
 </details>
 
-**7 ★★ ⏭️** *(aplica la fórmula del cuerpo simétrico libre)*. (a) Un disco delgado gira libremente con $\omega_3=10$ rad/s y un bamboleo pequeño. ¿Con qué frecuencia gira $\boldsymbol\omega$ en el cuerpo? ¿Cuántos bamboleos hace el eje del disco, visto desde el espacio, por cada giro propio? (b) Para la Tierra ($\frac{I_3-I_1}{I_1}=\frac1{304.5}$), ¿qué período de bamboleo en el cuerpo se predice?
+**7 ★★ · opcional** *(aplica la fórmula del cuerpo simétrico libre)*. (a) Un disco delgado gira libremente con $\omega_3=10$ rad/s y un bamboleo pequeño. ¿Con qué frecuencia gira $\boldsymbol\omega$ en el cuerpo? ¿Cuántos bamboleos hace el eje del disco, visto desde el espacio, por cada giro propio? (b) Para la Tierra ($\frac{I_3-I_1}{I_1}=\frac1{304.5}$), ¿qué período de bamboleo en el cuerpo se predice?
 
 <details>
 <summary>Solución completa</summary>
@@ -446,43 +446,43 @@ $\mathbf a=\frac a2(1,1,1)$, así que $a^2\to\frac34a^2$ y $a_ia_j=\frac{a^2}{4}
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Tensor de inercia</summary>
+<summary>Tensor de inercia</summary>
 
 $I_{ij}=\sum m\,(r^2\delta_{ij}-x_ix_j)$, simétrico. $T_{\rm rot}=\frac12\boldsymbol\omega\cdot I\boldsymbol\omega$, $\mathbf L=I\boldsymbol\omega$. Steiner: $I=I_{\rm cm}+M(a^2\mathbb 1-\mathbf a\mathbf a^T)$. Desigualdad triangular $I_1+I_2\ge I_3$.
 
 </details>
 
 <details>
-<summary>🃏 Ejes principales</summary>
+<summary>Ejes principales</summary>
 
 Diagonalizar $I$: valores propios $I_1,I_2,I_3$, vectores propios ortogonales. En ellos $L_i=I_i\omega_i$ y $T=\frac12\sum I_i\omega_i^2$. Los ejes de simetría son principales. $I_1=I_2$: simétrico; los tres iguales: esférico.
 
 </details>
 
 <details>
-<summary>🃏 Ecuaciones de Euler</summary>
+<summary>Ecuaciones de Euler</summary>
 
 $\mathbf N=\dot{\mathbf L}_{\rm cuerpo}+\boldsymbol\omega\times\mathbf L$ en ejes del cuerpo: $I_1\dot\omega_1-(I_2-I_3)\omega_2\omega_3=N_1$ (y cíclicas). Sin torque se conservan $T$ y $L^2$.
 
 </details>
 
 <details>
-<summary>🃏 Cuerpo simétrico libre</summary>
+<summary>Cuerpo simétrico libre</summary>
 
 $I_1=I_2$: $\omega_3$ constante; $\omega_1+i\omega_2=Ae^{i\Omega_bt}$ con $\Omega_b=\frac{I_3-I_1}{I_1}\omega_3$. Disco: $\Omega_b=\omega_3$. Tierra: período de Euler $304.5$ d (Chandler $\approx430$ d).
 
 </details>
 
 <details>
-<summary>🃏 Teorema de la raqueta · 🔵 Separatriz</summary>
+<summary>Teorema de la raqueta · Para profundizar: Separatriz</summary>
 
-Estable en los ejes de $I$ máximo y mínimo, inestable en el intermedio, con $\lambda=\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}\,\Omega$. Frecuencia estable $\sqrt{\frac{(I_k-I_i)(I_k-I_j)}{I_iI_j}}\,\omega_k$. 🔵 Separatriz $2T=L^2/I_2$: $\omega_2=W\tanh\lambda t$.
+Estable en los ejes de $I$ máximo y mínimo, inestable en el intermedio, con $\lambda=\sqrt{\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}}\,\Omega$. Frecuencia estable $\sqrt{\frac{(I_k-I_i)(I_k-I_j)}{I_iI_j}}\,\omega_k$. *Para profundizar:* Separatriz $2T=L^2/I_2$: $\omega_2=W\tanh\lambda t$.
 
 </details>
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el capítulo de la cinemática del cuerpo rígido, en las secciones del **tensor de inercia y el momento angular**, los **ejes principales**, las **ecuaciones de Euler** y el **movimiento de un cuerpo libre de torques** (la construcción de Poinsot).
+- **Goldstein**: el capítulo de la cinemática del cuerpo rígido, en las secciones del **tensor de inercia y el momento angular**, los **ejes principales**, las **ecuaciones de Euler** y el **movimiento de un cuerpo libre de torques** (la construcción de Poinsot).
 - **Marion y Hand-Finch**: el capítulo de la dinámica del movimiento de cuerpos rígidos, en las secciones del **tensor de inercia**, los **ejes principales**, las **ecuaciones de Euler** y la **estabilidad del cuerpo libre**.
 - **Kleppner-Kolenkow**: el capítulo del movimiento de un cuerpo rígido en el espacio, en la sección del **tensor de inercia** y el **giro libre**.
 - **French**, *Newtonian Mechanics*: el capítulo de rotación de cuerpos rígidos, en la sección del **tensor de inercia y los ejes principales**.

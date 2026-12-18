@@ -4,7 +4,7 @@
 que el curso da por sabido de colegio, Diferencial y los laboratorios (conteo, porcentajes, sumatorias, exponenciales, un poco de integrales y el
 promedio con su desviación), y con el vocabulario y la notación de las primeras clases.
 
-## 1. Qué vas a ver y por qué · 🟢 NÚCLEO
+## 1. Qué vas a ver y por qué · Esencial
 
 Mide diez veces el período de un péndulo y vas a obtener diez números distintos. No es que midas mal: el cronómetro, tu reacción y el aire
 cambian un poco cada vez. La estadística es la matemática de esa variación. Sirve para tres cosas, que son las tres partes del curso:
@@ -18,7 +18,7 @@ cambian un poco cada vez. La estadística es la matemática de esa variación. S
 Un físico la usa en cada laboratorio (el "$\bar x\pm\sigma$" de tus informes), en física estadística (la temperatura es un promedio), en
 mecánica cuántica (los resultados de una medición son aleatorios) y en cualquier análisis de datos.
 
-## 2. Lo que necesitas saber · 🟢 NÚCLEO
+## 2. Lo que necesitas saber · Esencial
 
 <a id="nivel-conteo"></a>
 
@@ -255,7 +255,7 @@ reporta $\bar x\pm\frac{s}{\sqrt n}$. Por qué se divide entre $n-1$ y por qué 
 **Ejemplo.** Cinco períodos: $2.01$, $1.99$, $2.02$, $1.98$, $2.00$ s. $\bar x=2.000$ s, $s=\sqrt{0.001/4}=0.0158$ s y $u=\frac{0.0158}{\sqrt5}=0.0071$ s. Se reporta
 $T=(2.000\pm0.007)$ s.
 
-> 🧪 **Esto lo mediste en el Lab 7 (puente de Wheatstone).** Hicieron cinco ensayos por resistencia y reportaron cada una como un valor con su
+> **En el laboratorio, práctica 7 (puente de Wheatstone).** Hicieron cinco ensayos por resistencia y reportaron cada una como un valor con su
 > incertidumbre, por ejemplo $R_A\approx(6530\pm100)\ \Omega$. Los cinco ensayos se dispersaron más de lo que decía la incertidumbre de cada uno.
 > Por qué pasa eso, y qué incertidumbre reportar entonces (la "interna" o la "externa"), es justo lo que explica la U08.
 
@@ -307,7 +307,7 @@ interact(dibujar_mediciones, n=IntSlider(min=3, max=1000, step=1, value=20, desc
          clases=IntSlider(min=4, max=40, step=1, value=10, description="clases"));
 ```
 
-## 3. Glosario de las primeras semanas · 🟢 NÚCLEO
+## 3. Glosario de las primeras semanas · Esencial
 
 | Término | Qué significa | Ejemplo |
 |---|---|---|
@@ -332,7 +332,7 @@ interact(dibujar_mediciones, n=IntSlider(min=3, max=1000, step=1, value=20, desc
 | **evento** | subconjunto del espacio muestral | "sale par" |
 | **variable aleatoria** | número que depende del resultado del azar | cuentas de un detector en $1$ s |
 
-## 4. Notación que vas a ver · 🟢 NÚCLEO
+## 4. Notación que vas a ver · Esencial
 
 | Símbolo | Se lee | Significa |
 |---|---|---|
@@ -360,7 +360,7 @@ interact(dibujar_mediciones, n=IntSlider(min=3, max=1000, step=1, value=20, desc
   **desviación**. Lee siempre cuál es.
 - **Coma o punto decimal.** En Colombia se escribe $2{,}5$; este sitio, como Python, usa $2.5$.
 
-## 5. Cómo se ven las dos primeras semanas · 🟢 NÚCLEO
+## 5. Cómo se ven las dos primeras semanas · Esencial
 
 **Temas** (orden habitual del curso): población y muestra, tipos de variables y escalas (U01); tablas de frecuencia, histogramas y diagramas de
 caja; media, mediana, moda, varianza, desviación y cuartiles; asimetría y datos atípicos (U02). **Tipo de ejercicio:** clasificar variables,

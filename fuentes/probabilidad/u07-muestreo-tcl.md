@@ -11,7 +11,7 @@ calcular probabilidades sobre promedios y sumas, y reconocer las distribuciones 
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Mides el período de un péndulo $10$ veces y sacas el promedio $\bar x$. Si mañana repites las $10$ mediciones, el promedio será otro. **El promedio también
 es una variable aleatoria**: tiene su propia distribución, la **distribución muestral** de $\bar x$, que ya viste en la simulación de la
@@ -23,7 +23,7 @@ es una variable aleatoria**: tiene su propia distribución, la **distribución m
 
 Con esas tres respuestas, la U08 construye los intervalos de confianza y la U09 las pruebas de hipótesis.
 
-## 1. Media y varianza de $\bar x$ · 🟢 NÚCLEO
+## 1. Media y varianza de $\bar x$ · Esencial
 
 Una **muestra aleatoria** de tamaño $n$ son $n$ variables $X_1,\dots,X_n$ **independientes** y con la misma distribución, de media $\mu$ y varianza
 $\sigma^2$. Su promedio es $\bar X=\frac1n\sum X_i$. Con las reglas de la [U05](u05-variables-aleatorias.ipynb):
@@ -46,7 +46,7 @@ $\pm$ en el $\bar x\pm\frac{s}{\sqrt n}$ de la [nivelación](nivelacion.ipynb).
 **Ejemplo.** Los $60$ períodos del péndulo de la U02 tienen $s\approx0.012$ s. El error estándar de su media es $\frac{0.012}{\sqrt{60}}=0.0015$ s: el
 promedio se conoce ocho veces mejor que una medición suelta. Para bajar a $0.001$ s harían falta $n=\left(\frac{0.012}{0.001}\right)^2=144$ mediciones.
 
-## 2. La ley de los grandes números · 🟢 NÚCLEO
+## 2. La ley de los grandes números · Esencial
 
 Como $\mathrm{Var}(\bar X)=\frac{\sigma^2}n\to0$, el promedio se concentra cada vez más cerca de $\mu$. La herramienta que lo hace preciso es la
 **desigualdad de Chebyshev**: para cualquier variable con media $\mu$ y varianza $\sigma^2$, y cualquier $k>0$,
@@ -65,7 +65,7 @@ $\frac16$.
 Chebyshev vale para **cualquier** distribución, y por eso es muy conservadora: para $k=2$ garantiza a lo sumo $25\,\%$ fuera de $\mu\pm2\sigma$, cuando la
 normal tiene $4.6\,\%$. Para cuentas concretas se usa el teorema central del límite.
 
-## 3. El teorema central del límite · 🟢 NÚCLEO
+## 3. El teorema central del límite · Esencial
 
 > **Teorema central del límite (TCL).** Si $X_1,\dots,X_n$ son independientes, con la misma distribución, media $\mu$ y varianza $\sigma^2$ finita, entonces
 > para $n$ grande
@@ -141,7 +141,7 @@ interact(tcl, poblacion=Dropdown(options=list(POBLACIONES), value="exponencial, 
 Con $n=1$ el panel derecho repite el izquierdo, porque la "media" de un dato es el dato. Fíjate en que la desviación estándar simulada del título siempre
 coincide con $\frac{\sigma}{\sqrt n}$ de la leyenda, sea cual sea la población: eso no necesita el TCL, sale de la sección 1.
 
-## 4. La proporción muestral · 🟢 NÚCLEO
+## 4. La proporción muestral · Esencial
 
 Si $X\sim\mathrm{Bin}(n,p)$ cuenta los éxitos en $n$ intentos, la **proporción muestral** $\hat p=\frac Xn$ es el promedio de $n$ variables Bernoulli. Todo lo
 anterior se aplica con $\mu=p$ y $\sigma^2=p(1-p)$:
@@ -152,7 +152,7 @@ $$E[\hat p]=p,\qquad\sigma_{\hat p}=\sqrt{\frac{p(1-p)}{n}},\qquad\hat p\approx 
 y la probabilidad de que la encuesta dé más del $35\,\%$ es $1-\Phi\!\left(\frac{0.05}{0.023}\right)=1-\Phi(2.18)=0.015$. Las encuestas de opinión con
 $n\approx1000$ reportan un "margen de error" de unos $3$ puntos: es $1.96\sqrt{\frac{0.5\cdot0.5}{1000}}=0.031$, el caso más desfavorable, $p=0.5$.
 
-## 5. La distribución $\chi^2$ · 🟢 NÚCLEO (presentación)
+## 5. La distribución $\chi^2$ · Esencial (presentación)
 
 Si $Z_1,\dots,Z_k$ son normales estándar independientes, la suma de sus cuadrados
 
@@ -167,9 +167,9 @@ asimétrica, y con $k$ grande se parece a una normal (es una suma, y el TCL apli
 - **La bondad de un ajuste.** Si comparas $n$ mediciones $x_i$, cada una con su incertidumbre $\sigma_i$, con lo que predice un modelo,
   $\chi^2=\sum\left(\frac{x_i-\text{modelo}_i}{\sigma_i}\right)^2$ es una suma de cuadrados de desviaciones estandarizadas. Si el modelo y las incertidumbres
   son correctos, $\chi^2$ dividido por los grados de libertad (el **$\chi^2$ reducido**) debería salir cerca de $1$. En la U08 lo calculas con tus datos del
-  Lab 7, y en la U10 con una recta.
+  práctica 7, y en la U10 con una recta.
 
-## 6. La $t$ de Student · 🟢 NÚCLEO (presentación)
+## 6. La $t$ de Student · Esencial (presentación)
 
 El TCL dice que $\frac{\bar X-\mu}{\sigma/\sqrt n}\approx N(0,1)$. Pero casi nunca conoces $\sigma$, y si la reemplazas por $s$, el cociente tiene más
 variación, porque $s$ también cambia de muestra en muestra. Para datos normales,
@@ -230,7 +230,7 @@ $\sigma_{\bar X}=\frac\sigma{\sqrt n}$. Para (c), despeja $n=\left(\frac{\sigma}
 
 </details>
 
-**2 ★ ⏭️** *(repite el ejercicio 1).* Para los $60$ períodos del péndulo de la U02, con $s=0.012$ s, ¿cuál es el error estándar de la media? ¿Cuántas
+**2 ★ · opcional** *(repite el ejercicio 1).* Para los $60$ períodos del péndulo de la U02, con $s=0.012$ s, ¿cuál es el error estándar de la media? ¿Cuántas
 mediciones darían $0.001$ s?
 
 <details>
@@ -449,7 +449,7 @@ pide $n>400$. Con $n=30$ la campana ya se ve, pero sus colas todavía no son las
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 La media muestral</summary>
+<summary>La media muestral</summary>
 
 $E[\bar X]=\mu$ y $\mathrm{Var}(\bar X)=\frac{\sigma^2}{n}$ (con independencia). Error estándar $\frac\sigma{\sqrt n}$, estimado con $\frac{s}{\sqrt n}$. Cuatro veces más datos,
 la mitad del error.
@@ -457,7 +457,7 @@ la mitad del error.
 </details>
 
 <details>
-<summary>🃏 Ley de los grandes números</summary>
+<summary>Ley de los grandes números</summary>
 
 Chebyshev: $P(|X-\mu|\ge k\sigma)\le\frac1{k^2}$ para cualquier distribución. Con ella, $P(|\bar X-\mu|\ge\varepsilon)\le\frac{\sigma^2}{n\varepsilon^2}\to0$: el
 promedio converge a $\mu$.
@@ -465,7 +465,7 @@ promedio converge a $\mu$.
 </details>
 
 <details>
-<summary>🃏 Teorema central del límite</summary>
+<summary>Teorema central del límite</summary>
 
 Para $n$ grande, $\bar X\approx N(\mu,\sigma^2/n)$ y $\sum X_i\approx N(n\mu,n\sigma^2)$, sea cual sea la distribución de los datos. Datos más asimétricos piden
 $n$ mayor.
@@ -473,14 +473,14 @@ $n$ mayor.
 </details>
 
 <details>
-<summary>🃏 Proporción muestral</summary>
+<summary>Proporción muestral</summary>
 
 $\hat p=\frac Xn$: media $p$, error estándar $\sqrt{\frac{p(1-p)}n}$, casi normal si $np$ y $n(1-p)$ pasan de $10$. Margen de una encuesta de $1000$: unos $3$ puntos.
 
 </details>
 
 <details>
-<summary>🃏 χ² y t</summary>
+<summary>χ² y t</summary>
 
 $\chi^2_k=\sum_{i=1}^kZ_i^2$: media $k$, varianza $2k$; $\frac{(n-1)s^2}{\sigma^2}\sim\chi^2_{n-1}$. $t_{n-1}=\frac{\bar X-\mu}{s/\sqrt n}$: campana con colas pesadas, tiende a
 $N(0,1)$. $t_{0.975}$ con $\nu=4$: $2.776$.

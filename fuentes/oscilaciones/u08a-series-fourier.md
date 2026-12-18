@@ -6,7 +6,7 @@ integrales de productos de senos y cosenos ([U2B de Integral](../integral/u2b-tr
 pulse, calcular la serie de Fourier de una función periódica (onda cuadrada, diente de sierra, triangular, tren de pulsos), usar la paridad para ahorrar
 cuentas, reconocer el fenómeno de Gibbs y pasar a la forma exponencial y al espectro.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U07 vimos que una cuerda fija en los extremos tiene modos $\sin\frac{n\pi x}{L}$, cada uno con su frecuencia $f_n=\frac{nv}{2L}$, y que el movimiento general es una
 suma de modos. Falta la pregunta práctica: **si pulso la cuerda en un punto y la suelto, ¿cuánto de cada modo hay?** La forma inicial es un triángulo, y un
@@ -17,7 +17,7 @@ modo se saca "proyectando" la forma inicial sobre él, igual que en la U03 y la 
 cuadrada, el voltaje de un generador o la presión de una nota musical son sumas de armónicos. Esta unidad hace ese camino: primero la cuerda, después la regla
 general.
 
-## 1. El problema de la guitarra: la cuerda pulsada · 🟢 NÚCLEO
+## 1. El problema de la guitarra: la cuerda pulsada · Esencial
 
 Una cuerda de largo $L$, fija en $x=0$ y $x=L$, se levanta una altura $h$ en el punto $x=a$ y se suelta desde el reposo. La forma inicial es un triángulo:
 
@@ -64,7 +64,7 @@ Esta fórmula explica tres cosas que cualquier guitarrista conoce:
 - **Pulsar cerca del puente ($a$ pequeño) da un sonido más brillante.** Con $a$ pequeño, $\sin\frac{n\pi a}{L}\approx\frac{n\pi a}{L}$ para los primeros modos y $A_n$ cae solo como
   $1/n$: los armónicos altos pesan más. En general, **pulsar en $a=L/m$ apaga el armónico $m$** y sus múltiplos.
 
-> 🔗 **Conexión con la U05.** En la cadena de $N$ masas, la amplitud de cada modo era
+> **Conexión con la U05.** En la cadena de $N$ masas, la amplitud de cada modo era
 > $C_n=\frac{2}{N+1}\sum_jx_j(0)\sin\frac{jn\pi}{N+1}$. Con separación $a_0=\frac{L}{N+1}$ y $x=ja_0$, esa suma es $\frac2L\sum_jy_0(x_j)\sin\frac{n\pi x_j}{L}\,a_0$, una suma de
 > Riemann, y con $N\to\infty$ se vuelve la integral de arriba. La ortogonalidad discreta $\sum_j\sin\frac{jn\pi}{N+1}\sin\frac{jm\pi}{N+1}=\frac{N+1}2\delta_{nm}$ se vuelve la
 > continua.
@@ -128,7 +128,7 @@ interact(dibujar_cuerda_pulsada, a=FloatSlider(min=0.05, max=0.95, step=0.01, va
    rebotan en los extremos. Es lo que en la U07 hacía d'Alembert con las dos mitades del triángulo; aquí sale sumando modos.
 4. Compara $a=0.05$ con $a=0.5$: cerca del puente las barras bajan mucho más despacio. Ese es el sonido "metálico" de pulsar junto al puente.
 
-## 2. Ortogonalidad y la serie de Fourier general · 🟢 NÚCLEO
+## 2. Ortogonalidad y la serie de Fourier general · Esencial
 
 La cuerda era un caso con solo senos (los modos de extremos fijos). Una función **periódica** cualquiera, de período $T$, también necesita cosenos y una constante.
 Con $\omega=\frac{2\pi}{T}$ la **serie de Fourier** es
@@ -153,7 +153,7 @@ El $\frac{a_0}2$ (con el $\frac12$ para que la fórmula de $a_n$ también sirva 
 $-\frac T2$ a $\frac T2$; da lo mismo porque el integrando es periódico. Con $T=2\pi$ y la variable $x$, las fórmulas son $a_n=\frac1\pi\int_{-\pi}^{\pi}f\cos nx\,dx$ y
 $b_n=\frac1\pi\int_{-\pi}^{\pi}f\sin nx\,dx$.
 
-> 🔗 **Conexión con Álgebra Lineal.** En $\mathbb R^3$, si $\mathbf e_1,\mathbf e_2,\mathbf e_3$ son ortogonales, la componente de $\mathbf v$ sobre $\mathbf e_n$ es
+> **Conexión con Álgebra Lineal.** En $\mathbb R^3$, si $\mathbf e_1,\mathbf e_2,\mathbf e_3$ son ortogonales, la componente de $\mathbf v$ sobre $\mathbf e_n$ es
 > $\frac{\mathbf v\cdot\mathbf e_n}{\mathbf e_n\cdot\mathbf e_n}$. Aquí el "producto punto" de dos funciones es $\int_0^Tf\,g\,dt$, los $\cos n\omega t$ y $\sin n\omega t$ son una base
 > ortogonal (infinita) y cada coeficiente es "producto punto sobre norma al cuadrado": $b_n=\frac{\int f\sin n\omega t}{T/2}$. Es la misma cuenta que $C_n$ en la U03.
 
@@ -161,7 +161,7 @@ $b_n=\frac1\pi\int_{-\pi}^{\pi}f\sin nx\,dx$.
 Si $f$ es **impar**, solo hay **senos** (y $a_0=0$). Antes de integrar, mira la gráfica: muchas veces la mitad de los coeficientes son cero sin hacer cuentas.
 Mover el origen del tiempo cambia la paridad pero no las amplitudes $\sqrt{a_n^2+b_n^2}$ de cada armónico.
 
-## 3. Ejemplos: cuadrada, diente de sierra, triangular y tren de pulsos · 🟢 NÚCLEO
+## 3. Ejemplos: cuadrada, diente de sierra, triangular y tren de pulsos · Esencial
 
 **Onda cuadrada.** $f(x)=1$ en $(0,\pi)$ y $-1$ en $(-\pi,0)$. Es impar: solo senos. Como $f\sin nx$ es par,
 
@@ -203,11 +203,11 @@ $12$… Mientras **más corto es el pulso, más ancha es la envolvente** y más 
 **Qué tan rápido caen los coeficientes** depende de qué tan suave es la función. Con un salto (cuadrada, diente de sierra), como $1/n$. Continua pero con
 esquinas (triangular, cuerda pulsada), como $1/n^2$. Mientras más suave, más rápido caen y menos términos hacen falta para que la suma se parezca a la función.
 
-> 🔗 **Conexión con Cálculo Integral.** Evaluar una serie de Fourier en un punto da sumas de series numéricas de la
+> **Conexión con Cálculo Integral.** Evaluar una serie de Fourier en un punto da sumas de series numéricas de la
 > [U5A de Integral](../integral/u5a-sucesiones-series.ipynb). La cuadrada en $x=\frac\pi2$ da $1=\frac4\pi\big(1-\frac13+\frac15-\cdots\big)$, la serie de Leibniz
 > $\frac\pi4=1-\frac13+\frac15-\cdots$. La triangular en $x=0$ da $\sum_{n\text{ impar}}\frac1{n^2}=\frac{\pi^2}8$ (ejercicio 6).
 
-> 🧪 **Esto lo mediste en el Lab 10 (circuito RC con osciloscopio).** El generador daba una **onda cuadrada**, que según esta sección es una suma de armónicos
+> **En el laboratorio, práctica 10 (circuito RC con osciloscopio).** El generador daba una **onda cuadrada**, que según esta sección es una suma de armónicos
 > impares $\frac4\pi\frac{\sin n\omega t}{n}$. El circuito RC deja pasar distinto cada armónico: el voltaje en el condensador recibe cada uno multiplicado por
 > $\frac{1}{\sqrt{1+(n\omega\tau)^2}}$, con $\tau=(R+R_{\text{int}})C$ y $R_{\text{int}}\approx50.5\ \Omega$ (el valor que midieron). Los armónicos altos se atenúan, y por eso los bordes de la
 > cuadrada se ven **redondeados** en el condensador: las curvas de carga y descarga $e^{-t/\tau}$ que midieron con cursores son la cuadrada sin sus armónicos más altos.
@@ -275,7 +275,7 @@ interact(dibujar_sintesis,
    ensancha y los ceros se van a $10$, $20$. Pulso más corto, espectro más ancho.
 4. Con el ciclo útil en $0.50$ el tren de pulsos es una cuadrada que va de $0$ a $1$ y sus armónicos pares desaparecen, como en la cuadrada de $-1$ a $1$.
 
-## 4. El fenómeno de Gibbs y la convergencia · 🟢 NÚCLEO
+## 4. El fenómeno de Gibbs y la convergencia · Esencial
 
 Dos hechos sobre cómo se acerca la suma parcial $S_N$ a la función:
 
@@ -304,7 +304,7 @@ ax.legend(fontsize=8, loc="lower right"); plt.tight_layout(); plt.show()
 En la práctica, Gibbs aparece cuando se cortan las frecuencias altas de una señal con saltos: un filtro ideal que deja pasar hasta cierto armónico produce
 oscilaciones junto a cada borde ("ringing"). En imágenes comprimidas se ve como halos junto a los bordes nítidos.
 
-## 5. Forma exponencial y representación espectral · 🟢 NÚCLEO
+## 5. Forma exponencial y representación espectral · Esencial
 
 Con $\cos\theta=\frac{e^{i\theta}+e^{-i\theta}}2$ y $\sin\theta=\frac{e^{i\theta}-e^{-i\theta}}{2i}$ (la fórmula de Euler de la [P1](p1-complejos-fasores.ipynb)), la serie se escribe más corta, con
 frecuencias positivas y negativas:
@@ -323,7 +323,7 @@ La **representación espectral** de una señal es la gráfica de $|c_n|$ (o de $
 fundamental. Es lo que muestra un analizador de espectro, y es la otra cara de la misma señal: la gráfica de $f(t)$ dice **cuándo**, el espectro dice **con qué
 frecuencias**.
 
-**Energía en cada armónico** (🔵 PROFUNDIZACIÓN). El **teorema de Parseval** dice que el promedio de $f^2$ en un período es la suma de las contribuciones de cada armónico:
+**Energía en cada armónico** (para profundizar). El **teorema de Parseval** dice que el promedio de $f^2$ en un período es la suma de las contribuciones de cada armónico:
 
 $$
 \frac1T\int_0^Tf^2\,dt=\sum_{n=-\infty}^{\infty}|c_n|^2=\Big(\frac{a_0}2\Big)^2+\frac12\sum_{n=1}^{\infty}\big(a_n^2+b_n^2\big).
@@ -333,7 +333,7 @@ Si $f$ es un voltaje sobre una resistencia, $f^2$ es la potencia, y Parseval dic
 cruzados**: es la ortogonalidad otra vez. Para la cuadrada, $f^2=1$ y la suma da $\frac12\cdot\frac{16}{\pi^2}\sum_{n\text{ impar}}\frac1{n^2}=\frac{8}{\pi^2}\cdot\frac{\pi^2}{8}=1$ ✓. La
 fundamental sola lleva $\frac{8}{\pi^2}\approx81\%$ de la potencia.
 
-> 🔗 **Conexión con Cálculo Integral.** Los coeficientes $a_n$ y $b_n$ son las integrales de productos de senos y cosenos de la [U2B de Integral](../integral/u2b-trigonometricas.ipynb): su ortogonalidad es lo que permite proyectar $f$ sobre cada armónico.
+> **Conexión con Cálculo Integral.** Los coeficientes $a_n$ y $b_n$ son las integrales de productos de senos y cosenos de la [U2B de Integral](../integral/u2b-trigonometricas.ipynb): su ortogonalidad es lo que permite proyectar $f$ sobre cada armónico.
 
 ## Ejercicios
 
@@ -371,7 +371,7 @@ la gráfica es antisimétrica alrededor de $x=\frac\pi2$, también se anulan los
 
 </details>
 
-**3 ★ ⏭️** *(repite la sección 3).* Halla la serie de la cuadrada que vale $0$ en $(-\pi,0)$ y $1$ en $(0,\pi)$.
+**3 ★ · opcional** *(repite la sección 3).* Halla la serie de la cuadrada que vale $0$ en $(-\pi,0)$ y $1$ en $(0,\pi)$.
 
 <details>
 <summary>Pista 1</summary>
@@ -465,7 +465,7 @@ de $120$ Hz.
 
 </details>
 
-**8 ★★ ⏭️** *(repite la sección 5).* Calcula $c_n$ para el diente de sierra $f(x)=x$ en $(-\pi,\pi)$ directamente con la fórmula exponencial, y comprueba que $c_n=\frac{a_n-ib_n}2$.
+**8 ★★ · opcional** *(repite la sección 5).* Calcula $c_n$ para el diente de sierra $f(x)=x$ en $(-\pi,\pi)$ directamente con la fórmula exponencial, y comprueba que $c_n=\frac{a_n-ib_n}2$.
 
 <details>
 <summary>Solución completa</summary>
@@ -493,7 +493,7 @@ múltiplos. El séptimo armónico desafina con la escala usual, y se suele decir
 
 </details>
 
-**10 ★★ (el Lab 10).** Una cuadrada de $10$ kHz entra a un RC con $C=0.1\ \mu$F y solo la resistencia interna del generador, $R_{\text{int}}\approx50.5\ \Omega$. El voltaje en el
+**10 ★★ (la práctica 10).** Una cuadrada de $10$ kHz entra a un RC con $C=0.1\ \mu$F y solo la resistencia interna del generador, $R_{\text{int}}\approx50.5\ \Omega$. El voltaje en el
 condensador recibe cada armónico multiplicado por $\frac1{\sqrt{1+(n\omega\tau)^2}}$. (a) Calcula $\tau$ y $\omega\tau$. (b) ¿Desde qué armónico la amplitud queda en menos de la
 mitad? (c) Si la frecuencia sube a $100$ kHz, ¿qué le pasa a la forma de la onda en el condensador?
 
@@ -514,7 +514,7 @@ con un factor $\approx\frac1{n\omega\tau}$: las amplitudes pasan de $\frac1n$ a 
 
 </details>
 
-**11 ★★★ (🔵 PROFUNDIZACIÓN: energía de la cuerda pulsada).** La energía de un modo $A_n\sin k_nx\cos\omega_nt$ es $E_n=\frac14\mu L\omega_n^2A_n^2$, y la energía inicial del
+**11 ★★★ (para profundizar: energía de la cuerda pulsada).** La energía de un modo $A_n\sin k_nx\cos\omega_nt$ es $E_n=\frac14\mu L\omega_n^2A_n^2$, y la energía inicial del
 triángulo es la potencial $\frac T2\int_0^Ly_0'^2dx$. (a) Calcula la energía inicial. (b) Muestra que $\sum E_n$ da lo mismo, usando $\sum_{n\ge1}\frac{\sin^2n\theta}{n^2}=\frac{\theta(\pi-\theta)}2$
 para $0\le\theta\le\pi$. (c) Con $a=L/2$, ¿qué fracción de la energía lleva la fundamental?
 
@@ -581,14 +581,14 @@ $\frac{Th^2L^3}{\pi^2a^2(L-a)^2}\cdot\frac{\pi^2a(L-a)}{2L^2}=\frac{Th^2L}{2a(L-
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Cuerda pulsada</summary>
+<summary>Cuerda pulsada</summary>
 
 $y=\sum A_n\sin\frac{n\pi x}L\cos\omega_nt$ con $A_n=\frac2L\int_0^Ly_0\sin\frac{n\pi x}Ldx$. Triángulo en $a$: $A_n\propto\frac{\sin(n\pi a/L)}{n^2}$. Pulsar en $L/m$ apaga el armónico $m$.
 
 </details>
 
 <details>
-<summary>🃏 Coeficientes de Fourier</summary>
+<summary>Coeficientes de Fourier</summary>
 
 $f=\frac{a_0}2+\sum(a_n\cos n\omega t+b_n\sin n\omega t)$, $a_n=\frac2T\int_0^Tf\cos n\omega t$, $b_n=\frac2T\int_0^Tf\sin n\omega t$. Proyectar sobre una base ortogonal. Par: solo cosenos; impar:
 solo senos.
@@ -596,21 +596,21 @@ solo senos.
 </details>
 
 <details>
-<summary>🃏 Series que hay que saber</summary>
+<summary>Series que hay que saber</summary>
 
 Cuadrada: $\frac4\pi\sum_{\text{impar}}\frac{\sin nx}n$. Diente de sierra: $2\sum\frac{(-1)^{n+1}\sin nx}n$. Triangular: $\frac\pi2-\frac4\pi\sum_{\text{impar}}\frac{\cos nx}{n^2}$. Pulsos: $a_n=2d\,\mathrm{sinc}(n\pi d)$.
 
 </details>
 
 <details>
-<summary>🃏 Convergencia y Gibbs</summary>
+<summary>Convergencia y Gibbs</summary>
 
 Salto: coeficientes como $1/n$; esquina: $1/n^2$. En el salto converge al punto medio. Gibbs: sobrepaso de $\approx9\%$ del salto que no desaparece, solo se angosta.
 
 </details>
 
 <details>
-<summary>🃏 Forma exponencial</summary>
+<summary>Forma exponencial</summary>
 
 $f=\sum c_ne^{in\omega t}$, $c_n=\frac1T\int_0^Tfe^{-in\omega t}dt$, $c_n=\frac{a_n-ib_n}2$. Espectro: $|c_n|$ contra $n\omega$. Parseval: $\overline{f^2}=\sum|c_n|^2$.
 
@@ -622,5 +622,5 @@ $f=\sum c_ne^{in\omega t}$, $c_n=\frac1T\int_0^Tfe^{-in\omega t}dt$, $c_n=\frac{
   de **movimiento ondulatorio**, donde están las ondas estacionarias en una cuerda.
 - **Stewart**: las integrales de productos de senos y cosenos, en la sección de integrales trigonométricas, y las series de Leibniz y de $\sum1/n^2$ en el
   capítulo de series.
-- Lecturas estándar que no tienes: Crawford, *Ondas* (Berkeley vol. 3), el capítulo de sistemas continuos y análisis de Fourier, donde está la cuerda pulsada;
+- Otras lecturas estándar: Crawford, *Ondas* (Berkeley vol. 3), el capítulo de sistemas continuos y análisis de Fourier, donde está la cuerda pulsada;
   French, *Vibraciones y ondas*, el capítulo de modos normales de sistemas continuos y análisis de Fourier.

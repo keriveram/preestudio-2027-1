@@ -5,14 +5,14 @@ y, para el ejemplo del péndulo, [Oscilaciones U01](../oscilaciones/u01-oscilado
 **Al terminar podrás:** relacionar derivadas temporales en un sistema inercial y en uno que rota, deducir las fuerzas centrífuga, de Coriolis y de Euler, escribir el lagrangiano y el hamiltoniano en un sistema rotante, explicar con ellos
 el péndulo de Foucault y la desviación de los cuerpos que caen en la Tierra y, si te sobra tiempo, el teorema de Larmor y los puntos de Lagrange.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Todo laboratorio terrestre es un sistema de referencia que **gira** (una vez por día). Los ejes fijos a un trompo, una lámina o una nave también giran. Las leyes de Newton valen en un sistema inercial; en uno rotante hay que agregar a la ecuación
 términos que *parecen fuerzas* (nada las ejerce, y no hay "reacción") pero que cambian el movimiento observado: la fuerza centrífuga que te empuja hacia afuera en una curva, la de Coriolis que hace girar los huracanes, la de Euler cuando la rotación se acelera.
 En Mecánica Analítica hay una ventaja: no hace falta memorizarlas, porque el lagrangiano de la [U03](u03-euler-lagrange.ipynb) las produce solo, y el hamiltoniano de la [U09](u09-hamilton-legendre.ipynb) explica por qué en un sistema rotante $H$ se conserva pero **no es** la energía.
 Esta unidad es también el puente al cuerpo rígido: los ejes fijos al cuerpo de la [U15](u15-cuerpo-rigido.ipynb) son un sistema rotante.
 
-## 1. Velocidad angular y ejes fijos al cuerpo · 🟢 NÚCLEO
+## 1. Velocidad angular y ejes fijos al cuerpo · Esencial
 
 Sean $S$ un sistema inercial y $S'$ otro, con el mismo origen, que rota respecto a $S$. Una rotación infinitesimal alrededor del eje $\hat{\mathbf n}$ por un ángulo $d\theta$ lleva cada punto $\mathbf r$ a $\mathbf r+d\theta\,\hat{\mathbf n}\times\mathbf r$.
 Definimos el **vector velocidad angular** $\boldsymbol\omega=\dot\theta\,\hat{\mathbf n}$ (dirección: el eje; módulo: la rapidez de giro; sentido: la regla de la mano derecha). Un vector $\mathbf A$ fijo en $S'$ cambia en $S$ solo por la rotación: $\left(\frac{d\mathbf A}{dt}\right)_S=\boldsymbol\omega\times\mathbf A$.
@@ -25,10 +25,10 @@ $$
 Es la identidad central de la unidad. Se puede ver con matrices: si $R(t)$ lleva coordenadas de $S'$ a $S$, entonces $\dot RR^T$ es antisimétrica y es la matriz del producto vectorial con $\boldsymbol\omega$ (ejercicio 3 comprueba la rotación alrededor de $z$; para un eje cualquiera sale igual).
 Hay que distinguir siempre **qué base se usa para escribir las componentes**: el vector $\boldsymbol\omega$ puede describirse en los ejes del laboratorio o en los del cuerpo, y la fórmula vale en cualquiera de los dos mientras se sea consistente. Los ejes fijos al cuerpo serán el lenguaje de las ecuaciones de Euler de la [U15](u15-cuerpo-rigido.ipynb).
 
-> 🔗 **Conexión con Cálculo Vectorial.** Para un cuerpo que rota, $\mathbf v=\boldsymbol\omega\times\mathbf r$ y su **rotacional** es $\nabla\times\mathbf v=2\boldsymbol\omega$: el rotacional de un campo de velocidades mide el doble de la velocidad angular local. Es la razón por la que un corcho en un fluido gira
+> **Conexión con Cálculo Vectorial.** Para un cuerpo que rota, $\mathbf v=\boldsymbol\omega\times\mathbf r$ y su **rotacional** es $\nabla\times\mathbf v=2\boldsymbol\omega$: el rotacional de un campo de velocidades mide el doble de la velocidad angular local. Es la razón por la que un corcho en un fluido gira
 > si el rotacional es distinto de cero (ver [divergencia y rotacional](../vectorial/u08-divergencia-rotacional.ipynb)).
 
-## 2. Las fuerzas ficticias · 🟢 NÚCLEO
+## 2. Las fuerzas ficticias · Esencial
 
 Sea $\mathbf r$ la posición medida desde un origen común y $\boldsymbol\omega(t)$ la velocidad angular de $S'$. Aplicando la identidad dos veces, con $\mathbf v'$ y $\mathbf a'$ la velocidad y la aceleración medidas en $S'$:
 
@@ -52,7 +52,7 @@ $$
 Son *ficticias* porque no las ejerce ningún objeto y no tienen reacción; pero son tan *reales* como la gravedad para quien está dentro (como la gravedad, son proporcionales a $m$, así que la aceleración que producen es independiente de la masa).
 Cuando el origen del sistema rotante se acelera, se suma un cuarto término, $-m\mathbf A_0$, el de una nave que arranca.
 
-## 3. Lagrangiano y hamiltoniano en un sistema rotante · 🟢 NÚCLEO
+## 3. Lagrangiano y hamiltoniano en un sistema rotante · Esencial
 
 En vez de recordar las tres fuerzas, se usa el método de siempre: se escribe la energía cinética con la velocidad **inercial** $\mathbf v_S=\mathbf v'+\boldsymbol\omega\times\mathbf r$ y se expresa todo en las coordenadas del sistema rotante:
 
@@ -75,7 +75,7 @@ $$
 - **Constante de Jacobi.** Si $\boldsymbol\omega$ es constante y $V$ no depende del tiempo en $S'$, $H$ se conserva: $\frac12mv'^2+V-\frac12m\omega^2\rho^2=\text{constante}$. La energía *del sistema rotante* $\frac12mv'^2+V$ **no** se conserva; la centrífuga hace trabajo.
   La [U03](u03-euler-lagrange.ipynb) ya lo vio con la cuenta en el aro que gira.
 
-## 4. Simulación: lo que se ve desde un carrusel · 🟢 NÚCLEO
+## 4. Simulación: lo que se ve desde un carrusel · Esencial
 
 Una plataforma gira con velocidad angular $\omega$ (positiva: sentido antihorario). Desde un punto a distancia $r_0$ del centro se lanza una bolita sin fricción **hacia el borde, con velocidad $v$ medida desde la plataforma**. A la izquierda, el movimiento visto desde afuera
 (sistema inercial): una **recta**, porque no hay fuerzas. A la derecha, el mismo movimiento visto desde la plataforma: una curva, que hacia donde curva la explican Coriolis y centrífuga. Los puntos marcan los mismos instantes en las dos vistas.
@@ -129,7 +129,7 @@ interact(carrusel, omega=FloatSlider(min=-1.5, max=1.5, step=0.1, value=0.8, des
 2. Pon $r_0=0$: parte del centro, sin centrífuga al inicio, y la curva se abre en espiral: primero domina Coriolis y, al alejarse, crece la centrífuga.
 3. Con $v$ pequeño: la bolita casi solo conserva su velocidad inercial $\omega r_0$, perpendicular al radio, y se aleja del centro en la plataforma. En la plataforma su distancia al centro crece como $r_0\sqrt{1+\omega^2t^2}$ (ejercicio 4).
 
-## 5. La Tierra como sistema rotante · 🟢 NÚCLEO
+## 5. La Tierra como sistema rotante · Esencial
 
 La Tierra gira con $\omega=7.292\times10^{-5}$ rad/s (una vuelta cada día sideral, $23$ h $56$ min). Sus efectos son pequeños, pero medibles.
 
@@ -150,7 +150,7 @@ $$
 
 Desde una torre de $h=100$ m en Bogotá ($\lambda\approx4.65°$) la desviación es de $2.2$ cm hacia el este; a $45°$, de $1.6$ cm (ejercicio 2). Fue una de las primeras pruebas directas de la rotación de la Tierra (Guglielmini, Reich), aunque la desviación es tan pequeña que costó medirla.
 
-## 6. El péndulo de Foucault · 🟢 NÚCLEO
+## 6. El péndulo de Foucault · Esencial
 
 Un péndulo largo que oscila con ángulos pequeños en el plano horizontal $(x,y)$ de un laboratorio terrestre ve, además de la restitución de la gravedad, la fuerza de Coriolis. Solo importa la componente vertical de $\boldsymbol\omega$ (la horizontal produce una fuerza vertical que la tensión absorbe a primer orden): $\omega_z=\omega\sin\lambda$. Las ecuaciones de movimiento en el plano son
 
@@ -179,7 +179,7 @@ $$
 
 Es independiente de $\ell$ y de la amplitud. Los modos son oscilaciones circulares con frecuencias $\Omega_0\pm\omega_z$: la rotación de la Tierra **separa** (desdobla) los dos modos circulares, y la suma de las dos es la oscilación lineal que gira, como si fuera un par de osciladores acoplados con pulsaciones.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** El plano de Foucault que gira es el **batido** entre dos modos circulares de frecuencias $\Omega_0\pm\omega_z$ (superposición de dos osciladores con frecuencias cercanas, la [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb)). La velocidad con que rota el plano
+> **Conexión con Oscilaciones y Ondas.** El plano de Foucault que gira es el **batido** entre dos modos circulares de frecuencias $\Omega_0\pm\omega_z$ (superposición de dos osciladores con frecuencias cercanas, la [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb)). La velocidad con que rota el plano
 > es la mitad de la diferencia de frecuencias entre los modos.
 
 El proyecto de Foucault de Newtoniana es el ejemplo ideal: se mide $T_F$ y se obtiene $\sin\lambda$, es decir, la latitud, **sin mirar el cielo**. Para ver el efecto en pocas oscilaciones la simulación exagera la rotación: $\varepsilon=\omega_z/\Omega_0$.
@@ -232,7 +232,7 @@ interact(foucault, eps=FloatSlider(min=0.02, max=0.3, step=0.01, value=0.08, des
 2. En el eje vertical hay un signo menos: horario (hemisferio norte). Para el sur, $\omega_z<0$ y el giro es antihorario.
 3. Cambiar $\varepsilon$ cambia solo cuán rápido gira el plano, no la forma de la oscilación (siempre una línea que rota). Con Bogotá, $\varepsilon=\frac{\omega\sin\lambda}{\Omega_0}$; para un péndulo de $\ell=10$ m ($\Omega_0=0.99$ rad/s), $\varepsilon\approx6\times10^{-6}$.
 
-## 7. Teorema de Larmor y puntos de Lagrange · 🔵 PROFUNDIZACIÓN
+## 7. Teorema de Larmor y puntos de Lagrange · Para profundizar
 
 **Larmor.** Una carga $q$ en un campo magnético $\mathbf B$ siente $q\mathbf v\times\mathbf B$, que tiene la forma del Coriolis: en un sistema que rota con $\boldsymbol\Omega_L=-\frac{q}{2m}\mathbf B$ el término de Coriolis $-2m\boldsymbol\Omega_L\times\mathbf v'=-q\mathbf v'\times\mathbf B$ **cancela** la fuerza magnética, y solo queda la centrífuga
 $O(B^2)$ (ejercicio 9). Es una forma de ver que, para campos débiles, el efecto de $\mathbf B$ sobre un átomo es una rotación del sistema a la frecuencia de Larmor $\omega_L=\frac{qB}{2m}$; la base clásica del efecto Zeeman.
@@ -306,7 +306,7 @@ De $z=x_0e^{-i\omega_zt}\cos\Omega t$, el plano gira a $-\omega_z$ con $\omega_z
 
 </details>
 
-**7 ★★ ⏭️** *(aplica la misma fórmula a otro caso)*. Un proyectil con $v=800$ m/s vuela $40$ s en latitud $45°$ N. ¿Cuánto se desvía lateralmente por Coriolis? ¿Y si dispara hacia el sur?
+**7 ★★ · opcional** *(aplica la misma fórmula a otro caso)*. Un proyectil con $v=800$ m/s vuela $40$ s en latitud $45°$ N. ¿Cuánto se desvía lateralmente por Coriolis? ¿Y si dispara hacia el sur?
 
 <details>
 <summary>Solución completa</summary>
@@ -401,43 +401,43 @@ La ecuación en el sistema rotante es $m\mathbf a'=q\mathbf v'\times\mathbf B-2m
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Derivada en sistema rotante</summary>
+<summary>Derivada en sistema rotante</summary>
 
 $(d\mathbf A/dt)_S=(d\mathbf A/dt)_{S'}+\boldsymbol\omega\times\mathbf A$. $\mathbf v_S=\mathbf v'+\boldsymbol\omega\times\mathbf r$.
 
 </details>
 
 <details>
-<summary>🃏 Fuerzas ficticias</summary>
+<summary>Fuerzas ficticias</summary>
 
 $m\mathbf a'=\mathbf F-2m\boldsymbol\omega\times\mathbf v'-m\boldsymbol\omega\times(\boldsymbol\omega\times\mathbf r)-m\dot{\boldsymbol\omega}\times\mathbf r$: Coriolis (no hace trabajo), centrífuga ($m\omega^2\rho$ hacia afuera), Euler (si $\omega$ cambia).
 
 </details>
 
 <details>
-<summary>🃏 Lagrangiano rotante</summary>
+<summary>Lagrangiano rotante</summary>
 
 $L=\frac12m|\mathbf v'+\boldsymbol\omega\times\mathbf r|^2-V$ ($T_2+T_1+T_0$). $\mathbf p=m(\mathbf v'+\boldsymbol\omega\times\mathbf r)$, $H=\frac{p^2}{2m}-\boldsymbol\omega\cdot\mathbf L+V=T_2-T_0+V$: se conserva, no es $E$.
 
 </details>
 
 <details>
-<summary>🃏 La Tierra</summary>
+<summary>La Tierra</summary>
 
 $\omega=7.29\times10^{-5}$ rad/s. Centrífuga ecuatorial $0.034$ m/s² ($0.35\,\%$ de $g$). Caída libre: $\Delta x=\frac13\omega g\cos\lambda\,t^3$ al este. Lateral: $2\omega v\sin\lambda$ a la derecha (norte).
 
 </details>
 
 <details>
-<summary>🃏 Péndulo de Foucault · 🔵 Larmor y Lagrange</summary>
+<summary>Péndulo de Foucault · Para profundizar: Larmor y Lagrange</summary>
 
-$z=x_0e^{-i\omega\sin\lambda\,t}\cos\Omega t$: el plano gira $-\omega\sin\lambda$; $T_F=23.93\text{ h}/\sin\lambda$ (Bogotá $295$ h). 🔵 Larmor: $\boldsymbol\Omega_L=-\frac q{2m}\mathbf B$ anula la fuerza magnética a primer orden. $L_4,L_5$ estables si $m_1/m_2>24.96$.
+$z=x_0e^{-i\omega\sin\lambda\,t}\cos\Omega t$: el plano gira $-\omega\sin\lambda$; $T_F=23.93\text{ h}/\sin\lambda$ (Bogotá $295$ h). *Para profundizar:* Larmor: $\boldsymbol\Omega_L=-\frac q{2m}\mathbf B$ anula la fuerza magnética a primer orden. $L_4,L_5$ estables si $m_1/m_2>24.96$.
 
 </details>
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el capítulo de los sistemas de coordenadas rotantes (la sección de **la fuerza de Coriolis y los efectos terrestres**, la **ecuación de movimiento en un sistema rotante** y el **péndulo de Foucault**); en el de las ecuaciones canónicas, el **teorema de Larmor**.
+- **Goldstein**: el capítulo de los sistemas de coordenadas rotantes (la sección de **la fuerza de Coriolis y los efectos terrestres**, la **ecuación de movimiento en un sistema rotante** y el **péndulo de Foucault**); en el de las ecuaciones canónicas, el **teorema de Larmor**.
 - **Marion y Hand-Finch**: el capítulo de sistemas de referencia no inerciales, en las secciones de la **velocidad y aceleración en sistemas rotantes**, **la fuerza de Coriolis**, **el péndulo de Foucault** y **los puntos de Lagrange** (restringido de tres cuerpos).
 - **Kleppner-Kolenkow**: el capítulo de sistemas no inerciales y fuerzas ficticias, en las secciones de la **fuerza centrífuga**, la **fuerza de Coriolis** y los **efectos de la rotación terrestre**.
 - **French**, *Newtonian Mechanics*: el capítulo de sistemas de referencia en rotación, en la sección del **péndulo de Foucault**.

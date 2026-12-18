@@ -7,7 +7,7 @@ cilíndricas y esféricas con sus elementos de volumen, y hacer cambios de varia
 el jacobiano. Con eso calcularás volúmenes, masas, cargas y momentos de inercia de cuerpos con
 simetría.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Una integral triple suma una densidad sobre pedacitos de **volumen**:
 $\iiint_Ef\,dV\approx\sum f\,\Delta V$. Con $f=1$ da el volumen; con la densidad de masa da la
@@ -21,7 +21,7 @@ alrededor de un punto (coordenadas **esféricas**). En cada sistema el pedacito 
 otra forma, y su tamaño lo da el **jacobiano**: el determinante que mide cuánto estira volúmenes
 un cambio de coordenadas.
 
-## 1. Integrales triples · 🟢 NÚCLEO
+## 1. Integrales triples · Esencial
 
 En una caja $[a,b]\times[c,d]\times[p,q]$, Fubini permite integrar en cualquiera de los seis
 órdenes. Para un sólido $E$ que está entre dos superficies $z=u_1(x,y)$ y $z=u_2(x,y)$ sobre una
@@ -42,7 +42,7 @@ $$
 V=\int_0^1\int_0^{1-x}\int_0^{1-x-y}dz\,dy\,dx=\int_0^1\int_0^{1-x}(1-x-y)\,dy\,dx=\int_0^1\frac{(1-x)^2}{2}\,dx=\frac16 .
 $$
 
-## 2. Coordenadas cilíndricas · 🟢 NÚCLEO
+## 2. Coordenadas cilíndricas · Esencial
 
 Son polares en el plano $xy$ más la altura $z$:
 
@@ -61,7 +61,7 @@ $$
 M=\int_0^h\int_0^{2\pi}\int_0^R\delta_0\left(1+\frac rR\right)r\,dr\,d\theta\,dz=2\pi h\,\delta_0\left(\frac{R^2}2+\frac{R^2}3\right)=\frac53\pi\delta_0R^2h .
 $$
 
-## 3. Coordenadas esféricas · 🟢 NÚCLEO
+## 3. Coordenadas esféricas · Esencial
 
 Un punto se ubica por su distancia $\rho$ al origen, el ángulo $\phi$ que forma con el eje $z$
 (de $0$ a $\pi$) y el ángulo $\theta$ de su sombra en el plano $xy$ (de $0$ a $2\pi$):
@@ -105,12 +105,12 @@ $$
 Q=\int_0^R\rho_0\left(1-\frac rR\right)4\pi r^2\,dr=4\pi\rho_0\left(\frac{R^3}{3}-\frac{R^3}{4}\right)=\frac{\pi\rho_0R^3}{3}.
 $$
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** La ley de Gauss pide la carga encerrada,
+> **Conexión con Electricidad y Magnetismo.** La ley de Gauss pide la carga encerrada,
 > $Q_{\text{enc}}=\iiint\rho\,dV$. Con simetría esférica o cilíndrica, la integral triple se reduce
 > a una sola integral en el radio con $4\pi r^2\,dr$ o $2\pi rL\,dr$. Es el cálculo central de la
 > [U02 de E&M](../em/u02-gauss.ipynb).
 
-## 4. Cambio de variables y el jacobiano · 🟢 NÚCLEO
+## 4. Cambio de variables y el jacobiano · Esencial
 
 Si $(x,y)=\mathbf T(u,v)$, un rectangulito $du\times dv$ del plano $uv$ se transforma en un casi
 paralelogramo de lados $\mathbf T_u\,du$ y $\mathbf T_v\,dv$. Su área es el valor absoluto de un
@@ -203,7 +203,7 @@ interact(dibujar_cambio, transformacion=Dropdown(options=list(TRANSFORMACIONES))
          j=IntSlider(value=3, min=0, max=23));
 ```
 
-## 5. Transformaciones menos comunes · 🔵 PROFUNDIZACIÓN
+## 5. Transformaciones menos comunes · Para profundizar
 
 El cambio de variables sirve para regiones limitadas por curvas "raras" si se escogen $u$ y $v$
 constantes sobre esas curvas.
@@ -218,7 +218,7 @@ $$
 \qquad A=\int_1^2\int_1^2\frac{1}{2v}\,dv\,du=\frac{\ln2}{2}\approx0.347 .
 $$
 
-> 🔗 **Conexión con Mecánica Analítica I.** Los momentos de inercia $I_{ij}=\int\rho\,(r^2\delta_{ij}-x_ix_j)\,dV$ se calculan con estas integrales triples en cilíndricas y esféricas ([U15 de Analítica](../analitica/u15-cuerpo-rigido.ipynb)).
+> **Conexión con Mecánica Analítica I.** Los momentos de inercia $I_{ij}=\int\rho\,(r^2\delta_{ij}-x_ix_j)\,dV$ se calculan con estas integrales triples en cilíndricas y esféricas ([U15 de Analítica](../analitica/u15-cuerpo-rigido.ipynb)).
 
 ## Ejercicios
 
@@ -267,7 +267,7 @@ $\delta=\frac{M}{\pi R^2h}$: $I=\int_0^h\int_0^{2\pi}\int_0^Rr^2\,\delta\,r\,dr\
 
 </details>
 
-**5 ★ ⏭️** *(salta si el 3 te salió bien).* Volumen de un cono circular recto de radio $R$ y altura
+**5 ★ · opcional** *(salta si el 3 te salió bien).* Volumen de un cono circular recto de radio $R$ y altura
 $h$ con cilíndricas.
 
 <details>
@@ -373,7 +373,7 @@ $\frac12\int_0^1\int_{-v}^ve^{u/v}\,du\,dv=\frac12\int_0^1v\left(e-e^{-1}\right)
 
 </details>
 
-**12 ★★★ 🔵.** Área de la región del primer cuadrante limitada por $y=x^2$, $y=2x^2$, $x=y^2$ y
+**12 ★★★ · para profundizar.** Área de la región del primer cuadrante limitada por $y=x^2$, $y=2x^2$, $x=y^2$ y
 $x=3y^2$.
 
 <details>
@@ -436,21 +436,21 @@ Entonces $A=\int_1^2\int_1^3\frac{1}{3u^2v^2}\,dv\,du=\frac13\cdot\frac12\cdot\f
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Integral triple</summary>
+<summary>Integral triple</summary>
 
 Primero $z$ del piso al techo, luego una doble sobre la sombra. Con $f=1$: volumen.
 
 </details>
 
 <details>
-<summary>🃏 Cilíndricas</summary>
+<summary>Cilíndricas</summary>
 
 $x=r\cos\theta$, $y=r\sin\theta$, $z$; $dV=r\,dr\,d\theta\,dz$. Para ejes de simetría (cables, tubos).
 
 </details>
 
 <details>
-<summary>🃏 Esféricas</summary>
+<summary>Esféricas</summary>
 
 $x=\rho\sin\phi\cos\theta$, $y=\rho\sin\phi\sin\theta$, $z=\rho\cos\phi$; $dV=\rho^2\sin\phi\,d\rho\,d\phi\,d\theta$.
 Función radial: $\int f(\rho)4\pi\rho^2\,d\rho$. En física los nombres de los ángulos se intercambian.
@@ -458,7 +458,7 @@ Función radial: $\int f(\rho)4\pi\rho^2\,d\rho$. En física los nombres de los 
 </details>
 
 <details>
-<summary>🃏 Jacobiano</summary>
+<summary>Jacobiano</summary>
 
 $dA=\left|\frac{\partial(x,y)}{\partial(u,v)}\right|du\,dv$ (determinante de la matriz jacobiana). Si es
 más fácil, $\frac{\partial(x,y)}{\partial(u,v)}=1\Big/\frac{\partial(u,v)}{\partial(x,y)}$.
@@ -466,7 +466,7 @@ más fácil, $\frac{\partial(x,y)}{\partial(u,v)}=1\Big/\frac{\partial(u,v)}{\pa
 </details>
 
 <details>
-<summary>🃏 Tres momentos de inercia</summary>
+<summary>Tres momentos de inercia</summary>
 
 Disco o cilindro: $\frac12MR^2$. Esfera sólida: $\frac25MR^2$. Placa $a\times b$ (eje perpendicular por el
 centro): $\frac{M(a^2+b^2)}{12}$.

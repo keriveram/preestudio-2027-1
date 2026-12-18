@@ -45,7 +45,7 @@ de $e^x$, $\ln x$, $\sin x$ deben ser **adimensionales** (por eso aparece $e^{-t
 | $\varepsilon_0$ | $8.854\times10^{-12}$ F/m |
 | $\mu_0$ | $1.2566\times10^{-6}$ T·m/A $\approx4\pi\times10^{-7}$ |
 | velocidad de la luz $c$ | $3.00\times10^8$ m/s |
-| campo magnético terrestre en Bogotá | $\approx30\ \mu$T (lo mediste en el Lab 8: $30.0\pm0.6\ \mu$T) |
+| campo magnético terrestre en Bogotá | $\approx30\ \mu$T (medido con un celular en la práctica 8: $30.0\pm0.6\ \mu$T) |
 | imán de nevera / resonador de hospital | $\sim10$ mT / $1.5$-$3$ T |
 | gravedad en Bogotá | $9.77$ m/s² (un poco menos que $9.81$ por la altura y la latitud) |
 
@@ -69,11 +69,11 @@ Escala logarítmica: cada marca es un factor 10.
 def dibujar_escalas(magnitud="campo magnético (T)"):
     DATOS = {
         "campo magnético (T)": [("cerebro humano", 1e-12), ("variación diurna terrestre", 3e-8),
-                                ("Tierra en Bogotá (Lab 8)", 3e-5), ("bobina del Lab 9 (0.5 A, 15 vueltas)", 9e-5),
+                                ("Tierra en Bogotá (práctica 8)", 3e-5), ("bobina de la práctica 9 (0.5 A, 15 vueltas)", 9e-5),
                                 ("imán de nevera", 1e-2), ("imán de neodimio", 1.2), ("resonancia magnética", 3),
                                 ("récord de laboratorio", 45), ("estrella de neutrones", 1e8)],
-        "capacitancia (F)": [("electroscopio", 5e-12), ("condensador del Lab 12", 2e-11), ("cable coaxial, 1 m", 1e-10),
-                             ("cerámico típico", 1e-7), ("electrolítico del Lab 5", 1e-3), ("supercondensador", 10),
+        "capacitancia (F)": [("electroscopio", 5e-12), ("condensador de la práctica 12", 2e-11), ("cable coaxial, 1 m", 1e-10),
+                             ("cerámico típico", 1e-7), ("electrolítico de la práctica 5", 1e-3), ("supercondensador", 10),
                              ("esfera del tamaño de la Tierra", 7e-4)],
         "carga (C)": [("electrón", 1.6e-19), ("frotar una regla", 1e-8), ("condensador de 1 mF a 10 V", 1e-2),
                       ("rayo", 15), ("batería de celular (3000 mAh)", 1.1e4)],
@@ -149,7 +149,7 @@ $\frac{10^{-6}}{1.602\times10^{-19}}=6.2\times10^{12}$ electrones; en $1$ nC, $6
 - [x] $30\ \mu$T
 - [ ] $30$ mT :: Eso es un imán potente.
 - [ ] $30$ T :: Eso supera a un resonador de hospital.
-> Lo mediste con el celular en el Lab 8.
+> Se puede medir con el magnetómetro de un celular.
 ```
 
 [← Volver al diagnóstico](../diagnostico-general.ipynb) · [Índice de repasos](index.md)

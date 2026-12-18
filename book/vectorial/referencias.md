@@ -1,6 +1,6 @@
 # Referencias · Cálculo Vectorial
 
-Solo libros que tienes. Las secciones se nombran por su tema (los números cambian entre ediciones y
+Libros de uso común en estos cursos. Las secciones se nombran por su tema (los números cambian entre ediciones y
 traducciones). Para cada unidad, lo más útil va primero.
 
 ## Cómo usar cada libro
@@ -43,3 +43,9 @@ traducciones). Para cada unidad, lo más útil va primero.
   el último parcial. Marsden-Tromba tiene buenos problemas de física en los mismos capítulos.
 - **Para E&M en paralelo.** El flujo (U09) y los teoremas (U10) se usan en E&M antes de verse aquí; si
   vas atrasado, el [kit justo a tiempo de E&M](../em/kit1-flujo.ipynb) tiene lo indispensable.
+
+## Sobre los ejercicios
+
+Los ejercicios marcados *tipo parcial* imitan el estilo de los bancos de ejercicios y parciales
+que circulan en los cursos de la UNAL (qué se pregunta y con qué dificultad), con enunciados
+escritos para estos cuadernos. No son copias de exámenes reales.

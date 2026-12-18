@@ -10,7 +10,7 @@ superficies parametrizadas y todos los detalles, es la
 [U09 de Cálculo Vectorial](../vectorial/u09-integrales-superficie.ipynb). Si ya la hiciste, esto es
 un repaso de diez minutos: salta a la simulación.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Pon una ventana en un chorro de agua. El volumen que la atraviesa por segundo depende de tres cosas:
 la rapidez del agua, el área de la ventana y su **inclinación**. De frente pasa todo; de canto, nada.
@@ -21,7 +21,7 @@ mide **cuánto campo atraviesa** una superficie. Si se dibujan las líneas de ca
 proporcional a $|\mathbf E|$, el flujo es (proporcional a) el **número neto de líneas** que cruzan la
 superficie. Esa imagen es la ley de Gauss entera.
 
-## 1. Superficie plana en un campo uniforme · 🟢 NÚCLEO
+## 1. Superficie plana en un campo uniforme · Esencial
 
 A una superficie plana de área $A$ se le asocia un **vector área** $\mathbf A=A\,\hat{\mathbf n}$, perpendicular
 a ella. Para un campo uniforme:
@@ -35,7 +35,7 @@ superficie ($\theta=0$), cero si es paralelo ($\theta=90°$), negativo si atravi
 normales posibles ($\pm\hat{\mathbf n}$): escoger una es **orientar** la superficie, y cambiarla cambia el
 signo del flujo. Unidades del flujo eléctrico: N·m²/C.
 
-## 2. Superficies curvas y campos no uniformes · 🟢 NÚCLEO
+## 2. Superficies curvas y campos no uniformes · Esencial
 
 Se parte la superficie en trocitos casi planos de área $dA$ con normal $\hat{\mathbf n}$, se aplica lo anterior
 a cada uno y se suma:
@@ -76,7 +76,7 @@ Un campo uniforme $\mathbf E=E\,\hat{\mathbf x}$ y un cubo de lado $a$ con caras
 $x=a$ sale $+Ea^2$; por la cara $x=0$ (normal $-\hat{\mathbf x}$) entra: $-Ea^2$; en las otras cuatro el campo es
 paralelo a la cara: cero. **Flujo neto: cero.** Lo que entra, sale.
 
-## 3. Superficies cerradas · 🟢 NÚCLEO
+## 3. Superficies cerradas · Esencial
 
 Una superficie **cerrada** (esfera, cubo, cilindro con tapas) separa un "adentro" de un "afuera". Por
 convención la normal apunta **hacia afuera**, y se escribe $\oint_S\mathbf E\cdot d\mathbf a$. Entonces:
@@ -89,7 +89,7 @@ Con la imagen de las líneas: **solo las cargas de adentro producen flujo neto**
 manda líneas que entran por un lado y salen por otro (Ejemplo 2); una carga de adentro manda líneas que
 solo salen. La simulación lo muestra.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Esta página es la versión corta de la
+> **Conexión con Cálculo Vectorial.** Esta página es la versión corta de la
 > [U09 de Vectorial](../vectorial/u09-integrales-superficie.ipynb) (superficies parametrizadas,
 > $d\mathbf a=(\mathbf r_u\times\mathbf r_v)\,du\,dv$, orientación). Que el flujo de una carga puntual sea $q/\varepsilon_0$
 > por **cualquier** superficie cerrada que la rodee, y no solo por esferas centradas, se demuestra con el
@@ -243,7 +243,7 @@ cerrada es cero, por la cúpula pasa $+E_0\pi a^2$: lo mismo que por su "sombra"
 
 </details>
 
-**4 ★★ ⏭️** *(salta si la simulación ya te convenció).* Una carga $q$ está a una distancia $d$ de un
+**4 ★★ · opcional** *(salta si la simulación ya te convenció).* Una carga $q$ está a una distancia $d$ de un
 plano infinito. ¿Qué flujo atraviesa el plano?
 
 <details>
@@ -285,21 +285,21 @@ integrando.)
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Definición</summary>
+<summary>Definición</summary>
 
 $\Phi=\iint_S\mathbf E\cdot\hat{\mathbf n}\,dA$. Plano en campo uniforme: $EA\cos\theta$. Cuenta líneas netas que cruzan.
 
 </details>
 
 <details>
-<summary>🃏 Superficies cerradas</summary>
+<summary>Superficies cerradas</summary>
 
 Normal hacia afuera. Flujo neto = sale − entra. Solo la carga de adentro produce flujo neto.
 
 </details>
 
 <details>
-<summary>🃏 Carga puntual</summary>
+<summary>Carga puntual</summary>
 
 Por cualquier superficie cerrada que la rodee: $q/\varepsilon_0$. Por una que no la rodee: $0$.
 

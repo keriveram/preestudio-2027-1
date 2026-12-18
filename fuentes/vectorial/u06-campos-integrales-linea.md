@@ -7,7 +7,7 @@ vectoriales, calcular integrales de línea de campos escalares (masa de un alamb
 (trabajo, circulación), reconocer un campo conservativo, encontrar su función potencial y usar
 el teorema fundamental de las integrales de línea.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Un **campo vectorial** pone una flecha en cada punto: la velocidad del viento en un mapa del
 clima, la del agua en un río, la fuerza de gravedad alrededor de la Tierra, el campo eléctrico
@@ -26,7 +26,7 @@ camino. La pregunta central de la unidad es cuándo el resultado depende solo de
 dónde terminas, y no del camino. Esos campos se llaman **conservativos**, y para ellos existe una
 energía potencial: es la razón matemática de la conservación de la energía.
 
-## 1. Curvas parametrizadas · 🟢 NÚCLEO
+## 1. Curvas parametrizadas · Esencial
 
 Una curva es el recorrido de un punto móvil, $\mathbf r(t)=(x(t),y(t),z(t))$ con $a\le t\le b$.
 
@@ -47,12 +47,12 @@ $\mathbf r(t)=(\cos t,\sin t,ct)$ sube mientras gira. $\mathbf r'=(-\sin t,\cos 
 $|\mathbf r'|=\sqrt{1+c^2}$ y una vuelta mide $2\pi\sqrt{1+c^2}$. Es la trayectoria de una carga
 en un campo magnético uniforme cuando tiene velocidad a lo largo del campo.
 
-> 🔗 **Conexión con Cálculo Integral.** Las curvas planas parametrizadas, con sus tangentes
+> **Conexión con Cálculo Integral.** Las curvas planas parametrizadas, con sus tangentes
 > $\frac{dy}{dx}=\frac{y'}{x'}$, el área $\int y\,x'\,dt$ y la longitud de la cicloide, están
 > en la [U4B de Integral](../integral/u4b-parametricas.ipynb). Aquí se usa lo mismo en forma
 > vectorial y en tres dimensiones.
 
-## 2. Campos vectoriales · 🟢 NÚCLEO
+## 2. Campos vectoriales · Esencial
 
 Un campo vectorial en el plano es $\mathbf F(x,y)=(P(x,y),\,Q(x,y))$. Se dibuja con flechas en una
 cuadrícula y con **líneas de campo**, curvas tangentes al campo en cada punto (en un fluido, las
@@ -65,7 +65,7 @@ trayectorias de las partículas).
 | $-\frac{k\,\mathbf r}{\lvert\mathbf r\rvert^3}$ | atracción hacia el origen que cae como $\frac{1}{r^2}$ (gravedad) |
 | $\nabla f$ | perpendicular a las curvas de nivel de $f$ (campo gradiente) |
 
-## 3. Integral de línea de un campo escalar · 🟢 NÚCLEO
+## 3. Integral de línea de un campo escalar · Esencial
 
 Si $f$ es una densidad por unidad de longitud (masa o carga de un alambre),
 
@@ -84,7 +84,7 @@ $$
 M=\int_0^\pi\lambda_0\sin t\cdot R\,dt=2\lambda_0R .
 $$
 
-## 4. Integral de línea de un campo vectorial · 🟢 NÚCLEO
+## 4. Integral de línea de un campo vectorial · Esencial
 
 $$
 \int_C\mathbf F\cdot d\mathbf r=\int_a^b\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt=\int_CP\,dx+Q\,dy\;(+R\,dz).
@@ -168,7 +168,7 @@ dibujar_trabajo()
 interact(dibujar_trabajo, campo=Dropdown(options=list(CAMPOS_LINEA)));
 ```
 
-## 5. Campos conservativos y el teorema fundamental · 🟢 NÚCLEO
+## 5. Campos conservativos y el teorema fundamental · Esencial
 
 > **Teorema fundamental de las integrales de línea.** Si $\mathbf F=\nabla f$ y $C$ va de $A$ a $B$:
 > $$\int_C\nabla f\cdot d\mathbf r=f(B)-f(A).$$
@@ -199,7 +199,7 @@ $\mathbf F=(2xy+y^2,\ x^2+2xy)$. $P_y=2x+2y=Q_x$ ✓. Integrando $P$ en $x$: $f=
 $f_y=x^2+2xy+g'(y)=Q$ obliga a $g'=0$. Potencial: $f=x^2y+xy^2$. El trabajo de $(0,0)$ a $(1,2)$
 por **cualquier** camino es $f(1,2)-f(0,0)=2+4=6$.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** El campo electrostático es conservativo, y la
+> **Conexión con Electricidad y Magnetismo.** El campo electrostático es conservativo, y la
 > diferencia de potencial se define con una integral de línea:
 > $V(B)-V(A)=-\int_A^B\mathbf E\cdot d\mathbf r$. Que no dependa del camino es lo que permite hablar
 > de "el voltaje entre dos puntos". En cambio, el campo eléctrico inducido por un flujo magnético
@@ -207,7 +207,7 @@ por **cualquier** camino es $f(1,2)-f(0,0)=2+4=6$.
 > ley de Faraday. El [kit K3 de E&M](../em/kit3-integral-linea.ipynb) resume lo indispensable antes
 > de la [U03 de E&M](../em/u03-potencial.ipynb).
 
-## 6. Cuando la región tiene un hueco · 🔵 PROFUNDIZACIÓN
+## 6. Cuando la región tiene un hueco · Para profundizar
 
 $\mathbf F=\dfrac{(-y,\ x)}{x^2+y^2}$ está definido en todo el plano menos el origen y cumple
 $P_y=Q_x$ (compruébalo). Pero su circulación por la circunferencia unitaria es
@@ -222,7 +222,7 @@ que aumenta $2\pi$ en cada vuelta y por eso no es una función bien definida.) E
 salvo constantes, el **campo magnético de un alambre recto**, y esa circulación $\ne0$ es la ley de
 Ampère: $\oint\mathbf B\cdot d\mathbf r=\mu_0I$ ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)).
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** El campo magnético de un alambre es conservativo fuera de él pero tiene circulación no nula alrededor: el ejemplo clásico de un campo con rotacional cero en una región con agujero ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)). La ley de Faraday da el otro ejemplo, un campo con rotacional no nulo que **no** es un gradiente ([U09 de E&M](../em/u09-induccion.ipynb)).
+> **Conexión con Electricidad y Magnetismo.** El campo magnético de un alambre es conservativo fuera de él pero tiene circulación no nula alrededor: el ejemplo clásico de un campo con rotacional cero en una región con agujero ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)). La ley de Faraday da el otro ejemplo, un campo con rotacional no nulo que **no** es un gradiente ([U09 de E&M](../em/u09-induccion.ipynb)).
 
 ## Ejercicios
 
@@ -246,7 +246,7 @@ $|\mathbf r'|=\sqrt2$: $L=2\pi\sqrt2\approx8.89$.
 
 </details>
 
-**3 ★ ⏭️** *(salta si el ejemplo 2 te quedó claro).* $\int_Cy\,ds$ sobre la semicircunferencia
+**3 ★ · opcional** *(salta si el ejemplo 2 te quedó claro).* $\int_Cy\,ds$ sobre la semicircunferencia
 superior de radio 2 centrada en el origen.
 
 <details>
@@ -335,7 +335,7 @@ $y=cx$ (rectas por el origen).
 
 </details>
 
-**10 ★★★ 🔵.** Para $\mathbf F=\frac{(-y,x)}{x^2+y^2}$: (a) comprueba que $P_y=Q_x$; (b) calcula la
+**10 ★★★ · para profundizar.** Para $\mathbf F=\frac{(-y,x)}{x^2+y^2}$: (a) comprueba que $P_y=Q_x$; (b) calcula la
 circulación por la circunferencia de radio $R$ (¿depende de $R$?); (c) ¿cuánto vale la circulación
 por una curva cerrada que **no** rodea el origen?
 
@@ -389,21 +389,21 @@ para todo $R$. (c) 0: dentro de una región sin el origen el campo sí tiene pot
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Curvas</summary>
+<summary>Curvas</summary>
 
 Segmento: $A+t(B-A)$. Circunferencia: $(x_0+R\cos t,y_0+R\sin t)$. $ds=|\mathbf r'|\,dt$, $L=\int|\mathbf r'|\,dt$.
 
 </details>
 
 <details>
-<summary>🃏 Integral de línea escalar</summary>
+<summary>Integral de línea escalar</summary>
 
 $\int_Cf\,ds=\int f(\mathbf r(t))|\mathbf r'(t)|\,dt$: masa o carga de un alambre. No depende del sentido.
 
 </details>
 
 <details>
-<summary>🃏 Integral de línea vectorial</summary>
+<summary>Integral de línea vectorial</summary>
 
 $\int_C\mathbf F\cdot d\mathbf r=\int\mathbf F(\mathbf r(t))\cdot\mathbf r'(t)\,dt=\int P\,dx+Q\,dy$: trabajo. Cambia de
 signo con el sentido. Cerrada: circulación.
@@ -411,14 +411,14 @@ signo con el sentido. Cerrada: circulación.
 </details>
 
 <details>
-<summary>🃏 Teorema fundamental</summary>
+<summary>Teorema fundamental</summary>
 
 $\int_C\nabla f\cdot d\mathbf r=f(B)-f(A)$. Conservativo ⇔ independiente del camino ⇔ circulación 0.
 
 </details>
 
 <details>
-<summary>🃏 Prueba y potencial</summary>
+<summary>Prueba y potencial</summary>
 
 $P_y=Q_x$ en región sin huecos ⇒ conservativo. Potencial: $\int P\,dx+g(y)$ y ajustar $g$ con $Q$.
 Física: $\mathbf F=-\nabla U$.

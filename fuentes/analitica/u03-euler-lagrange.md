@@ -6,7 +6,7 @@
 que más convengan, sacar de él las ecuaciones de movimiento a mano y con SymPy, integrarlas numéricamente y estudiar equilibrios y oscilaciones
 pequeñas con el potencial efectivo.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Con Newton, cada partícula lleva una ecuación **vectorial** con todas sus fuerzas, incluidas las de ligadura, que no se conocen. Con Lagrange basta **un
 solo escalar**, el lagrangiano $L=T-V$, escrito en las coordenadas generalizadas que uno quiera, y una receta que da una ecuación por cada grado de
@@ -20,7 +20,7 @@ Las fuerzas de ligadura no aparecen (ya se cancelaron en D'Alembert) y no hay qu
 **velocidad** para armar $T$. Lo demás son derivadas, tan mecánicas que un computador las hace. Por eso esta unidad termina con un flujo de trabajo en
 SymPy que vas a reutilizar en todo el curso: **del lagrangiano a la simulación**.
 
-## 1. De D'Alembert a Lagrange · 🟢 NÚCLEO
+## 1. De D'Alembert a Lagrange · Esencial
 
 En la [U02](u02-trabajo-virtual.ipynb) quedó pendiente una cuenta. D'Alembert en coordenadas generalizadas dice
 $\sum_j\left(Q_j-\sum_im_i\mathbf a_i\cdot\frac{\partial\mathbf r_i}{\partial q_j}\right)\delta q_j=0$, y como las $\delta q_j$ son independientes, cada paréntesis vale cero. El término de inercia se
@@ -60,7 +60,7 @@ potenciales que dependen de la velocidad, como el de una carga en un campo magn�
 Dos nombres que se usan todo el tiempo: $p_j=\frac{\partial L}{\partial\dot q_j}$ es el **momento generalizado** (o canónico) de $q_j$, y la ecuación dice $\dot p_j=\frac{\partial L}{\partial q_j}$. Si $L$ no
 depende de $q_j$, esa coordenada es **cíclica** y $p_j$ se conserva; es el tema de la [U06](u06-simetrias-noether.ipynb).
 
-## 2. La receta y tres ejemplos · 🟢 NÚCLEO
+## 2. La receta y tres ejemplos · Esencial
 
 1. Elige coordenadas generalizadas, tantas como grados de libertad.
 2. Escribe la posición de cada masa en función de ellas (y del tiempo, si hay ligaduras que se mueven) y **deriva** para obtener la velocidad. Arma $T$.
@@ -101,7 +101,7 @@ $$
 Para $r$: $m\ddot r-mr\dot\phi^2=-V'(r)$, con la aceleración centrípeta incluida sin pensar en ella. Para $\phi$: $L$ no depende de $\phi$, así que
 $\frac{d}{dt}\left(mr^2\dot\phi\right)=0$: la **conservación del momento angular** sale gratis. Este lagrangiano es el punto de partida de la [U11](u11-fuerza-central.ipynb).
 
-## 3. La cuenta en el aro que gira: potencial efectivo y bifurcación · 🟢 NÚCLEO
+## 3. La cuenta en el aro que gira: potencial efectivo y bifurcación · Esencial
 
 El aro de las unidades anteriores (radio $R$, gira con $\omega$ constante alrededor de su diámetro vertical). La ligadura es reónoma, pero $\theta$ basta:
 $v^2=R^2\dot\theta^2+R^2\omega^2\sin^2\theta$ (la sección 2.3 de [Antes de empezar](nivelacion.ipynb)) y
@@ -147,12 +147,12 @@ a2.set_title("potencial efectivo: el fondo se vuelve un máximo", fontsize=10); 
 plt.tight_layout(); plt.show()
 ```
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Lo que se hizo con $V_{\text{ef}}$ (expandir alrededor de un mínimo) es el método general de las **oscilaciones
+> **Conexión con Oscilaciones y Ondas.** Lo que se hizo con $V_{\text{ef}}$ (expandir alrededor de un mínimo) es el método general de las **oscilaciones
 > pequeñas**. Con $n$ grados de libertad y cerca de un equilibrio, $T\approx\frac12\dot{\mathbf q}^TM\dot{\mathbf q}$ y $V\approx V_0+\frac12\mathbf q^TK\mathbf q$, donde $K$ es la hessiana de $V$; Lagrange da
 > directamente $M\ddot{\mathbf q}=-K\mathbf q$, el problema de valores propios de los modos normales de la [U03 de Oscilaciones](../oscilaciones/u03-acoplados-modos.ipynb). El ejercicio 8
 > obtiene así los dos péndulos acoplados por un resorte y el ejercicio 10, los modos del péndulo doble.
 
-## 4. Del lagrangiano a la simulación con SymPy · 🟢 NÚCLEO
+## 4. Del lagrangiano a la simulación con SymPy · Esencial
 
 Las derivadas de Euler-Lagrange son mecánicas pero largas, y es fácil equivocarse en un signo. SymPy las hace en forma simbólica, y con `lambdify`
 el resultado se vuelve una función de NumPy que `solve_ivp` puede integrar. Este flujo se usa en el resto del curso, así que las celdas de esta sección
@@ -272,7 +272,7 @@ Cuando $\theta_2$ pasa de $180°$ (o baja de $-180°$), la masa 2 dio la vuelta 
 vean. Para otro sistema, solo cambian el paso 1 (coordenadas, posiciones, $T$ y $V$) y los valores del paso 3. Si prefieres una animación de verdad,
 `matplotlib.animation.FuncAnimation` con `HTML(anim.to_jshtml())` la produce en el modo interactivo o en Colab a partir de `sol`.
 
-## 5. Soportes que se mueven · 🟢 NÚCLEO
+## 5. Soportes que se mueven · Esencial
 
 ### Ejemplo 4 (péndulo con soporte de movimiento dado)
 
@@ -351,7 +351,7 @@ interact(dibujar_kapitza, Omega=FloatSlider(min=0, max=500, step=5, value=300, d
 3. Con $\Omega=300$ rad/s, prueba $\theta(0)=120°$ y $\theta(0)=110°$: el pozo del invertido tiene bordes (los máximos de la curva roja, en $\cos\theta=-\frac{2g\ell}{a^2\Omega^2}$).
 4. Duplica $a$: el umbral baja a la mitad, porque lo que importa es la velocidad máxima del soporte, $a\Omega$.
 
-## 6. Por qué se sostiene el péndulo invertido · 🔵 PROFUNDIZACIÓN
+## 6. Por qué se sostiene el péndulo invertido · Para profundizar
 
 El movimiento tiene dos escalas: una lenta, $\theta$ que cambia en décimas de segundo, y una rápida, un temblor de período $2\pi/\Omega$ y amplitud del orden de $a/\ell$.
 Promediando sobre el temblor (el método de Kapitza, que en el fondo es una expansión en $1/\Omega$), el movimiento lento obedece un lagrangiano con un
@@ -430,7 +430,7 @@ $\omega_c=7$ rad/s. (a) $\cos\theta_e=\frac{9.8}{100\cdot0.2}=0.49$, $\theta_e=6
 
 </details>
 
-**6 ★★ ⏭️** *(es el ejemplo 4 con números).* El soporte de un péndulo de $\ell=0.5$ m sube con aceleración constante $2$ m/s². ¿Cuál es el período de las oscilaciones pequeñas?
+**6 ★★ · opcional** *(es el ejemplo 4 con números).* El soporte de un péndulo de $\ell=0.5$ m sube con aceleración constante $2$ m/s². ¿Cuál es el período de las oscilaciones pequeñas?
 
 <details>
 <summary>Solución completa</summary>
@@ -580,35 +580,35 @@ oscilaciones lentas en los 3 s de la simulación.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ecuaciones de Lagrange</summary>
+<summary>Ecuaciones de Lagrange</summary>
 
 $\frac{d}{dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j}=Q_j$ (desde D'Alembert, con $\frac{\partial\mathbf v}{\partial\dot q}=\frac{\partial\mathbf r}{\partial q}$). Con $Q_j=-\partial V/\partial q_j$: $\frac{d}{dt}\frac{\partial L}{\partial\dot q_j}-\frac{\partial L}{\partial q_j}=0$, $L=T-V$.
 
 </details>
 
 <details>
-<summary>🃏 La receta</summary>
+<summary>La receta</summary>
 
 Coordenadas → posiciones → derivar → $T$; $V$; $L=T-V$; una ecuación por coordenada. El error típico es el término cruzado de $v^2$.
 
 </details>
 
 <details>
-<summary>🃏 Momento generalizado y coordenada cíclica</summary>
+<summary>Momento generalizado y coordenada cíclica</summary>
 
 $p_j=\partial L/\partial\dot q_j$; la ecuación es $\dot p_j=\partial L/\partial q_j$. Si $L$ no tiene $q_j$, $p_j$ se conserva ($mr^2\dot\phi$ en fuerza central).
 
 </details>
 
 <details>
-<summary>🃏 Cuenta en el aro y potencial efectivo</summary>
+<summary>Cuenta en el aro y potencial efectivo</summary>
 
 $V_{\text{ef}}=-mgR\cos\theta-\frac12mR^2\omega^2\sin^2\theta$. Si $\omega<\sqrt{g/R}$: fondo estable, $\Omega_0^2=\frac gR-\omega^2$. Si no: $\cos\theta_e=\frac g{\omega^2R}$, $\Omega_e=\omega\sin\theta_e$ (bifurcación de horquilla).
 
 </details>
 
 <details>
-<summary>🃏 Flujo SymPy y soporte móvil</summary>
+<summary>Flujo SymPy y soporte móvil</summary>
 
 `dynamicsymbols` → posiciones → $L$ → `ecuaciones_de_lagrange` → `sp.solve` para las $\ddot q$ → `lambdify` → `solve_ivp` → revisar la energía. Soporte con aceleración
 $\mathbf a_s$: péndulo en $\mathbf g-\mathbf a_s$. Kapitza: invertido estable si $a\Omega>\sqrt{2g\ell}$.
@@ -617,10 +617,10 @@ $\mathbf a_s$: péndulo en $\mathbf g-\mathbf a_s$. Kapitza: invertido estable s
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el primer capítulo, en la deducción de las **ecuaciones de Lagrange desde D'Alembert** y en las aplicaciones simples del
+- **Goldstein**: el primer capítulo, en la deducción de las **ecuaciones de Lagrange desde D'Alembert** y en las aplicaciones simples del
   formalismo lagrangiano (allí está la cuenta de la sección 1 con la misma notación).
 - **Kleppner-Kolenkow**: el capítulo de sistemas no inerciales, para comparar el ejemplo 4 con el tratamiento newtoniano de la gravedad efectiva.
 - Documentación de SymPy (en línea): la guía de `sympy.physics.mechanics`, que automatiza este mismo flujo para sistemas grandes.
-- Lecturas estándar que no tienes: Marion y Thornton, el capítulo de la dinámica de Lagrange y Hamilton (muchos ejemplos resueltos, como el péndulo
+- Otras lecturas estándar: Marion y Thornton, el capítulo de la dinámica de Lagrange y Hamilton (muchos ejemplos resueltos, como el péndulo
   sobre el carrito); Landau y Lifshitz, *Mecánica*, la sección del **movimiento en un campo que oscila rápidamente**, donde se deduce el potencial
   efectivo de Kapitza.

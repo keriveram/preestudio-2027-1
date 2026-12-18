@@ -8,7 +8,7 @@ integrales iteradas, cambiar el orden de integración, pasar a coordenadas polar
 eso para calcular áreas, volúmenes, masas, centros de masa, momentos de inercia y
 probabilidades.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 La integral de una variable suma rectángulos delgados: $\int f\,dx\approx\sum f(x_i)\Delta x$. La
 integral doble suma **columnas** delgadas: sobre cada pedacito de área $\Delta A$ de una región
@@ -28,7 +28,7 @@ tiene área $A(x)=\int f(x,y)\,dy$, y el volumen es $\int A(x)\,dx$. Una integra
 como **dos integrales de una variable, una dentro de otra**. Todo lo que aprendiste en Cálculo
 Integral se usa sin cambios.
 
-## 1. Rectángulos y el teorema de Fubini · 🟢 NÚCLEO
+## 1. Rectángulos y el teorema de Fubini · Esencial
 
 > **Teorema de Fubini.** Si $f$ es continua en $R=[a,b]\times[c,d]$:
 > $$\iint_Rf\,dA=\int_a^b\left(\int_c^df(x,y)\,dy\right)dx=\int_c^d\left(\int_a^bf(x,y)\,dx\right)dy .$$
@@ -78,7 +78,7 @@ dibujar_columnas()
 interact(dibujar_columnas, n=IntSlider(value=4, min=1, max=25));
 ```
 
-## 2. Regiones generales · 🟢 NÚCLEO
+## 2. Regiones generales · Esencial
 
 Para regiones que no son rectángulos, los límites de la integral de adentro **dependen de la
 variable de afuera**:
@@ -112,7 +112,7 @@ $$
 
 Cambiar el orden convirtió una integral imposible en una sustitución.
 
-## 3. Integrales dobles en coordenadas polares · 🟢 NÚCLEO
+## 3. Integrales dobles en coordenadas polares · Esencial
 
 Si la región es un disco, un anillo o un sector, o si $f$ depende de $x^2+y^2$, conviene usar
 polares. El pedacito de área ya no es $dx\,dy$: un "rectángulo polar" de lados $dr$ (hacia
@@ -170,20 +170,20 @@ $$
 
 El factor $r$ del elemento de área es justo lo que hace posible la sustitución $u=r^2$.
 
-> 🔗 **Conexión con Cálculo Integral.** El área en polares $\frac12\int r^2\,d\theta$ de la
+> **Conexión con Cálculo Integral.** El área en polares $\frac12\int r^2\,d\theta$ de la
 > [U4 de Integral](../integral/u4-polares.ipynb) es esta integral doble con $f=1$:
 > $\int_\alpha^\beta\int_0^{r(\theta)}r\,dr\,d\theta=\frac12\int_\alpha^\beta r(\theta)^2\,d\theta$. Y la
 > gaussiana, que la [U2C](../integral/u2c-fracciones-impropias.ipynb) solo podía declarar
 > convergente, aquí se calcula exactamente.
 
-> 🔗 **Conexión con Probabilidad.** La densidad normal
+> **Conexión con Probabilidad.** La densidad normal
 > $\frac{1}{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/2\sigma^2}$ lleva el factor $\frac1{\sqrt{2\pi}}$
 > precisamente para que su integral sea 1, y eso sale del ejemplo 5 con un cambio de variable.
 > Además, si $(X,Y)$ tiene densidad conjunta $f(x,y)$, entonces
 > $P\big((X,Y)\in D\big)=\iint_Df\,dA$. Lo usarás en la
 > [U06B de Probabilidad](../probabilidad/u06b-modelos-continuos.ipynb).
 
-## 4. Aplicaciones físicas · 🟢 NÚCLEO
+## 4. Aplicaciones físicas · Esencial
 
 Para una lámina $D$ con densidad superficial $\sigma(x,y)$:
 
@@ -206,7 +206,7 @@ $$
 
 Es el $\frac12MR^2$ de las tablas de Mecánica: ahora sabes de dónde sale.
 
-> 🔗 **Conexión con Oscilaciones y Probabilidad.** El truco de las coordenadas polares del ejemplo 5 da la constante $\sigma_t\sqrt{2\pi}$ del paquete gaussiano ([U08B de Oscilaciones](../oscilaciones/u08b-paquetes-incertidumbre.ipynb)), que es la misma que normaliza la distribución normal.
+> **Conexión con Oscilaciones y Probabilidad.** El truco de las coordenadas polares del ejemplo 5 da la constante $\sigma_t\sqrt{2\pi}$ del paquete gaussiano ([U08B de Oscilaciones](../oscilaciones/u08b-paquetes-incertidumbre.ipynb)), que es la misma que normaliza la distribución normal.
 
 ## Ejercicios
 
@@ -219,7 +219,7 @@ $\int_0^1\int_0^2(x+y)\,dy\,dx=\int_0^1(2x+2)\,dx=3$.
 
 </details>
 
-**2 ★ ⏭️** *(salta si entendiste el atajo de funciones separables).*
+**2 ★ · opcional** *(salta si entendiste el atajo de funciones separables).*
 $\displaystyle\iint_R\sin x\cos y\,dA$ con $R=\left[0,\frac\pi2\right]\times\left[0,\frac\pi2\right]$.
 
 <details>
@@ -397,35 +397,35 @@ $\frac{\lambda_1}{\lambda_1+\lambda_2}$: falla antes, con más probabilidad, el 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Fubini</summary>
+<summary>Fubini</summary>
 
 En un rectángulo, $\iint f\,dA=\int\!\int f\,dy\,dx=\int\!\int f\,dx\,dy$. Adentro, la otra variable es constante.
 
 </details>
 
 <details>
-<summary>🃏 Regiones generales</summary>
+<summary>Regiones generales</summary>
 
 Dibuja. Tipo I: $\int_a^b\int_{g_1(x)}^{g_2(x)}f\,dy\,dx$. Para cambiar el orden, relee la región.
 
 </details>
 
 <details>
-<summary>🃏 Polares</summary>
+<summary>Polares</summary>
 
 $dA=r\,dr\,d\theta$. Úsalas con discos, anillos, sectores o cuando aparece $x^2+y^2$.
 
 </details>
 
 <details>
-<summary>🃏 Gaussiana</summary>
+<summary>Gaussiana</summary>
 
 $\int_{-\infty}^\infty e^{-x^2}dx=\sqrt\pi$, porque su cuadrado es $\int_0^{2\pi}\int_0^\infty e^{-r^2}r\,dr\,d\theta=\pi$.
 
 </details>
 
 <details>
-<summary>🃏 Masa, centro de masa, inercia</summary>
+<summary>Masa, centro de masa, inercia</summary>
 
 $M=\iint\sigma$, $\bar x=\frac1M\iint x\sigma$, $I=\iint d^2\sigma$. Disco: $I_z=\frac12MR^2$.
 

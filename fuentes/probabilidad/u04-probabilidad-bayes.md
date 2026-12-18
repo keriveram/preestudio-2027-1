@@ -6,7 +6,7 @@ recuerdas las combinaciones) y la tabla de contingencia de la [U03](u03-dos-vari
 permutaciones y combinaciones, calcular y usar probabilidades condicionales, decidir si dos eventos son independientes, y aplicar la ley de probabilidad
 total y el teorema de Bayes, incluido el caso en que una prueba muy buena da casi siempre falsas alarmas.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Las unidades U01 a U03 describían datos que ya tenías. Desde aquí se da la vuelta: antes de medir, ¿qué resultados **esperas** y con qué frecuencia?
 Ese es el trabajo del **modelo de probabilidad**, y es lo que permite, en la U08, decir qué tan lejos puede estar tu $\bar x$ del valor verdadero.
@@ -18,7 +18,7 @@ repite infinitas veces. Para calcular se usan unas pocas reglas, los axiomas, y 
 La segunda mitad de la unidad trata la pregunta más útil de la estadística: **cómo cambia una probabilidad cuando sabes algo más.** La respuesta es la
 probabilidad condicional y, al darle la vuelta, el teorema de Bayes.
 
-## 1. Espacio muestral y eventos · 🟢 NÚCLEO
+## 1. Espacio muestral y eventos · Esencial
 
 - Un **experimento aleatorio** es un procedimiento cuyo resultado no se puede predecir con certeza, aunque se repita igual: lanzar un dado, contar
   desintegraciones en $10$ s, escoger una resistencia de una caja.
@@ -33,7 +33,7 @@ la tabla de operaciones y las leyes de De Morgan.
 Un detalle que evita muchos errores: **escoge un $\Omega$ cuyos resultados sean igualmente probables** cuando puedas. Con dos monedas, "número de caras"
 tiene tres valores, $0$, $1$ y $2$, pero no son igual de probables: el $1$ sale de $CS$ y de $SC$.
 
-## 2. Los axiomas y sus consecuencias · 🟢 NÚCLEO
+## 2. Los axiomas y sus consecuencias · Esencial
 
 Una **probabilidad** es una regla que le asigna a cada evento $A$ un número $P(A)$ que cumple (Kolmogorov, 1933):
 
@@ -66,7 +66,7 @@ ax.set_xlabel("número de lanzamientos n (escala logarítmica)"); ax.set_ylabel(
 ax.legend(fontsize=8); plt.tight_layout(); plt.show()
 ```
 
-## 3. Espacios equiprobables y conteo · 🟢 NÚCLEO
+## 3. Espacios equiprobables y conteo · Esencial
 
 Si $\Omega$ tiene $N$ resultados **igualmente probables** (la lectura **clásica**), cada uno tiene probabilidad $\frac1N$ y
 
@@ -94,7 +94,7 @@ $29$ de febrero)? Por el complemento: que todos cumplan en días distintos es
 $\frac{365\cdot364\cdots(365-n+1)}{365^n}$. Con $n=23$ esto da $0.493$, así que la probabilidad de coincidencia es $0.507$: **más de la mitad con solo
 $23$ personas.** La intuición falla porque no hay que coincidir con *una* persona dada, sino que cualquiera de las $\binom{23}2=253$ parejas coincida.
 
-## 4. Probabilidad condicional · 🟢 NÚCLEO
+## 4. Probabilidad condicional · Esencial
 
 Saber que $B$ ocurrió **achica el espacio muestral** a $B$. La probabilidad de $A$ en ese mundo nuevo es la fracción de $B$ que también está en $A$:
 
@@ -116,7 +116,7 @@ defectuosas? $P(D_1\cap D_2)=P(D_1)\,P(D_2\mid D_1)=\frac2{10}\cdot\frac19=\frac
 **Cuidado: $P(A\mid B)$ no es $P(B\mid A)$.** La probabilidad de que un físico sepa programar no es la probabilidad de que alguien que sabe programar sea
 físico. Confundirlas tiene nombre, la **falacia del fiscal**, y la sección 6 muestra lo grave que puede ser.
 
-## 5. Independencia · 🟢 NÚCLEO
+## 5. Independencia · Esencial
 
 $A$ y $B$ son **independientes** si saber que pasó uno no cambia la probabilidad del otro: $P(A\mid B)=P(A)$. Equivalentemente, y sin dividir,
 
@@ -134,7 +134,7 @@ Para más de dos eventos se pide que el producto valga para **todos** los subgru
 funciona solo si funcionan los tres: $0.9^3=0.729$. En **paralelo** funciona si al menos uno funciona: $1-0.1^3=0.999$. Redundar en paralelo es como se
 diseñan los sistemas que no pueden fallar.
 
-## 6. Probabilidad total y teorema de Bayes · 🟢 NÚCLEO
+## 6. Probabilidad total y teorema de Bayes · Esencial
 
 **Ley de la probabilidad total.** Si $B_1,\dots,B_k$ forman una **partición** de $\Omega$ (son excluyentes y entre todos cubren todo), entonces cualquier
 evento $A$ se parte en los pedazos $A\cap B_j$ y
@@ -199,7 +199,7 @@ interact(dibujar_bayes,
 Con $P(S)=0.01$, la franja roja es tan angosta que su parte oscura apenas se ve frente a la azul. Para que $P(S\mid M)$ pase de $0.9$ hay que bajar las falsas
 alarmas a alrededor de $0.1\,\%$, o subir la probabilidad a priori, por ejemplo con un primer filtro.
 
-## 7. Actualizar con datos: Bayes en cadena · 🔵 PROFUNDIZACIÓN
+## 7. Actualizar con datos: Bayes en cadena · Para profundizar
 
 La probabilidad a posteriori de una observación es la a priori de la siguiente. Si un evento marcado pasa por un **segundo** filtro independiente, con
 las mismas características, se aplica Bayes otra vez con $P(S)=0.32$:
@@ -254,7 +254,7 @@ $P(A\cap B^c)$.
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 2b).* En un curso, el $60\,\%$ ve Probabilidad, el $45\,\%$ ve Oscilaciones y el $25\,\%$ ve las dos. ¿Qué fracción no ve
+**3 ★ · opcional** *(repite el ejercicio 2b).* En un curso, el $60\,\%$ ve Probabilidad, el $45\,\%$ ve Oscilaciones y el $25\,\%$ ve las dos. ¿Qué fracción no ve
 ninguna de las dos? ¿Qué fracción ve exactamente una?
 
 <details>
@@ -495,7 +495,7 @@ sea de la marca $A$? (c) Si tomas dos al azar, con reemplazo, ¿probabilidad de 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Axiomas</summary>
+<summary>Axiomas</summary>
 
 $P(A)\ge0$; $P(\Omega)=1$; para excluyentes, $P(\cup A_i)=\sum P(A_i)$. Consecuencias: $P(A^c)=1-P(A)$, $P(A\cup B)=P(A)+P(B)-P(A\cap B)$. "Al menos uno"
 $=1-P(\text{ninguno})$.
@@ -503,7 +503,7 @@ $=1-P(\text{ninguno})$.
 </details>
 
 <details>
-<summary>🃏 Conteo</summary>
+<summary>Conteo</summary>
 
 Equiprobable: favorables sobre posibles. En orden sin repetir: $\frac{n!}{(n-k)!}$. Sin orden: $\binom nk$. Con repetición y orden: $n^k$. Pregunta
 clave: ¿importa el orden?
@@ -511,21 +511,21 @@ clave: ¿importa el orden?
 </details>
 
 <details>
-<summary>🃏 Condicional</summary>
+<summary>Condicional</summary>
 
 $P(A\mid B)=\frac{P(A\cap B)}{P(B)}$: achicar $\Omega$ a $B$. Multiplicación: $P(A\cap B)=P(B)P(A\mid B)$. Árbol: producto por camino. $P(A\mid B)\ne P(B\mid A)$.
 
 </details>
 
 <details>
-<summary>🃏 Independencia</summary>
+<summary>Independencia</summary>
 
 $P(A\cap B)=P(A)P(B)$, o $P(A\mid B)=P(A)$. Excluyentes con probabilidad positiva nunca son independientes. Serie: producto; paralelo: $1-\prod P(\text{falla})$.
 
 </details>
 
 <details>
-<summary>🃏 Probabilidad total y Bayes</summary>
+<summary>Probabilidad total y Bayes</summary>
 
 $P(A)=\sum P(B_j)P(A\mid B_j)$. $P(B_j\mid A)=\frac{P(B_j)P(A\mid B_j)}{\sum_iP(B_i)P(A\mid B_i)}$. A priori pequeña: la mayoría de los positivos son falsos. La
 a posteriori de un paso es la a priori del siguiente.
@@ -538,6 +538,6 @@ a posteriori de un paso es la a priori del siguiente.
   binomio), el de axiomas de la probabilidad (con el problema del cumpleaños y muchos de urnas y cartas) y el de probabilidad condicional e independencia
   (Bayes con el ejemplo de una prueba de laboratorio con falsos positivos, y los sistemas en serie y en paralelo). Sus ejercicios son excelentes y van de fáciles a muy difíciles.
 - **DeGroot**, *Probability and Statistics*: los capítulos de introducción a la probabilidad y de probabilidad condicional, con el teorema de Bayes visto
-  como actualización de creencias, que DeGroot retoma en la parte de inferencia bayesiana. Tienes su manual de soluciones.
+  como actualización de creencias, que DeGroot retoma en la parte de inferencia bayesiana. Tiene manual de soluciones.
 - La documentación de NumPy, `numpy.random.Generator.integers` y `choice` (para simular experimentos como el de Monty Hall), y `math.comb` y `math.perm`
   de la biblioteca estándar de Python.

@@ -7,7 +7,7 @@ de Newton.
 calcular el campo de distribuciones continuas (varilla, anillo, disco, plano), leer un diagrama de
 líneas de campo y describir el campo de un dipolo.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Frota un globo y acércalo a pedacitos de papel: los levanta, sin tocarlos, contra la gravedad de
 **toda la Tierra**. La fuerza eléctrica es enorme comparada con la gravitacional: entre dos protones
@@ -25,7 +25,7 @@ Parece solo una manera de hablar, pero no lo es: cuando las cargas se mueven, el
 enterarse (los cambios viajan a la velocidad de la luz), lleva energía y momento, y puede existir solo,
 lejos de toda carga: eso es la luz (U12). Todo el curso trata de cómo se crean los campos y qué hacen.
 
-## 1. La carga eléctrica · 🟢 NÚCLEO
+## 1. La carga eléctrica · Esencial
 
 - **Dos signos.** Protones $+$, electrones $-$. Iguales se repelen, opuestas se atraen.
 - **Cuantización.** Toda carga observada es un múltiplo entero de $e=1.602\times10^{-19}\ \mathrm C$
@@ -38,14 +38,14 @@ lejos de toda carga: eso es la luz (U12). Todo el curso trata de cómo se crean 
 - **Conductores y aislantes.** En un conductor (metal) hay electrones libres de moverse; en un
   aislante, las cargas están amarradas a sus átomos.
 
-> 🧪 **Esto lo mediste en el Lab 1 (fenómenos electrostáticos).** Frotados con el mismo paño, el acrílico quedó positivo y el
-> acetato negativo: dos signos de carga, y lo que gana uno lo pierde el otro. Con el electróforo cargaste por **contacto** y
+> **En el laboratorio, práctica 1 (fenómenos electrostáticos).** Frotados con el mismo paño, el acrílico quedó positivo y el
+> acetato negativo: dos signos de carga, y lo que gana uno lo pierde el otro. Con el electróforo se cargó por **contacto** y
 > por **inducción** (acercar sin tocar, conectar a tierra, separar), y el electroscopio mostró que las cargas se suman y se
 > neutralizan. Los tiempos de descarga dicen cuánto conduce cada camino: unos 1900 s por el aire, entre 480 y 680 s por
 > puentes de cinta de 5 a 15 cm (más cinta, más resistencia, más tiempo) e instantáneo con una llama, que ioniza el aire.
 > Es un circuito RC con una resistencia enorme; el ejercicio 12 de la [U06](u06-corriente-circuitos-dc.ipynb) estima cuánto.
 
-## 2. Ley de Coulomb y superposición · 🟢 NÚCLEO
+## 2. Ley de Coulomb y superposición · Esencial
 
 La fuerza que una carga $q'$ en $\mathbf r'$ ejerce sobre una carga $q$ en $\mathbf r$ es
 
@@ -80,7 +80,7 @@ En el átomo de hidrógeno ($r=5.29\times10^{-11}$ m): $F_e=\frac{ke^2}{r^2}=8.2
 $F_g=\frac{Gm_em_p}{r^2}=3.6\times10^{-47}$ N. El cociente, $2.3\times10^{39}$, no depende de $r$: la
 gravedad no tiene ningún papel en la química.
 
-## 3. El campo eléctrico · 🟢 NÚCLEO
+## 3. El campo eléctrico · Esencial
 
 El **campo eléctrico** en un punto es la fuerza por unidad de carga que sentiría una carga de prueba
 $q_0$ puesta ahí (pequeña, para no mover las cargas que crean el campo):
@@ -175,14 +175,14 @@ interact(dibujar_cargas, q2=FloatSlider(min=-3, max=3, step=0.5, value=-1, descr
 4. Cambia $d$: el punto donde la curva negra se junta con la recta de referencia se corre. "Lejos"
    significa "lejos comparado con $d$".
 
-> 🧪 **Esto lo mediste en el Lab 2 (líneas de campo eléctrico).** En la cubeta con agua, entre un electrodo plano y uno
-> circular a 20 V de diferencia, trazaste 5 líneas siguiendo la dirección en que el potencial cambia más rápido. Llegaban
+> **En el laboratorio, práctica 2 (líneas de campo eléctrico).** En la cubeta con agua, entre un electrodo plano y uno
+> circular a 20 V de diferencia, se trazaron 5 líneas siguiendo la dirección en que el potencial cambia más rápido. Llegaban
 > perpendiculares al electrodo circular y se apretaban cerca de él: el campo es más intenso donde el conductor se curva más
 > (las puntas de la [U04](u04-conductores-capacitancia.ipynb)). Cerca de los extremos del electrodo plano las líneas se
 > abrían hacia los lados: es el **efecto de borde** de un plano finito. Como la separación (20 cm) era comparable al tamaño
 > de los electrodos, el campo no era uniforme en ninguna parte. Cada línea recuperó entre el 97 % y el 99 % de los 20 V.
 
-## 4. Distribuciones continuas de carga · 🟢 NÚCLEO
+## 4. Distribuciones continuas de carga · Esencial
 
 Para una carga repartida, se parte en trocitos $dq$, cada uno se trata como puntual y se suma:
 
@@ -213,7 +213,7 @@ $$
 - **Varilla infinita** ($L\to\infty$): $E=\dfrac{2k\lambda}{y}=\dfrac{\lambda}{2\pi\varepsilon_0\,y}$. El campo de un hilo
   cae como $1/r$, no como $1/r^2$.
 
-> 🔗 **Conexión con Cálculo Integral.** La integral $\int\frac{dx}{(x^2+y^2)^{3/2}}$ sale con la sustitución
+> **Conexión con Cálculo Integral.** La integral $\int\frac{dx}{(x^2+y^2)^{3/2}}$ sale con la sustitución
 > $x=y\tan\theta$; es el ejemplo de la [U2B de Integral](../integral/u2b-trigonometricas.ipynb), hecho allí con
 > esta misma varilla. Aquí está la física para armar la integral; allá, la técnica para resolverla.
 
@@ -257,7 +257,7 @@ se cancelan. Es el condensador de placas paralelas (U04).
 | plano infinito ($\sigma$) | $\sigma/(2\varepsilon_0)$ | no decae |
 | dipolo ($p$), lejos | $\sim kp/r^3$ | $1/r^3$ |
 
-## 5. El dipolo eléctrico · 🟢 NÚCLEO
+## 5. El dipolo eléctrico · Esencial
 
 Dos cargas $+q$ y $-q$ separadas una distancia $d$ forman un **dipolo**, con **momento dipolar**
 $\mathbf p=q\,\mathbf d$, donde $\mathbf d$ va de $-q$ a $+q$. Es la distribución neutra más simple, y es
@@ -281,7 +281,7 @@ $$
 que en la U03 saldrá mucho más fácil derivando el potencial. Lo importante: **cae como $1/r^3$**,
 porque las dos cargas casi se cancelan vistas desde lejos.
 
-## 6. Dipolo en un campo externo · 🔵 PROFUNDIZACIÓN
+## 6. Dipolo en un campo externo · Para profundizar
 
 En un campo **uniforme** $\mathbf E$, las fuerzas sobre $+q$ y $-q$ son iguales y opuestas: la fuerza neta
 es cero, pero hay un **torque**
@@ -300,7 +300,7 @@ $\mathbf F=(\mathbf p\cdot\nabla)\mathbf E$ hacia donde el campo crece. Por eso 
 pedacitos de papel **neutros**: el campo del globo los polariza (crea dipolos alineados) y luego los
 jala hacia la región de campo intenso.
 
-> 🔗 **Conexión con otras materias.** La ley de Coulomb con $k=\frac{e^2}{4\pi\varepsilon_0}$ es la fuerza del átomo clásico de la [U12 de Analítica](../analitica/u12-kepler.ipynb) (órbitas de Kepler) y de la dispersión de Rutherford de la [U13](../analitica/u13-dispersion.ipynb); y el electrón en el eje de un anillo cargado es un oscilador armónico para pequeños desplazamientos ([U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb)).
+> **Conexión con otras materias.** La ley de Coulomb con $k=\frac{e^2}{4\pi\varepsilon_0}$ es la fuerza del átomo clásico de la [U12 de Analítica](../analitica/u12-kepler.ipynb) (órbitas de Kepler) y de la dispersión de Rutherford de la [U13](../analitica/u13-dispersion.ipynb); y el electrón en el eje de un anillo cargado es un oscilador armónico para pequeños desplazamientos ([U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb)).
 
 ## Ejercicios
 
@@ -388,7 +388,7 @@ alejándose del trocito, hacia $-y$). $E_y=-\frac{k\lambda}{a}\int_0^\pi\sin\the
 
 </details>
 
-**6 ★★ ⏭️** *(salta si ya ves por qué el anillo tiene un máximo).* Muestra que el campo del anillo
+**6 ★★ · opcional** *(salta si ya ves por qué el anillo tiene un máximo).* Muestra que el campo del anillo
 (Ejemplo 4) es máximo en $z=a/\sqrt2$ y que el máximo vale $\frac{2kQ}{3\sqrt3\,a^2}\approx0.385\,\frac{kQ}{a^2}$.
 
 <details>
@@ -443,7 +443,7 @@ $E_z=\int_{-\infty}^{\infty}\frac{2k\sigma\,dx}{\sqrt{x^2+z^2}}\cdot\frac{z}{\sq
 
 </details>
 
-**10 ★★★ ⏭️.** ¿A partir de qué distancia (en unidades de $d$) la aproximación $E_z\approx2kp/z^3$ en el eje
+**10 ★★★ · opcional.** ¿A partir de qué distancia (en unidades de $d$) la aproximación $E_z\approx2kp/z^3$ en el eje
 del dipolo tiene un error menor que el 1 %?
 
 <details>
@@ -454,7 +454,7 @@ $z>\sqrt{50}\,d\approx7.1\,d$. A siete veces la separación, el dipolo ya es "pu
 
 </details>
 
-**11 ★★ 🔵.** Una molécula de agua ($p=6.2\times10^{-30}$ C·m) está en un campo de $10^5$ N/C. (a) ¿Cuál es el
+**11 ★★ · para profundizar.** Una molécula de agua ($p=6.2\times10^{-30}$ C·m) está en un campo de $10^5$ N/C. (a) ¿Cuál es el
 torque máximo? (b) ¿Cuánta energía cuesta voltearla de alineada a antialineada? Compárala con la
 energía térmica $k_BT$ a 300 K ($4.1\times10^{-21}$ J). ¿Qué concluyes?
 
@@ -520,7 +520,7 @@ exceso queda orientado; de ahí sale la polarización de los dieléctricos
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Coulomb</summary>
+<summary>Coulomb</summary>
 
 $\mathbf F=kqq'\frac{\mathbf R}{R^3}$, $\mathbf R=\mathbf r-\mathbf r'$ (de la fuente al punto), $k=\frac1{4\pi\varepsilon_0}=8.99\times10^9$ N·m²/C².
 Superposición: se suman vectores. $e=1.602\times10^{-19}$ C.
@@ -528,7 +528,7 @@ Superposición: se suman vectores. $e=1.602\times10^{-19}$ C.
 </details>
 
 <details>
-<summary>🃏 Campo eléctrico</summary>
+<summary>Campo eléctrico</summary>
 
 $\mathbf E=\mathbf F/q_0$; carga puntual: $kq\hat{\mathbf R}/R^2$. Líneas: salen de $+$, llegan a $-$, densidad $\propto|\mathbf E|$,
 no se cruzan.
@@ -536,7 +536,7 @@ no se cruzan.
 </details>
 
 <details>
-<summary>🃏 Receta para distribuciones</summary>
+<summary>Receta para distribuciones</summary>
 
 $\mathbf E=k\int\frac{(\mathbf r-\mathbf r')\,dq}{|\mathbf r-\mathbf r'|^3}$, $dq=\lambda\,dl$, $\sigma\,dA$, $\rho\,dV$. Dibujar, simetría (qué se cancela),
 integrar la componente que queda, revisar el límite lejano.
@@ -544,7 +544,7 @@ integrar la componente que queda, revisar el límite lejano.
 </details>
 
 <details>
-<summary>🃏 Resultados</summary>
+<summary>Resultados</summary>
 
 Hilo infinito $\frac{\lambda}{2\pi\varepsilon_0s}$; plano $\frac{\sigma}{2\varepsilon_0}$; anillo (eje) $\frac{kQz}{(a^2+z^2)^{3/2}}$;
 disco (eje) $\frac{\sigma}{2\varepsilon_0}\left(1-\frac{z}{\sqrt{z^2+a^2}}\right)$.
@@ -552,7 +552,7 @@ disco (eje) $\frac{\sigma}{2\varepsilon_0}\left(1-\frac{z}{\sqrt{z^2+a^2}}\right
 </details>
 
 <details>
-<summary>🃏 Dipolo</summary>
+<summary>Dipolo</summary>
 
 $\mathbf p=q\mathbf d$ (de $-$ a $+$). Eje: $2kp/r^3$; mediatriz: $-kp/r^3$. Campo uniforme: $\boldsymbol\tau=\mathbf p\times\mathbf E$,
 $U=-\mathbf p\cdot\mathbf E$, fuerza neta cero.
@@ -564,7 +564,7 @@ $U=-\mathbf p\cdot\mathbf E$, fuerza neta cero.
 - **Alonso-Finn**, vol. II (campos y ondas): en el capítulo de **interacción eléctrica**, la **carga
   eléctrica**, la **ley de Coulomb**, el **campo eléctrico** de cargas puntuales y distribuciones,
   la cuantización de la carga y el **dipolo eléctrico**.
-- Lecturas estándar que no tienes, por si las consigues en la biblioteca: Purcell (*Electricidad y
+- Otras lecturas estándar, para buscar en la biblioteca: Purcell (*Electricidad y
   magnetismo*), el capítulo sobre electrostática y campos de distribuciones de carga; Griffiths
   (*Introduction to Electrodynamics*), el capítulo de electrostática.
 - Para la técnica de integración, la [U2B de Integral](../integral/u2b-trigonometricas.ipynb); para la

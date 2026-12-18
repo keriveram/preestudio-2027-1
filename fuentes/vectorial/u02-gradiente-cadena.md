@@ -7,7 +7,7 @@ gradiente para encontrar la dirección de máximo crecimiento y los planos tange
 de nivel, aplicar la regla de la cadena en varias variables (con diagramas de árbol y con
 matrices) y escribir la matriz jacobiana de una transformación.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Estás en la ladera de una montaña con niebla y solo sientes la inclinación bajo tus pies. ¿Hacia
 dónde subir más rápido? Las parciales dan la pendiente hacia el este ($f_x$) y hacia el norte
@@ -27,7 +27,7 @@ En física el gradiente aparece cada vez que algo "baja por la pendiente" de un 
 fuerza conservativa es $\mathbf F=-\nabla U$, el campo eléctrico es $\mathbf E=-\nabla V$ y el calor
 fluye en la dirección $-\nabla T$.
 
-## 1. Derivada direccional · 🟢 NÚCLEO
+## 1. Derivada direccional · Esencial
 
 La pendiente de $f$ en el punto $\mathbf a$ al moverse en la dirección del **vector unitario**
 $\mathbf u$ es
@@ -48,7 +48,7 @@ $$
 D_{\mathbf u}f=4\cdot\tfrac35+13\cdot\tfrac45=\tfrac{64}{5}=12.8 .
 $$
 
-## 2. El gradiente · 🟢 NÚCLEO
+## 2. El gradiente · Esencial
 
 Si $\theta$ es el ángulo entre $\nabla f$ y $\mathbf u$:
 
@@ -88,7 +88,7 @@ $$
 Es la ley de Coulomb. Las superficies equipotenciales son esferas y el campo las cruza
 perpendicularmente.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** $\mathbf E=-\nabla V$ es la relación central de la
+> **Conexión con Electricidad y Magnetismo.** $\mathbf E=-\nabla V$ es la relación central de la
 > [U03 de E&M](../em/u03-potencial.ipynb): el campo apunta hacia donde el potencial baja más rápido
 > y es perpendicular a las equipotenciales. Calcular $V$ (un escalar) y luego derivar suele ser
 > mucho más fácil que sumar vectores de campo.
@@ -159,7 +159,7 @@ interact(dibujar_gradiente, funcion=Dropdown(options=list(CAMPOS)),
          phi=IntSlider(value=30, min=0, max=360, step=5));
 ```
 
-## 3. Regla de la cadena · 🟢 NÚCLEO
+## 3. Regla de la cadena · Esencial
 
 **Caso 1: una curva.** Si $z=f(x,y)$ y te mueves por una curva $x(t)$, $y(t)$:
 
@@ -210,7 +210,7 @@ $$
 
 Es la **derivada material** de la mecánica de fluidos, y es solo la regla de la cadena.
 
-## 4. Campos vectoriales y matriz jacobiana · 🟢 NÚCLEO
+## 4. Campos vectoriales y matriz jacobiana · Esencial
 
 Una función $\mathbf F:\mathbb R^n\to\mathbb R^m$ tiene $m$ componentes, cada una con $n$ parciales.
 Ordenadas en una matriz $m\times n$ forman la **matriz jacobiana** (la derivada de $\mathbf F$):
@@ -244,7 +244,7 @@ convierte en un pedazo de área $r\,dr\,d\theta$. Es el origen del $r$ en $dA=r\
 ([U04](u04-integrales-dobles.ipynb)) y del jacobiano en el cambio de variables
 ([U05](u05-triples-cambio-variables.ipynb)).
 
-## 5. Derivación implícita · 🔵 PROFUNDIZACIÓN
+## 5. Derivación implícita · Para profundizar
 
 Si $F(x,y)=0$ define $y$ como función de $x$, derivar con la regla de la cadena da
 $F_x+F_y\frac{dy}{dx}=0$:
@@ -257,7 +257,7 @@ $$
 implícita**). La "regla cíclica" del gas ideal ([U01](u01-derivadas-parciales.ipynb),
 ejercicio 10) sale de aquí para cualquier ecuación de estado $F(P,V,T)=0$.
 
-> 🔗 **Conexión con otras materias.** El gradiente y las curvas de nivel son la base del [kit K3 de E&M](../em/kit3-integral-linea.ipynb) (campo y potencial), y la regla de la cadena con $u=x-vt$ es la que prueba que cualquier $f(x-vt)$ resuelve la ecuación de onda en la [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb).
+> **Conexión con otras materias.** El gradiente y las curvas de nivel son la base del [kit K3 de E&M](../em/kit3-integral-linea.ipynb) (campo y potencial), y la regla de la cadena con $u=x-vt$ es la que prueba que cualquier $f(x-vt)$ resuelve la ecuación de onda en la [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb).
 
 ## Ejercicios
 
@@ -280,7 +280,7 @@ Dirección $(1,2)$, unitario $\frac{(1,2)}{\sqrt5}$. $\nabla f(1,1)=(2,-2)$: $D_
 
 </details>
 
-**3 ★ ⏭️** *(salta si el 2 te salió sin dudar).* Derivada direccional de $f=xyz$ en $(1,2,3)$ en
+**3 ★ · opcional** *(salta si el 2 te salió sin dudar).* Derivada direccional de $f=xyz$ en $(1,2,3)$ en
 la dirección de $(1,1,1)$.
 
 <details>
@@ -414,7 +414,7 @@ $\mathbf E=\frac{2kp}{|z|^3}\mathbf k$.
 
 </details>
 
-**13 ★★ 🔵.** Si $x^2+y^2+z^2=3$, calcula $\frac{\partial z}{\partial x}$ en $(1,1,1)$ sin despejar $z$.
+**13 ★★ · para profundizar.** Si $x^2+y^2+z^2=3$, calcula $\frac{\partial z}{\partial x}$ en $(1,1,1)$ sin despejar $z$.
 
 <details>
 <summary>Solución completa</summary>
@@ -470,14 +470,14 @@ $\frac{\partial z}{\partial x}=-\frac{F_x}{F_z}=-\frac{2x}{2z}=-1$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Derivada direccional</summary>
+<summary>Derivada direccional</summary>
 
 $D_{\mathbf u}f=\nabla f\cdot\mathbf u$ con $|\mathbf u|=1$.
 
 </details>
 
 <details>
-<summary>🃏 Tres propiedades del gradiente</summary>
+<summary>Tres propiedades del gradiente</summary>
 
 Apunta hacia el máximo crecimiento; $|\nabla f|$ es esa rapidez; es perpendicular a las curvas
 (superficies) de nivel.
@@ -485,14 +485,14 @@ Apunta hacia el máximo crecimiento; $|\nabla f|$ es esa rapidez; es perpendicul
 </details>
 
 <details>
-<summary>🃏 Plano tangente a F(x, y, z) = c</summary>
+<summary>Plano tangente a F(x, y, z) = c</summary>
 
 $\nabla F(P)\cdot(X-P)=0$.
 
 </details>
 
 <details>
-<summary>🃏 Regla de la cadena</summary>
+<summary>Regla de la cadena</summary>
 
 $\frac{dz}{dt}=\nabla f\cdot\mathbf r'(t)$; con árbol: suma sobre todos los caminos. Forma general:
 $D(\mathbf F\circ\mathbf G)=D\mathbf F\,D\mathbf G$.
@@ -500,7 +500,7 @@ $D(\mathbf F\circ\mathbf G)=D\mathbf F\,D\mathbf G$.
 </details>
 
 <details>
-<summary>🃏 Física</summary>
+<summary>Física</summary>
 
 $\mathbf F=-\nabla U$, $\mathbf E=-\nabla V$. Termómetro en movimiento: $\frac{dT}{dt}=\partial_tT+\mathbf v\cdot\nabla T$.
 

@@ -6,7 +6,7 @@
 de $\sin(mx)$ y $\sin(nx)$, integrar potencias de tangente y secante, y resolver integrales con
 $\sqrt{a^2-x^2}$, $\sqrt{a^2+x^2}$ o $\sqrt{x^2-a^2}$ con un cambio a ángulos.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Senos y cosenos aparecen siempre que algo oscila. Dos preguntas físicas que llevan a estas
 integrales:
@@ -23,7 +23,7 @@ $\sqrt{x^2+a^2}$ (una distancia en el plano) en algo sin raíz, usando
 $1-\sin^2\theta=\cos^2\theta$ y $1+\tan^2\theta=\sec^2\theta$. Es la técnica que calcula el
 campo eléctrico de una varilla cargada.
 
-## 1. Potencias de seno y coseno · 🟢 NÚCLEO
+## 1. Potencias de seno y coseno · Esencial
 
 Para $\displaystyle\int\sin^mx\cos^nx\,dx$:
 
@@ -64,7 +64,7 @@ $$
 =\frac{3x}{8}+\frac{\sin2x}{4}+\frac{\sin4x}{32}+C .
 $$
 
-## 2. Productos $\sin mx\cos nx$ y ortogonalidad · 🟢 NÚCLEO
+## 2. Productos $\sin mx\cos nx$ y ortogonalidad · Esencial
 
 Con las fórmulas de producto a suma,
 
@@ -88,7 +88,7 @@ $$
 $\int_0^\pi\sin3x\sin5x\,dx=\frac12\int_0^\pi[\cos2x-\cos8x]\,dx=0$, mientras que
 $\int_0^\pi\sin^23x\,dx=\frac\pi2$.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Estas integrales son la **ortogonalidad** de las
+> **Conexión con Oscilaciones y Ondas.** Estas integrales son la **ortogonalidad** de las
 > funciones $\sin nx$ y $\cos nx$: funcionan como vectores perpendiculares de una base. Con ellas,
 > en la [U08A de Oscilaciones](../oscilaciones/u08a-series-fourier.ipynb), se calculan los
 > coeficientes de una serie de Fourier: $b_n=\frac1\pi\int_{-\pi}^{\pi}f(x)\sin nx\,dx$ es "la
@@ -129,7 +129,7 @@ interact(dibujar_ortogonalidad, m=IntSlider(value=2, min=1, max=8), n=IntSlider(
          tipo=["sin·sin", "cos·cos", "sin·cos"]);
 ```
 
-## 3. Potencias de tangente y secante · 🟢 NÚCLEO
+## 3. Potencias de tangente y secante · Esencial
 
 Primero las básicas:
 
@@ -149,7 +149,7 @@ $$
 \int\tan^2x\sec^4x\,dx=\int\tan^2x\,(1+\tan^2x)\sec^2x\,dx\overset{u=\tan x}{=}\frac{\tan^3x}{3}+\frac{\tan^5x}{5}+C .
 $$
 
-## 4. Sustitución trigonométrica · 🟢 NÚCLEO
+## 4. Sustitución trigonométrica · Esencial
 
 Cuando aparece una de estas raíces, se cambia $x$ por un ángulo:
 
@@ -191,7 +191,7 @@ una distancia $a$ de su centro (en la mediatriz), un campo
 $E=\frac{\lambda a}{4\pi\varepsilon_0}\int_{-L}^{L}\frac{dx}{(x^2+a^2)^{3/2}}=\frac{\lambda}{4\pi\varepsilon_0}\,\frac{2L}{a\sqrt{L^2+a^2}}$.
 Si la varilla es muy larga ($L\to\infty$), $E\to\frac{\lambda}{2\pi\varepsilon_0a}$.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Este cálculo es el campo de una distribución
+> **Conexión con Electricidad y Magnetismo.** Este cálculo es el campo de una distribución
 > continua de carga de la [U01 de E&M](../em/u01-coulomb-campo.ipynb). Allí se arma la
 > integral; aquí está la técnica para resolverla.
 
@@ -202,7 +202,7 @@ $x+2=2\tan\theta$: $\int\sec\theta\,d\theta=\ln|\sec\theta+\tan\theta|+C$. Del t
 $\sec\theta=\frac{\sqrt{x^2+4x+8}}{2}$ y $\tan\theta=\frac{x+2}{2}$, así que el resultado es
 $\ln\left(x+2+\sqrt{x^2+4x+8}\right)+C'$ (el $-\ln2$ se absorbe en la constante).
 
-## 5. La integral de $\sec^3$ y las sustituciones hiperbólicas · 🔵 PROFUNDIZACIÓN
+## 5. La integral de $\sec^3$ y las sustituciones hiperbólicas · Para profundizar
 
 Por partes con $u=\sec x$ y $dv=\sec^2x\,dx$ (y la identidad $\tan^2=\sec^2-1$) sale una
 integral cíclica:
@@ -233,7 +233,7 @@ $\int(1-\sin^2x)\cos x\,dx=\sin x-\frac{\sin^3x}{3}+C$.
 
 </details>
 
-**2 ★ ⏭️** *(salta si hiciste el 1 y el ejemplo 1).* $\displaystyle\int\sin^5x\,dx$
+**2 ★ · opcional** *(salta si hiciste el 1 y el ejemplo 1).* $\displaystyle\int\sin^5x\,dx$
 
 <details>
 <summary>Solución completa</summary>
@@ -309,7 +309,7 @@ $-\dfrac{\sqrt{9-x^2}}{9x}+C$.
 
 </details>
 
-**7 ★★ ⏭️** *(salta si hiciste el ejemplo 9).* $\displaystyle\int\frac{dx}{\sqrt{x^2+9}}$
+**7 ★★ · opcional** *(salta si hiciste el ejemplo 9).* $\displaystyle\int\frac{dx}{\sqrt{x^2+9}}$
 
 <details>
 <summary>Solución completa</summary>
@@ -332,7 +332,7 @@ $x=\tan\theta$ lleva a $\int_0^{\pi/4}\sec^3\theta\,d\theta$.
 <details>
 <summary>Pista 2</summary>
 
-Usa la fórmula de $\int\sec^3$ de la sección 🔵. En $\theta=\frac\pi4$: $\sec=\sqrt2$, $\tan=1$.
+Usa la fórmula de $\int\sec^3$ de la sección para profundizar. En $\theta=\frac\pi4$: $\sec=\sqrt2$, $\tan=1$.
 
 </details>
 
@@ -405,7 +405,7 @@ son dos copias de esta, una a cada lado del punto, y por simetría las dos aport
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 $\int\sin^mx\cos^nx\,dx$: estrategia</summary>
+<summary>$\int\sin^mx\cos^nx\,dx$: estrategia</summary>
 
 Si una potencia es impar, guarda un factor y convierte el resto con $\sin^2+\cos^2=1$. Si las
 dos son pares, ángulo mitad.
@@ -413,28 +413,28 @@ dos son pares, ángulo mitad.
 </details>
 
 <details>
-<summary>🃏 Ángulo mitad</summary>
+<summary>Ángulo mitad</summary>
 
 $\sin^2x=\frac{1-\cos2x}{2}$, $\cos^2x=\frac{1+\cos2x}{2}$. El promedio de $\sin^2$ en un periodo es $\frac12$.
 
 </details>
 
 <details>
-<summary>🃏 Ortogonalidad</summary>
+<summary>Ortogonalidad</summary>
 
 $\int_{-\pi}^{\pi}\sin mx\sin nx\,dx=\pi\delta_{mn}$, igual con cosenos; $\int_{-\pi}^{\pi}\sin mx\cos nx\,dx=0$.
 
 </details>
 
 <details>
-<summary>🃏 Sustituciones trigonométricas</summary>
+<summary>Sustituciones trigonométricas</summary>
 
 $\sqrt{a^2-x^2}$: $x=a\sin\theta$. $\sqrt{a^2+x^2}$: $x=a\tan\theta$. $\sqrt{x^2-a^2}$: $x=a\sec\theta$.
 
 </details>
 
 <details>
-<summary>🃏 $\int\sec x\,dx$ y $\int\frac{dx}{(x^2+a^2)^{3/2}}$</summary>
+<summary>$\int\sec x\,dx$ y $\int\frac{dx}{(x^2+a^2)^{3/2}}$</summary>
 
 $\ln|\sec x+\tan x|+C$ y $\frac{x}{a^2\sqrt{x^2+a^2}}+C$.
 

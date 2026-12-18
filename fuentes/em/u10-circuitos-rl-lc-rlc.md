@@ -6,7 +6,7 @@ los pre-módulos [P1](../oscilaciones/p1-complejos-fasores.ipynb) y [P2](../osci
 **Al terminar podrás:** resolver el circuito RL, explicar la oscilación de energía en el LC, clasificar el RLC en
 subamortiguado, crítico y sobreamortiguado, y analizar el RLC forzado con impedancias y fasores hasta la resonancia.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Con resistencias y condensadores, los circuitos solo pueden **decaer** (U06). Al agregar una bobina aparece algo nuevo:
 el circuito puede **oscilar**. El condensador guarda energía en su campo eléctrico, $\frac{q^2}{2C}$; la bobina, en su campo
@@ -26,7 +26,7 @@ No es una analogía vaga: las ecuaciones son **idénticas**.
 | fuerza externa $F(t)$ | fem $\mathcal E(t)$ |
 | $m\ddot x+b\dot x+kx=F(t)$ | $L\ddot q+R\dot q+\frac qC=\mathcal E(t)$ |
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Todo lo de esta unidad es el oscilador amortiguado y forzado de las
+> **Conexión con Oscilaciones y Ondas.** Todo lo de esta unidad es el oscilador amortiguado y forzado de las
 > unidades [U01](../oscilaciones/u01-osciladores-libres.ipynb) y [U02](../oscilaciones/u02-forzado-resonancia.ipynb) de Oscilaciones, con otros nombres:
 > $\omega_0=1/\sqrt{LC}$, $\gamma=R/L$, $Q=\omega_0L/R$. Allá se estudia a fondo (energía, factor de calidad, potencia absorbida); aquí basta
 > con reconocer la ecuación. En el laboratorio de Oscilaciones, los osciladores más fáciles de medir son justamente
@@ -35,7 +35,7 @@ No es una analogía vaga: las ecuaciones son **idénticas**.
 > osciladores acoplados que deja pasar las frecuencias bajas y bloquea las altas: el filtro pasa-bajos de la
 > [U06 de Oscilaciones](../oscilaciones/u06-redes-forzadas.ipynb).
 
-## 1. Circuito RL · 🟢 NÚCLEO
+## 1. Circuito RL · Esencial
 
 Una batería $\mathcal E$, una resistencia $R$ y una bobina $L$ en serie; se cierra el interruptor en $t=0$. Malla:
 $\mathcal E-IR-L\frac{dI}{dt}=0$. Es la misma EDO de primer orden del RC:
@@ -52,7 +52,7 @@ al final, la corriente es constante y la bobina es un **cable**. Justo al revés
 
 $L=0.5$ H, $R=10$ Ω, $\mathcal E=12$ V: $\tau=50$ ms, corriente final $1.2$ A, energía final en la bobina $\frac12LI^2=0.36$ J.
 
-## 2. Circuito LC · 🟢 NÚCLEO
+## 2. Circuito LC · Esencial
 
 Un condensador con carga $Q_0$ se conecta a una bobina (sin resistencia). Malla: $-L\frac{dI}{dt}-\frac qC=0$, es decir
 
@@ -65,7 +65,7 @@ empezar, el condensador está vacío y toda la energía está en la bobina; medi
 cargado al revés. Con $L=1$ mH y $C=1$ nF: $f_0=\frac{1}{2\pi\sqrt{10^{-12}}}=159$ kHz. Así se sintoniza una radio: un condensador
 variable cambia $f_0$ hasta coincidir con la frecuencia de la emisora.
 
-## 3. Circuito RLC libre · 🟢 NÚCLEO
+## 3. Circuito RLC libre · Esencial
 
 Con resistencia: $L\ddot q+R\dot q+\frac qC=0$, o bien $\ddot q+\gamma\dot q+\omega_0^2q=0$ con $\gamma=R/L$. Se prueban soluciones $e^{st}$ (pre-módulo
 [P2](../oscilaciones/p2-edo-segundo-orden.ipynb)): $s^2+\gamma s+\omega_0^2=0$, $s=-\frac\gamma2\pm\sqrt{\frac{\gamma^2}{4}-\omega_0^2}$. Tres casos:
@@ -78,7 +78,7 @@ El **factor de calidad** $Q=\frac{\omega_0}{\gamma}=\frac1R\sqrt{\frac LC}$ (no 
 energía decae como $e^{-\gamma t}$, así que en cada período se pierde una fracción $\approx2\pi/Q$ de ella. Un $Q$ alto oscila muchas
 veces antes de apagarse.
 
-## 4. RLC forzado: impedancia y resonancia · 🟢 NÚCLEO
+## 4. RLC forzado: impedancia y resonancia · Esencial
 
 Con una fuente alterna $\mathcal E(t)=\mathcal E_0\cos\omega t$, después de que el transitorio se apaga, la corriente oscila a la frecuencia
 $\omega$ **de la fuente**, con una amplitud y una fase que dependen de $\omega$. El método eficiente son los **fasores**: se escribe
@@ -108,12 +108,12 @@ $I_{\text{rms}}=|\tilde I|/\sqrt2$: los $120$ V de un tomacorriente son RMS; el 
 $R=10$ Ω, $L=10$ mH, $C=1\ \mu$F, $\mathcal E_0=5$ V. $\omega_0=10^4$ rad/s ($f_0=1.59$ kHz); en resonancia $|\tilde I|=0.5$ A. $Q=\frac{\omega_0L}{R}=10$, y el
 ancho del pico es $\Delta\omega=10^3$ rad/s. A $\omega=2\omega_0$: $\omega L-\frac1{\omega C}=200-50=150$ Ω, $|Z|=150.3$ Ω y $|\tilde I|=33$ mA, quince veces menos.
 
-> 🧪 **Esto lo mediste en el Lab 11 (resonancia RLC).** Barriendo la frecuencia del generador, la potencia en la resistencia
+> **En el laboratorio, práctica 11 (resonancia RLC).** Barriendo la frecuencia del generador, la potencia en la resistencia
 > llegó a un máximo de ≈ 29 mW cerca de 82.5 kHz, y ahí el desfase entre la corriente y la fuente fue mínimo (≈ 4.5° a 83 kHz):
 > en resonancia $X_L=X_C$, $Z=R$ y corriente y voltaje van casi en fase. Del ancho de banda a media potencia salió $Q\approx4.75$,
 > frente a 7.07 teórico. Como $Q=\frac1R\sqrt{L/C}$, una $Q$ menor indica **más resistencia en serie de la que se contó**: los ≈ 50 Ω
-> internos del generador que mediste en el Lab 10 y la resistencia del alambre de la bobina (ejercicio 9). Los valores de $L$, $C$
-> y $R$ que trae la sección de procedimiento de tu informe no son coherentes con 82.5 kHz, así que aquí solo se usan $f_0$ y $Q$
+> internos del generador medidos en la práctica 10 y la resistencia del alambre de la bobina (ejercicio 9). Los valores de $L$, $C$
+> y $R$ que trae la sección de procedimiento del informe no son coherentes con 82.5 kHz, así que aquí solo se usan $f_0$ y $Q$
 > medidos.
 
 ## Simulación: el RLC libre y forzado
@@ -172,7 +172,7 @@ interact(dibujar_rlc, R=FloatSlider(min=1, max=400, step=1, value=20, descriptio
    circuito ya no "escoge" una frecuencia.
 3. Cambia $L$ y $C$ manteniendo $LC$ fijo (por ejemplo, $L=20$ mH y $C=0.5\ \mu$F): $\omega_0$ no cambia, pero $Q$ y $R_{\text{crítica}}$ sí.
 
-## 5. Fasores en el plano complejo · 🔵 PROFUNDIZACIÓN
+## 5. Fasores en el plano complejo · Para profundizar
 
 Un fasor es un número complejo que gira con $e^{i\omega t}$; lo que se mide es su proyección sobre el eje real. En el RLC en
 serie, el fasor de la corriente $\tilde I$ es común; el del voltaje en la resistencia, $R\tilde I$, está en fase con él; el de la bobina,
@@ -184,7 +184,7 @@ El mismo método funciona para cualquier red lineal: se reemplaza cada elemento 
 las reglas de serie y paralelo con números complejos. Un filtro **pasa-bajas** RC, por ejemplo, tiene
 $\frac{\tilde V_C}{\tilde V}=\frac{1}{1+i\omega RC}$: deja pasar las frecuencias $\omega\ll1/RC$ y atenúa las altas.
 
-> 🔗 **Conexión con Oscilaciones y Ondas (fasores).** Los circuitos de corriente alterna son los fasores e impedancias del [módulo P1](../oscilaciones/p1-complejos-fasores.ipynb), y el RLC en serie es la misma ecuación de la [P2](../oscilaciones/p2-edo-segundo-orden.ipynb) con $\gamma=R/L$ y $\omega_0=1/\sqrt{LC}$.
+> **Conexión con Oscilaciones y Ondas (fasores).** Los circuitos de corriente alterna son los fasores e impedancias del [módulo P1](../oscilaciones/p1-complejos-fasores.ipynb), y el RLC en serie es la misma ecuación de la [P2](../oscilaciones/p2-edo-segundo-orden.ipynb) con $\gamma=R/L$ y $\omega_0=1/\sqrt{LC}$.
 
 ## Ejercicios
 
@@ -206,7 +206,7 @@ $\tau=40$ ms; $1-e^{-t/\tau}=0.9\Rightarrow t=\tau\ln10=92$ ms.
 
 </details>
 
-**3 ★ ⏭️** *(repite el Ejemplo 2).* Un RLC en serie con $R=5$ Ω, $L=2$ mH y $C=5\ \mu$F. Halla $\omega_0$, $Q$ y la corriente en resonancia con
+**3 ★ · opcional** *(repite el Ejemplo 2).* Un RLC en serie con $R=5$ Ω, $L=2$ mH y $C=5\ \mu$F. Halla $\omega_0$, $Q$ y la corriente en resonancia con
 $\mathcal E_0=10$ V.
 
 <details>
@@ -267,7 +267,7 @@ $\omega L-\frac{1}{\omega C}=\frac{L}{\omega}(\omega^2-\omega_0^2)\approx2L\delt
 
 </details>
 
-**8 ★★★ ⏭️.** ¿Qué resistencia hace crítico a un RLC con $L=10$ mH y $C=1\ \mu$F? Compara, en la simulación, cuánto tarda la carga en
+**8 ★★★ · opcional.** ¿Qué resistencia hace crítico a un RLC con $L=10$ mH y $C=1\ \mu$F? Compara, en la simulación, cuánto tarda la carga en
 quedar por debajo del $1\ \%$ en los casos $R=100$ Ω, $200$ Ω y $400$ Ω.
 
 <details>
@@ -279,7 +279,7 @@ Por eso los amortiguadores de los carros y las agujas de los instrumentos se dis
 
 </details>
 
-**9 ★★ (con tus números, Lab 11).** (a) Si el $Q=7.07$ teórico se calculó con la $R$ del circuito y $L$, $C$ no cambian, ¿qué
+**9 ★★ (datos de la práctica 11).** (a) Si el $Q=7.07$ teórico se calculó con la $R$ del circuito y $L$, $C$ no cambian, ¿qué
 resistencia total en serie, como múltiplo de $R$, explica la $Q=4.75$ medida? (b) ¿Qué ancho de banda $\Delta f$ midieron? (c) Si
 todo el exceso fuera el generador (50 Ω), ¿qué $R$ tendría que tener el circuito? Compárala con la resistencia que pusiste en el
 montaje para decidir si el generador alcanza a explicarlo solo.
@@ -291,7 +291,7 @@ montaje para decidir si el generador alcanza a explicarlo solo.
 (b) $\Delta f=\frac{f_0}{Q}=\frac{82.5}{4.75}\approx17.4$ kHz.
 (c) $0.49R=50$ Ω da $R\approx100$ Ω. Si la resistencia del montaje era mucho mayor, 50 Ω no alcanzan y hay que sumar la
 resistencia de la bobina (que a 80 kHz crece por el efecto piel) y las pérdidas. La página
-[Lo que hicimos en el lab](laboratorio.ipynb) simula la curva con distintas resistencias totales.
+La página [Doce prácticas de laboratorio](laboratorio.ipynb) simula la curva con distintas resistencias totales.
 
 </details>
 
@@ -343,35 +343,35 @@ resistencia de la bobina (que a 80 kHz crece por el efecto piel) y las pérdidas
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 RL</summary>
+<summary>RL</summary>
 
 $I=\frac{\mathcal E}{R}(1-e^{-tR/L})$, $\tau=L/R$. Bobina: circuito abierto al principio, cable al final.
 
 </details>
 
 <details>
-<summary>🃏 LC</summary>
+<summary>LC</summary>
 
 $\ddot q+\frac{q}{LC}=0$, $\omega_0=\frac1{\sqrt{LC}}$. Energía $\frac{q^2}{2C}\leftrightarrow\frac12LI^2$; $I_{\max}=\omega_0Q_0$.
 
 </details>
 
 <details>
-<summary>🃏 RLC libre</summary>
+<summary>RLC libre</summary>
 
 $\ddot q+\frac RL\dot q+\frac{q}{LC}=0$. Crítico: $R=2\sqrt{L/C}$. Sub: oscila con $e^{-Rt/2L}$. $Q=\frac1R\sqrt{L/C}$.
 
 </details>
 
 <details>
-<summary>🃏 Impedancias</summary>
+<summary>Impedancias</summary>
 
 $Z_R=R$, $Z_L=i\omega L$, $Z_C=\frac{1}{i\omega C}$. Serie: $Z=R+i(\omega L-\frac1{\omega C})$, $|\tilde I|=\mathcal E_0/|Z|$.
 
 </details>
 
 <details>
-<summary>🃏 Resonancia</summary>
+<summary>Resonancia</summary>
 
 $\omega_0=1/\sqrt{LC}$, $Z=R$, $I$ en fase; ancho $\Delta\omega=R/L$; $Q=\omega_0/\Delta\omega$; $\langle P\rangle=\frac12|\tilde I|^2R$.
 
@@ -384,5 +384,5 @@ $\omega_0=1/\sqrt{LC}$, $Z=R$, $I$ en fase; ancho $\Delta\omega=R/L$; $Q=\omega_
   oscilantes** y el **circuito RLC con fuente alterna** (impedancia y resonancia).
 - **Kleppner-Kolenkow**: el capítulo del **oscilador armónico** (amortiguado y forzado, factor $Q$), que es la misma
   matemática.
-- Lecturas estándar que no tienes: Purcell, el capítulo de circuitos de corriente alterna; Crawford (*Ondas*, Berkeley
+- Otras lecturas estándar: Purcell, el capítulo de circuitos de corriente alterna; Crawford (*Ondas*, Berkeley
   vol. 3), el primer capítulo sobre osciladores.

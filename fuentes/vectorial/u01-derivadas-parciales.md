@@ -7,7 +7,7 @@ nivel, reconocer cuándo un límite en el plano no existe, calcular derivadas pa
 cualquier orden, escribir el plano tangente y usar la diferencial para propagar errores de
 medición.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En física casi nada depende de una sola variable. La temperatura de un cuarto es $T(x,y,z)$; la
 presión de un gas ideal es $P(V,T)=\frac{nRT}{V}$; el potencial de una carga puntual es
@@ -23,7 +23,7 @@ es la **derivada parcial** $\frac{\partial f}{\partial x}$, y hacia el norte (so
 $\frac{\partial f}{\partial y}$. Cada una es una derivada de una variable de siempre, con la otra
 letra congelada.
 
-## 1. Funciones, gráficas y curvas de nivel · 🟢 NÚCLEO
+## 1. Funciones, gráficas y curvas de nivel · Esencial
 
 Una función $f:D\subseteq\mathbb R^2\to\mathbb R$ asigna un número a cada punto $(x,y)$ de su
 **dominio** $D$. Ejemplos que vas a ver una y otra vez:
@@ -43,7 +43,7 @@ son esferas: las superficies equipotenciales.
 **Cómo leer un mapa de curvas de nivel:** si las curvas (dibujadas con el mismo salto $\Delta c$)
 están **juntas**, la función cambia rápido; si están **separadas**, el terreno es plano.
 
-## 2. Límites y continuidad · 🟢 NÚCLEO
+## 2. Límites y continuidad · Esencial
 
 $\lim_{(x,y)\to(a,b)}f(x,y)=L$ significa que $f$ se acerca a $L$ **sin importar por qué camino**
 se llegue a $(a,b)$. En una variable solo hay dos caminos (izquierda y derecha); en el plano hay
@@ -74,7 +74,7 @@ $|r\cos^2\theta\sin\theta|\le r\to0$. El límite es $0$.
 las funciones racionales donde el denominador no se anula, y las composiciones de funciones
 continuas ($e^{xy}$, $\sin(x^2+y)$, …) son continuas.
 
-## 3. Derivadas parciales · 🟢 NÚCLEO
+## 3. Derivadas parciales · Esencial
 
 $$
 f_x(a,b)=\frac{\partial f}{\partial x}(a,b)=\lim_{h\to0}\frac{f(a+h,b)-f(a,b)}{h},\qquad
@@ -132,7 +132,7 @@ $y(x,t)=\sin(x-vt)$: $y_{tt}=-v^2\sin(x-vt)$ y $y_{xx}=-\sin(x-vt)$, así que $y
 Cualquier forma $f(x-vt)$ cumple la ecuación de onda: es un pulso que viaja a velocidad $v$ sin
 deformarse.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** La ecuación de onda aparece en la
+> **Conexión con Oscilaciones y Ondas.** La ecuación de onda aparece en la
 > [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb) como límite de una cadena de
 > masas y resortes, y sus soluciones viajeras $f(x-vt)+g(x+vt)$ son la solución de d'Alembert.
 > Todo lo que necesitas para manipularla son las derivadas parciales de esta unidad.
@@ -193,7 +193,7 @@ interact(dibujar_parcial, funcion=Dropdown(options=list(FUNCIONES)),
          b=FloatSlider(value=0.3, min=-1.8, max=1.8, step=0.05));
 ```
 
-## 4. Plano tangente, aproximación lineal y diferencial · 🟢 NÚCLEO
+## 4. Plano tangente, aproximación lineal y diferencial · Esencial
 
 Cerca de un punto, una superficie suave se parece a un plano. Ese plano debe pasar por
 $(a,b,f(a,b))$ y tener pendientes $f_x$ y $f_y$ en las direcciones de los ejes:
@@ -228,13 +228,13 @@ $$
 El periodo pesa **el doble** que la longitud: un error del 1 % en $T$ da un 2 % en $g$. Por eso
 conviene medir muchas oscilaciones y dividir.
 
-> 🔗 **Conexión con Probabilidad y laboratorios.** Si los errores de $L$ y $T$ son aleatorios e
+> **Conexión con Probabilidad y laboratorios.** Si los errores de $L$ y $T$ son aleatorios e
 > independientes, no se suman en valor absoluto sino **en cuadratura**:
 > $\frac{\sigma_g}{g}=\sqrt{\left(\frac{\sigma_L}{L}\right)^2+\left(2\frac{\sigma_T}{T}\right)^2}$. Las
 > derivadas parciales dicen cuánto pesa cada error; la estadística dice cómo combinarlos. Lo
 > verás en la [U10 de Probabilidad](../probabilidad/u10-regresion.ipynb).
 
-## 5. Diferenciabilidad · 🔵 PROFUNDIZACIÓN
+## 5. Diferenciabilidad · Para profundizar
 
 Que existan $f_x$ y $f_y$ **no basta** para que la superficie tenga plano tangente: las parciales
 solo miran dos direcciones. La definición correcta pide que el error del plano tangente sea
@@ -271,7 +271,7 @@ círculos $x^2+y^2=9-c^2$. La gráfica es la mitad superior de la esfera de radi
 
 </details>
 
-**3 ★ ⏭️** *(salta si el 2 te salió sin dudar).* $f_x$ y $f_y$ de $\frac xy$ y de $\arctan\frac yx$.
+**3 ★ · opcional** *(salta si el 2 te salió sin dudar).* $f_x$ y $f_y$ de $\frac xy$ y de $\arctan\frac yx$.
 
 <details>
 <summary>Solución completa</summary>
@@ -378,7 +378,7 @@ de la termodinámica.)
 
 </details>
 
-**11 ★★★ 🔵.** Con $f(x,y)=\frac{xy}{x^2+y^2}$ y $f(0,0)=0$: calcula $f_x(0,0)$ y $f_y(0,0)$ con la
+**11 ★★★ · para profundizar.** Con $f(x,y)=\frac{xy}{x^2+y^2}$ y $f(0,0)=0$: calcula $f_x(0,0)$ y $f_y(0,0)$ con la
 definición y explica por qué $f$ no es diferenciable en el origen.
 
 <details>
@@ -433,7 +433,7 @@ diferenciable, sería continua, y por el ejemplo 1 ni siquiera tiene límite en 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ver una función de dos variables</summary>
+<summary>Ver una función de dos variables</summary>
 
 Gráfica $z=f(x,y)$ (superficie) o curvas de nivel $f=c$ (mapa). Curvas juntas = cambio rápido.
 Tres variables: superficies de nivel (equipotenciales).
@@ -441,14 +441,14 @@ Tres variables: superficies de nivel (equipotenciales).
 </details>
 
 <details>
-<summary>🃏 Límites en el plano</summary>
+<summary>Límites en el plano</summary>
 
 Dos caminos con límites distintos ⇒ no existe. Para probar que existe: polares y $|f-L|\le g(r)\to0$.
 
 </details>
 
 <details>
-<summary>🃏 Derivada parcial</summary>
+<summary>Derivada parcial</summary>
 
 $f_x$: derivar en $x$ con las demás letras fijas. Es la pendiente del corte $y=b$.
 Clairaut: $f_{xy}=f_{yx}$ si son continuas.
@@ -456,14 +456,14 @@ Clairaut: $f_{xy}=f_{yx}$ si son continuas.
 </details>
 
 <details>
-<summary>🃏 Plano tangente y diferencial</summary>
+<summary>Plano tangente y diferencial</summary>
 
 $z=f(a,b)+f_x(x-a)+f_y(y-b)$; $df=f_xdx+f_ydy$.
 
 </details>
 
 <details>
-<summary>🃏 Propagación de errores</summary>
+<summary>Propagación de errores</summary>
 
 Con logaritmos: $g=\frac{4\pi^2L}{T^2}\Rightarrow\frac{dg}g=\frac{dL}L-2\frac{dT}T$. Peor caso: suma de
 valores absolutos; errores aleatorios: en cuadratura.

@@ -6,7 +6,7 @@ grupo), el ancho de la resonancia de la [U02](u02-forzado-resonancia.ipynb) y la
 transformada de un pulso rectangular y de uno gaussiano, usar las relaciones $\Delta\omega\,\Delta t\sim1$ y $\Delta k\,\Delta x\sim1$ para estimar, analizar una señal con la
 FFT de NumPy (frecuencias, resolución y aliasing) y conectar todo con la incertidumbre cuántica.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Un diapasón que vibra para siempre tiene **una** frecuencia. Un aplauso, que dura unos milisegundos, tiene **todas**: no suena a ninguna nota. Entre esos dos extremos
 está todo lo interesante. Una señal que dura un tiempo $\Delta t$ está hecha de frecuencias que ocupan una banda de ancho
@@ -20,7 +20,7 @@ separados. Una señal que **no se repite** (un pulso, una nota que empieza y ter
 continuo: la serie se vuelve una integral, la **transformada de Fourier**. Con ella se entiende por qué un pulso corto necesita una banda ancha, por qué una
 resonancia angosta tarda en apagarse y cómo un computador saca el espectro de una grabación.
 
-## 1. Pulsaciones y modulación · 🟢 NÚCLEO
+## 1. Pulsaciones y modulación · Esencial
 
 La señal más sencilla que "empieza y termina" es la suma de dos frecuencias cercanas. Con la identidad de suma a producto:
 
@@ -45,7 +45,7 @@ Es la portadora más dos **bandas laterales** en $\omega_c\pm\omega_m$: es la cu
 ancho $2f_m$ alrededor de su portadora. Por eso las emisoras de AM se reparten el dial cada pocos kilohercios: el sonido que transmiten tiene que caber en esa
 banda (ejercicio 2).
 
-## 2. De la serie a la transformada · 🟢 NÚCLEO
+## 2. De la serie a la transformada · Esencial
 
 En la U08A, un tren de pulsos de duración $\tau$ que se repite cada $T$ tiene coeficientes exponenciales
 
@@ -85,9 +85,9 @@ $$
 F(\omega)=\sigma_t\sqrt{2\pi}\;e^{-\omega^2\sigma_t^2/2}.
 $$
 
-¡La transformada de una gaussiana es otra gaussiana!, con ancho $\sigma_\omega=\frac1{\sigma_t}$. El producto $\sigma_t\sigma_\omega=1$ no depende de cuánto dure el pulso.
+La transformada de una gaussiana es otra gaussiana, con ancho $\sigma_\omega=\frac1{\sigma_t}$. El producto $\sigma_t\sigma_\omega=1$ no depende de cuánto dure el pulso.
 
-> 🔗 **Conexión con Cálculo Vectorial y Probabilidad.** La constante $\sigma_t\sqrt{2\pi}$ sale de $\int_{-\infty}^\infty e^{-x^2}dx=\sqrt\pi$, que se calcula con coordenadas polares
+> **Conexión con Cálculo Vectorial y Probabilidad.** La constante $\sigma_t\sqrt{2\pi}$ sale de $\int_{-\infty}^\infty e^{-x^2}dx=\sqrt\pi$, que se calcula con coordenadas polares
 > en el [ejemplo 5 de la U04 de Vectorial](../vectorial/u04-integrales-dobles.ipynb). La misma campana, normalizada, es la distribución normal de la
 > [U06B de Probabilidad](../probabilidad/u06b-modelos-continuos.ipynb), y $\sigma$ es su desviación estándar.
 
@@ -162,7 +162,7 @@ interact(dibujar_paquete, forma=Dropdown(options=["gaussiano", "rectangular"], v
    con la forma rectangular hasta el pico se corre a unos $520$ Hz. Así suena un "clic", sin nota definida.
 4. Deja $\Delta t$ fijo y cambia $f_0$: el espectro se corre pero su ancho no cambia. El ancho lo pone la envolvente, no la portadora.
 
-## 3. Paquetes de onda y la relación $\Delta\omega\,\Delta t\sim1$ · 🟢 NÚCLEO
+## 3. Paquetes de onda y la relación $\Delta\omega\,\Delta t\sim1$ · Esencial
 
 Todo lo anterior cabe en una regla de estimación:
 
@@ -190,16 +190,16 @@ oscilación tiene una banda tan ancha como su propia frecuencia.
 $\Delta\omega=\gamma$. Entonces $\Delta\omega\,\tau=1$ **exactamente**: una resonancia angosta (de $Q$ grande) "suena" mucho tiempo cuando se la golpea, y una que se apaga rápido
 responde a una banda ancha. La curva de resonancia es, en el fondo, el espectro de la oscilación libre que decae.
 
-> 🧪 **Esto lo mediste en el Lab 11 (circuito RLC en serie: resonancia).** Con $f_0\approx82.5$ kHz y $Q\approx4.75$, el ancho a media potencia es
+> **En el laboratorio, práctica 11 (circuito RLC en serie: resonancia).** Con $f_0\approx82.5$ kHz y $Q\approx4.75$, el ancho a media potencia es
 > $\Delta f=f_0/Q\approx17$ kHz. La relación de esta sección dice entonces que la energía del circuito, dejado solo, cae a $1/e$ en $\tau=\frac1{2\pi\Delta f}\approx9\ \mu$s, menos de un
 > período de la oscilación. Lo que midieron en el barrido de frecuencia (el ancho de la curva) y lo que habrían visto con una excitación de golpe (lo rápido que
 > se apaga) son la misma información, conectada por Fourier.
 
-**Dispersión** (🔵 PROFUNDIZACIÓN). En un medio dispersivo cada componente de un paquete viaja con su propia velocidad de fase. Un paquete muy corto tiene un $\Delta k$
+**Dispersión** (para profundizar). En un medio dispersivo cada componente de un paquete viaja con su propia velocidad de fase. Un paquete muy corto tiene un $\Delta k$
 grande, sus componentes se desfasan más rápido y el paquete **se ensancha** al viajar, como en la simulación de la [U07](u07-limite-continuo.ipynb). Por eso los pulsos
 de luz en una fibra óptica se ensanchan y hay que espaciarlos.
 
-## 4. La transformada en el computador: la FFT · 🟢 NÚCLEO
+## 4. La transformada en el computador: la FFT · Esencial
 
 Una grabación no es una función continua: son $N$ **muestras** tomadas $f_s$ veces por segundo durante $T=N/f_s$ segundos. La versión discreta de la transformada se calcula con
 la **FFT** (transformada rápida de Fourier), un algoritmo que la hace en un instante aunque haya millones de muestras. En NumPy:
@@ -304,7 +304,7 @@ interact(dibujar_resolucion, T=FloatSlider(min=0.02, max=1.0, step=0.01, value=0
 3. Fíjate en que la línea (con ceros) tiene picos con lóbulos a los lados: es la sinc de un pulso rectangular, porque cortar la grabación es multiplicar la
    señal por una ventana rectangular de duración $T$.
 
-## 5. La incertidumbre cuántica · 🔵 PROFUNDIZACIÓN
+## 5. La incertidumbre cuántica · Para profundizar
 
 En mecánica cuántica una partícula se describe con una onda, y las relaciones de de Broglie y Einstein convierten número de onda en momento y frecuencia en
 energía:
@@ -349,7 +349,7 @@ vecinas a cada lado.
 
 </details>
 
-**3 ★ ⏭️** *(repite la sección 2).* Calcula la transformada de un pulso rectangular de altura $V_0$ que va de $t=0$ a $t=\tau$ (no centrado). ¿En qué se diferencia $|F|$ del
+**3 ★ · opcional** *(repite la sección 2).* Calcula la transformada de un pulso rectangular de altura $V_0$ que va de $t=0$ a $t=\tau$ (no centrado). ¿En qué se diferencia $|F|$ del
 pulso centrado?
 
 <details>
@@ -399,7 +399,7 @@ se oye como un clic.
 
 </details>
 
-**6 ★★ (el Lab 11).** Con $f_0\approx82.5$ kHz y $Q\approx4.75$: (a) halla el ancho a media potencia $\Delta f$; (b) el tiempo $\tau$ en que la energía cae a $1/e$; (c) ¿cuántos períodos
+**6 ★★ (la práctica 11).** Con $f_0\approx82.5$ kHz y $Q\approx4.75$: (a) halla el ancho a media potencia $\Delta f$; (b) el tiempo $\tau$ en que la energía cae a $1/e$; (c) ¿cuántos períodos
 dura $\tau$? Compara con $Q/2\pi$.
 
 <details>
@@ -413,7 +413,7 @@ $\Delta\omega=\omega_0/Q$ y $\tau=1/\Delta\omega$ (U02).
 <summary>Solución completa</summary>
 
 (a) $\Delta f=82.5/4.75\approx17.4$ kHz. (b) $\tau=\frac1{2\pi\cdot17.4\times10^3}\approx9.2\ \mu$s. (c) $f_0\tau\approx82.5\times10^3\times9.2\times10^{-6}\approx0.76$ períodos, que es $Q/2\pi$ ✓. La
-**amplitud** tarda el doble en caer a $1/e$ (unas $1.5$ oscilaciones), como dice el recuadro del Lab 11 en la U01.
+**amplitud** tarda el doble en caer a $1/e$ (unas $1.5$ oscilaciones), como dice el recuadro de la práctica 11 en la U01.
 
 </details>
 
@@ -467,7 +467,7 @@ $F(\omega)=e^{-\omega^2\sigma^2/2}\int e^{-u^2/2\sigma^2}du=\sigma\sqrt{2\pi}\,e
 
 </details>
 
-**10 ★★★ (🔵 PROFUNDIZACIÓN: cuántica).** (a) Un electrón ($m=9.11\times10^{-31}$ kg) está confinado en un átomo de tamaño $\Delta x\approx0.1$ nm. Estima su incertidumbre
+**10 ★★★ (para profundizar: cuántica).** (a) Un electrón ($m=9.11\times10^{-31}$ kg) está confinado en un átomo de tamaño $\Delta x\approx0.1$ nm. Estima su incertidumbre
 mínima en momento y la velocidad que eso representa. (b) Un átomo excitado vive $\tau=10$ ns antes de emitir. Estima el ancho en frecuencia de la luz que emite.
 
 <details>
@@ -533,35 +533,35 @@ $\Delta f\approx\frac{1}{2\pi\times10^{-8}}\approx16$ MHz. Frente a la frecuenci
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Pulsaciones y AM</summary>
+<summary>Pulsaciones y AM</summary>
 
 $\cos\omega_1t+\cos\omega_2t=2\cos\frac{\Delta\omega}2t\cos\bar\omega t$; se oyen $|f_1-f_2|$ pulsaciones por segundo. AM: $(1+m\cos\omega_mt)\cos\omega_ct$ = portadora + bandas en $\omega_c\pm\omega_m$.
 
 </details>
 
 <details>
-<summary>🃏 Transformada de Fourier</summary>
+<summary>Transformada de Fourier</summary>
 
 $F(\omega)=\int f\,e^{-i\omega t}dt$, $f=\frac1{2\pi}\int F\,e^{i\omega t}d\omega$. Es la serie de Fourier con $T\to\infty$. Retraso: $e^{-i\omega t_0}F$. Modulación: corre el espectro a $\pm\omega_0$.
 
 </details>
 
 <details>
-<summary>🃏 Pulsos que hay que saber</summary>
+<summary>Pulsos que hay que saber</summary>
 
 Rectangular de duración $\tau$: $\tau\frac{\sin(\omega\tau/2)}{\omega\tau/2}$, ceros en $f=\pm1/\tau$. Gaussiana $\sigma_t$: gaussiana con $\sigma_\omega=1/\sigma_t$ (el producto mínimo).
 
 </details>
 
 <details>
-<summary>🃏 Δω Δt ∼ 1</summary>
+<summary>Δω Δt ∼ 1</summary>
 
 Señal de duración $\Delta t$ → banda $\Delta\omega\sim1/\Delta t$; paquete de largo $\Delta x$ → $\Delta k\sim1/\Delta x$. $N$ oscilaciones: $\Delta f/f\sim1/N$. Resonancia: $\Delta\omega=\gamma=1/\tau$.
 
 </details>
 
 <details>
-<summary>🃏 FFT</summary>
+<summary>FFT</summary>
 
 `rfft` y `rfftfreq(N, 1/fs)`; amplitud $2|X|/N$. Resolución $1/T$ (graba más tiempo), máximo $f_s/2$ (Nyquist). Por encima, aliasing: aparece en $|f-kf_s|$.
 
@@ -573,5 +573,5 @@ Señal de duración $\Delta t$ → banda $\Delta\omega\sim1/\Delta t$; paquete d
   **principio de incertidumbre**.
 - **Stewart**: la integral de la gaussiana en el capítulo de integrales dobles en coordenadas polares.
 - La documentación de NumPy, módulo `numpy.fft`, para las funciones de la sección 4.
-- Lecturas estándar que no tienes: Crawford, *Ondas* (Berkeley vol. 3), el capítulo de modulación, pulsos y paquetes de ondas, de donde vienen las relaciones
+- Otras lecturas estándar: Crawford, *Ondas* (Berkeley vol. 3), el capítulo de modulación, pulsos y paquetes de ondas, de donde vienen las relaciones
   $\Delta\omega\,\Delta t$ y $\Delta k\,\Delta x$; French, *Vibraciones y ondas*, la sección de análisis de Fourier de pulsos.

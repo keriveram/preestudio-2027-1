@@ -5,7 +5,7 @@
 **Al terminar podrás:** hallar la frecuencia de pequeñas oscilaciones de cualquier sistema a partir de su energía potencial, calcular la energía de un
 oscilador y sus promedios en un período, describir cómo decae la energía con fricción viscosa y usar el factor de calidad $Q$ para leer un oscilador real.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Toma cualquier sistema en equilibrio estable, muévelo un poco y suéltalo: oscila. La razón está en la **energía potencial**. El equilibrio estable
 es un mínimo de $U(x)$, y cerca de un mínimo toda curva suave se parece a una parábola (Taylor de grado 2, con $U'(x_0)=0$):
@@ -18,7 +18,7 @@ Una parábola es un resorte con constante $k_{\text{ef}}=U''(x_0)$. Así que **t
 $\omega_0=\sqrt{U''(x_0)/m}$. Esta unidad hace dos cosas con esa idea, siguiendo el orden del curso: primero los osciladores **libres** (péndulo, resorte,
 circuito LC), mirando siempre su energía; después, qué le pasa a esa energía cuando hay **fricción**.
 
-## 1. Oscilaciones libres: el péndulo y la región de pequeñas oscilaciones · 🟢 NÚCLEO
+## 1. Oscilaciones libres: el péndulo y la región de pequeñas oscilaciones · Esencial
 
 Un péndulo simple (masa $m$, cuerda $L$) tiene energía
 
@@ -81,11 +81,11 @@ interact(dibujar_pendulo, theta0=FloatSlider(min=5, max=175, step=5, value=30, d
 2. Con $\theta_0=90°$, $T/T_0=1.18$: al cabo de tres oscilaciones el péndulo real va media oscilación atrasado.
 3. Cerca de $180°$ el péndulo arranca casi en el punto más alto, donde $U$ tiene un máximo (equilibrio inestable), y el período crece sin límite.
 
-> 🔗 **Conexión con Cálculo Integral.** La aproximación $\cos\theta\approx1-\frac{\theta^2}2$ y la regla general $U\approx U(x_0)+\frac12U''(x_0)(x-x_0)^2$ son polinomios de
+> **Conexión con Cálculo Integral.** La aproximación $\cos\theta\approx1-\frac{\theta^2}2$ y la regla general $U\approx U(x_0)+\frac12U''(x_0)(x-x_0)^2$ son polinomios de
 > Taylor de la [U5B de Integral](../integral/u5b-potencias-taylor.ipynb). El período exacto, para cualquier amplitud, es una integral que la
 > [U1B de Integral](../integral/u1b-tfc-numerica.ipynb) calcula con la regla de Simpson; aquí se deduce en la sección 5.
 
-## 2. La receta general y sus disfraces · 🟢 NÚCLEO
+## 2. La receta general y sus disfraces · Esencial
 
 **Receta.** (1) Escribe la energía con una sola coordenada $q$: $E=\frac12M\dot q^2+U(q)$. (2) Busca el mínimo: $U'(q_0)=0$, $U''(q_0)>0$. (3) La frecuencia de
 pequeñas oscilaciones es
@@ -117,13 +117,13 @@ alrededor de cada fondo tienen $\omega_0=\sqrt{\frac{8U_0}{ma^2}}$. Es un modelo
 Una varilla uniforme de largo $\ell$ cuelga de un extremo. $I=\frac13m\ell^2$, $d=\frac\ell2$: $\omega_0=\sqrt{\frac{mg\ell/2}{m\ell^2/3}}=\sqrt{\frac{3g}{2\ell}}$. Oscila como un péndulo simple de largo
 $\frac23\ell$, más rápido de lo que sugiere su tamaño porque parte de su masa está cerca del pivote.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** El mismo oscilador aparece una y otra vez en E&M: un electrón en el eje de un anillo cargado
+> **Conexión con Electricidad y Magnetismo.** El mismo oscilador aparece una y otra vez en E&M: un electrón en el eje de un anillo cargado
 > ([U01 de E&M](../em/u01-coulomb-campo.ipynb), ejercicio del anillo), un objeto que cae por un túnel que atraviesa una esfera uniforme
 > ([U02](../em/u02-gauss.ipynb)), una brújula que oscila alrededor de $\mathbf B$ ([U07](../em/u07-campo-magnetico-lorentz.ipynb)) y, sobre todo, el
 > circuito LC, cuya energía $\frac{q^2}{2C}$ ([U04](../em/u04-conductores-capacitancia.ipynb)) hace de potencial y $\frac12LI^2$
 > ([U09](../em/u09-induccion.ipynb)) de cinética ([U10](../em/u10-circuitos-rl-lc-rlc.ipynb)).
 
-## 3. La energía del oscilador armónico · 🟢 NÚCLEO
+## 3. La energía del oscilador armónico · Esencial
 
 Con $x=A\cos(\omega_0t+\varphi)$ y $v=-A\omega_0\sin(\omega_0t+\varphi)$:
 
@@ -155,7 +155,7 @@ ax.set_title("K y U oscilan al doble de la frecuencia; su suma es constante", fo
 ax.legend(fontsize=8, ncol=5, loc="lower center"); plt.tight_layout(); plt.show()
 ```
 
-## 4. El oscilador amortiguado y el decaimiento de la energía · 🟢 NÚCLEO
+## 4. El oscilador amortiguado y el decaimiento de la energía · Esencial
 
 Con una fricción viscosa $-b\dot x$ (aire, aceite, la resistencia de un circuito): $m\ddot x+b\dot x+kx=0$, o sea $\ddot x+\gamma\dot x+\omega_0^2x=0$ con $\gamma=b/m$. Los
 tres casos (sub, crítico, sobre) están en la [sección 3 de P2](p2-edo-segundo-orden.ipynb). Aquí interesa la energía.
@@ -187,7 +187,7 @@ $$
 | Oscilador | $Q$ (orden de magnitud) |
 |---|---|
 | amortiguador de carro | $\approx0.5$ (casi crítico) |
-| circuito RLC del Lab 11 | $\approx5$ |
+| circuito RLC de la práctica 11 | $\approx5$ |
 | cuerda de guitarra | $10^3$ |
 | diapasón | $10^3$-$10^4$ |
 | cristal de cuarzo de un reloj | $10^4$-$10^6$ |
@@ -196,10 +196,10 @@ $$
 $\frac{x_n}{x_{n+1}}=e^{\gamma T_d/2}$. Su logaritmo, $\delta=\ln\frac{x_n}{x_{n+1}}=\frac{\gamma T_d}2\approx\frac\pi Q$, se mide fácil en un osciloscopio o en un video, y da $\gamma$
 y $Q$ directamente (ejercicio 7).
 
-> 🧪 **Esto lo mediste en el Lab 11 (circuito RLC: resonancia).** El factor de calidad salió $Q\approx4.75$ (del ancho de banda, que es la U02),
+> **En el laboratorio, práctica 11 (circuito RLC: resonancia).** El factor de calidad salió $Q\approx4.75$ (del ancho de banda, que es la U02),
 > frente a $7.07$ teórico. Con lo de esta unidad se lee qué significa: la amplitud de la oscilación **libre** cae a $1/e$ en $Q/\pi\approx1.5$ oscilaciones,
 > y en cada ciclo se va casi el 75 % de la energía (ejercicio 9). Por eso un circuito así casi no "suena" solo y se estudia forzándolo. El $Q$ bajo
-> sale de una $R$ total mayor que la del resistor: $Q=\frac1R\sqrt{L/C}$, y en serie también estaban los $\approx50\ \Omega$ del generador (Lab 10) y la
+> sale de una $R$ total mayor que la del resistor: $Q=\frac1R\sqrt{L/C}$, y en serie también estaban los $\approx50\ \Omega$ del generador (práctica 10) y la
 > resistencia del alambre de la bobina.
 
 ## Simulación: energía y espacio de fases
@@ -268,7 +268,7 @@ interact(dibujar_amortiguado, Q=FloatSlider(min=0.2, max=40, step=0.1, value=8, 
 3. Pon $Q=0.5$ (crítico) y $Q=0.2$ (sobreamortiguado): la espiral del espacio de fases se vuelve una curva que entra al origen sin dar la vuelta.
 4. Con $Q=40$ la espiral es tan cerrada que parece una circunferencia: el oscilador casi conserva la energía en cada ciclo.
 
-## 5. Más allá de lo lineal · 🔵 PROFUNDIZACIÓN
+## 5. Más allá de lo lineal · Para profundizar
 
 **El período del péndulo para cualquier amplitud.** De la energía, $\dot\theta^2=\frac{2g}{L}(\cos\theta-\cos\theta_0)$. Un cuarto de período es el tiempo de ir de $0$ a $\theta_0$:
 
@@ -284,7 +284,7 @@ MAS alrededor de un equilibrio corrido $\pm\frac{\mu g}{\omega_0^2}$, y la ampli
 exponencialmente, y el bloque se detiene en un tiempo finito. Para saber qué fricción tiene un oscilador real, se grafican los máximos contra el número
 de oscilación: si $\ln x_n$ da una recta, es viscosa; si $x_n$ da una recta, es seca.
 
-> 🔗 **Conexión con Mecánica Analítica I.** En el plano $(x,p)$ el oscilador amortiguado dibuja una **espiral** y el área de fases se encoge; el retrato de fases, la energía y esa pérdida de área se desarrollan en la [U10 de Analítica](../analitica/u10-ecuaciones-hamilton.ipynb).
+> **Conexión con Mecánica Analítica I.** En el plano $(x,p)$ el oscilador amortiguado dibuja una **espiral** y el área de fases se encoge; el retrato de fases, la energía y esa pérdida de área se desarrollan en la [U10 de Analítica](../analitica/u10-ecuaciones-hamilton.ipynb).
 
 ## Ejercicios
 
@@ -360,7 +360,7 @@ $E=\frac12(20)(0.05)^2=0.025$ J. En $x=0.03$ m: $U=0.009$ J, $K=0.016$ J, $v=\sq
 
 </details>
 
-**6 ★ ⏭️** *(repite la sección 3).* Calcula $\frac1T\int_0^T\sin^2\left(\frac{2\pi t}{T}\right)dt$ con la identidad del ángulo doble.
+**6 ★ · opcional** *(repite la sección 3).* Calcula $\frac1T\int_0^T\sin^2\left(\frac{2\pi t}{T}\right)dt$ con la identidad del ángulo doble.
 
 <details>
 <summary>Solución completa</summary>
@@ -397,7 +397,7 @@ $e^{-\gamma\cdot2}=\frac12$: $\gamma=\frac{\ln2}{2}=0.35$ s⁻¹. $Q=\frac{2\pi\
 
 </details>
 
-**9 ★★ (con tus números del Lab 11).** Con $Q=4.75$: (a) ¿qué fracción de la energía se pierde en un ciclo de la oscilación libre? Usa
+**9 ★★ (datos de la práctica 11).** Con $Q=4.75$: (a) ¿qué fracción de la energía se pierde en un ciclo de la oscilación libre? Usa
 $E(t+T_d)=E(t)e^{-\gamma T_d}$. (b) Compárala con la estimación $2\pi/Q$ de amortiguamiento débil. ¿Por qué no sirve aquí? (c) Si la $R$ del circuito fuera
 la única resistencia y el teórico daba $Q=7.07$, ¿por qué factor aumentó la $R$ total?
 
@@ -453,7 +453,7 @@ $k\,\Delta y=mg$ con la masa de la persona; la masa que oscila es la de los dos,
 
 </details>
 
-**12 ★★★ (🔵, tipo tarea).** Un reloj de péndulo se calibró para oscilar con amplitud de $5°$. Por el polvo, la amplitud sube a $6°$. ¿Cuántos segundos por
+**12 ★★★ (para profundizar, tipo tarea).** Un reloj de péndulo se calibró para oscilar con amplitud de $5°$. Por el polvo, la amplitud sube a $6°$. ¿Cuántos segundos por
 día se atrasa?
 
 <details>
@@ -515,35 +515,35 @@ controlan la amplitud, o usan un péndulo de cicloide, que sí es isócrono.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Pequeñas oscilaciones</summary>
+<summary>Pequeñas oscilaciones</summary>
 
 Equilibrio estable: $U'(q_0)=0$, $U''(q_0)>0$. $E=\frac12M\dot q^2+U$ → $\omega_0=\sqrt{U''(q_0)/M}$. Péndulo: $U=mgL(1-\cos\theta)\approx\frac12mgL\theta^2$, vale hasta $\approx20°$.
 
 </details>
 
 <details>
-<summary>🃏 Disfraces</summary>
+<summary>Disfraces</summary>
 
 Resorte $\sqrt{k/m}$; péndulo $\sqrt{g/L}$; péndulo físico $\sqrt{mgd/I}$; LC $1/\sqrt{LC}$ ($L$ = masa, $1/C$ = resorte).
 
 </details>
 
 <details>
-<summary>🃏 Energía del MAS</summary>
+<summary>Energía del MAS</summary>
 
 $E=\frac12kA^2$; $\langle K\rangle=\langle U\rangle=\frac E2$; $K$ y $U$ oscilan a $2\omega_0$.
 
 </details>
 
 <details>
-<summary>🃏 Amortiguado</summary>
+<summary>Amortiguado</summary>
 
 $\frac{dE}{dt}=-b\dot x^2$ (escalones). Débil: amplitud $\propto e^{-\gamma t/2}$, energía $E_0e^{-\gamma t}$, $\tau=1/\gamma$.
 
 </details>
 
 <details>
-<summary>🃏 Factor Q</summary>
+<summary>Factor Q</summary>
 
 $Q=\omega_0/\gamma=\omega_0\tau=2\pi E/\Delta E_{\text{ciclo}}$; amplitud a $1/e$ en $Q/\pi$ oscilaciones; $\delta=\ln\frac{x_n}{x_{n+1}}\approx\pi/Q$. Crítico: $Q=\frac12$.
 
@@ -556,4 +556,4 @@ $Q=\omega_0/\gamma=\omega_0\tau=2\pi E/\Delta E_{\text{ciclo}}$; amplitud a $1/e
 - **French** (*Newtonian Mechanics*): el capítulo de **movimiento armónico simple**, con la energía del MAS y el péndulo.
 - **Alonso-Finn**, vol. 1: el capítulo de **movimiento oscilatorio**: péndulo simple y compuesto, energía del MAS y oscilaciones amortiguadas.
 - **Stewart** y **Apostol**, vol. 1: los polinomios de Taylor (para la aproximación del potencial) y las integrales impropias (para el período del péndulo).
-- Lecturas estándar que no tienes: French, *Vibraciones y ondas*, el capítulo de vibraciones libres; Crawford, *Ondas*, el primer capítulo.
+- Otras lecturas estándar: French, *Vibraciones y ondas*, el capítulo de vibraciones libres; Crawford, *Ondas*, el primer capítulo.

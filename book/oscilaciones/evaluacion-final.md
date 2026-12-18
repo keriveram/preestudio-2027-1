@@ -51,7 +51,7 @@ perder el $99\,\%$ de la energía inicial?
 
 </details>
 
-**A3 (9 pts).** Usa tus datos del Lab 11: un RLC en serie con resonancia en $f_0=82.5$ kHz, $Q=4.75$ y potencia máxima de $29$ mW. (a) Halla el ancho de
+**A3 (9 pts).** Usa los datos de la práctica 11 del laboratorio: un RLC en serie con resonancia en $f_0=82.5$ kHz, $Q=4.75$ y potencia máxima de $29$ mW. (a) Halla el ancho de
 banda a media potencia en Hz. (b) Halla las dos frecuencias de media potencia (sin usar la aproximación simétrica). (c) ¿Qué potencia
 absorbe el circuito a $70$ kHz con la misma fuente? (d) La teoría daba $Q=7.07$. Si $Q$ es inversamente proporcional a la resistencia total, ¿qué
 factor de resistencia extra explica la diferencia, y de dónde puede salir?
@@ -69,7 +69,7 @@ La potencia relativa es $\frac{P}{P_{\max}}=\frac{\gamma^2\omega^2}{(\omega_0^2-
 (a) $\Delta f=\frac{f_0}Q\approx17.4$ kHz.
 (b) $\omega^2\pm\gamma\omega-\omega_0^2=0$ da $f_\pm=f_0\left(\sqrt{1+\frac1{4Q^2}}\pm\frac1{2Q}\right)$: $91.6$ kHz y $74.3$ kHz. Su diferencia es exactamente $f_0/Q$, pero no están centradas en $f_0$.
 (c) Con $\omega/\omega_0=70/82.5$: $\frac P{P_{\max}}\approx0.29$, unos $8.4$ mW.
-(d) $\frac{7.07}{4.75}\approx1.49$: la resistencia total es casi un $50\,\%$ mayor que la del resistor. Parte sale de los $\approx50\ \Omega$ del generador que mediste en el Lab 10, y
+(d) $\frac{7.07}{4.75}\approx1.49$: la resistencia total es casi un $50\,\%$ mayor que la del resistor. Parte sale de los $\approx50\ \Omega$ del generador (práctica 10), y
 parte de la resistencia del alambre de la bobina.
 
 *Unidad:* [U02](u02-forzado-resonancia.ipynb).
@@ -148,7 +148,7 @@ El período es $\pi$, así que los armónicos son $\cos2nt$. Para la integral us
 (a) Período $\pi$; es par, solo hay cosenos.
 (b) $a_n=\frac2\pi\int_0^\pi\sin t\cos2nt\,dt=-\frac{4}{\pi(4n^2-1)}$, así que $|\sin t|=\frac2\pi-\frac4\pi\sum_{n\ge1}\frac{\cos2nt}{4n^2-1}=\frac2\pi-\frac4{3\pi}\cos2t-\frac4{15\pi}\cos4t-\dots$
 (c) $\overline{f^2}=\frac12$ y el término constante aporta $\left(\frac2\pi\right)^2\approx0.405$: un $81\,\%$. El $19\,\%$ restante es el rizado, sobre todo a $2\omega$; el condensador lo filtra (un
-pasa-bajos, como el RC del Lab 10) y deja casi solo la parte continua.
+pasa-bajos, como el RC de la práctica 10) y deja casi solo la parte continua.
 
 *Unidad:* [U08A](u08a-series-fourier.ipynb).
 

@@ -21,13 +21,13 @@ Los ángulos de Euler tienen **muchas** convenciones y de ellas depende cada sig
 
 Con esta convención, $\hat{\mathbf e}_3$ visto desde el espacio es $\hat{\mathbf e}_3=(\sin\theta\sin\phi,\ -\sin\theta\cos\phi,\ \cos\theta)$ y el momento angular $L_Z$ vale $p_\phi$ (ver abajo). $\boldsymbol\omega$ siempre es la velocidad angular **del cuerpo respecto al espacio**, igual que en la [U15](u15-cuerpo-rigido.ipynb).
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 La [U15](u15-cuerpo-rigido.ipynb) dio $\boldsymbol\omega(t)$ en los ejes del cuerpo, pero eso **no dice cómo está orientado** el cuerpo: faltan tres coordenadas generalizadas, y de eso se trata esta unidad. Con ellas se escribe un lagrangiano y se aplica todo el aparato de las unidades anteriores:
 al aparecer coordenadas **cíclicas** ($\phi$ y $\psi$), el movimiento de un trompo pesado se reduce a un problema **unidimensional** en $\theta$, como la fuerza central de la [U11](u11-fuerza-central.ipynb). Con ese problema se explica casi todo lo que hace un trompo:
 ¿por qué no se cae mientras gira? ¿por qué da vueltas lentas alrededor de la vertical (precesión)? ¿por qué cabecea un poco (nutación)? ¿y por qué, si gira rápido y está casi vertical, parece dormido? El mismo cálculo da la precesión de los equinoccios de la Tierra ($26\,000$ años) y el funcionamiento de los giroscopios.
 
-## 1. Los ángulos de Euler y la velocidad angular · 🟢 NÚCLEO
+## 1. Los ángulos de Euler y la velocidad angular · Esencial
 
 La rotación total es el producto de tres rotaciones elementales, así que la velocidad angular es la **suma** de tres velocidades angulares, cada una alrededor de un eje distinto:
 
@@ -122,7 +122,7 @@ interact(euler3d, phi=FloatSlider(min=0, max=360, step=5, value=40, description=
 2. Con $\psi=0$, la marca roja $\hat{\mathbf e}_1$ coincide con la línea de nodos, tal como se definió $R$.
 3. Con $\theta=90^\circ$, $\hat{\mathbf e}_3$ queda horizontal, en la dirección $(\sin\phi,-\cos\phi,0)$.
 
-## 2. Lagrangiano del trompo simétrico · 🟢 NÚCLEO
+## 2. Lagrangiano del trompo simétrico · Esencial
 
 Un **trompo simétrico pesado** es un cuerpo con $I_1=I_2$ y punto fijo $O$ (su punta apoyada), con el centro de masa en $\hat{\mathbf e}_3$ a una distancia $\ell$ de $O$ y la gravedad en $-\hat{\mathbf Z}$. Aquí $I_1$ e $I_3$ son los momentos principales **respecto a $O$** (Steiner: $I_1=I_1^{\rm cm}+M\ell^2$).
 La energía cinética es solo rotacional, $T=\frac12I_1(\omega_1^2+\omega_2^2)+\frac12I_3\omega_3^2$, y con las fórmulas de la sección 1:
@@ -149,10 +149,10 @@ $$
 
 **Tres cantidades conservadas ($p_\phi$, $p_\psi$, $E$) para tres grados de libertad**: el problema es integrable.
 
-> 🔗 **Conexión con las ecuaciones de Euler.** Las ecuaciones de Euler de la [U15](u15-cuerpo-rigido.ipynb) con el torque del peso, $\mathbf N=Mg\ell\,(\sin\theta\cos\psi,\,-\sin\theta\sin\psi,\,0)$ en los ejes del cuerpo, dan **las mismas** ecuaciones de movimiento. Se comprobó numéricamente integrando las de Lagrange y sustituyendo $\omega_i(t)$ en las de Euler: coinciden hasta $10^{-8}$.
+> **Conexión con las ecuaciones de Euler.** Las ecuaciones de Euler de la [U15](u15-cuerpo-rigido.ipynb) con el torque del peso, $\mathbf N=Mg\ell\,(\sin\theta\cos\psi,\,-\sin\theta\sin\psi,\,0)$ en los ejes del cuerpo, dan **las mismas** ecuaciones de movimiento. Se comprobó numéricamente integrando las de Lagrange y sustituyendo $\omega_i(t)$ en las de Euler: coinciden hasta $10^{-8}$.
 > La ventaja del camino lagrangiano es que entrega **directamente** las integrales primeras.
 
-## 3. Reducción a un problema en $\theta$ y nutación · 🟢 NÚCLEO
+## 3. Reducción a un problema en $\theta$ y nutación · Esencial
 
 Se despejan las velocidades de $p_\phi$ y $p_\psi$ (constantes), en términos de $\theta$:
 
@@ -183,7 +183,7 @@ una **cúbica** en $u$ cuyas raíces entre $-1$ y $1$ son los puntos de retorno 
 | en un extremo del intervalo (p. ej. soltar el trompo desde el reposo, $\dot\phi_0=0$) | con **cúspides**: $\dot\phi=0$ en el punto de retorno |
 | dentro del intervalo | con **lazos**: $\dot\phi$ cambia de signo durante la nutación |
 
-## 4. Simulación: nutación, cúspides y lazos · 🟢 NÚCLEO
+## 4. Simulación: nutación, cúspides y lazos · Esencial
 
 La simulación integra las ecuaciones de Lagrange del trompo, con $\ddot\theta=\left[I_1\dot\phi^2\sin\theta\cos\theta-I_3\omega_3\dot\phi\sin\theta+Mg\ell\sin\theta\right]/I_1$ y $\dot\phi$ de la expresión de arriba (unidades en que $I_1=1$, $I_3=0.5$, $Mg\ell=1$). Parte de $\theta_0$ con $\dot\theta_0=0$ y la velocidad de precesión inicial $\dot\phi_0$ que escojas.
 Panel izquierdo: el camino del eje en el plano $(\phi,\theta)$ (el eje $\theta$ crece hacia abajo: arriba es la vertical). Centro: $\theta(t)$ con los puntos de retorno obtenidos de las raíces de la **cúbica** (líneas punteadas). Derecha: $U_{\rm ef}(\theta)$ con la línea $E'$.
@@ -273,7 +273,7 @@ interact(trompo, w3=FloatSlider(min=3, max=40, step=1, value=20, description="ω
 4. Con $\theta_0=10^\circ$ y $\dot\phi_0=0$: para $\omega_3=6$ el eje solo llega a $13^\circ$; para $\omega_3=3.5$ (por debajo del umbral $\omega_c=2\sqrt{I_1Mg\ell}/I_3=4$ del trompo dormido) **cae hasta $61^\circ$**, y con $\omega_3=3$ hasta $84^\circ$.
 5. En el panel derecho, $E'$ corta a $U_{\rm ef}$ en los dos puntos de retorno; la línea no puede quedar por debajo del mínimo. Si $E'$ **toca** el mínimo, el movimiento es la precesión estacionaria de la próxima sección.
 
-## 5. Precesión estacionaria, trompo rápido y giroscopio · 🟢 NÚCLEO
+## 5. Precesión estacionaria, trompo rápido y giroscopio · Esencial
 
 **Precesión estacionaria.** El caso sin nutación es $\theta=\theta_0$ constante con $\dot\phi$ y $\dot\psi$ constantes: el eje gira alrededor de la vertical a $\theta$ fijo. Con $\ddot\theta=0$ y $\theta\ne0$ en la ecuación de $\theta$ (usando $\omega_3=\dot\psi+\dot\phi\cos\theta$):
 
@@ -349,9 +349,9 @@ interact(ramas, theta=FloatSlider(min=5, max=85, step=5, value=40, description="
 1. Aumenta $\theta$ hacia $85^\circ$: el umbral baja (la raíz tiene $\cos\theta$) y la rama lenta se acerca a $\frac{Mg\ell}{I_3\omega_3}$ incluso a espines pequeños; para $90^\circ$ es exacta.
 2. Aumenta $I_3$ (un volante más "gordo"): para el mismo espín la precesión se vuelve más lenta; así funciona el volante de un giroscopio de estabilización.
 
-> 🔗 **Conexión con E&M.** Un momento magnético $\boldsymbol\mu=\gamma\mathbf L$ en un campo $\mathbf B$ obedece $\dot{\mathbf L}=\boldsymbol\mu\times\mathbf B$, la misma estructura que el trompo: precesa alrededor de $\mathbf B$ con la frecuencia de **Larmor** $\omega_L=\gamma B$ sin cambiar su ángulo (ver [E&M U07](../em/u07-campo-magnetico-lorentz.ipynb), torque sobre una espira). Es el mismo fenómeno que el $\Omega_p$ del giroscopio, con el momento magnético en el papel del peso.
+> **Conexión con E&M.** Un momento magnético $\boldsymbol\mu=\gamma\mathbf L$ en un campo $\mathbf B$ obedece $\dot{\mathbf L}=\boldsymbol\mu\times\mathbf B$, la misma estructura que el trompo: precesa alrededor de $\mathbf B$ con la frecuencia de **Larmor** $\omega_L=\gamma B$ sin cambiar su ángulo (ver [E&M U07](../em/u07-campo-magnetico-lorentz.ipynb), torque sobre una espira). Es el mismo fenómeno que el $\Omega_p$ del giroscopio, con el momento magnético en el papel del peso.
 
-## 6. Precesión de los equinoccios · 🔵 PROFUNDIZACIÓN
+## 6. Precesión de los equinoccios · Para profundizar
 
 La Tierra es un trompo achatado: su bulto ecuatorial ($\frac{I_3-I_1}{I_3}=0.003273$) está inclinado $\epsilon=23.44^\circ$ respecto a la eclíptica, y el Sol y la Luna ejercen sobre él un torque que trata de enderezarlo. Como la Tierra gira, el torque **no la voltea**: su eje precesa alrededor del polo de la eclíptica, en sentido **contrario** a la rotación (retrógrado), a una velocidad que, promediada sobre la órbita del astro, es
 
@@ -421,7 +421,7 @@ $\omega_1^2+\omega_2^2=\dot\theta^2+\dot\phi^2\sin^2\theta$ (los términos cruza
 
 </details>
 
-**5 ★★ ⏭️** *(aplica la solución del trompo libre)*. Un cuerpo simétrico libre ($Mg\ell\to0$) con $I_3=2I_1$ gira con $\omega_3=10$ rad/s y $\theta=5^\circ$ (ángulo entre $\mathbf L$, que se toma como $\hat{\mathbf Z}$, y $\hat{\mathbf e}_3$). Halla $\dot\phi$ y $\dot\psi$. Compara con la frecuencia $\Omega_b$ de la [U15](u15-cuerpo-rigido.ipynb).
+**5 ★★ · opcional** *(aplica la solución del trompo libre)*. Un cuerpo simétrico libre ($Mg\ell\to0$) con $I_3=2I_1$ gira con $\omega_3=10$ rad/s y $\theta=5^\circ$ (ángulo entre $\mathbf L$, que se toma como $\hat{\mathbf Z}$, y $\hat{\mathbf e}_3$). Halla $\dot\phi$ y $\dot\psi$. Compara con la frecuencia $\Omega_b$ de la [U15](u15-cuerpo-rigido.ipynb).
 
 <details>
 <summary>Pista 1</summary>
@@ -543,43 +543,43 @@ Pasa $600$ rpm a rad/s: $\omega_3=2\pi\cdot10$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ángulos de Euler (z–x–z)</summary>
+<summary>Ángulos de Euler (z–x–z)</summary>
 
 $R=R_Z(\phi)R_X(\theta)R_Z(\psi)$ (cuerpo → espacio). $\phi$ precesión, $\theta$ nutación, $\psi$ espín. $\hat{\mathbf e}_3=(\sin\theta\sin\phi,-\sin\theta\cos\phi,\cos\theta)$. Falla en $\theta=0$ (determinante $-\sin\theta$).
 
 </details>
 
 <details>
-<summary>🃏 Velocidad angular</summary>
+<summary>Velocidad angular</summary>
 
 $\omega_1=\dot\phi\sin\theta\sin\psi+\dot\theta\cos\psi$, $\omega_2=\dot\phi\sin\theta\cos\psi-\dot\theta\sin\psi$, $\omega_3=\dot\phi\cos\theta+\dot\psi$. $\omega_Z=\dot\phi+\dot\psi\cos\theta$.
 
 </details>
 
 <details>
-<summary>🃏 Lagrangiano del trompo</summary>
+<summary>Lagrangiano del trompo</summary>
 
 $L=\frac12I_1(\dot\theta^2+\dot\phi^2\sin^2\theta)+\frac12I_3\omega_3^2-Mg\ell\cos\theta$. Se conservan $p_\psi=I_3\omega_3$, $p_\phi=I_1\dot\phi\sin^2\theta+I_3\omega_3\cos\theta=L_Z$ y $E$.
 
 </details>
 
 <details>
-<summary>🃏 Potencial efectivo y nutación</summary>
+<summary>Potencial efectivo y nutación</summary>
 
 $E'=\frac12I_1\dot\theta^2+U_{\rm ef}$, $U_{\rm ef}=\frac{(p_\phi-p_\psi\cos\theta)^2}{2I_1\sin^2\theta}+Mg\ell\cos\theta$. Cúbica $\dot u^2=(1-u^2)(\alpha-\beta u)-(b_\phi-b_\psi u)^2$. Ondulado, cúspides o lazos según $u^*=b_\phi/b_\psi$.
 
 </details>
 
 <details>
-<summary>🃏 Precesión, giroscopio y trompo dormido · 🔵 Equinoccios</summary>
+<summary>Precesión, giroscopio y trompo dormido · Para profundizar: Equinoccios</summary>
 
-Estacionaria: $I_1\cos\theta\,\dot\phi^2-I_3\omega_3\dot\phi+Mg\ell=0$; lenta $\approx\frac{Mg\ell}{I_3\omega_3}$ (exacta si $\theta=90^\circ$). Dormido: $\omega_3^2>\frac{4I_1Mg\ell}{I_3^2}$. 🔵 Tierra: $50.6''$/año, $\approx25\,600$ años.
+Estacionaria: $I_1\cos\theta\,\dot\phi^2-I_3\omega_3\dot\phi+Mg\ell=0$; lenta $\approx\frac{Mg\ell}{I_3\omega_3}$ (exacta si $\theta=90^\circ$). Dormido: $\omega_3^2>\frac{4I_1Mg\ell}{I_3^2}$. *Para profundizar:* Tierra: $50.6''$/año, $\approx25\,600$ años.
 
 </details>
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el capítulo de la cinemática del cuerpo rígido, en las secciones de los **ángulos de Euler** y la **velocidad angular en función de ellos**; y el de la dinámica, en las secciones del **trompo pesado simétrico con un punto fijo**, la **precesión** y el **trompo dormido**.
+- **Goldstein**: el capítulo de la cinemática del cuerpo rígido, en las secciones de los **ángulos de Euler** y la **velocidad angular en función de ellos**; y el de la dinámica, en las secciones del **trompo pesado simétrico con un punto fijo**, la **precesión** y el **trompo dormido**.
 - **Marion y Hand-Finch**: el capítulo del movimiento de cuerpos rígidos, en la sección de los **ángulos de Euler** y la del **trompo simétrico pesado**.
 - **Kleppner-Kolenkow**: el capítulo del movimiento de un cuerpo rígido, en la sección del **giroscopio y la precesión**.
 - **French**, *Newtonian Mechanics*: el capítulo de rotación de cuerpos rígidos, en la sección del **giróscopo y la precesión**.

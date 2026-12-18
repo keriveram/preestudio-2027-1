@@ -6,7 +6,7 @@
 raíces, y decidir si una integral sobre un intervalo infinito (o con el integrando no acotado)
 converge, y a qué valor.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 **Fracciones parciales.** Un cociente de polinomios complicado se puede escribir como una suma
 de piezas simples, cada una con primitiva conocida ($\ln$, potencias, $\arctan$). Es álgebra
@@ -20,7 +20,7 @@ $\int_R^\infty\frac{GMm}{r^2}dr=\frac{GMm}{R}$. De ahí sale la velocidad de esc
 densidades de probabilidad (normal, exponencial) también viven en intervalos infinitos y deben
 integrar exactamente 1.
 
-## 1. Fracciones parciales · 🟢 NÚCLEO
+## 1. Fracciones parciales · Esencial
 
 Para $\displaystyle\int\frac{P(x)}{Q(x)}\,dx$:
 
@@ -77,7 +77,7 @@ $$
 \int\frac{dx}{x^2+2x+5}=\int\frac{dx}{(x+1)^2+4}=\frac12\arctan\frac{x+1}{2}+C .
 $$
 
-## 2. Sustituciones especiales · 🔵 PROFUNDIZACIÓN
+## 2. Sustituciones especiales · Para profundizar
 
 **Racionalizar.** Si aparece $\sqrt[n]{g(x)}$, a veces conviene $u=\sqrt[n]{g(x)}$. Por ejemplo,
 con $u=\sqrt x$ ($x=u^2$, $dx=2u\,du$):
@@ -96,7 +96,7 @@ $$
 Por ejemplo, $\int\frac{dx}{1+\cos x}=\int\frac{2\,dt/(1+t^2)}{2/(1+t^2)}=\int dt=\tan\frac x2+C$.
 Funciona siempre, aunque no siempre es el camino más corto.
 
-## 3. Integrales impropias · 🟢 NÚCLEO
+## 3. Integrales impropias · Esencial
 
 **Tipo 1 (intervalo infinito):**
 
@@ -162,7 +162,7 @@ aunque $e^{-x^2}$ no tiene primitiva elemental. La demostración usa un truco pr
 integrales dobles en coordenadas polares, que verás en la
 [U04 de Cálculo Vectorial](../vectorial/u04-integrales-dobles.ipynb).
 
-> 🔗 **Conexión con Probabilidad.** La exponencial (ejemplo 6) y la normal
+> **Conexión con Probabilidad.** La exponencial (ejemplo 6) y la normal
 > $\frac{1}{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/2\sigma^2}$ (que integra 1 gracias al ejemplo 8) son
 > los modelos continuos de la [U06B de Probabilidad](../probabilidad/u06b-modelos-continuos.ipynb).
 > Esperanzas como $\int_0^\infty x\,\lambda e^{-\lambda x}dx$ son integrales impropias resueltas por
@@ -218,7 +218,7 @@ for T in [1, 5, 10, 20, 40]:
 print(f"∫ e^(−x²) en [−10, 10] ≈ {trapecio(lambda x: np.exp(-x**2), -10, 10):.6f};  √π = {np.sqrt(np.pi):.6f}")
 ```
 
-> 🔗 **Conexión con otras materias.** La energía disipada en el RC, $\int_0^\infty I^2R\,dt=\frac12CV^2$, es una integral impropia de este tipo ([U06 de E&M](../em/u06-corriente-circuitos-dc.ipynb)); y la gaussiana, que aquí solo se declara convergente, se calcula exactamente en la [U04 de Vectorial](../vectorial/u04-integrales-dobles.ipynb).
+> **Conexión con otras materias.** La energía disipada en el RC, $\int_0^\infty I^2R\,dt=\frac12CV^2$, es una integral impropia de este tipo ([U06 de E&M](../em/u06-corriente-circuitos-dc.ipynb)); y la gaussiana, que aquí solo se declara convergente, se calcula exactamente en la [U04 de Vectorial](../vectorial/u04-integrales-dobles.ipynb).
 
 ## Ejercicios
 
@@ -239,7 +239,7 @@ $\frac16\ln\left|\frac{x-3}{x+3}\right|+C$.
 
 </details>
 
-**2 ★ ⏭️** *(salta si hiciste el 1).* $\displaystyle\int\frac{2x+3}{(x+1)(x+2)}\,dx$
+**2 ★ · opcional** *(salta si hiciste el 1).* $\displaystyle\int\frac{2x+3}{(x+1)(x+2)}\,dx$
 
 <details>
 <summary>Solución completa</summary>
@@ -384,7 +384,7 @@ $N(t)=\frac{K}{1+Be^{-rt}}$, una curva en S que tiende a $K$.
 
 </details>
 
-**10 ★★★ 🔵.** Usa $t=\tan\frac x2$ para calcular $\displaystyle\int_0^{\pi/2}\frac{dx}{1+\sin x}$.
+**10 ★★★ · para profundizar.** Usa $t=\tan\frac x2$ para calcular $\displaystyle\int_0^{\pi/2}\frac{dx}{1+\sin x}$.
 
 <details>
 <summary>Pista 1</summary>
@@ -444,7 +444,7 @@ $\int_0^1\frac{2\,dt}{(1+t)^2}=\left[-\frac{2}{1+t}\right]_0^1=-1+2=1$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Pasos de fracciones parciales</summary>
+<summary>Pasos de fracciones parciales</summary>
 
 Dividir si hace falta → factorizar → escribir la forma (lineales, repetidos, cuadráticos) →
 constantes evaluando en las raíces → integrar ($\ln$, potencias, $\arctan$).
@@ -452,28 +452,28 @@ constantes evaluando en las raíces → integrar ($\ln$, potencias, $\arctan$).
 </details>
 
 <details>
-<summary>🃏 $\int\frac{dx}{(x+h)^2+a^2}$</summary>
+<summary>$\int\frac{dx}{(x+h)^2+a^2}$</summary>
 
 $\frac1a\arctan\frac{x+h}{a}+C$.
 
 </details>
 
 <details>
-<summary>🃏 Criterio $p$</summary>
+<summary>Criterio $p$</summary>
 
 $\int_1^\infty x^{-p}dx$ converge si $p>1$; $\int_0^1x^{-p}dx$ converge si $p<1$. $p=1$ diverge en ambos.
 
 </details>
 
 <details>
-<summary>🃏 Dos impropias que hay que saber</summary>
+<summary>Dos impropias que hay que saber</summary>
 
 $\int_0^\infty\lambda e^{-\lambda x}dx=1$ y $\int_{-\infty}^{\infty}e^{-x^2}dx=\sqrt\pi$.
 
 </details>
 
 <details>
-<summary>🃏 Velocidad de escape</summary>
+<summary>Velocidad de escape</summary>
 
 $\int_R^\infty\frac{GMm}{r^2}dr=\frac{GMm}{R}$, así que $v_{\text{esc}}=\sqrt{2GM/R}$.
 

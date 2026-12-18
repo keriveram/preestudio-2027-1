@@ -10,7 +10,7 @@ frecuencias marginales y condicionales.
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U02 cada dato era un número. Ahora cada dato es una **pareja**: la longitud y el período de un péndulo, la corriente y el voltaje de una
 resistencia, las horas de estudio y la nota de un estudiante. La pregunta nueva es si las dos variables **van juntas**: cuando una es grande, ¿la otra
@@ -24,7 +24,7 @@ Hay dos casos, según el tipo de variables (U01):
 
 Y una advertencia que atraviesa la unidad: **que dos variables vayan juntas no dice que una cause la otra.** La sección 4 explica por qué.
 
-## 1. El diagrama de dispersión · 🟢 NÚCLEO
+## 1. El diagrama de dispersión · Esencial
 
 Cada pareja $(x_i,y_i)$ es un punto. Por convención, en el eje horizontal va la variable que se controla o que se piensa como explicativa (la longitud
 del péndulo), y en el vertical la que responde (el período). Al mirar la nube se describen cuatro cosas:
@@ -36,7 +36,7 @@ del péndulo), y en el vertical la que responde (el período). Al mirar la nube 
 
 Como en la U02, **se grafica antes de calcular**: el número $r$ de la sección 3 solo describe bien la nube cuando la forma es una recta.
 
-## 2. Covarianza · 🟢 NÚCLEO
+## 2. Covarianza · Esencial
 
 Se traza una cruz en el punto de medias $(\bar x,\bar y)$. Un punto arriba a la derecha o abajo a la izquierda tiene $(x_i-\bar x)(y_i-\bar y)>0$; un punto
 en los otros dos cuadrantes, $<0$. Si la nube sube, dominan los productos positivos. La **covarianza** los promedia:
@@ -48,7 +48,7 @@ $$s_{xy}=\frac{1}{n-1}\sum_{i=1}^n(x_i-\bar x)(y_i-\bar y)=\frac{\sum x_iy_i-n\,
 - **Problema:** tiene las unidades de $x$ por las de $y$, así que su tamaño no dice nada. Medir $x$ en milímetros en lugar de metros multiplica $s_{xy}$
   por $1000$ sin que la nube cambie. Por eso se estandariza.
 
-## 3. El coeficiente de correlación de Pearson · 🟢 NÚCLEO
+## 3. El coeficiente de correlación de Pearson · Esencial
 
 $$r=\frac{s_{xy}}{s_x\,s_y}=\frac{\sum(x_i-\bar x)(y_i-\bar y)}{\sqrt{\sum(x_i-\bar x)^2}\,\sqrt{\sum(y_i-\bar y)^2}}.$$
 
@@ -139,7 +139,7 @@ ejes[0].set_ylabel("y")
 plt.tight_layout(); plt.show()
 ```
 
-## 4. Correlación no es causalidad · 🟢 NÚCLEO
+## 4. Correlación no es causalidad · Esencial
 
 Que $x$ y $y$ estén correlacionadas puede pasar por cuatro razones, y solo una es "$x$ causa $y$":
 
@@ -152,7 +152,7 @@ Que $x$ y $y$ estén correlacionadas puede pasar por cuatro razones, y solo una 
 Con datos observacionales (U01, sección 4) no se pueden separar estas causas solo mirando $r$. Para hablar de causa hace falta un **experimento**: cambiar
 $x$ a propósito, dejando lo demás igual, y ver si $y$ responde. Es lo que haces en el laboratorio cuando varías la longitud del péndulo y mides el período.
 
-## 5. Tablas de contingencia · 🟢 NÚCLEO
+## 5. Tablas de contingencia · Esencial
 
 Para dos variables cualitativas se cuenta cuántos individuos caen en cada combinación. **Ejemplo (datos inventados):** $200$ estudiantes de un curso,
 según si fueron a monitorías y si aprobaron.
@@ -174,7 +174,7 @@ prueba en la U09 (prueba $\chi^2$ de independencia); la idea de independencia, c
 
 Y la advertencia de la sección 4 vale igual: quizás los que van a monitorías ya eran los más constantes. Esta tabla es observacional.
 
-## 6. La paradoja de Simpson · 🔵 PROFUNDIZACIÓN
+## 6. La paradoja de Simpson · Para profundizar
 
 Al juntar grupos en una sola tabla, una asociación puede **invertirse**. **Ejemplo (datos inventados).** Dos detectores, $A$ y $B$, se prueban con
 fotones de baja y de alta energía; se cuenta cuántos detecta cada uno.
@@ -188,7 +188,7 @@ $A$ es mejor **en cada energía**, pero en el total parece peor. La razón: a $A
 detectar para cualquiera. La energía es una variable confusora. La lección es la misma de la sección 4: antes de comparar totales, pregunta si los
 grupos son comparables, y si no, compara dentro de cada grupo.
 
-## 7. Correlación de rangos de Spearman · 🔵 PROFUNDIZACIÓN
+## 7. Correlación de rangos de Spearman · Para profundizar
 
 Si la relación es **monótona** (siempre sube o siempre baja) pero no recta, o hay atípicos, se puede reemplazar cada dato por su **rango** (su posición
 al ordenar: $1$ para el menor, $2$ para el siguiente...) y calcular Pearson con los rangos. Eso es el coeficiente de **Spearman**, $r_s$. Vale $1$ para
@@ -243,7 +243,7 @@ es una etiqueta (U01).
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 1).* Calcula $r$ para $x=2,\ 4,\ 6$ y $y=10,\ 7,\ 1$.
+**3 ★ · opcional** *(repite el ejercicio 1).* Calcula $r$ para $x=2,\ 4,\ 6$ y $y=10,\ 7,\ 1$.
 
 <details>
 <summary>Solución completa</summary>
@@ -316,7 +316,7 @@ $54$; la prueba $\chi^2$ de la U09 compara esas dos cifras en todas las casillas
 </details>
 
 **7 ★★.** Para cada afirmación, propone una explicación distinta de "$x$ causa $y$": (a) "En los municipios con más bibliotecas hay más
-delitos". (b) "Los estudiantes que usan calculadora graficadora sacan mejores notas en Cálculo". (c) "En el Lab, la resistencia medida y el ruido del
+delitos". (b) "Los estudiantes que usan calculadora graficadora sacan mejores notas en Cálculo". (c) "En el laboratorio, la resistencia medida y el ruido del
 multímetro suben juntos a lo largo de la tarde".
 
 <details>
@@ -475,14 +475,14 @@ ajustar es el tema de la [U10](u10-regresion.ipynb).
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Diagrama de dispersión</summary>
+<summary>Diagrama de dispersión</summary>
 
 Una pareja $(x_i,y_i)$ por punto; explicativa en $x$, respuesta en $y$. Se describe dirección, forma, fuerza y atípicos. Se grafica antes de calcular $r$.
 
 </details>
 
 <details>
-<summary>🃏 Covarianza</summary>
+<summary>Covarianza</summary>
 
 $s_{xy}=\frac{1}{n-1}\sum(x_i-\bar x)(y_i-\bar y)=\frac{\sum x_iy_i-n\bar x\bar y}{n-1}$. El signo da la dirección; el tamaño depende de las unidades.
 $s_{xx}=s_x^2$.
@@ -490,7 +490,7 @@ $s_{xx}=s_x^2$.
 </details>
 
 <details>
-<summary>🃏 Correlación de Pearson</summary>
+<summary>Correlación de Pearson</summary>
 
 $r=\frac{s_{xy}}{s_xs_y}$, entre $-1$ y $1$, sin unidades, igual al cambiar unidades (cambia de signo si se invierte una escala). Mide solo asociación
 lineal; $r=\pm1$ si todos los puntos están en una recta. Es el coseno del ángulo entre los vectores de desviaciones.
@@ -498,7 +498,7 @@ lineal; $r=\pm1$ si todos los puntos están en una recta. Es el coseno del ángu
 </details>
 
 <details>
-<summary>🃏 Causa</summary>
+<summary>Causa</summary>
 
 Una correlación puede venir de $x\to y$, de $y\to x$, de una confusora que mueve las dos o del azar. Solo un experimento (cambiar $x$ a propósito) separa
 la causa.
@@ -506,7 +506,7 @@ la causa.
 </details>
 
 <details>
-<summary>🃏 Tablas de contingencia</summary>
+<summary>Tablas de contingencia</summary>
 
 Conjuntas (sobre el total), marginales (los bordes), condicionales (sobre una fila o columna). Asociación: comparar condicionales. Simpson: al juntar
 grupos, la comparación se puede invertir.
@@ -519,6 +519,6 @@ grupos, la comparación se puede invertir.
   por Cauchy-Schwarz. **Ross**, *A First Course in Probability*: lo mismo, en el capítulo de propiedades de la esperanza. Los dos tratan la versión con
   probabilidades, que verás en la U05; la versión con datos de esta unidad es la misma con fracciones en lugar de probabilidades.
 - La documentación de NumPy, `numpy.corrcoef`, y la de SciPy, `scipy.stats.pearsonr` y `scipy.stats.spearmanr`.
-- Lecturas estándar que no tienes: Devore, *Probabilidad y estadística para ingeniería y ciencias*, la sección de correlación del capítulo de regresión
+- Otras lecturas estándar: Devore, *Probabilidad y estadística para ingeniería y ciencias*, la sección de correlación del capítulo de regresión
   lineal simple; Walpole, Myers y Myers, *Probabilidad y estadística para ingeniería y ciencias*, la sección de correlación del capítulo de regresión
   lineal simple. Para la paradoja de Simpson y la causalidad, cualquiera de las dos.

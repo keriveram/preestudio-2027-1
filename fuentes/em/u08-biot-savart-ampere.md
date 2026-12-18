@@ -7,7 +7,7 @@
 Ampère con simetría (alambre, solenoide, toroide), hallar la fuerza entre alambres y escribir
 $\nabla\times\mathbf B=\mu_0\mathbf J$ y $\nabla\cdot\mathbf B=0$.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U07 el campo $\mathbf B$ estaba dado. Ahora la pregunta es la otra mitad: **¿qué campo produce una corriente?**
 La respuesta tiene la misma estructura que la electrostática, con dos diferencias:
@@ -24,7 +24,7 @@ que va al punto: las líneas de $\mathbf B$ **rodean** las corrientes en vez de 
 cargas magnéticas** (monopolos); las líneas de $\mathbf B$ nunca empiezan ni terminan, y por eso $\nabla\cdot\mathbf B=0$. La constante es
 $\mu_0=4\pi\times10^{-7}$ T·m/A (con la definición del SI de 2019 es $1.25663706\times10^{-6}$, muy cerca de ese valor).
 
-## 1. Ley de Biot-Savart · 🟢 NÚCLEO
+## 1. Ley de Biot-Savart · Esencial
 
 $$
 \boxed{\ \mathbf B(\mathbf r)=\frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf l\times\hat{\boldsymbol{\mathscr r}}}{\mathscr r^2}\ }
@@ -65,9 +65,9 @@ $$
 En el centro: $B=\frac{\mu_0I}{2a}$. Lejos ($z\gg a$): $B\approx\frac{\mu_0}{4\pi}\frac{2\mu}{z^3}$ con $\mu=I\pi a^2$, **la misma forma que el campo de un dipolo
 eléctrico** en su eje ($\frac{2kp}{z^3}$): la espira es un **dipolo magnético**.
 
-> 🧪 **Esto lo mediste en el Lab 9 (campo de una bobina plana).** Con bobinas de 5, 10 y 15 espiras de unos 12 cm de diámetro
+> **En el laboratorio, práctica 9 (campo de una bobina plana).** Con bobinas de 5, 10 y 15 espiras de unos 12 cm de diámetro
 > y corrientes hasta 0.5 A, el celular midió en el centro un campo proporcional a $NI$, con pendiente
-> $(12.6\pm0.2)\ \mu$T/(A·vuelta), igual en las tres series. Restaste el fondo (la lectura con corriente cero, 42-43 μT) gracias
+> $(12.6\pm0.2)\ \mu$T/(A·vuelta), igual en las tres series. Se restó el fondo (la lectura con corriente cero, 42-43 μT) gracias
 > a la superposición. Con $B=\frac{\mu_0NI}{2a}$ (ejemplo 2) sale $\mu_0=(1.51\pm0.07)\times10^{-6}$ T·m/A, un 20 % por encima de
 > $4\pi\times10^{-7}$. Un error igual en las tres series es sistemático. La gráfica de abajo muestra una causa que basta: si el sensor
 > queda unos 2.8 cm fuera del centro, en el plano de las espiras, el campo sube un 20 %. El ejercicio 10 rehace la cuenta.
@@ -91,7 +91,7 @@ eje.set_title("Espira de radio 6 cm: el campo crece hacia el alambre")
 eje.legend(fontsize=8); plt.show()
 ```
 
-## 2. Fuerza entre alambres · 🟢 NÚCLEO
+## 2. Fuerza entre alambres · Esencial
 
 El alambre 1 produce en el alambre 2 (a distancia $d$) un campo $\frac{\mu_0I_1}{2\pi d}$; con la U07, la fuerza por unidad de largo
 sobre el 2 es
@@ -103,7 +103,7 @@ $$
 **Corrientes paralelas se atraen; antiparalelas se repelen** (al revés que las cargas). Hasta 2019, el amperio se
 definía así: la corriente que, en dos alambres paralelos separados $1$ m, produce $2\times10^{-7}$ N por metro.
 
-## 3. Ley de Ampère · 🟢 NÚCLEO
+## 3. Ley de Ampère · Esencial
 
 Para el alambre infinito, la circulación en un círculo de radio $s$ alrededor de él es $B\cdot2\pi s=\mu_0I$: **no depende de
 $s$**. Eso es general (el [K4](kit4-rotacional.ipynb) muestra por qué: el remolino $1/s$ tiene circulación constante):
@@ -140,7 +140,7 @@ $I=2$ A: $B=2.5$ mT.
 $N$ vueltas enrolladas en una dona. Amperiana: círculo de radio $s$ dentro del núcleo, que encierra $NI$:
 $B=\frac{\mu_0NI}{2\pi s}$ adentro y $0$ afuera. Todo el campo queda atrapado en la dona.
 
-## 4. Forma diferencial · 🟢 NÚCLEO
+## 4. Forma diferencial · Esencial
 
 Con Stokes ([K4](kit4-rotacional.ipynb)), $\oint\mathbf B\cdot d\mathbf l=\iint(\nabla\times\mathbf B)\cdot d\mathbf a$, y como $I_{\text{enc}}=\iint\mathbf J\cdot d\mathbf a$ para **toda**
 superficie:
@@ -153,7 +153,7 @@ La segunda dice que el flujo de $\mathbf B$ por cualquier superficie cerrada es 
 **Comprobación** dentro del alambre grueso: $\mathbf B=\frac{\mu_0Is}{2\pi R^2}\hat{\boldsymbol\phi}$; en cartesianas, $\mathbf B=\frac{\mu_0I}{2\pi R^2}(-y,x,0)$, cuyo
 rotacional es $\frac{\mu_0I}{2\pi R^2}(0,0,2)=\mu_0\frac{I}{\pi R^2}\hat{\mathbf z}=\mu_0\mathbf J$ ✓ (la rotación rígida del K4).
 
-> 🔗 **Conexión con Cálculo Vectorial.** La ley de Ampère en forma integral y en forma diferencial son la misma
+> **Conexión con Cálculo Vectorial.** La ley de Ampère en forma integral y en forma diferencial son la misma
 > afirmación, traducida por el teorema de Stokes de la [U10 de Vectorial](../vectorial/u10-stokes-gauss.ipynb). La
 > comprobación de arriba es un cálculo de rotacional de la [U08](../vectorial/u08-divergencia-rotacional.ipynb). Y que el
 > campo de un alambre sea conservativo fuera de él pero tenga circulación no nula alrededor es el ejemplo clásico
@@ -228,7 +228,7 @@ interact(dibujar_solenoide, N=IntSlider(min=1, max=25, step=1, value=8, descript
 4. Las líneas de $\mathbf B$ son cerradas: salen por un extremo, dan la vuelta por afuera y entran por el otro.
    Ninguna empieza ni termina ($\nabla\cdot\mathbf B=0$).
 
-## 5. Potencial vectorial · 🔵 PROFUNDIZACIÓN
+## 5. Potencial vectorial · Para profundizar
 
 Como $\nabla\cdot\mathbf B=0$ y la divergencia de un rotacional siempre es cero, se puede escribir $\mathbf B=\nabla\times\mathbf A$, con $\mathbf A$ el
 **potencial vectorial**. Es el análogo de $\mathbf E=-\nabla V$. Con la elección $\nabla\cdot\mathbf A=0$, cada componente de $\mathbf A$ cumple una
@@ -242,11 +242,11 @@ idéntica a la del potencial eléctrico, componente por componente. Para un sole
 $\oint\mathbf A\cdot d\mathbf l=\Phi_B$, por Stokes). En mecánica cuántica eso tiene consecuencias medibles (efecto Aharonov-Bohm):
 $\mathbf A$ resulta más fundamental que $\mathbf B$.
 
-> 🔗 **Conexión con Mecánica Analítica I.** En la [U05 de Analítica](../analitica/u05-lagrangiano-em.ipynb), $\mathbf A$ deja de ser opcional: el
+> **Conexión con Mecánica Analítica I.** En la [U05 de Analítica](../analitica/u05-lagrangiano-em.ipynb), $\mathbf A$ deja de ser opcional: el
 > lagrangiano de una carga es $L=\frac12mv^2-qV+q\mathbf v\cdot\mathbf A$, y de él sale la fuerza de Lorentz. La fuerza magnética no se puede escribir con $\mathbf B$
 > dentro de un lagrangiano, y el momento que se conserva es $m\mathbf v+q\mathbf A$.
 
-> 🔗 **Conexión con Cálculo Vectorial (Taylor).** El desarrollo de segundo orden de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb) en una variable es el de las bobinas de Helmholtz del ejercicio 7 de esta unidad.
+> **Conexión con Cálculo Vectorial (Taylor).** El desarrollo de segundo orden de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb) en una variable es el de las bobinas de Helmholtz del ejercicio 7 de esta unidad.
 
 ## Ejercicios
 
@@ -269,7 +269,7 @@ $\frac FL=\frac{2\times10^{-7}\cdot20\cdot30}{0.1}=1.2\times10^{-3}$ N/m; se rep
 
 </details>
 
-**3 ★ ⏭️** *(repite el Ejemplo 4).* Un solenoide de $30$ cm con $600$ vueltas lleva $1.5$ A. ¿Cuánto vale $B$ adentro?
+**3 ★ · opcional** *(repite el Ejemplo 4).* Un solenoide de $30$ cm con $600$ vueltas lleva $1.5$ A. ¿Cuánto vale $B$ adentro?
 
 <details>
 <summary>Solución completa</summary>
@@ -315,7 +315,7 @@ centro? (c) ¿Cuál es su momento magnético?
 
 </details>
 
-**7 ★★★ (tipo complemento: bobinas de Helmholtz).** Dos espiras coaxiales de radio $a$, con la misma corriente $I$ en el mismo
+**7 ★★★ (tipo parcial: bobinas de Helmholtz).** Dos espiras coaxiales de radio $a$, con la misma corriente $I$ en el mismo
 sentido, están en $z=\pm\frac b2$. (a) Usa el ejemplo 2 para escribir $B_z(z)$ en el eje. (b) Desarrolla $B_z(z)$ en serie de Taylor
 alrededor de $z=0$ hasta orden 2. ¿Por qué no hay términos de orden impar? (c) Halla la separación $b$ que anula el término
 cuadrático. (d) Mira la gráfica de abajo: ¿qué pasa en el centro con $b<a$ y con $b>a$?
@@ -351,7 +351,7 @@ orden 4 y el campo es uniforme a menos del 1 % en buena parte de la región cent
 centro es un mínimo local entre dos picos, uno en cada espira. Helmholtz es la frontera entre los dos casos. Es la misma
 cuenta del Taylor de segundo orden de [Integral U5B](../integral/u5b-potencias-taylor.ipynb) (en varias variables, la
 sección 2 de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb)), y estas bobinas son las que se usan
-para producir campos uniformes, por ejemplo en el experimento de $e/m$. Tu bobina del Lab 9 era una sola espira múltiple: su
+para producir campos uniformes, por ejemplo en el experimento de $e/m$. La bobina de la práctica 9 era una sola espira múltiple: su
 campo en el eje cae desde el centro como el caso $b\to0$.
 
 </details>
@@ -369,7 +369,7 @@ eje.set_title("Dos espiras coaxiales: campo en el eje para tres separaciones")
 eje.set_ylim(0, 1.3); eje.legend(fontsize=8); plt.show()
 ```
 
-**8 ★★★ ⏭️.** Para un solenoide de largo finito, integra los campos de las espiras en el eje para mostrar que
+**8 ★★★ · opcional.** Para un solenoide de largo finito, integra los campos de las espiras en el eje para mostrar que
 $B=\frac{\mu_0nI}{2}(\cos\alpha_1-\cos\alpha_2)$, con $\alpha_{1,2}$ los ángulos con que se ven los bordes. ¿Cuánto vale en el borde de
 un solenoide muy largo?
 
@@ -394,7 +394,7 @@ solenoide aplanado.
 
 </details>
 
-**10 ★★ (con tus números, Lab 9).** (a) Con $B=\frac{\mu_0NI}{2a}$ y $a=6$ cm, ¿qué pendiente $B/(NI)$ esperabas con
+**10 ★★ (datos de la práctica 9).** (a) Con $B=\frac{\mu_0NI}{2a}$ y $a=6$ cm, ¿qué pendiente $B/(NI)$ esperabas con
 $\mu_0=4\pi\times10^{-7}$ T·m/A? (b) A partir de la pendiente medida, $(12.6\pm0.2)\ \mu$T/(A·vuelta), recalcula $\mu_0$ y su
 incertidumbre (supón el radio exacto). (c) ¿Por qué una desviación que es igual en las tres series no puede ser ruido?
 
@@ -452,35 +452,35 @@ montaje: la posición del sensor (la gráfica de arriba), el radio efectivo o ma
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Biot-Savart</summary>
+<summary>Biot-Savart</summary>
 
 $d\mathbf B=\frac{\mu_0}{4\pi}\frac{I\,d\mathbf l\times\hat{\boldsymbol{\mathscr r}}}{\mathscr r^2}$; $\mu_0=4\pi\times10^{-7}$ T·m/A. Mano derecha: $\mathbf B$ rodea la corriente.
 
 </details>
 
 <details>
-<summary>🃏 Campos clave</summary>
+<summary>Campos clave</summary>
 
 Alambre $\frac{\mu_0I}{2\pi s}$. Espira (centro) $\frac{\mu_0I}{2a}$; eje $\frac{\mu_0Ia^2}{2(a^2+z^2)^{3/2}}$. Solenoide $\mu_0nI$. Toroide $\frac{\mu_0NI}{2\pi s}$.
 
 </details>
 
 <details>
-<summary>🃏 Ampère</summary>
+<summary>Ampère</summary>
 
 $\oint\mathbf B\cdot d\mathbf l=\mu_0I_{\text{enc}}$ (útil con simetría); $\nabla\times\mathbf B=\mu_0\mathbf J$.
 
 </details>
 
 <details>
-<summary>🃏 Fuerza entre alambres</summary>
+<summary>Fuerza entre alambres</summary>
 
 $\frac FL=\frac{\mu_0I_1I_2}{2\pi d}$; paralelas se atraen, antiparalelas se repelen.
 
 </details>
 
 <details>
-<summary>🃏 Sin monopolos</summary>
+<summary>Sin monopolos</summary>
 
 $\nabla\cdot\mathbf B=0$; $\oint\mathbf B\cdot d\mathbf a=0$; $\mathbf B=\nabla\times\mathbf A$. La espira es un dipolo magnético $\mu=IA$.
 
@@ -492,5 +492,5 @@ $\nabla\cdot\mathbf B=0$; $\oint\mathbf B\cdot d\mathbf a=0$; $\mathbf B=\nabla\
   de una espira, la **ley de Ampère** y la fuerza entre corrientes.
 - **Marsden-Tromba** y **Stewart** (*Cálculo de varias variables*): las secciones del **teorema de Stokes**, que traen
   la ley de Ampère entre sus aplicaciones.
-- Lecturas estándar que no tienes: Purcell, el capítulo de campo magnético (con la derivación relativista de la
+- Otras lecturas estándar: Purcell, el capítulo de campo magnético (con la derivación relativista de la
   fuerza entre corrientes); Griffiths, las secciones de Biot-Savart y de la divergencia y el rotacional de $\mathbf B$.

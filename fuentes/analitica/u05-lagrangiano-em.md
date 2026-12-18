@@ -6,7 +6,7 @@
 momento canónico $m\mathbf v+q\mathbf A$ del cinético $m\mathbf v$, usar una coordenada cíclica en un campo magnético y resolver golpes (fuerzas impulsivas) con el
 impulso generalizado.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 La fuerza magnética $q\mathbf v\times\mathbf B$ depende de la velocidad, así que no sale de ninguna energía potencial $V(\mathbf r)$. Parecería que el método de Lagrange no la
 puede tratar. Sí puede, con un **potencial generalizado** que depende de la velocidad: el lagrangiano de una carga es
@@ -21,7 +21,7 @@ $m\mathbf v+q\mathbf A$. Esa diferencia es la puerta a la mecánica cuántica de
 La segunda mitad de la unidad trata otro caso en el que las fuerzas no se conocen en detalle: un **golpe**. Lo único que importa es el impulso total, y
 Lagrange da directamente las velocidades justo después, sin calcular nada durante el golpe.
 
-## 1. Los potenciales $\phi$ y $\mathbf A$ · 🟢 NÚCLEO
+## 1. Los potenciales $\phi$ y $\mathbf A$ · Esencial
 
 Como $\nabla\cdot\mathbf B=0$, el campo magnético es un rotacional: $\mathbf B=\nabla\times\mathbf A$ (el **potencial vectorial** de la sección 5 de la
 [U08 de E&M](../em/u08-biot-savart-ampere.ipynb)). Si los campos cambian en el tiempo, la ley de Faraday, $\nabla\times\mathbf E=-\frac{\partial\mathbf B}{\partial t}$, dice que
@@ -37,7 +37,7 @@ En electrostática $\mathbf A$ no cambia y $\phi$ es el potencial $V$ de la [U03
 - Campo magnético uniforme $B\hat{\mathbf z}$: $\mathbf A=\frac B2(-y,\ x,\ 0)$ (el **gauge simétrico**) o $\mathbf A=(0,\ Bx,\ 0)$ (el **gauge de Landau**). Los dos dan el mismo $\mathbf B$ y difieren
   en un gradiente.
 
-## 2. Potenciales que dependen de la velocidad · 🟢 NÚCLEO
+## 2. Potenciales que dependen de la velocidad · Esencial
 
 Si existe una función $U(q,\dot q,t)$ tal que las fuerzas generalizadas son
 
@@ -53,7 +53,7 @@ $$
 U=q\phi-q\,\mathbf v\cdot\mathbf A .
 $$
 
-## 3. El lagrangiano de una carga da la fuerza de Lorentz · 🟢 NÚCLEO
+## 3. El lagrangiano de una carga da la fuerza de Lorentz · Esencial
 
 Con $L=\frac12m(\dot x^2+\dot y^2+\dot z^2)-q\phi+q(\dot xA_x+\dot yA_y+\dot zA_z)$, la componente $x$:
 
@@ -90,12 +90,12 @@ vxB = [V[1] * B[2] - V[2] * B[1], V[2] * B[0] - V[0] * B[2], V[0] * B[1] - V[1] 
 print("Euler-Lagrange − (m a − q(E + v×B)) =", [sp.simplify(euler_lagrange[i] - (m * Ac[i] - q * (E[i] + vxB[i]))) for i in range(3)])
 ```
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** La fuerza de Lorentz de la [U07 de E&M](../em/u07-campo-magnetico-lorentz.ipynb) y el potencial vectorial de la
-> [U08 de E&M](../em/u08-biot-savart-ampere.ipynb) se juntan aquí en una sola función. Allá $\mathbf A$ parecía un truco de cálculo (y era 🔵); aquí es inevitable: la fuerza
+> **Conexión con Electricidad y Magnetismo.** La fuerza de Lorentz de la [U07 de E&M](../em/u07-campo-magnetico-lorentz.ipynb) y el potencial vectorial de la
+> [U08 de E&M](../em/u08-biot-savart-ampere.ipynb) se juntan aquí en una sola función. Allá $\mathbf A$ parecía un truco de cálculo (y era tema para profundizar); aquí es inevitable: la fuerza
 > magnética no se puede escribir con $\mathbf B$ dentro de un lagrangiano, solo con $\mathbf A$. La carga atada a un resorte en un campo magnético de la sección 6 de la U07
 > es la simulación de abajo.
 
-## 4. Momento canónico y momento cinético · 🟢 NÚCLEO
+## 4. Momento canónico y momento cinético · Esencial
 
 El momento generalizado de $x$ es $p_x=m\dot x+qA_x$. En vectores,
 
@@ -117,7 +117,7 @@ centradas en el origen con $\dot\varphi=-\frac{qB}m=-\omega_c$: el movimiento de
 $q\left(\mathbf v\cdot\nabla\chi+\frac{\partial\chi}{\partial t}\right)=q\frac{d\chi}{dt}$, una **derivada total**, que no altera las ecuaciones de movimiento ([U06](u06-simetrias-noether.ipynb)). Pero $\mathbf p$ sí cambia, en $q\nabla\chi$: el
 momento canónico depende del gauge, y por eso qué coordenada es cíclica también. Con el gauge de Landau, $\mathbf A=(0,Bx,0)$, la cíclica es $y$ (ejercicio 3).
 
-## 5. Simulación: una carga atada a un resorte en un campo magnético · 🟢 NÚCLEO
+## 5. Simulación: una carga atada a un resorte en un campo magnético · Esencial
 
 Una carga $q>0$ de masa $m$ atada al origen por un resorte de frecuencia $\omega_0$, en el plano, con $\mathbf B=B\hat{\mathbf z}$ uniforme. En cilíndricas, el lagrangiano de la sección
 4 más $-\frac12m\omega_0^2r^2$: $\varphi$ sigue siendo cíclica. A la derecha, el momento canónico $p_\varphi$ (constante) y el angular $mr^2\dot\varphi$ (que cambia), en unidades
@@ -168,7 +168,7 @@ interact(dibujar_carga, wc=FloatSlider(min=0, max=4, step=0.05, value=1, descrip
    modos son los $\omega_\pm=-\frac{\omega_c}2\pm\sqrt{\omega_0^2+\frac{\omega_c^2}4}$ de la U07 de E&M (ejercicio 10): $\omega_+>0$ gira en sentido antihorario y $\omega_-<0$, en sentido horario.
 4. Con $\omega_c=4$ el campo domina: la carga describe círculos pequeños de ciclotrón mientras su centro gira despacio (el modo $\omega_+$, el de **magnetrón**).
 
-## 6. Fuerzas impulsivas · 🟢 NÚCLEO
+## 6. Fuerzas impulsivas · Esencial
 
 Un martillazo, un choque, una patada: fuerzas enormes que actúan un tiempo $\tau$ muy corto. Integrando las ecuaciones de Lagrange de $t$ a $t+\tau$,
 
@@ -210,7 +210,7 @@ $$
 
 La varilla de arriba **no se entera** del golpe: arranca quieta y solo se mueve después, cuando la tensión de abajo deja de ser vertical.
 
-## 7. El lagrangiano relativista · 🔵 PROFUNDIZACIÓN
+## 7. El lagrangiano relativista · Para profundizar
 
 A velocidades cercanas a la de la luz, el término cinético cambia y el de interacción no:
 
@@ -233,7 +233,7 @@ $L=\frac12m(\dot x^2+\dot y^2+\dot z^2)+qEx$: $m\ddot x=qE$, $m\ddot y=m\ddot z=
 
 </details>
 
-**2 ★ ⏭️** *(es el ejercicio L1 de la nivelación).* Comprueba que $\mathbf A=\frac B2(-y,x,0)$ y $\mathbf A'=(0,Bx,0)$ dan el mismo $\mathbf B$ y que difieren en $\nabla\left(\frac B2xy\right)$.
+**2 ★ · opcional** *(es el ejercicio L1 de la nivelación).* Comprueba que $\mathbf A=\frac B2(-y,x,0)$ y $\mathbf A'=(0,Bx,0)$ dan el mismo $\mathbf B$ y que difieren en $\nabla\left(\frac B2xy\right)$.
 
 <details>
 <summary>Solución completa</summary>
@@ -401,35 +401,35 @@ porque $\varphi$ es cíclica.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Lagrangiano de una carga</summary>
+<summary>Lagrangiano de una carga</summary>
 
 $L=\frac12mv^2-q\phi+q\mathbf v\cdot\mathbf A$, con $\mathbf B=\nabla\times\mathbf A$ y $\mathbf E=-\nabla\phi-\partial_t\mathbf A$. Da $m\ddot{\mathbf r}=q(\mathbf E+\mathbf v\times\mathbf B)$, usando $\frac{dA_x}{dt}=\partial_tA_x+\mathbf v\cdot\nabla A_x$.
 
 </details>
 
 <details>
-<summary>🃏 Potencial generalizado</summary>
+<summary>Potencial generalizado</summary>
 
 $Q_j=-\frac{\partial U}{\partial q_j}+\frac d{dt}\frac{\partial U}{\partial\dot q_j}$; entonces $L=T-U$. Lorentz: $U=q\phi-q\mathbf v\cdot\mathbf A$. La fricción no tiene $U$.
 
 </details>
 
 <details>
-<summary>🃏 Momento canónico</summary>
+<summary>Momento canónico</summary>
 
 $\mathbf p=m\mathbf v+q\mathbf A$. Campo uniforme, gauge simétrico: $p_\varphi=mr^2\dot\varphi+\frac12qBr^2$ se conserva. Gauge de Landau: $p_y=m\dot y+qBx=qX$ (centro de la órbita).
 
 </details>
 
 <details>
-<summary>🃏 Gauge</summary>
+<summary>Gauge</summary>
 
 $\mathbf A\to\mathbf A+\nabla\chi$, $\phi\to\phi-\partial_t\chi$: mismos campos, $L\to L+q\frac{d\chi}{dt}$, mismas ecuaciones, $\mathbf p\to\mathbf p+q\nabla\chi$.
 
 </details>
 
 <details>
-<summary>🃏 Impulsos</summary>
+<summary>Impulsos</summary>
 
 $\Delta p_j=\hat P_j=\sum\hat{\mathbf J}_i\cdot\frac{\partial\mathbf r_i}{\partial q_j}$, posiciones fijas; con $T=\frac12\dot q^TM\dot q$: $M\Delta\dot q=\hat P$. Varilla libre golpeada en un extremo: punto quieto a $\frac23\ell$ del golpe.
 
@@ -437,9 +437,9 @@ $\Delta p_j=\hat P_j=\sum\hat{\mathbf J}_i\cdot\frac{\partial\mathbf r_i}{\parti
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el primer capítulo, en la sección de **potenciales dependientes de la velocidad** (con el lagrangiano de una carga), y el
+- **Goldstein**: el primer capítulo, en la sección de **potenciales dependientes de la velocidad** (con el lagrangiano de una carga), y el
   capítulo de relatividad para el lagrangiano relativista.
 - **Kleppner-Kolenkow**: el capítulo de cuerpo rígido, en los problemas del **centro de percusión** (con Newton, para comparar con los ejemplos 1 y 2).
 - **Alonso-Finn**: el movimiento de cargas en campos magnéticos, para el ciclotrón y el magnetrón.
-- Lecturas estándar que no tienes: Hand y Finch, el capítulo de lagrangianos, que trata con cuidado el momento canónico de una carga; Marion y Thornton,
+- Otras lecturas estándar: Hand y Finch, el capítulo de lagrangianos, que trata con cuidado el momento canónico de una carga; Marion y Thornton,
   la sección de las ecuaciones de Lagrange con fuerzas impulsivas.

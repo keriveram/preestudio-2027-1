@@ -5,7 +5,7 @@
 **Al terminar podrás:** escribir las ecuaciones de Hamilton de un sistema y deducirlas desde Euler-Lagrange y desde el principio de Hamilton modificado, dibujar e interpretar el
 retrato de fase (oscilador, péndulo y su separatriz), usar el teorema de Liouville y, si te sobra tiempo, los corchetes de Poisson y la ecuación de Hamilton-Jacobi.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la [U09](u09-hamilton-legendre.ipynb) cambiamos de variables $(q,\dot q)\to(q,p)$ y construimos $H(q,p,t)$. Ahora se cosecha: las $n$ ecuaciones de segundo orden de Lagrange se vuelven
 $2n$ ecuaciones de **primer orden** con una simetría casi estética,
@@ -18,7 +18,7 @@ Todo el estado del sistema es un **punto** $(q_1,\dots,q_n,p_1,\dots,p_n)$ del *
 $H$. Esa imagen geométrica es la ganancia. No hace más fácil resolver el péndulo, pero deja *ver* todos los movimientos posibles a la vez (oscilar, dar vueltas, quedarse en equilibrio) y
 conecta con la mecánica estadística (teorema de Liouville) y con la cuántica (donde $q$ y $p$ pasan a ser operadores).
 
-## 1. Las ecuaciones de Hamilton · 🟢 NÚCLEO
+## 1. Las ecuaciones de Hamilton · Esencial
 
 **Deducción desde Lagrange.** Con $H=\sum_jp_j\dot q_j-L$, la diferencial total es
 
@@ -55,7 +55,7 @@ porque los dos primeros términos se cancelan: lo mismo de la [U06](u06-simetria
 En la tercera fila, de $\dot p_r=\frac{p_\varphi^2}{mr^3}$ y $p_r=m\dot r$ sale $m\ddot r=\frac{p_\varphi^2}{mr^3}=mr\dot\varphi^2$: la aceleración "centrífuga" de la
 [U03](u03-euler-lagrange.ipynb), y con el signo correcto. Una coordenada cíclica ($\varphi$) deja $\dot p_\varphi=0$ de inmediato.
 
-## 2. Espacio de fases y retratos de fase · 🟢 NÚCLEO
+## 2. Espacio de fases y retratos de fase · Esencial
 
 Con un grado de libertad, el espacio de fases es el plano $(q,p)$. Cuando $H$ **no depende de $t$**, se conserva y cada trayectoria vive en una curva de nivel $H(q,p)=E$. Por eso un retrato de fase
 es, básicamente, el mapa de curvas de nivel de $H$ con flechas. Reglas que se usan siempre:
@@ -74,7 +74,7 @@ $$
 
 El oscilador lineal da elipses concéntricas de área $A=\frac{2\pi E}{\omega}$ (ejercicio 1). En el péndulo las curvas se deforman: más estiradas y "cuadradas" al subir $E$.
 
-## 3. Simulación: el retrato de fase del péndulo · 🟢 NÚCLEO
+## 3. Simulación: el retrato de fase del péndulo · Esencial
 
 En unidades $m=\ell=g=1$: $H=\frac{p^2}{2}-\cos\theta$, $\dot\theta=p$, $\dot p=-\sin\theta$. Elige una condición inicial $(\theta_0,p_0)$: la figura dibuja las curvas de nivel de $H$, la
 separatriz (línea punteada $E=1$) y la trayectoria que se integra numéricamente con `solve_ivp`. A la derecha, el mismo movimiento en el tiempo.
@@ -131,10 +131,10 @@ interact(retrato_pendulo, theta0=FloatSlider(min=-3.1, max=3.1, step=0.05, value
 2. Con $\theta_0=0$, ¿qué $p_0$ separa oscilar de dar vueltas? $E=\frac{p_0^2}2-1=1$ da $p_0=2$. Pruébalo: en $p_0=2$ el péndulo llega arriba y se queda; en $2.05$ gira.
 3. Cerca de $(\pm\pi,0)$ las curvas tienen forma de hipérbola: es el punto de silla (equilibrio inestable). Cerca de $(0,0)$, de elipse (estable).
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** El oscilador amortiguado de la [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb) en el plano $(x,p)$ no es una curva cerrada sino una **espiral** que
+> **Conexión con Oscilaciones y Ondas.** El oscilador amortiguado de la [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb) en el plano $(x,p)$ no es una curva cerrada sino una **espiral** que
 > cae al origen: la pérdida de energía hace que el área encerrada se encoja (sección siguiente). El factor de calidad $Q$ cuenta cuántas vueltas da la espiral antes de apagarse.
 
-## 4. Teorema de Liouville: el fluido de fases es incompresible · 🟢 NÚCLEO
+## 4. Teorema de Liouville: el fluido de fases es incompresible · Esencial
 
 Imagina no un punto sino una nube de condiciones iniciales cercanas, cada una evolucionando con las ecuaciones de Hamilton. El campo de velocidades en el espacio de fases es
 $\mathbf v=(\dot q,\dot p)=\left(\frac{\partial H}{\partial p},-\frac{\partial H}{\partial q}\right)$, y su divergencia es
@@ -196,7 +196,7 @@ liouville(0.0)
 interact(liouville, gamma=FloatSlider(min=0, max=0.6, step=0.05, value=0.0, description="γ"));
 ```
 
-## 5. El principio de Hamilton modificado · 🟢 NÚCLEO
+## 5. El principio de Hamilton modificado · Esencial
 
 Las ecuaciones de Hamilton también salen de un principio variacional en el **espacio de fases**: variando **$q$ y $p$ por separado** (independientes, con $\delta q=0$ en los extremos pero $\delta p$ libre),
 
@@ -208,7 +208,7 @@ Esto es el principio de Hamilton de la [U09](u09-hamilton-legendre.ipynb) con $L
 (después de integrar por partes el término $p\,\delta\dot q$), y como $\delta p_j$ y $\delta q_j$ son arbitrarios, cada paréntesis se anula: las dos ecuaciones de Hamilton. La ventaja de esta forma: se puede
 variar $q$ y $p$ libremente, y esa libertad es el punto de partida de las transformaciones canónicas, que no entran en este curso (están en Goldstein).
 
-## 6. Corchetes de Poisson · 🔵 PROFUNDIZACIÓN
+## 6. Corchetes de Poisson · Para profundizar
 
 Para cualquier función $F(q,p,t)$, a lo largo del movimiento
 
@@ -225,7 +225,7 @@ $$
 y con las componentes del momento angular, $\{L_x,L_y\}=L_z$ (y permutaciones cíclicas). Para una fuerza central, $\{L_z,H\}=0$: se conserva (ejercicio 8). La mecánica cuántica
 reemplaza $\{\ ,\ \}\to\frac1{i\hbar}[\ ,\ ]$: la estructura es la misma, y por eso este formalismo es tan útil para aprender cuántica.
 
-## 7. Área, período y variable de acción · 🔵 PROFUNDIZACIÓN
+## 7. Área, período y variable de acción · Para profundizar
 
 Para un movimiento periódico de un grado de libertad, sea $A(E)=\oint p\,dq$ el área encerrada por la curva $H=E$ en el plano $(q,p)$. Entonces
 
@@ -236,7 +236,7 @@ $$
 (ejercicio 9). Es una forma de obtener el período sin resolver la ecuación del movimiento: basta calcular un área. Para el oscilador, $A=\frac{2\pi E}\omega$ y $T=\frac{2\pi}\omega$ sale directo. La cantidad
 $J=\frac{A}{2\pi}=\frac1{2\pi}\oint p\,dq$ es la **variable de acción**; la cuantización de Bohr-Sommerfeld pide $\oint p\,dq=nh$. Esta relación es la que conecta el área del retrato de fase con los niveles de energía.
 
-## 8. La ecuación de Hamilton-Jacobi · 🔵 PROFUNDIZACIÓN
+## 8. La ecuación de Hamilton-Jacobi · Para profundizar
 
 En el programa del curso esta sección es opcional. La idea: buscar una función $S(q,t)$, la acción como función de los extremos, tal que $p=\frac{\partial S}{\partial q}$. Sustituyendo en $H$ aparece
 
@@ -306,7 +306,7 @@ Derivando $m\dot x=p_x+\frac{qB}2y$: $m\ddot x=\dot p_x+\frac{qB}2\dot y=qB\dot 
 
 </details>
 
-**6 ★★ ⏭️** *(repite la idea de la sección 4)*. Para el oscilador, la solución es $x(t)=x_0\cos\omega t+\frac{p_0}{m\omega}\sin\omega t$, $p(t)=-m\omega x_0\sin\omega t+p_0\cos\omega t$. Calcula el jacobiano $\frac{\partial(x,p)}{\partial(x_0,p_0)}$. Para el amortiguado, $x(t)=e^{-\gamma t}\left[x_0\cos\omega_dt+\frac{p_0/m+\gamma x_0}{\omega_d}\sin\omega_dt\right]$ y $p=m\dot x$, ¿cuánto vale?
+**6 ★★ · opcional** *(repite la idea de la sección 4)*. Para el oscilador, la solución es $x(t)=x_0\cos\omega t+\frac{p_0}{m\omega}\sin\omega t$, $p(t)=-m\omega x_0\sin\omega t+p_0\cos\omega t$. Calcula el jacobiano $\frac{\partial(x,p)}{\partial(x_0,p_0)}$. Para el amortiguado, $x(t)=e^{-\gamma t}\left[x_0\cos\omega_dt+\frac{p_0/m+\gamma x_0}{\omega_d}\sin\omega_dt\right]$ y $p=m\dot x$, ¿cuánto vale?
 
 <details>
 <summary>Solución completa</summary>
@@ -421,43 +421,43 @@ y $\frac{\partial W}{\partial E}=\frac1\omega\arcsin\!\left(q\sqrt{\tfrac k{2E}}
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ecuaciones de Hamilton</summary>
+<summary>Ecuaciones de Hamilton</summary>
 
 $\dot q_j=\partial H/\partial p_j$, $\dot p_j=-\partial H/\partial q_j$, $dH/dt=\partial H/\partial t$. $2n$ ecuaciones de primer orden, equivalentes a las $n$ de Lagrange. Receta: $p=\partial L/\partial\dot q$ → despejar $\dot q$ → $H=\sum p\dot q-L$ en $(q,p)$ → derivar.
 
 </details>
 
 <details>
-<summary>🃏 Retrato de fase</summary>
+<summary>Retrato de fase</summary>
 
 Con $H$ sin $t$, las trayectorias son las curvas de nivel $H=E$, y no se cruzan. Mínimo de $H$: equilibrio estable; punto de silla: inestable. Péndulo: libración dentro de la separatriz $p=\pm2m\ell\sqrt{g\ell}\cos\frac\theta2$ ($E=mg\ell$), rotación fuera.
 
 </details>
 
 <details>
-<summary>🃏 Liouville</summary>
+<summary>Liouville</summary>
 
 $\nabla\cdot(\dot q,\dot p)=0$: el área (volumen) de fases se conserva. Con disipación $\ddot x+2\gamma\dot x+\dots=0$ el área decae como $e^{-2\gamma t}$.
 
 </details>
 
 <details>
-<summary>🃏 Principio de Hamilton modificado</summary>
+<summary>Principio de Hamilton modificado</summary>
 
-$\delta\int(\sum p\dot q-H)\,dt=0$ con $q$ y $p$ independientes da las dos ecuaciones de Hamilton. 🔵 Corchetes: $\dot F=\{F,H\}+\partial_tF$; $\{q_i,p_j\}=\delta_{ij}$.
+$\delta\int(\sum p\dot q-H)\,dt=0$ con $q$ y $p$ independientes da las dos ecuaciones de Hamilton. *Para profundizar:* Corchetes: $\dot F=\{F,H\}+\partial_tF$; $\{q_i,p_j\}=\delta_{ij}$.
 
 </details>
 
 <details>
-<summary>🃏 Período desde el área · Hamilton-Jacobi</summary>
+<summary>Período desde el área · Hamilton-Jacobi</summary>
 
-🔵 $T=dA/dE$ con $A=\oint p\,dq$ (oscilador: $A=2\pi E/\omega$). Hamilton-Jacobi: $\partial_tS+H(q,\partial_qS,t)=0$; $S=W(q,E)-Et$, y $\partial S/\partial E=\beta$ da $q(t)$.
+*Para profundizar:* $T=dA/dE$ con $A=\oint p\,dq$ (oscilador: $A=2\pi E/\omega$). Hamilton-Jacobi: $\partial_tS+H(q,\partial_qS,t)=0$; $S=W(q,E)-Et$, y $\partial S/\partial E=\beta$ da $q(t)$.
 
 </details>
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el capítulo de las ecuaciones canónicas, en las secciones de las **ecuaciones de Hamilton**, el **principio variacional de Hamilton modificado** y los **corchetes de Poisson**; el capítulo de Hamilton-Jacobi
+- **Goldstein**: el capítulo de las ecuaciones canónicas, en las secciones de las **ecuaciones de Hamilton**, el **principio variacional de Hamilton modificado** y los **corchetes de Poisson**; el capítulo de Hamilton-Jacobi
   para la sección 8.
 - **Marion y Hand-Finch**: el capítulo del formalismo hamiltoniano, en la sección del **espacio de fases y el teorema de Liouville**.
 - **Kleppner-Kolenkow**: la discusión de energía potencial en una dimensión, en la sección de los **diagramas de energía** (los retratos de fase son su generalización a $(q,p)$).

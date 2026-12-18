@@ -11,7 +11,7 @@ la normal para aproximar una binomial o una Poisson.
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 La U06A hizo con las variables discretas lo que esta unidad hace con las continuas: unas pocas densidades aparecen una y otra vez, y cada una responde a
 una situación reconocible.
@@ -46,7 +46,7 @@ plt.tight_layout(); plt.show()
 La línea punteada marca la media. En la exponencial la media ($1$) queda a la derecha del pico, porque la cola larga la arrastra; en la uniforme y la
 normal coincide con el centro.
 
-## 1. Uniforme · 🟢 NÚCLEO
+## 1. Uniforme · Esencial
 
 $X\sim U(a,b)$ si su densidad es constante en el intervalo:
 
@@ -63,7 +63,7 @@ $$\sigma=\frac{\Delta}{\sqrt{12}}=0.29\,\Delta,$$
 con $\Delta=0.01$ la resolución. Por eso muchas guías de laboratorio toman $\frac{\Delta}{\sqrt{12}}$ (o $\frac\Delta{2\sqrt3}$, que es lo mismo) como la
 incertidumbre por resolución, y no $\frac\Delta2$: la mitad de la resolución es el error **máximo**, no el típico.
 
-## 2. Exponencial: el tiempo de espera · 🟢 NÚCLEO
+## 2. Exponencial: el tiempo de espera · Esencial
 
 $T\sim\mathrm{Exp}(\lambda)$, con $\lambda>0$, si
 
@@ -72,7 +72,7 @@ $$f(t)=\lambda e^{-\lambda t}\ \ (t\ge0),\qquad F(t)=1-e^{-\lambda t},\qquad P(T
 En física es más común escribirla con la **vida media** $\tau=\frac1\lambda$: $f(t)=\frac1\tau e^{-t/\tau}$ y $P(T>t)=e^{-t/\tau}$. La mediana, el tiempo que
 la mitad de los núcleos tarda en decaer, es el **semiperíodo** $t_{1/2}=\tau\ln2=0.693\,\tau$, menor que la media.
 
-> 🔗 **Conexión con Cálculo Integral.** Que $\int_0^\infty\lambda e^{-\lambda t}dt=1$ es el ejemplo 6 de la
+> **Conexión con Cálculo Integral.** Que $\int_0^\infty\lambda e^{-\lambda t}dt=1$ es el ejemplo 6 de la
 > [U2C de Integral](../integral/u2c-fracciones-impropias.ipynb), una integral impropia. La media $\int_0^\infty t\,\frac1\tau e^{-t/\tau}dt=\tau$ es el
 > ejercicio 10 de la [U2A](../integral/u2a-sustitucion-partes.ipynb), por partes con $u=t$ y $dv=\frac1\tau e^{-t/\tau}dt$. Y $E[T^2]=2\tau^2$ sale de
 > integrar por partes dos veces, de donde $\mathrm{Var}(T)=2\tau^2-\tau^2=\tau^2$.
@@ -111,7 +111,7 @@ Por eso la exponencial **no** sirve para la vida de cosas que se desgastan, como
 **Ejemplo.** El muón en reposo tiene $\tau=2.2\ \mu$s. La fracción que sobrevive más de $5\ \mu$s es $e^{-5/2.2}=0.103$, y la mitad decae antes de
 $t_{1/2}=2.2\ln2=1.52\ \mu$s.
 
-## 3. Normal · 🟢 NÚCLEO
+## 3. Normal · Esencial
 
 $X\sim N(\mu,\sigma^2)$ si
 
@@ -128,17 +128,17 @@ Un dato a más de $3\sigma$ de la media sale en $3$ de cada $1000$ mediciones; s
 temperatura, el pulso de quien mide). El teorema central del límite de la [U07](u07-muestreo-tcl.ipynb) dice que una suma así es casi normal, sea cual sea
 la distribución de cada efecto.
 
-> 🔗 **Conexión con Cálculo Integral y Vectorial.** $\int_{-\infty}^\infty e^{-x^2}dx$ no tiene primitiva elemental; el ejemplo 8 de la
+> **Conexión con Cálculo Integral y Vectorial.** $\int_{-\infty}^\infty e^{-x^2}dx$ no tiene primitiva elemental; el ejemplo 8 de la
 > [U2C de Integral](../integral/u2c-fracciones-impropias.ipynb) muestra que converge, y el ejemplo 5 de la
 > [U04 de Vectorial](../vectorial/u04-integrales-dobles.ipynb) la calcula elevándola al cuadrado y pasando a polares: vale $\sqrt\pi$. Con el cambio
 > de variable $u=\frac{x-\mu}{\sigma\sqrt2}$, $\int e^{-(x-\mu)^2/2\sigma^2}dx=\sigma\sqrt2\cdot\sqrt\pi$, y de ahí el factor $\frac{1}{\sigma\sqrt{2\pi}}$ que
 > hace que el área total sea $1$ (ejercicio 10).
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** La misma campana, sin normalizar, es el pulso gaussiano de la
+> **Conexión con Oscilaciones y Ondas.** La misma campana, sin normalizar, es el pulso gaussiano de la
 > [U08B de Oscilaciones](../oscilaciones/u08b-paquetes-incertidumbre.ipynb). Su transformada de Fourier es otra gaussiana de ancho $\frac1{\sigma_t}$, y el
 > producto $\sigma_t\sigma_\omega=1$ es la relación de incertidumbre de esa unidad. Allí $\sigma_t$ es la duración del pulso; aquí, la desviación estándar.
 
-## 4. Estandarización y la tabla de la normal · 🟢 NÚCLEO
+## 4. Estandarización y la tabla de la normal · Esencial
 
 Si $X\sim N(\mu,\sigma^2)$, entonces
 
@@ -162,7 +162,7 @@ Tres valores de $z$ se usan tanto que vale la pena saberlos de memoria: $z_{0.95
 $95\,\%$ central de una normal está en $\mu\pm1.96\sigma$, y es el número detrás de los intervalos de la U08.
 
 <details>
-<summary>📋 Tabla de la normal estándar, Φ(z) = P(Z ≤ z)</summary>
+<summary>Tabla de la normal estándar, Φ(z) = P(Z ≤ z)</summary>
 
 La fila da $z$ hasta el primer decimal y la columna el segundo. Por ejemplo, $\Phi(1.96)$ está en la fila $1.9$, columna $.06$: $0.9750$. Para $z$ negativo,
 $\Phi(-z)=1-\Phi(z)$.
@@ -243,7 +243,7 @@ interact(dibujar_normal,
          b=FloatSlider(min=-30, max=140, step=0.1, value=103, description="b"));
 ```
 
-## 5. La normal como aproximación · 🔵 PROFUNDIZACIÓN
+## 5. La normal como aproximación · Para profundizar
 
 Una binomial con $n$ grande, o una Poisson con $\lambda$ grande, tiene forma de campana. Si $np(1-p)\gtrsim10$, se puede aproximar
 $\mathrm{Bin}(n,p)\approx N\big(np,\ np(1-p)\big)$, y si $\lambda\gtrsim20$, $\mathrm{Poisson}(\lambda)\approx N(\lambda,\lambda)$.
@@ -257,7 +257,7 @@ $$P(X\le k)\approx\Phi\!\left(\frac{k+0.5-\mu}{\sigma}\right).$$
 sin ella, $\Phi(-1)=0.1587$, un $14\,\%$ menos. Con un computador ya no hace falta aproximar, pero esta idea es la puerta a la U07: **la suma de muchas
 variables independientes es casi normal**. Una binomial es la suma de $n$ Bernoulli.
 
-## 6. Dos variables continuas a la vez · 🔵 PROFUNDIZACIÓN
+## 6. Dos variables continuas a la vez · Para profundizar
 
 Con dos variables continuas $(X,Y)$ se usa una **densidad conjunta** $f(x,y)\ge0$ con $\iint f\,dA=1$ sobre todo el plano, y la probabilidad de una región
 es un volumen:
@@ -266,7 +266,7 @@ $$P\big((X,Y)\in D\big)=\iint_Df(x,y)\,dA.$$
 
 Si $X$ y $Y$ son independientes, la conjunta es el producto de las densidades: $f(x,y)=f_X(x)\,f_Y(y)$.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Esta es la "densidad de probabilidad conjunta" de la [U04 de Vectorial](../vectorial/u04-integrales-dobles.ipynb):
+> **Conexión con Cálculo Vectorial.** Esta es la "densidad de probabilidad conjunta" de la [U04 de Vectorial](../vectorial/u04-integrales-dobles.ipynb):
 > todo lo que aprendiste allí sobre rebanar regiones y cambiar a polares sirve para calcular probabilidades. El ejercicio 10 de esa unidad,
 > $P(X<Y)$ para dos tiempos de falla exponenciales, da $\frac13$.
 
@@ -315,7 +315,7 @@ la media sea $1000$.
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 2).* Para el muón, $\tau=2.2\ \mu$s. ¿Qué fracción decae entre $1$ y $3\ \mu$s?
+**3 ★ · opcional** *(repite el ejercicio 2).* Para el muón, $\tau=2.2\ \mu$s. ¿Qué fracción decae entre $1$ y $3\ \mu$s?
 
 <details>
 <summary>Solución completa</summary>
@@ -526,14 +526,14 @@ $2\sigma$" deja fuera el $13.5\,\%$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Uniforme</summary>
+<summary>Uniforme</summary>
 
 $f=\frac1{b-a}$ en $[a,b]$; media $\frac{a+b}2$, varianza $\frac{(b-a)^2}{12}$. El error de redondeo con resolución $\Delta$ tiene $\sigma=\frac\Delta{\sqrt{12}}$.
 
 </details>
 
 <details>
-<summary>🃏 Exponencial</summary>
+<summary>Exponencial</summary>
 
 $f=\lambda e^{-\lambda t}$, $P(T>t)=e^{-\lambda t}$; media $\frac1\lambda=\tau$, varianza $\tau^2$, mediana $\tau\ln2$. Tiempo entre eventos de una Poisson con tasa
 $\lambda$. Sin memoria.
@@ -541,7 +541,7 @@ $\lambda$. Sin memoria.
 </details>
 
 <details>
-<summary>🃏 Normal</summary>
+<summary>Normal</summary>
 
 $f=\frac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/2\sigma^2}$, simétrica, inflexiones en $\mu\pm\sigma$. Regla 68-95-99.7. Aparece cuando muchos efectos pequeños e
 independientes se suman.
@@ -549,14 +549,14 @@ independientes se suman.
 </details>
 
 <details>
-<summary>🃏 Estandarizar</summary>
+<summary>Estandarizar</summary>
 
 $Z=\frac{X-\mu}\sigma\sim N(0,1)$; $P(a<X<b)=\Phi(z_b)-\Phi(z_a)$; $\Phi(-z)=1-\Phi(z)$. Percentil: $x=\mu+z\sigma$. De memoria: $1.645$, $1.960$, $2.576$.
 
 </details>
 
 <details>
-<summary>🃏 Aproximación normal</summary>
+<summary>Aproximación normal</summary>
 
 $\mathrm{Bin}(n,p)\approx N(np,\ np(1-p))$ si $np(1-p)\gtrsim10$; $\mathrm{Poisson}(\lambda)\approx N(\lambda,\lambda)$ si $\lambda\gtrsim20$. Corrección por continuidad:
 mover el límite medio punto.

@@ -11,7 +11,7 @@ por qué la incertidumbre de un conteo de $N$ eventos es $\sqrt N$.
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U05, cada problema traía su propia $p(x)$. En la práctica, unas pocas situaciones se repiten todo el tiempo: **contar éxitos en intentos
 independientes**, **sacar de una caja sin devolver**, **contar eventos que llegan al azar en el tiempo**. Cada una tiene su modelo, con su fórmula, su
@@ -26,7 +26,7 @@ fórmula o llamar a `scipy.stats`.
 | eventos al azar con tasa constante, en un intervalo | Poisson | $\lambda$ | $\lambda$ | $\lambda$ |
 | intentos hasta el primer éxito | geométrica | $p$ | $\frac1p$ | $\frac{1-p}{p^2}$ |
 
-## 1. Bernoulli · 🟢 NÚCLEO
+## 1. Bernoulli · Esencial
 
 El experimento más simple: un intento con dos resultados, **éxito** ($X=1$) con probabilidad $p$ y **fracaso** ($X=0$) con probabilidad $1-p$. Una moneda,
 una resistencia defectuosa o no, un fotón detectado o no. Con la U05:
@@ -36,7 +36,7 @@ $$E[X]=0\cdot(1-p)+1\cdot p=p,\qquad E[X^2]=p,\qquad\mathrm{Var}(X)=p-p^2=p(1-p)
 La varianza es máxima con $p=\frac12$ (la incertidumbre más grande) y vale $0$ con $p=0$ o $p=1$ (no hay azar). "Éxito" es solo un nombre: puede ser
 "la pieza sale defectuosa".
 
-## 2. Binomial · 🟢 NÚCLEO
+## 2. Binomial · Esencial
 
 Se repite un intento de Bernoulli $n$ veces y $X$ cuenta los éxitos. Es binomial, $X\sim\mathrm{Bin}(n,p)$, si se cumplen cuatro condiciones:
 
@@ -61,7 +61,7 @@ independientes, las varianzas se suman: $\mathrm{Var}(X)=np(1-p)$.
 
 En Python: `stats.binom(20, 0.05).pmf(0)`, `.cdf(1)`, `.mean()`, `.std()`. Para "al menos", `.sf(k)` da $P(X>k)$.
 
-## 3. Hipergeométrica · 🟢 NÚCLEO
+## 3. Hipergeométrica · Esencial
 
 Una caja tiene $N$ objetos, $K$ de ellos "éxitos". Se sacan $n$ **sin devolver** y $X$ cuenta los éxitos. Ahora los intentos **no** son independientes:
 después de sacar un defectuoso quedan menos. Contando como en la U04:
@@ -77,7 +77,7 @@ más de la caja con cada pieza, y la dispersión baja. Si se saca toda la caja (
 hipergeométrica es casi una binomial. Por eso una encuesta a $1000$ personas de una ciudad se trata como binomial aunque nadie sea encuestado dos veces.
 En Python, `stats.hypergeom(N, K, n)` (en ese orden: total, éxitos, sacados).
 
-## 4. Poisson: conteos al azar · 🟢 NÚCLEO
+## 4. Poisson: conteos al azar · Esencial
 
 Un contador Geiger cuenta desintegraciones; un detector cuenta fotones; una central cuenta llamadas. Los eventos llegan **al azar**, de forma
 **independiente** y con una **tasa constante** $r$ (eventos por segundo). El número de eventos en un intervalo de duración $t$ es de Poisson con
@@ -150,7 +150,7 @@ interact(comparar,
 
 La varianza de la binomial, $np(1-p)$, siempre es un poco menor que la de la Poisson, $np$; con $p$ pequeña el factor $1-p$ casi vale $1$, y por eso coinciden.
 
-## 5. Geométrica: esperar el primer éxito · 🔵 PROFUNDIZACIÓN
+## 5. Geométrica: esperar el primer éxito · Para profundizar
 
 Se repiten intentos de Bernoulli independientes **hasta** el primer éxito, y $X$ es el número de intentos. Para que el primer éxito salga en el intento $k$
 hacen falta $k-1$ fracasos y luego un éxito:
@@ -161,7 +161,7 @@ Las probabilidades forman una serie geométrica, y la media sale de derivarla:
 $\sum_{k\ge1}k\,x^{k-1}=\frac{1}{(1-x)^2}$ con $x=1-p$ da $E[X]=p\cdot\frac1{p^2}=\frac1p$. Si un dado saca seis con probabilidad $\frac16$, en promedio hay que
 lanzarlo $6$ veces.
 
-> 🔗 **Conexión con Cálculo Integral.** Esta es la variable "con infinitos valores" de la [U5A de Integral](../integral/u5a-sucesiones-series.ipynb):
+> **Conexión con Cálculo Integral.** Esta es la variable "con infinitos valores" de la [U5A de Integral](../integral/u5a-sucesiones-series.ipynb):
 > que sus probabilidades sumen $1$ es la suma de una serie geométrica, y la media $\frac1p$ sale de derivar esa serie término a término, lo que es
 > válido dentro del radio de convergencia ($|1-p|<1$). La Poisson usa otra serie de esa unidad, la de Taylor de $e^\lambda$.
 
@@ -169,7 +169,7 @@ lanzarlo $6$ veces.
 diez sellos seguidos, y "ya le toca cara" es la **falacia del jugador**. La versión continua de esta propiedad es la de la exponencial en la
 [U06B](u06b-modelos-continuos.ipynb).
 
-> 🔗 **Conexión con Mecánica Analítica I.** Contar partículas dispersadas en un detector es un proceso de Poisson, con fluctuación $\sqrt N$ ([U13 de Analítica](../analitica/u13-dispersion.ipynb)).
+> **Conexión con Mecánica Analítica I.** Contar partículas dispersadas en un detector es un proceso de Poisson, con fluctuación $\sqrt N$ ([U13 de Analítica](../analitica/u13-dispersion.ipynb)).
 
 ## Ejercicios
 
@@ -214,7 +214,7 @@ que haya $3$ o más? (c) ¿Cuál es el número esperado de cuentas en $5$ s, y s
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 1).* El $30\,\%$ de los estudiantes de un curso trabaja. Escoges $12$ al azar de un curso muy grande. ¿Probabilidad de que
+**3 ★ · opcional** *(repite el ejercicio 1).* El $30\,\%$ de los estudiantes de un curso trabaja. Escoges $12$ al azar de un curso muy grande. ¿Probabilidad de que
 exactamente $4$ trabajen? ¿De que trabajen a lo sumo $2$?
 
 <details>
@@ -438,7 +438,7 @@ $\sum_k k\,P(X=k)$ y deduce $E[X]=\lambda$. (c) Calcula $E[X(X-1)]$ y de ahí $\
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Bernoulli y binomial</summary>
+<summary>Bernoulli y binomial</summary>
 
 Bernoulli: $1$ con $p$, $0$ con $1-p$; media $p$, varianza $p(1-p)$. Binomial: éxitos en $n$ intentos independientes con $p$ fijo;
 $P(X=k)=\binom nkp^k(1-p)^{n-k}$; media $np$, varianza $np(1-p)$.
@@ -446,7 +446,7 @@ $P(X=k)=\binom nkp^k(1-p)^{n-k}$; media $np$, varianza $np(1-p)$.
 </details>
 
 <details>
-<summary>🃏 Hipergeométrica</summary>
+<summary>Hipergeométrica</summary>
 
 $n$ de $N$ sin devolver, $K$ éxitos en la caja: $P(X=k)=\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}$. Media $n\frac KN$; varianza la binomial por $\frac{N-n}{N-1}$. Si
 $n<5\,\%$ de $N$, casi binomial.
@@ -454,7 +454,7 @@ $n<5\,\%$ de $N$, casi binomial.
 </details>
 
 <details>
-<summary>🃏 Poisson</summary>
+<summary>Poisson</summary>
 
 Eventos al azar, independientes, tasa constante $r$; en un tiempo $t$, $\lambda=rt$. $P(X=k)=\frac{e^{-\lambda}\lambda^k}{k!}$; media $=$ varianza $=\lambda$. Límite de la
 binomial con $n$ grande, $p$ pequeña.
@@ -462,14 +462,14 @@ binomial con $n$ grande, $p$ pequeña.
 </details>
 
 <details>
-<summary>🃏 Conteos</summary>
+<summary>Conteos</summary>
 
 $N$ cuentas: $N\pm\sqrt N$, incertidumbre relativa $\frac1{\sqrt N}$. Para mejorar el doble, contar cuatro veces más. Restar fondo: las varianzas se suman.
 
 </details>
 
 <details>
-<summary>🃏 Geométrica</summary>
+<summary>Geométrica</summary>
 
 Intentos hasta el primer éxito: $P(X=k)=(1-p)^{k-1}p$, media $\frac1p$, varianza $\frac{1-p}{p^2}$. Sin memoria: lo que falta no depende de lo que ya pasó.
 
@@ -480,6 +480,6 @@ Intentos hasta el primer éxito: $P(X=k)=(1-p)^{k-1}p$, media $\frac1p$, varianz
 - **Ross**, *A First Course in Probability*: el capítulo de variables aleatorias discretas trata la Bernoulli, la binomial, la Poisson (con la aproximación
   a la binomial y muchos ejemplos de conteos), la geométrica, la binomial negativa y la hipergeométrica. Es la mejor referencia para esta unidad.
 - **DeGroot**, *Probability and Statistics*: el capítulo de distribuciones especiales, con las mismas distribuciones y sus funciones generadoras de
-  momentos. Tienes su manual de soluciones.
+  momentos. Tiene manual de soluciones.
 - La documentación de SciPy, `scipy.stats.binom`, `scipy.stats.hypergeom`, `scipy.stats.poisson` y `scipy.stats.geom` (cada una con `.pmf`, `.cdf`, `.sf`,
   `.mean` y `.var`).

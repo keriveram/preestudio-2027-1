@@ -4,7 +4,7 @@
 nada suene a chino. Aquí están los prerrequisitos (con repasos cortos o enlaces al Módulo 0), el vocabulario y la notación de
 las primeras clases, y un quiz de salida para saber si ya puedes empezar.
 
-## 1. Qué vas a ver y por qué · 🟢 NÚCLEO
+## 1. Qué vas a ver y por qué · Esencial
 
 Cálculo Diferencial respondía *¿qué tan rápido cambia algo?* Cálculo Integral responde la pregunta inversa: *si sé qué tan rápido
 cambia, ¿cuánto se acumuló?* Si conoces la velocidad de un carro en cada instante, la integral te da la distancia recorrida; si
@@ -17,7 +17,7 @@ segunda permite calcularla. Por eso la mitad del curso es aprender a reconocer d
 para eso hay que tener **muy frescas las derivadas**. Un físico usa integrales en todo: trabajo, energía, centros de masa, flujo,
 carga, probabilidad.
 
-## 2. Lo que necesitas saber · 🟢 NÚCLEO
+## 2. Lo que necesitas saber · Esencial
 
 <a id="nivel-derivadas"></a>
 
@@ -191,7 +191,7 @@ interact(dibujar_acumulada, funcion=Dropdown(options=list(FUNC_ACUM)),
          x=FloatSlider(min=0.1, max=4.9, step=0.1, value=2.0, description="x"));
 ```
 
-## 3. Glosario de las primeras semanas · 🟢 NÚCLEO
+## 3. Glosario de las primeras semanas · Esencial
 
 | Término | Qué significa | Ejemplo |
 |---|---|---|
@@ -213,7 +213,7 @@ interact(dibujar_acumulada, funcion=Dropdown(options=list(FUNC_ACUM)),
 | **cambio de variable** | sustitución $u=g(x)$ | $\int2xe^{x^2}dx=e^{x^2}+C$ |
 | **integral impropia** | límite infinito o integrando que explota | $\int_1^\infty\frac{dx}{x^2}=1$ |
 
-## 4. Notación que vas a ver · 🟢 NÚCLEO
+## 4. Notación que vas a ver · Esencial
 
 | Símbolo | Se lee | Significa |
 |---|---|---|
@@ -230,7 +230,7 @@ interact(dibujar_acumulada, funcion=Dropdown(options=list(FUNC_ACUM)),
 **Convenciones que confunden:** $\sin^2x=(\sin x)^2$, pero $\sin^{-1}x=\arcsin x$, no $\frac1{\sin x}$. La variable de integración es muda:
 $\int_0^1t^2dt=\int_0^1x^2dx$. En $\int_0^xf(t)\,dt$ se usa $t$ adentro porque $x$ ya es el límite.
 
-## 5. Cómo se ven las dos primeras semanas · 🟢 NÚCLEO
+## 5. Cómo se ven las dos primeras semanas · Esencial
 
 **Temas:** primitivas y la tabla de integrales básicas; problemas de valor inicial (de la aceleración a la posición); notación
 sigma; área bajo una curva con rectángulos; sumas de Riemann y su límite; definición de integral definida y sus propiedades.

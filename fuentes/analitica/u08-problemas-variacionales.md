@@ -5,7 +5,7 @@
 **Al terminar podrás:** plantear y resolver la braquistócrona, la catenaria, la superficie mínima de revolución, el problema de Dido y las geodésicas
 del plano, el cilindro y la esfera; y comparar numéricamente tiempos de descenso por distintas curvas.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En 1696 Johann Bernoulli retó a los matemáticos de Europa: ¿por qué curva debe bajar una bolita, sin fricción, para ir de un punto a otro más bajo **en el
 menor tiempo**? La recta es el camino más corto, pero no el más rápido: conviene caer casi en vertical al principio, ganar rapidez pronto y usarla en el resto
@@ -15,16 +15,16 @@ una rueda. De ese reto nació el cálculo variacional.
 Todos los problemas de esta unidad siguen el mismo guion de la [U07](u07-calculo-variacional.ipynb): escribir el funcional, notar que $f$ no depende de $x$ (o de $y$) para usar
 una primera integral, e integrar una vez más. Lo que cambia es la física de cada uno.
 
-## 1. La distancia más corta y el funcional de longitud · 🟢 NÚCLEO
+## 1. La distancia más corta y el funcional de longitud · Esencial
 
 La longitud de una curva $y(x)$ es $\int\sqrt{1+y'^2}\,dx$. Como $f$ no depende de $y$, Euler da $\frac{y'}{\sqrt{1+y'^2}}=C$, así que $y'$ es constante: **una recta**. (En paramétricas, el
 ejercicio 8 de la U07 dio lo mismo.) Sobre una superficie, la curva más corta entre dos puntos se llama **geodésica** (sección 7).
 
-> 🔗 **Conexión con Cálculo Integral.** La integral $\int\sqrt{1+f'(x)^2}\,dx$ de la [U3B](../integral/u3b-arco-masa-trabajo-edo.ipynb) calculaba la longitud de **una** curva dada. Aquí la misma
+> **Conexión con Cálculo Integral.** La integral $\int\sqrt{1+f'(x)^2}\,dx$ de la [U3B](../integral/u3b-arco-masa-trabajo-edo.ipynb) calculaba la longitud de **una** curva dada. Aquí la misma
 > integral es un funcional y se busca la curva que la hace mínima. Lo mismo con el área de una superficie de revolución, $2\pi\int y\sqrt{1+y'^2}\,dx$, que en la sección 5 se
 > minimiza, y con la catenaria $y=a\cosh\frac xa$, cuya longitud se calculó allá y cuya forma se deduce aquí (sección 4).
 
-## 2. La braquistócrona · 🟢 NÚCLEO
+## 2. La braquistócrona · Esencial
 
 Pon el origen en el punto de salida con $y$ **hacia abajo**. Partiendo del reposo, la energía da $v=\sqrt{2gy}$, y el tiempo es
 
@@ -56,10 +56,10 @@ $$
 Hasta el punto más bajo ($t=\pi$), $T=\pi\sqrt{a/g}$. Si $B$ está muy lejos en horizontal ($\frac{x_B}{y_B}>\frac\pi2$), $t_B>\pi$ y la curva más rápida **baja por debajo de $B$** y luego sube:
 vale la pena perder altura para ganar rapidez.
 
-> 🔗 **Conexión con Cálculo Integral.** Es la cicloide de la [U4B](../integral/u4b-parametricas.ipynb), con el eje $y$ hacia abajo. Allá se calcularon su área y la longitud de un arco
+> **Conexión con Cálculo Integral.** Es la cicloide de la [U4B](../integral/u4b-parametricas.ipynb), con el eje $y$ hacia abajo. Allá se calcularon su área y la longitud de un arco
 > ($8a$); aquí aparece como la solución de un problema de optimización, y su forma paramétrica es la que permite integrar la ecuación de Beltrami.
 
-## 3. Simulación: la carrera de bolitas · 🟢 NÚCLEO
+## 3. Simulación: la carrera de bolitas · Esencial
 
 Tres bolitas salen del reposo en $A=(0,0)$ y llegan a $B=(X,\,1\text{ m})$ (más abajo, $y$ hacia abajo) por una **recta**, una **parábola** que sale en vertical ($x=X\,y^2$) y la
 **cicloide**. Los tiempos se calculan numéricamente con $T=\int ds/\sqrt{2gy}$ sobre cada curva; el de la cicloide se compara con la fórmula $\sqrt{a/g}\,t_B$. Mueve el
@@ -126,7 +126,7 @@ interact(dibujar_carrera, X=FloatSlider(min=0.5, max=4, step=0.1, value=2, descr
 3. Con $X=0.5$ m las tres curvas casi coinciden y los tiempos se parecen: si $B$ está casi debajo de $A$, todas se acercan a la caída libre.
 4. Con $X=\frac\pi2\approx1.6$ m, $B$ es justo el punto más bajo de la cicloide ($t_B=\pi$).
 
-## 4. La catenaria · 🟢 NÚCLEO
+## 4. La catenaria · Esencial
 
 Una cadena de longitud $\ell$ y densidad $\rho$ cuelga entre dos puntos. Su forma hace **mínima la energía potencial** $\rho g\int y\,ds$ ($y$ hacia arriba) con la longitud
 $\int ds=\ell$ fija: un problema isoperimétrico. Con un multiplicador, se aplica Euler a
@@ -144,7 +144,7 @@ $$
 la **catenaria**. Con los soportes a la misma altura en $x=\pm b$, $x_0=0$ y la longitud fija $a$: $2a\sinh\frac ba=\ell$ (la longitud de la U3B de Integral), y $\lambda$ solo sube o baja la
 curva. Esa ecuación para $a$ no se despeja: se resuelve numéricamente (ejercicio 9).
 
-## 5. La superficie mínima de revolución · 🟢 NÚCLEO
+## 5. La superficie mínima de revolución · Esencial
 
 Una película de jabón entre dos anillos coaxiales de radio $R$, en $x=\pm b$, minimiza su área (la tensión superficial la estira). El área es $2\pi\int y\sqrt{1+y'^2}\,dx$, que
 es la catenaria con $\lambda=0$: la solución es
@@ -157,7 +157,7 @@ Lo interesante es que esa condición **no siempre tiene solución**. Con $u=\fra
 anillos están demasiado separados, $\frac bR>0.663$, no hay catenoide: la película se rompe y quedan dos discos planos en los anillos. Si están más cerca, hay **dos**
 catenoides, uno con cuello ancho (estable, el que se ve) y uno con cuello estrecho (inestable: una extremal que no es mínimo, como en la U07).
 
-## 6. El problema de Dido · 🟢 NÚCLEO
+## 6. El problema de Dido · Esencial
 
 La leyenda: a la reina Dido le ofrecieron la tierra que pudiera encerrar con una piel de buey. La cortó en tiras, armó una cuerda y la tendió contra la costa
 (recta). ¿Qué forma encierra el área máxima? Con la costa en el eje $x$, se maximiza $\int y\,dx$ con longitud $\int\sqrt{1+y'^2}\,dx=\ell$ fija. Con $f-\lambda g=y-\lambda\sqrt{1+y'^2}$,
@@ -170,7 +170,7 @@ $$
 **un arco de círculo**, de radio $\lambda$ (el multiplicador tiene aquí un sentido geométrico). Si los extremos sobre la costa son libres, el mejor arco es un **semicírculo** de radio
 $\frac\ell\pi$, con área $\frac{\ell^2}{2\pi}$. Sin costa, el área máxima con perímetro fijo es el círculo: la **desigualdad isoperimétrica**, $A\leq\frac{P^2}{4\pi}$.
 
-## 7. Geodésicas · 🟢 NÚCLEO
+## 7. Geodésicas · Esencial
 
 **En un cilindro** de radio $R$, la longitud es $\int\sqrt{R^2d\varphi^2+dz^2}$. Con $z(\varphi)$, $f=\sqrt{R^2+z'^2}$ no depende de $z$: $z'$ es constante y las geodésicas son **hélices** $z=c\varphi+d$.
 Es lo que se ve al desenrollar el cilindro en un plano: las rectas del plano se vuelven hélices.
@@ -184,7 +184,7 @@ $$
 Despejando $\varphi'$ e integrando (con $w=\cot\theta$) sale $\cot\theta=k\cos(\varphi-\varphi_0)$. Multiplicando por $R\sin\theta$: $z=k\,(x\cos\varphi_0+y\sin\varphi_0)$, la ecuación de un **plano que pasa por el
 centro**. Las geodésicas de la esfera son los **círculos máximos**, y por eso las rutas de los aviones entre Bogotá y Madrid se ven curvas en un mapa plano.
 
-## 8. La solución de Bernoulli: la luz y la braquistócrona · 🔵 PROFUNDIZACIÓN
+## 8. La solución de Bernoulli: la luz y la braquistócrona · Para profundizar
 
 Johann Bernoulli resolvió su propio problema sin cálculo variacional, con una analogía. La luz también busca el menor tiempo (principio de Fermat), y en un medio
 donde la rapidez es $v(y)$ cumple la ley de Snell en la forma $\frac{\sin\alpha}{v}=$ constante, con $\alpha$ el ángulo del rayo con la vertical. Para la bolita, $v=\sqrt{2gy}$, así que el camino
@@ -247,7 +247,7 @@ Con $s=R\varphi$ como coordenada horizontal del plano, una recta es $z=ms+d=mR\v
 
 </details>
 
-**6 ★★ ⏭️** *(es el método de la sección 2 con números).* Con $B=(2,1)$ m, el parámetro de llegada de la braquistócrona es $t_B\approx3.508$. Halla $a$, el tiempo y cuánto baja por
+**6 ★★ · opcional** *(es el método de la sección 2 con números).* Con $B=(2,1)$ m, el parámetro de llegada de la braquistócrona es $t_B\approx3.508$. Halla $a$, el tiempo y cuánto baja por
 debajo de $B$.
 
 <details>
@@ -361,35 +361,35 @@ ejemplo 3 de la U07, donde $n\propto1/y$ es lo mismo que $v\propto y$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Braquistócrona</summary>
+<summary>Braquistócrona</summary>
 
 $T=\int\frac{ds}{\sqrt{2gy}}$; Beltrami: $y(1+y'^2)=2a$; cicloide $x=a(t-\sin t)$, $y=a(1-\cos t)$; $T=\sqrt{a/g}\,t_B$. Si $x_B/y_B>\pi/2$, baja por debajo de $B$.
 
 </details>
 
 <details>
-<summary>🃏 Catenaria y catenoide</summary>
+<summary>Catenaria y catenoide</summary>
 
 Cadena: $\min\int y\,ds$ con $\int ds=\ell$ → $y=\lambda+a\cosh\frac{x-x_0}a$; $\ell=2a\sinh\frac ba$. Película: $y=a\cosh\frac xa$ con $R=a\cosh\frac ba$; existe solo si $b/R\leq0.663$.
 
 </details>
 
 <details>
-<summary>🃏 Dido</summary>
+<summary>Dido</summary>
 
 $\max\int y\,dx$ con longitud fija → arco de círculo de radio $\lambda$. Contra una costa: semicírculo, $A=\frac{\ell^2}{2\pi}$. Sin costa: $A\leq\frac{P^2}{4\pi}$.
 
 </details>
 
 <details>
-<summary>🃏 Geodésicas</summary>
+<summary>Geodésicas</summary>
 
 Plano: rectas. Cilindro: hélices (desenrollar). Esfera: círculos máximos ($\cot\theta=k\cos(\varphi-\varphi_0)$, planos por el centro).
 
 </details>
 
 <details>
-<summary>🃏 Bernoulli y tautócrona</summary>
+<summary>Bernoulli y tautócrona</summary>
 
 Snell con $v=\sqrt{2gy}$: $\frac{\sin\alpha}{\sqrt y}=$ constante → cicloide. Desde cualquier altura de la cicloide, el tiempo al fondo es $\pi\sqrt{a/g}$.
 
@@ -397,7 +397,7 @@ Snell con $v=\sqrt{2gy}$: $\frac{\sin\alpha}{\sqrt y}=$ constante → cicloide. 
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el segundo capítulo, con la **superficie mínima de revolución** (y su discusión de cuándo no hay solución) y la braquistócrona.
+- **Goldstein**: el segundo capítulo, con la **superficie mínima de revolución** (y su discusión de cuándo no hay solución) y la braquistócrona.
 - **Stewart** y **Apostol 1**: las secciones de longitud de arco, áreas de superficies de revolución y la cicloide, para los funcionales de esta unidad.
-- Lecturas estándar que no tienes: Marion y Thornton, el capítulo de cálculo de variaciones (con la braquistócrona y la geodésica de la esfera); Courant y Robbins,
+- Otras lecturas estándar: Marion y Thornton, el capítulo de cálculo de variaciones (con la braquistócrona y la geodésica de la esfera); Courant y Robbins,
   *¿Qué son las matemáticas?*, el capítulo de máximos y mínimos, con las películas de jabón y el problema isoperimétrico.

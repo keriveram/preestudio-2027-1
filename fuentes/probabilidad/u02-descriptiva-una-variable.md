@@ -11,7 +11,7 @@ medida conviene según la forma de los datos y detectar un dato atípico con la 
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Mides $60$ veces el período de un péndulo y tienes $60$ números. Nadie puede mirar $60$ números y entender algo. Esta unidad da las herramientas para
 convertir una lista larga en **un dibujo** (histograma, caja) y en **pocos números** (centro y dispersión) sin perder lo importante.
@@ -28,7 +28,7 @@ de resumir**.
 
 Todo lo de esta unidad describe la **muestra**. Decir algo de la población con estos números es el trabajo de la U07 en adelante.
 
-## 1. Tablas de frecuencia · 🟢 NÚCLEO
+## 1. Tablas de frecuencia · Esencial
 
 Para una variable discreta, o cualitativa, se cuenta cuántas veces aparece cada valor.
 
@@ -51,7 +51,7 @@ caen en cada una. La convención usual es que cada clase incluye su borde izquie
 Dos recetas comunes son $k\approx\sqrt n$ y la **regla de Sturges**, $k\approx1+\log_2n$; para $n=60$ dan $8$ y $7$. Lo que importa es el resultado: que
 se vea la forma sin que cada barra tenga uno o dos datos.
 
-## 2. Histogramas · 🟢 NÚCLEO
+## 2. Histogramas · Esencial
 
 Un **histograma** es el dibujo de la tabla de clases: una barra por clase, pegadas entre sí porque la variable es continua (en un diagrama de barras de
 una variable cualitativa, las barras van separadas). Hay dos versiones:
@@ -67,7 +67,7 @@ distintos (ejercicio 11). Se ve en la simulación de la sección 6.
 y si hay barras sueltas lejos del resto. Un histograma bimodal casi siempre avisa que se mezclaron dos poblaciones: dos instrumentos, dos operadores,
 dos días distintos.
 
-## 3. Medidas de centro · 🟢 NÚCLEO
+## 3. Medidas de centro · Esencial
 
 **Media** (promedio). Es el **punto de equilibrio** de los datos: si cada dato fuera una masa igual sobre una regla, la regla se equilibraría en $\bar x$.
 
@@ -94,7 +94,7 @@ por un solo dato; la mediana, $0.005$ s.** Se dice que la mediana es **robusta**
 **Ejemplo (el contador).** En la tabla de la sección 1, $\bar x=\frac{0\cdot2+1\cdot5+2\cdot5+3\cdot8+4\cdot10+5\cdot7+6\cdot3}{40}=\frac{132}{40}=3.3$
 cuentas. La mediana está entre los datos 20.º y 21.º: por la columna $F_i$, el 20.º vale $3$ y el 21.º vale $4$, así que $\tilde x=3.5$. La moda es $4$.
 
-## 4. Medidas de posición: cuartiles y percentiles · 🟢 NÚCLEO
+## 4. Medidas de posición: cuartiles y percentiles · Esencial
 
 El **percentil** $p$ es un valor que deja por debajo, aproximadamente, el $p\,\%$ de los datos. Los **cuartiles** son los percentiles $25$, $50$ y $75$:
 $Q_1$, $Q_2=\tilde x$ y $Q_3$. Entre $Q_1$ y $Q_3$ está la mitad central de los datos.
@@ -109,7 +109,7 @@ $1.32,\ 1.33,\ \mathbf{1.34},\ 1.35,\ 1.62$, así que $Q_3=1.34$ s.
 `np.percentile(x, 75)` interpola linealmente entre datos y da $1.3375$ s en este ejemplo, no $1.34$. Las dos respuestas son correctas para su regla; con
 muchos datos la diferencia desaparece. En un parcial, usa la regla que dé tu profesor, y si no da ninguna, di cuál usaste.
 
-## 5. Medidas de dispersión · 🟢 NÚCLEO
+## 5. Medidas de dispersión · Esencial
 
 **Rango:** $\max-\min$. Es fácil, pero depende solo de los dos datos más extremos, así que un atípico lo cambia por completo.
 
@@ -141,7 +141,7 @@ Es la medida de dispersión robusta, la pareja de la mediana.
 | simétricos, sin atípicos | media $\bar x$ | desviación estándar $s$ |
 | sesgados o con atípicos | mediana $\tilde x$ | rango intercuartílico RIC |
 
-## 6. Diagrama de caja y datos atípicos · 🟢 NÚCLEO
+## 6. Diagrama de caja y datos atípicos · Esencial
 
 El **diagrama de caja** (*boxplot*) dibuja el **resumen de cinco números**, $\min,\ Q_1,\ \tilde x,\ Q_3,\ \max$, de este modo:
 
@@ -197,12 +197,12 @@ interact(dibujar_datos,
 Con el atípico en $2.20$ s, la media se corre unas $3$ milésimas y $s$ pasa de $0.012$ a $0.027$ s, más del doble, mientras la mediana y el RIC casi no se mueven. Con $3$ clases el
 histograma esconde la forma; con $40$, la mayoría de las barras tienen uno o dos datos y se ve puro ruido.
 
-> 🧪 **Esto lo mediste en el Lab 8 (campo magnético terrestre con el celular).** Tomaron unas $200$ lecturas por hora durante $24$ h y reportaron la
-> norma como $(30.01\pm0.57)\ \mu$T. Las variaciones de hasta $5\ \mu$T venían del entorno de la casa, no del campo terrestre. Con
+> **En el laboratorio, práctica 8 (campo magnético terrestre con el celular).** Tomaron unas $200$ lecturas por hora durante $24$ h y reportaron la
+> norma como $(30.01\pm0.57)\ \mu$T. Las variaciones de hasta $5\ \mu$T venían del entorno donde se midió, no del campo terrestre. Con
 > miles de lecturas así, un histograma y un diagrama de caja muestran de inmediato si esas perturbaciones son unos pocos atípicos o una cola larga, y
 > la mediana resume el campo sin que la arrastren.
 
-## 7. La forma: simetría y sesgo · 🔵 PROFUNDIZACIÓN
+## 7. La forma: simetría y sesgo · Para profundizar
 
 Un histograma es **sesgado a la derecha** (asimetría positiva) cuando tiene la cola larga hacia los valores grandes, y **sesgado a la izquierda** cuando
 la tiene hacia los pequeños. La media se va hacia la cola, porque los datos lejanos la jalan; la mediana no tanto. Por eso:
@@ -238,7 +238,7 @@ plt.tight_layout(); plt.show()
 
 Los tres conjuntos son **simulados** (normal, exponencial y beta escalada); los modelos detrás son los de la [U06B](u06b-modelos-continuos.ipynb).
 
-## 8. Cambios de unidades: transformaciones lineales · 🔵 PROFUNDIZACIÓN
+## 8. Cambios de unidades: transformaciones lineales · Para profundizar
 
 Si cada dato se transforma como $y_i=a+bx_i$ (cambiar de unidades, restar un valor de referencia), los resúmenes cambian así:
 
@@ -304,7 +304,7 @@ es $52.0$ cm.
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 2, ahora con $n$ par).* Ocho voltajes, en V: $4.8,\ 5.1,\ 4.9,\ 5.3,\ 5.0,\ 4.7,\ 5.2,\ 5.0$. Media, mediana y moda.
+**3 ★ · opcional** *(repite el ejercicio 2, ahora con $n$ par).* Ocho voltajes, en V: $4.8,\ 5.1,\ 4.9,\ 5.3,\ 5.0,\ 4.7,\ 5.2,\ 5.0$. Media, mediana y moda.
 
 <details>
 <summary>Solución completa</summary>
@@ -556,7 +556,7 @@ exponencial.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Tabla de frecuencias</summary>
+<summary>Tabla de frecuencias</summary>
 
 $f_i$ (cuántos), $h_i=f_i/n$ (fracción, suman $1$), $F_i$ (acumulada: cuántos valen $x_i$ o menos). Datos continuos: clases $[a,b)$ del mismo ancho,
 unas $\sqrt n$ o $1+\log_2n$.
@@ -564,7 +564,7 @@ unas $\sqrt n$ o $1+\log_2n$.
 </details>
 
 <details>
-<summary>🃏 Centro</summary>
+<summary>Centro</summary>
 
 Media $\bar x=\frac1n\sum x_i=\sum h_ix_i$: punto de equilibrio, sensible a atípicos. Mediana: el del medio ordenado (promedio de los dos del medio si $n$
 es par), robusta. Moda: el más frecuente, sirve para nominales.
@@ -572,7 +572,7 @@ es par), robusta. Moda: el más frecuente, sirve para nominales.
 </details>
 
 <details>
-<summary>🃏 Dispersión</summary>
+<summary>Dispersión</summary>
 
 $s^2=\frac{1}{n-1}\sum(x_i-\bar x)^2=\frac{\sum x_i^2-n\bar x^2}{n-1}$; $s$ en las unidades de los datos. RIC $=Q_3-Q_1$, robusto. $CV=s/\bar x$, solo
 en escala de razón.
@@ -580,7 +580,7 @@ en escala de razón.
 </details>
 
 <details>
-<summary>🃏 Caja y atípicos</summary>
+<summary>Caja y atípicos</summary>
 
 Caja de $Q_1$ a $Q_3$ con la mediana; cercas en $Q_1-1.5\,\text{RIC}$ y $Q_3+1.5\,\text{RIC}$; bigotes hasta el último dato dentro; atípicos como puntos.
 Un atípico se quita solo con una razón física.
@@ -588,7 +588,7 @@ Un atípico se quita solo con una razón física.
 </details>
 
 <details>
-<summary>🃏 Forma y cambios de unidades</summary>
+<summary>Forma y cambios de unidades</summary>
 
 Cola a la derecha: media $>$ mediana, $g>0$. Cola a la izquierda: media $<$ mediana, $g<0$. Si $y=a+bx$: $\bar y=a+b\bar x$, $s_y=|b|s_x$; sumar no
 cambia la dispersión.
@@ -601,6 +601,6 @@ cambia la dispersión.
   directamente en la parte de inferencia. Para esta unidad sirven las lecturas estándar de abajo.
 - La documentación de NumPy, `numpy.percentile` (el argumento `method` lista las reglas de percentiles), y la de Matplotlib, `matplotlib.pyplot.boxplot`
   (el argumento `whis` es el $1.5$ de las cercas).
-- Lecturas estándar que no tienes: Walpole, Myers y Myers, *Probabilidad y estadística para ingeniería y ciencias*, el capítulo 1 (medidas de
+- Otras lecturas estándar: Walpole, Myers y Myers, *Probabilidad y estadística para ingeniería y ciencias*, el capítulo 1 (medidas de
   posición y de variabilidad, y los gráficos de datos); Devore, *Probabilidad y estadística para ingeniería y ciencias*, el capítulo 1 (métodos
   gráficos y medidas de ubicación y variabilidad, con el diagrama de caja). Cualquiera de los dos suele estar en la biblioteca de la U.

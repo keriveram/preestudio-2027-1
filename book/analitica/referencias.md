@@ -1,12 +1,12 @@
 # Referencias · Mecánica Analítica I
 
-Primero los libros que tienes, después las lecturas estándar del curso que conviene conocer de nombre. Las secciones se
+Primero los libros más usados, después las lecturas estándar del curso que conviene conocer de nombre. Las secciones se
 nombran por su tema (los números de capítulo cambian entre ediciones y traducciones). La bibliografía oficial del programa
-es Goldstein, Chow, Lanczos, Marion y Hand-Finch; de esos, **solo Goldstein está en tu Drive**.
+es Goldstein, Chow, Lanczos, Marion y Hand-Finch.
 
 ## Cómo usar cada libro
 
-- **Goldstein, *Classical Mechanics* (3.ª ed., en inglés; está en tu Drive).** Es el texto del curso y el que más se cita en
+- **Goldstein, *Classical Mechanics* (3.ª ed., en inglés).** Es el texto del curso y el que más se cita en
   los parciales. Cubre las 16 unidades: ligaduras y Lagrange, el principio variacional, Hamilton, fuerzas centrales, sistemas
   rotantes y cuerpo rígido. Es denso y asume práctica con los problemas: úsalo después de la unidad, con las secciones que
   se nombran abajo, y no como primera lectura. Sus ángulos de Euler usan la misma convención $z\!-\!x\!-\!z$ que este sitio
@@ -24,7 +24,7 @@ es Goldstein, Chow, Lanczos, Marion y Hand-Finch; de esos, **solo Goldstein est�
 - **Documentación de SymPy y SciPy.** `sympy.physics.mechanics` automatiza el flujo de la [U03](u03-euler-lagrange.ipynb)
   para sistemas grandes (`LagrangesMethod`); `scipy.integrate.solve_ivp` e `scipy.optimize` para integrar y para resolver las
   ecuaciones trascendentes (U08). Cada resultado numérico de los parciales se puede reproducir con ellos.
-- **Lecturas estándar que no tienes:**
+- **Otras lecturas estándar:**
   - *Marion y Thornton, Dinámica clásica de partículas y sistemas*, y *Hand y Finch, Analytical Mechanics*: los otros dos
     textos del programa. Marion tiene muchos ejemplos resueltos de Lagrange, fuerza central y cuerpo rígido; Hand-Finch es
     más moderno y trata con cuidado el momento canónico de una carga, las simetrías y el trompo.
@@ -49,7 +49,7 @@ es Goldstein, Chow, Lanczos, Marion y Hand-Finch; de esos, **solo Goldstein est�
 | [U07](u07-calculo-variacional.ipynb) Cálculo variacional | Técnicas del cálculo de variaciones; ligaduras en problemas variacionales | — | Apostol 2, Marsden-Tromba: extremos con restricciones; Gelfand-Fomin: Legendre y Jacobi |
 | [U08](u08-problemas-variacionales.ipynb) Problemas clásicos | Superficie mínima de revolución; braquistócrona | — | Stewart, Apostol 1: longitud de arco, cicloide; Courant-Robbins: isoperimétrico |
 | [U09](u09-hamilton-legendre.ipynb) Hamilton y Legendre | Principio de Hamilton; transformada de Legendre; coordenadas cíclicas y routhiano | K&K: relatividad (energía relativista) | Landau: principio de mínima acción; Feynman II: mínima acción |
-| [U10](u10-ecuaciones-hamilton.ipynb) Ecuaciones de Hamilton | Ecuaciones canónicas; principio variacional modificado; corchetes de Poisson; Hamilton-Jacobi (🔵) | K&K: diagramas de energía en una dimensión | Hand-Finch: espacio de fases y Liouville |
+| [U10](u10-ecuaciones-hamilton.ipynb) Ecuaciones de Hamilton | Ecuaciones canónicas; principio variacional modificado; corchetes de Poisson; Hamilton-Jacobi (para profundizar) | K&K: diagramas de energía en una dimensión | Hand-Finch: espacio de fases y Liouville |
 | [U11](u11-fuerza-central.ipynb) Fuerza central | Reducción a un cuerpo equivalente; integrales primeras; potencial efectivo y órbitas; ecuación de Binet | K&K: masa reducida y movimiento central | Marion, Hand-Finch: energía y potencial efectivo |
 | [U12](u12-kepler.ipynb) Kepler y Bertrand | Teorema del virial; órbitas cerradas (Bertrand); leyes de Kepler; ecuación de Kepler; vector de Laplace-Runge-Lenz | K&K: leyes de Kepler y cambio de órbita | Marion, Hand-Finch: estabilidad de órbitas circulares y precesión |
 | [U13](u13-dispersion.ipynb) Dispersión | Dispersión en un campo central; sección eficaz de Rutherford; transformación al sistema de laboratorio | K&K: colisiones y centro de masa | Marion, Hand-Finch: colisiones elásticas e inelásticas |
@@ -79,3 +79,9 @@ es Goldstein, Chow, Lanczos, Marion y Hand-Finch; de esos, **solo Goldstein est�
 - [Formulario](formulario.md) · [Parcial 1](parcial-1.md) · [Parcial 2](parcial-2.md) · [Parcial 3](parcial-3.md).
 - Conexiones: [Cálculo Vectorial U03](../vectorial/u03-maximos-lagrange.ipynb) (multiplicadores), [Cálculo Integral U3B](../integral/u3b-arco-masa-trabajo-edo.ipynb)
   (longitud de arco), [E&M U07](../em/u07-campo-magnetico-lorentz.ipynb) (fuerza de Lorentz) y [Oscilaciones U03](../oscilaciones/u03-acoplados-modos.ipynb) (modos normales).
+
+## Sobre los ejercicios
+
+Los ejercicios marcados *tipo parcial* imitan el estilo de los bancos de ejercicios y parciales
+que circulan en los cursos de la UNAL (qué se pregunta y con qué dificultad), con enunciados
+escritos para estos cuadernos. No son copias de exámenes reales.

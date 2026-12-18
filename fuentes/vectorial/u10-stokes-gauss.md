@@ -7,7 +7,7 @@ divergencia y rotacional de la [U08](u08-divergencia-rotacional.ipynb) y el fluj
 convierte un cálculo difícil en uno fácil, manejar campos con singularidades (Coulomb) y pasar las
 leyes de Maxwell de su forma integral a la diferencial, incluida la ecuación de continuidad.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 El teorema de Green dijo dos cosas sobre una región plana:
 
@@ -31,7 +31,7 @@ En el espacio, esas dos frases se convierten en dos teoremas:
 Son los que traducen las leyes del electromagnetismo, que se miden en forma **integral** (cuánto
 flujo, cuánta circulación), a ecuaciones **locales**, punto por punto.
 
-## 1. El teorema de Stokes · 🟢 NÚCLEO
+## 1. El teorema de Stokes · Esencial
 
 Sea $S$ una superficie orientada, suave a trozos, cuyo borde es una curva cerrada $C$ recorrida en
 el **sentido compatible** con la orientación de $S$, y sea $\mathbf F$ un campo con derivadas
@@ -112,7 +112,7 @@ superficie = dblquad(lambda r, t: (1 - 2*r*np.sin(t))*r, 0, 2*np.pi, 0, 2)[0]   
 print(f"línea = {linea:.6f}   superficie = {superficie:.6f}   4π = {4*np.pi:.6f}")
 ```
 
-## 2. El teorema de la divergencia (Gauss) · 🟢 NÚCLEO
+## 2. El teorema de la divergencia (Gauss) · Esencial
 
 Sea $E$ un sólido cuyo borde $\partial E$ es una superficie cerrada, suave a trozos, orientada **hacia
 afuera**, y sea $\mathbf F$ un campo con derivadas continuas en una región que contiene a $E$. Entonces
@@ -165,7 +165,7 @@ que el teorema no se aplica a la bola. Lo que sí se puede hacer:
   $\iint_S\mathbf F\cdot d\mathbf S-4\pi=0$. El flujo por $S$ es $4\pi$, **cualquiera que sea su forma**.
 
 Toda la "fuente" está concentrada en el origen. Los físicos lo escriben
-$\nabla\cdot\dfrac{\hat{\mathbf r}}{r^2}=4\pi\,\delta^3(\mathbf r)$, con la delta de Dirac (🔵; la verás en E&M).
+$\nabla\cdot\dfrac{\hat{\mathbf r}}{r^2}=4\pi\,\delta^3(\mathbf r)$, con la delta de Dirac (para profundizar; la verás en E&M).
 
 ## Simulación: el teorema de la divergencia en una caja
 
@@ -293,7 +293,7 @@ interact(dibujar_gauss, campo=Dropdown(options=list(CAMPOS_GAUSS)),
    suma salta a $4\pi\approx12.566$, aunque la integral de la divergencia sigue en cero. Ese salto es el
    Ejemplo 6 (y la ley de Gauss).
 
-## 3. Cómo escoger el teorema · 🟢 NÚCLEO
+## 3. Cómo escoger el teorema · Esencial
 
 | Te piden | Si es difícil directamente, prueba |
 |---|---|
@@ -307,7 +307,7 @@ Antes de usar cualquiera, revisa tres cosas: que la curva o superficie sea **cer
 el **borde** de la superficie (Stokes); que las **orientaciones** sean compatibles; y que el campo sea
 **suave** en toda la región.
 
-## 4. Las leyes de Maxwell: de la forma integral a la diferencial · 🟢 NÚCLEO
+## 4. Las leyes de Maxwell: de la forma integral a la diferencial · Esencial
 
 Las leyes del electromagnetismo se descubrieron en forma integral: hablan de flujos por superficies y
 de circulaciones por espiras, que es lo que se mide. Los dos teoremas las convierten en ecuaciones
@@ -356,14 +356,14 @@ $$
 que es cero justamente por la conservación de la carga. Las ecuaciones quedan coherentes, y ese
 término nuevo es el que permite que existan las ondas electromagnéticas (ejercicio 11).
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** En E&M cada ley aparece primero en forma integral
+> **Conexión con Electricidad y Magnetismo.** En E&M cada ley aparece primero en forma integral
 > ([U02: Gauss](../em/u02-gauss.ipynb), [U08: Ampère](../em/u08-biot-savart-ampere.ipynb),
 > [U09: Faraday](../em/u09-induccion.ipynb)) y al final del curso se reúnen en forma diferencial en la
 > [U12: ecuaciones de Maxwell](../em/u12-maxwell.ipynb). El paso de una forma a la otra es exactamente
 > el argumento de esta sección: teorema de la divergencia para las leyes de flujo, teorema de Stokes
 > para las de circulación.
 
-## 5. Visión unificada · 🔵 PROFUNDIZACIÓN
+## 5. Visión unificada · Para profundizar
 
 Todos los teoremas del curso tienen la misma forma: **la integral de una "derivada" sobre una región es
 la integral de la función sobre el borde de la región.**
@@ -390,7 +390,7 @@ $$
 
 para todo sólido $E$, y por eso $\nabla\cdot(\nabla\times\mathbf F)=0$.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Los teoremas de esta unidad son los que usan los kits de E&M: la divergencia y Gauss ([K1](../em/kit1-flujo.ipynb), [K2](../em/kit2-divergencia.ipynb)), Stokes ([K4](../em/kit4-rotacional.ipynb)), y la carga ligada $\rho_b=-\nabla\cdot\mathbf P$ de los [dieléctricos](../em/u05-dielectricos.ipynb), cuya carga total en un trozo neutro es cero por el teorema de la divergencia.
+> **Conexión con Electricidad y Magnetismo.** Los teoremas de esta unidad son los que usan los kits de E&M: la divergencia y Gauss ([K1](../em/kit1-flujo.ipynb), [K2](../em/kit2-divergencia.ipynb)), Stokes ([K4](../em/kit4-rotacional.ipynb)), y la carga ligada $\rho_b=-\nabla\cdot\mathbf P$ de los [dieléctricos](../em/u05-dielectricos.ipynb), cuya carga total en un trozo neutro es cero por el teorema de la divergencia.
 
 ## Ejercicios
 
@@ -484,7 +484,7 @@ objeto haría un movimiento armónico simple.
 
 </details>
 
-**7 ★★ ⏭️** *(salta si la sección 4 te quedó clara).* En una corriente **estacionaria** la densidad de
+**7 ★★ · opcional** *(salta si la sección 4 te quedó clara).* En una corriente **estacionaria** la densidad de
 carga no cambia con el tiempo. Muestra que entonces la corriente total que sale de cualquier superficie
 cerrada es cero. ¿Qué regla de circuitos es esa?
 
@@ -529,7 +529,7 @@ cubo), así que cada una aporta $\frac{4\pi}{6}=\frac{2\pi}{3}$.
 
 </details>
 
-**10 ★★★ ⏭️.** (a) Muestra que el volumen de un sólido es $V=\frac13\iint_{\partial E}\mathbf r\cdot d\mathbf S$.
+**10 ★★★ · opcional.** (a) Muestra que el volumen de un sólido es $V=\frac13\iint_{\partial E}\mathbf r\cdot d\mathbf S$.
 (b) Úsalo para la bola de radio $a$ y para un cono **cualquiera** (base plana de área $A$ y vértice a
 altura $h$ sobre ella), poniendo el origen en el vértice.
 
@@ -550,7 +550,7 @@ plano de la base, $h$. Entonces $V=\frac13hA$, para conos de base de cualquier f
 
 </details>
 
-**11 ★★★ ⏭️.** En el vacío ($\rho=0$, $\mathbf J=\mathbf 0$), toma el rotacional de la ley de Faraday y usa
+**11 ★★★ · opcional.** En el vacío ($\rho=0$, $\mathbf J=\mathbf 0$), toma el rotacional de la ley de Faraday y usa
 $\nabla\times(\nabla\times\mathbf E)=\nabla(\nabla\cdot\mathbf E)-\nabla^2\mathbf E$ (U08) para obtener una ecuación de onda para
 $\mathbf E$. Calcula su rapidez con $\mu_0=1.2566\times10^{-6}\ \mathrm{T\,m/A}$ y
 $\varepsilon_0=8.854\times10^{-12}\ \mathrm{C^2/(N\,m^2)}$.
@@ -627,7 +627,7 @@ velocidad de la luz. Así concluyó Maxwell que la luz es una onda electromagné
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Stokes</summary>
+<summary>Stokes</summary>
 
 $\oint_C\mathbf F\cdot d\mathbf r=\iint_S(\nabla\times\mathbf F)\cdot d\mathbf S$, con $C=\partial S$ y orientación por la regla de la mano
 derecha. $(\nabla\times\mathbf F)\cdot\mathbf n$ = circulación por unidad de área. Solo depende del borde.
@@ -635,7 +635,7 @@ derecha. $(\nabla\times\mathbf F)\cdot\mathbf n$ = circulación por unidad de á
 </details>
 
 <details>
-<summary>🃏 Divergencia (Gauss)</summary>
+<summary>Divergencia (Gauss)</summary>
 
 $\iint_{\partial E}\mathbf F\cdot d\mathbf S=\iiint_E\nabla\cdot\mathbf F\,dV$, normal hacia afuera. $\nabla\cdot\mathbf F$ = flujo por unidad de
 volumen. Superficie abierta: cerrar con una tapa y restar.
@@ -643,7 +643,7 @@ volumen. Superficie abierta: cerrar con una tapa y restar.
 </details>
 
 <details>
-<summary>🃏 Singularidades</summary>
+<summary>Singularidades</summary>
 
 $\mathbf r/r^3$: flujo $4\pi$ por toda superficie cerrada que rodee el origen, $0$ si no lo rodea. Se
 demuestra aislando el origen con una esferita.
@@ -651,7 +651,7 @@ demuestra aislando el origen con una esferita.
 </details>
 
 <details>
-<summary>🃏 Maxwell diferencial</summary>
+<summary>Maxwell diferencial</summary>
 
 Flujo → divergencia: $\nabla\cdot\mathbf E=\rho/\varepsilon_0$, $\nabla\cdot\mathbf B=0$. Circulación → Stokes:
 $\nabla\times\mathbf E=-\partial_t\mathbf B$, $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\varepsilon_0\partial_t\mathbf E$. Clave: "integral cero en toda región ⇒
@@ -660,7 +660,7 @@ integrando cero".
 </details>
 
 <details>
-<summary>🃏 Continuidad y visión unificada</summary>
+<summary>Continuidad y visión unificada</summary>
 
 $\partial_t\rho+\nabla\cdot\mathbf J=0$ (la carga se conserva); el término de Maxwell la hace compatible con
 Ampère. Todos los teoremas: $\int_\Omega(\text{derivada})=\int_{\partial\Omega}(\text{función})$.

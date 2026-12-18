@@ -6,7 +6,7 @@ espectro), la impedancia de la [U06](u06-redes-forzadas.ipynb) (sección 4) y la
 sonido en un fluido, pasar de intensidad a decibeles, hallar las frecuencias de tubos abiertos y cerrados, describir los modos de una membrana rectangular y
 de una circular (con funciones de Bessel) y explicar por qué un violín, un clarinete y un tambor suenan distinto aunque toquen la misma nota.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 El sonido es la ecuación de onda de la U07 en el aire: en vez de una cuerda que sube y baja, son capas de aire que se empujan unas a otras. Casi todo lo de la
 cuerda se traslada con un diccionario. Los extremos fijos y libres se vuelven extremos cerrados y abiertos de un tubo, la tensión y la densidad se vuelven la
@@ -17,7 +17,7 @@ los ecógrafos usan gel. Y cuando la onda queda atrapada entre fronteras (una cu
 modos. En la cuerda y en el tubo los modos son múltiplos enteros de la fundamental (armónicos) y el sonido tiene una nota clara. En una membrana no, y por eso
 un tambor suena distinto.
 
-## 1. Reflexión y transmisión en una cuerda: la impedancia · 🟢 NÚCLEO
+## 1. Reflexión y transmisión en una cuerda: la impedancia · Esencial
 
 Dos cuerdas con la misma tensión $T$ y densidades $\mu_1$ y $\mu_2$ se unen en $x=0$. Una onda llega desde la izquierda. En la unión pasan dos cosas: la cuerda no se
 rompe (el desplazamiento es continuo) y el nudo, sin masa, no puede sentir fuerza neta (la pendiente también es continua). Con una onda incidente
@@ -93,7 +93,7 @@ interact(dibujar_union, t=FloatSlider(min=0, max=8, step=0.05, value=4.5, descri
 2. Pon $\mu_2/\mu_1=0.25$ (de pesado a liviano): la reflejada sale derecha y la transmitida es más alta que la incidente, más ancha y más rápida.
 3. Pon $\mu_2/\mu_1=1$: no hay reflexión. Ahora lleva el deslizador al máximo ($20$): la segunda cuerda casi no se mueve y la unión se porta como un extremo fijo.
 
-## 2. Ondas sonoras en un fluido · 🟢 NÚCLEO
+## 2. Ondas sonoras en un fluido · Esencial
 
 En un tubo de sección $A$ lleno de aire, sea $s(x,t)$ cuánto se corre la capa de aire que en reposo estaba en $x$. Si las capas vecinas se corren distinto, el aire se
 comprime o se expande, y la presión cambia en
@@ -133,7 +133,7 @@ unas $3600$ veces más. Con las fórmulas de la sección 1, una onda que pasa de
 energía (ejercicio 6). El resto rebota. Por eso, bajo el agua, las voces de afuera casi no se oyen, y por eso un ecógrafo pone gel entre la sonda y la piel: sin
 gel queda una capa de aire y casi todo el ultrasonido se refleja antes de entrar.
 
-## 3. Intensidad y decibeles · 🟢 NÚCLEO
+## 3. Intensidad y decibeles · Esencial
 
 La **intensidad** es la potencia por unidad de área que lleva la onda:
 
@@ -158,7 +158,7 @@ la cuarta parte, unos **6 dB menos**.
 A $60$ dB, $I=10^{-6}$ W/m². La amplitud de presión es $p_0=\sqrt{2\rho vI}=\sqrt{2\cdot413\cdot10^{-6}}\approx0.03$ Pa, unas tres millonésimas de la presión atmosférica. A $1$ kHz, el
 aire se corre $s_0=\frac{p_0}{\rho v\omega}\approx\frac{0.03}{413\cdot6283}\approx10^{-8}$ m: unos $10$ nanómetros. El oído detecta movimientos mucho más pequeños que una longitud de onda de la luz.
 
-## 4. Tubos abiertos y cerrados · 🟢 NÚCLEO
+## 4. Tubos abiertos y cerrados · Esencial
 
 Un tubo atrapa el sonido entre sus extremos, igual que la cuerda entre sus soportes. Lo que cambia es la condición en cada extremo:
 
@@ -178,10 +178,10 @@ Dos consecuencias que se oyen. Un tubo **tapado** suena una **octava más grave*
 tiene armónicos impares, su timbre es distinto: el clarinete, que se porta como un tubo cerrado-abierto, tiene un sonido "hueco" que se reconoce por la falta de
 pares.
 
-**Corrección de extremo** (🔵 PROFUNDIZACIÓN). En un extremo abierto, el nodo de presión queda un poco **afuera** del tubo, a unos $0.6\,r$ ($r$ el radio). El tubo "suena" como si
+**Corrección de extremo** (para profundizar). En un extremo abierto, el nodo de presión queda un poco **afuera** del tubo, a unos $0.6\,r$ ($r$ el radio). El tubo "suena" como si
 fuera un poco más largo, y las frecuencias reales quedan algo por debajo de las de la tabla.
 
-> 🔗 **Conexión con la U07.** Son exactamente los modos de la cuerda con distintas fronteras: el tubo abierto-abierto tiene la forma $\cos\frac{n\pi x}L$ en el desplazamiento,
+> **Conexión con la U07.** Son exactamente los modos de la cuerda con distintas fronteras: el tubo abierto-abierto tiene la forma $\cos\frac{n\pi x}L$ en el desplazamiento,
 > como la cuerda libre-libre, y su modo $n=0$ (todo el aire corriéndose junto) no suena. Lo que en la cuerda era "fijo" y "libre" aquí es "cerrado" y "abierto".
 
 ## Simulación: los modos de un tubo
@@ -231,7 +231,7 @@ interact(dibujar_tubo, tubo=Dropdown(options=["abierto-abierto", "cerrado-abiert
 2. Cambia a cerrado-abierto con el mismo largo: la fundamental baja a la mitad y las barras saltan de impar en impar.
 3. Busca el largo de un tubo abierto que dé $262$ Hz (un do): sale cerca de $0.65$ m, más o menos el largo de una flauta traversa.
 
-## 5. Membranas: modos en dos dimensiones · 🟢 NÚCLEO
+## 5. Membranas: modos en dos dimensiones · Esencial
 
 Una membrana tensa (la piel de un tambor) con tensión $\sigma$ por unidad de longitud y masa $\rho_s$ por unidad de área cumple la ecuación de onda en dos dimensiones:
 
@@ -271,7 +271,7 @@ $$
 El modo $(m,n)$ tiene $m$ **diámetros** nodales y $n-1$ **círculos** nodales (además del borde). En Python, `scipy.special.jv(m, x)` evalúa $J_m$ y
 `scipy.special.jn_zeros(m, n)` da sus primeros $n$ ceros.
 
-> 🔗 **Conexión con Cálculo Vectorial.** El operador $\nabla^2=\frac{\partial^2}{\partial x^2}+\frac{\partial^2}{\partial y^2}$ es el **laplaciano**, la divergencia del gradiente de la
+> **Conexión con Cálculo Vectorial.** El operador $\nabla^2=\frac{\partial^2}{\partial x^2}+\frac{\partial^2}{\partial y^2}$ es el **laplaciano**, la divergencia del gradiente de la
 > [U08 de Vectorial](../vectorial/u08-divergencia-rotacional.ipynb). Escrito en polares es $\frac{\partial^2}{\partial r^2}+\frac1r\frac{\partial}{\partial r}+\frac1{r^2}\frac{\partial^2}{\partial\theta^2}$, y de ahí sale la ecuación de
 > Bessel. El mismo laplaciano está en la ecuación de Laplace del potencial eléctrico de E&M.
 
@@ -322,7 +322,7 @@ interact(dibujar_membrana, m=IntSlider(min=0, max=5, value=1, description="m"),
    (el centro es nodo de todos ellos).
 3. Mira las barras: $1.59$, $2.14$, $2.30$… ninguna cae en $2$ ni en $3$. Esa falta de armónicos es lo que hace que un tambor no tenga una nota tan definida.
 
-## 6. Sonido musical: armónicos y timbre · 🟢 NÚCLEO
+## 6. Sonido musical: armónicos y timbre · Esencial
 
 Tres cualidades describen un sonido:
 
@@ -355,7 +355,7 @@ axs[2].text(9, 0.75, "en el tambor las amplitudes dependen de dónde se golpee;\
 plt.tight_layout(); plt.show()
 ```
 
-## 7. La barra en voladizo y el diapasón · 🔵 PROFUNDIZACIÓN
+## 7. La barra en voladizo y el diapasón · Para profundizar
 
 Una barra delgada que se dobla (no que se estira) no cumple la ecuación de onda. La rigidez a la flexión da una ecuación con **cuarta** derivada:
 
@@ -406,7 +406,7 @@ resonancia del tracto vocal (un tubo) suben con $v$: cambia el timbre, que se oy
 
 </details>
 
-**3 ★ ⏭️** *(repite la sección 1).* Una onda pasa de una cuerda a otra cuatro veces **más liviana**, con la misma tensión. Halla $r$, $t$, $R$ y $\mathcal T$.
+**3 ★ · opcional** *(repite la sección 1).* Una onda pasa de una cuerda a otra cuatro veces **más liviana**, con la misma tensión. Halla $r$, $t$, $R$ y $\mathcal T$.
 
 <details>
 <summary>Solución completa</summary>
@@ -499,7 +499,7 @@ cerca de la circular: para la fundamental importa sobre todo el área.
 
 </details>
 
-**9 ★★ ⏭️** *(repite la sección 4).* Un tubo de $40$ cm. ¿Cuáles son sus tres primeras frecuencias si está abierto en los dos extremos? ¿Y si se tapa uno?
+**9 ★★ · opcional** *(repite la sección 4).* Un tubo de $40$ cm. ¿Cuáles son sus tres primeras frecuencias si está abierto en los dos extremos? ¿Y si se tapa uno?
 
 <details>
 <summary>Solución completa</summary>
@@ -525,7 +525,7 @@ $R+\mathcal T=\frac{(Z_1-Z_2)^2+4Z_1Z_2}{(Z_1+Z_2)^2}=\frac{(Z_1+Z_2)^2}{(Z_1+Z_
 
 </details>
 
-**11 ★★★ (🔵 PROFUNDIZACIÓN: el diapasón).** (a) Halla numéricamente las tres primeras raíces de $\cos x\cosh x=-1$ con `scipy.optimize.brentq` (dibuja antes la función
+**11 ★★★ (para profundizar: el diapasón).** (a) Halla numéricamente las tres primeras raíces de $\cos x\cosh x=-1$ con `scipy.optimize.brentq` (dibuja antes la función
 para escoger los intervalos). (b) Para un diapasón de $500$ Hz, ¿en qué frecuencias están sus dos primeros sobretonos? (c) ¿Por qué para $x$ grande las raíces se
 acercan a $(2n-1)\frac\pi2$?
 
@@ -590,35 +590,35 @@ cerca de un cero del coseno.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Impedancia y reflexión</summary>
+<summary>Impedancia y reflexión</summary>
 
 $Z=\mu v=\sqrt{T\mu}$ (cuerda), $Z=\rho v$ (sonido). $r=\frac{Z_1-Z_2}{Z_1+Z_2}$, $t=\frac{2Z_1}{Z_1+Z_2}$, $R=r^2$, $\mathcal T=\frac{Z_2}{Z_1}t^2$. Hacia más impedancia, se refleja invertida. Iguales: no hay reflexión.
 
 </details>
 
 <details>
-<summary>🃏 Sonido en un fluido</summary>
+<summary>Sonido en un fluido</summary>
 
 $p=-B\,\partial_xs$, $v=\sqrt{B/\rho}$; gas: $v=\sqrt{\gamma RT/M}\approx343$ m/s a $20\ °$C. Longitudinal. Presión y desplazamiento desfasados $90°$, $p_0=\rho v\omega s_0$.
 
 </details>
 
 <details>
-<summary>🃏 Intensidad y decibeles</summary>
+<summary>Intensidad y decibeles</summary>
 
 $I=\frac{p_0^2}{2\rho v}$, $\beta=10\log_{10}(I/10^{-12})$. $+10$ dB = $\times10$, $+3$ dB = $\times2$. Fuente puntual: $I\propto1/r^2$, $-6$ dB al doblar la distancia.
 
 </details>
 
 <details>
-<summary>🃏 Tubos</summary>
+<summary>Tubos</summary>
 
 Abierto: nodo de presión. Cerrado: nodo de desplazamiento. Abierto-abierto: $f_n=\frac{nv}{2L}$ (todos). Cerrado-abierto: $f=\frac{(2n-1)v}{4L}$ (impares, una octava más grave).
 
 </details>
 
 <details>
-<summary>🃏 Membranas</summary>
+<summary>Membranas</summary>
 
 $u_{tt}=v^2\nabla^2u$, $v=\sqrt{\sigma/\rho_s}$. Rectangular: $\omega=v\pi\sqrt{m^2/a^2+n^2/b^2}$. Circular: $J_m(kr)\cos m\theta$, $f_{mn}=\frac{j_{mn}v}{2\pi a}$, $j_{01}=2.405$. No son armónicos.
 
@@ -630,5 +630,5 @@ $u_{tt}=v^2\nabla^2u$, $v=\sqrt{\sigma/\rho_s}$. Rectangular: $\omega=v\pi\sqrt{
   transmisión, y ondas en dos dimensiones.
 - **Stewart**: los logaritmos de la escala de decibeles y las coordenadas polares.
 - La documentación de SciPy, `scipy.special` (funciones de Bessel `jv` y `jn_zeros`) y `scipy.optimize.brentq`.
-- Lecturas estándar que no tienes: Crawford, *Ondas* (Berkeley vol. 3), los capítulos de reflexión e impedancia y de ondas en dos y tres dimensiones; French,
+- Otras lecturas estándar: Crawford, *Ondas* (Berkeley vol. 3), los capítulos de reflexión e impedancia y de ondas en dos y tres dimensiones; French,
   *Vibraciones y ondas*, los capítulos de ondas progresivas (reflexión y transmisión) y de modos de sistemas continuos (barras y membranas).

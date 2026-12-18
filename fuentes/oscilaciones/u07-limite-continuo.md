@@ -7,7 +7,7 @@ derivadas parciales y regla de la cadena ([U01 de Vectorial](../vectorial/u01-de
 ondas estacionarias, hallar los modos de una cuerda con extremos fijos o libres, reconocer la ecuación de Klein-Gordon y sus ondas evanescentes, y
 distinguir la velocidad de fase de la de grupo.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Una cuerda de guitarra es una cadena de átomos, pero con tantos y tan juntos que no tiene sentido seguirlos uno por uno. En la U05 vimos que los modos de
 onda larga de la cadena no "ven" la separación entre masas: se comportan como una cuerda continua con velocidad $v=a\omega_0$. Aquí hacemos ese paso en serio.
@@ -21,7 +21,7 @@ Es la **ecuación de onda**, la más importante del curso. La cumplen la cuerda,
 y las ondas en un plasma (Klein-Gordon). Tiene dos familias de soluciones que son dos maneras de ver lo mismo: **ondas que viajan** sin deformarse y **ondas
 estacionarias** (los modos).
 
-## 1. De la cadena a la cuerda · 🟢 NÚCLEO
+## 1. De la cadena a la cuerda · Esencial
 
 En la cuerda con cuentas de la U05, cada cuenta (masa $m$, separación $a$, tensión $T$) cumple
 
@@ -47,7 +47,7 @@ $$
 
 La aproximación vale mientras la longitud de onda sea mucho mayor que $a$: es el límite de onda larga de la relación de dispersión.
 
-> 🔗 **Conexión con Cálculo Integral (y el Módulo 0).** La deducción usa la serie de Taylor de orden 2 de la
+> **Conexión con Cálculo Integral (y el Módulo 0).** La deducción usa la serie de Taylor de orden 2 de la
 > [U5B de Integral](../integral/u5b-potencias-taylor.ipynb). La misma combinación $\frac{f(x+h)-2f(x)+f(x-h)}{h^2}$ es la fórmula con la que un computador aproxima
 > una segunda derivada (diferencias finitas): así resuelven los programas la ecuación de onda, volviendo a la cadena.
 
@@ -61,14 +61,14 @@ $$
 y Newton da $\mu\,dx\,y_{tt}=T\,y_{xx}\,dx$: la misma ecuación. Una cuerda **recta** no siente fuerza neta aunque esté inclinada; lo que la acelera es que esté
 **curvada**.
 
-**Otras ondas, misma ecuación** (🔵 PROFUNDIZACIÓN). En una barra, las ondas longitudinales tienen $v=\sqrt{Y/\rho}$ ($Y$ el módulo de Young, $\rho$ la densidad); en un
+**Otras ondas, misma ecuación** (para profundizar). En una barra, las ondas longitudinales tienen $v=\sqrt{Y/\rho}$ ($Y$ el módulo de Young, $\rho$ la densidad); en un
 gas, el sonido tiene $v=\sqrt{\gamma p/\rho}$ (U09). Siempre $v^2$ es "rigidez sobre inercia".
 
-> 🔗 **Conexión con E&M.** En la [U12 de E&M](../em/u12-maxwell.ipynb) las ecuaciones de Maxwell en el vacío dan esta misma ecuación para cada componente de
+> **Conexión con E&M.** En la [U12 de E&M](../em/u12-maxwell.ipynb) las ecuaciones de Maxwell en el vacío dan esta misma ecuación para cada componente de
 > $\mathbf E$ y de $\mathbf B$, con $v=1/\sqrt{\mu_0\varepsilon_0}=c$. Todo lo de esta unidad (d'Alembert, modos, velocidad de grupo) vale para la luz; la
 > [U10](u10-ondas-em.ipynb) lo aplica a las ondas electromagnéticas.
 
-## 2. Ondas viajeras: la solución de d'Alembert · 🟢 NÚCLEO
+## 2. Ondas viajeras: la solución de d'Alembert · Esencial
 
 **Cualquier** función de la forma $f(x-vt)$ cumple la ecuación de onda. Con la regla de la cadena, si $u=x-vt$: $y_t=-vf'(u)$, $y_{tt}=v^2f''(u)$, $y_x=f'(u)$, $y_{xx}=f''(u)$,
 y $y_{tt}=v^2y_{xx}$ ✓. Es un pulso con la forma de $f$ que viaja hacia la derecha a velocidad $v$ **sin deformarse**: en el instante $t$ es la misma gráfica corrida
@@ -99,7 +99,7 @@ Para la ecuación de onda, $\omega=vk$: la relación de dispersión es una recta
 con un pulso "imagen" **invertido** que viene hacia la pared: los dos se cancelan justo en $x=0$. Cuando el pulso real llega a la pared, sale el imagen: el
 pulso **se refleja invertido**. En un extremo libre, la imagen va derecha y el pulso vuelve sin invertirse (la U09 lo generaliza con la impedancia).
 
-> 🔗 **Conexión con Cálculo Vectorial.** En la [U01 de Vectorial](../vectorial/u01-derivadas-parciales.ipynb) comprobaste que $\sin(x-vt)$ cumple $y_{tt}=v^2y_{xx}$. Aquí se
+> **Conexión con Cálculo Vectorial.** En la [U01 de Vectorial](../vectorial/u01-derivadas-parciales.ipynb) comprobaste que $\sin(x-vt)$ cumple $y_{tt}=v^2y_{xx}$. Aquí se
 > usa para cualquier $f(x-vt)$: es solo la regla de la cadena de la [U02 de Vectorial](../vectorial/u02-gradiente-cadena.ipynb) con la variable $u=x-vt$. Toda la teoría de
 > ondas de este curso se hace con esas dos herramientas.
 
@@ -160,7 +160,7 @@ interact(dibujar_dalembert, t=FloatSlider(min=0, max=2, step=0.01, value=0.2, de
 3. Con la cuerda pulsada (la guitarra), la forma no es un triángulo que sube y baja: son dos "quiebres" que corren por la cuerda y la vuelven un trapecio.
    Así se mueve de verdad una cuerda pulsada, y se ve en cámara lenta.
 
-## 3. Ondas estacionarias y modos de la cuerda · 🟢 NÚCLEO
+## 3. Ondas estacionarias y modos de la cuerda · Esencial
 
 Ahora buscamos movimientos en los que **toda la cuerda oscila en fase**, como en un modo normal: $y(x,t)=X(x)\cos\omega t$. Reemplazando en la ecuación de onda,
 
@@ -257,7 +257,7 @@ interact(dibujar_modos_cuerda, n=IntSlider(min=0, max=8, value=2, description="m
 2. Cambia a fijo-libre: la fundamental baja a $0.5$ (la mitad de la de fijo-fijo) y las barras saltan de $2$ en $2$ ($0.5$, $1.5$, $2.5$…): solo armónicos impares.
 3. En libre-libre con $n=0$ la cuerda entera sube y baja sin deformarse. No es una vibración, pero cuenta como solución.
 
-## 4. Klein-Gordon y ondas evanescentes · 🟢 NÚCLEO
+## 4. Klein-Gordon y ondas evanescentes · Esencial
 
 Hagamos el límite continuo de los **péndulos acoplados** de la U06. Al término de la cadena se le suma la restitución de cada péndulo, $-\omega_p^2y$:
 
@@ -288,7 +288,7 @@ los metales brillan: reflejan), la **reflexión total interna** en óptica (del 
 ecuación de Schrödinger dentro de una barrera de energía: el **efecto túnel** es una onda evanescente que alcanza a salir por el otro lado si la barrera es
 delgada (ejercicio 10).
 
-## 5. Velocidad de fase y velocidad de grupo · 🔵 PROFUNDIZACIÓN
+## 5. Velocidad de fase y velocidad de grupo · Para profundizar
 
 Con dispersión hay **dos** velocidades. La de **fase**, $v_f=\omega/k$, es la de las crestas de una onda armónica infinita. La de **grupo**, $v_g=d\omega/dk$, es la de la
 envolvente de un paquete: la de la energía y la información. Para verlo, suma dos ondas de frecuencias cercanas:
@@ -419,7 +419,7 @@ y como en un espejo.
 
 </details>
 
-**5 ★★ ⏭️** *(repite la tabla de la sección 3).* Una cuerda de $1$ m con $v=200$ m/s, fija en un extremo y libre en el otro. ¿Cuáles son sus tres primeras frecuencias?
+**5 ★★ · opcional** *(repite la tabla de la sección 3).* Una cuerda de $1$ m con $v=200$ m/s, fija en un extremo y libre en el otro. ¿Cuáles son sus tres primeras frecuencias?
 
 <details>
 <summary>Pista 1</summary>
@@ -530,7 +530,7 @@ Las componentes de onda corta avanzan más despacio que las largas, y la cola de
 
 </details>
 
-**10 ★★★ (🔵, túnel).** Una cuerda con Klein-Gordon solo en un tramo de largo $d$ (péndulos solo ahí) y cuerda normal a los dos lados. Se manda una onda de frecuencia
+**10 ★★★ (para profundizar, túnel).** Una cuerda con Klein-Gordon solo en un tramo de largo $d$ (péndulos solo ahí) y cuerda normal a los dos lados. Se manda una onda de frecuencia
 $\omega<\omega_p$. Estima qué fracción de la amplitud alcanza a pasar si $\kappa d=3$, y cuánto si se duplica $d$. ¿Qué se parece a esto en mecánica cuántica?
 
 <details>
@@ -603,35 +603,35 @@ probabilidad $\propto e^{-2\kappa d}$ de aparecer del otro lado. Así funcionan 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ecuación de onda</summary>
+<summary>Ecuación de onda</summary>
 
 $y_{tt}=v^2y_{xx}$, con $v=\sqrt{T/\mu}$ en la cuerda. Sale de la cadena con $y_{j+1}-2y_j+y_{j-1}\approx a^2y_{xx}$, o de Newton en un pedacito curvado.
 
 </details>
 
 <details>
-<summary>🃏 d'Alembert</summary>
+<summary>d'Alembert</summary>
 
 $y=f(x-vt)+g(x+vt)$. Desde el reposo: $y=\frac12[y_0(x-vt)+y_0(x+vt)]$, el pulso se parte en dos. Extremo fijo: se refleja invertido.
 
 </details>
 
 <details>
-<summary>🃏 Modos de la cuerda</summary>
+<summary>Modos de la cuerda</summary>
 
 Fijo-fijo: $\sin\frac{n\pi x}L$, $f_n=\frac{nv}{2L}$ (todos los armónicos). Fijo-libre: $f=\frac{(2n-1)v}{4L}$ (impares). Estacionaria = dos viajeras opuestas.
 
 </details>
 
 <details>
-<summary>🃏 Klein-Gordon</summary>
+<summary>Klein-Gordon</summary>
 
 $y_{tt}=v^2y_{xx}-\omega_p^2y$, $\omega^2=\omega_p^2+v^2k^2$. Si $\omega<\omega_p$: evanescente, $Ae^{-\kappa x}\cos\omega t$ con $\kappa=\sqrt{\omega_p^2-\omega^2}/v$.
 
 </details>
 
 <details>
-<summary>🃏 Fase y grupo</summary>
+<summary>Fase y grupo</summary>
 
 $v_f=\omega/k$ (crestas), $v_g=d\omega/dk$ (envolvente, energía, información). Klein-Gordon: $v_fv_g=v^2$, $v_f>v>v_g$.
 
@@ -642,5 +642,5 @@ $v_f=\omega/k$ (crestas), $v_g=d\omega/dk$ (envolvente, energía, información).
 - **Alonso-Finn**, vol. 2: el capítulo de **movimiento ondulatorio** (ecuación de onda, ondas en una cuerda, ondas estacionarias, velocidad de grupo).
 - **Apostol**, vol. 2, y **Marsden-Tromba**: las derivadas parciales y la regla de la cadena que usa la solución de d'Alembert.
 - **Stewart**: las series de Taylor de la deducción, en el capítulo de series de potencias.
-- Lecturas estándar que no tienes: Crawford, *Ondas* (Berkeley vol. 3), los capítulos de sistemas continuos, ondas viajeras y dispersión (de ahí vienen la
+- Otras lecturas estándar: Crawford, *Ondas* (Berkeley vol. 3), los capítulos de sistemas continuos, ondas viajeras y dispersión (de ahí vienen la
   cuerda como límite de la cadena y las ondas evanescentes); French, *Vibraciones y ondas*, los capítulos de la cuerda continua y de ondas progresivas.

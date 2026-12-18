@@ -6,7 +6,7 @@ integrales dobles de la [U04](u04-integrales-dobles.ipynb).
 cerrada del plano, usar el teorema de Green para cambiar una integral de línea por una doble (o
 al revés), calcular áreas con integrales de línea y tratar regiones con huecos.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Pon una ruedita con aspas en un río. Si el agua de un lado va más rápido que la del otro, la
 ruedita gira: el campo tiene **rotación local**. Para un campo $\mathbf F=(P,Q)$ esa rotación por
@@ -30,7 +30,7 @@ Es la versión plana del teorema de Stokes, y con una idea idéntica (sumar "fue
 "giros") sale la versión plana del teorema de la divergencia. Los dos son el corazón de las
 ecuaciones de Maxwell.
 
-## 1. Circulación y flujo en el plano · 🟢 NÚCLEO
+## 1. Circulación y flujo en el plano · Esencial
 
 Para una curva cerrada $C$ recorrida en sentido antihorario:
 
@@ -46,7 +46,7 @@ tiempo.
 Por la circunferencia unitaria: $\mathbf F=(-y,x)$ tiene circulación $2\pi$ y flujo $0$ (gira sin
 salir); $\mathbf F=(x,y)$ tiene circulación $0$ y flujo $2\pi$ (sale sin girar).
 
-## 2. El teorema de Green · 🟢 NÚCLEO
+## 2. El teorema de Green · Esencial
 
 > **Teorema de Green.** Sea $D$ una región acotada cuyo borde $C$ es una curva cerrada simple, suave
 > a trozos, recorrida en **sentido positivo** (antihorario: la región queda a la izquierda). Si $P$
@@ -140,7 +140,7 @@ interact(dibujar_green, campo=Dropdown(options=list(CAMPOS_GREEN)),
          R=FloatSlider(value=0.8, min=0.1, max=1, step=0.05));
 ```
 
-## 3. Áreas con integrales de línea · 🟢 NÚCLEO
+## 3. Áreas con integrales de línea · Esencial
 
 Si se escogen $P$ y $Q$ con $Q_x-P_y=1$, Green da el área de $D$ como una integral por el borde:
 
@@ -164,7 +164,7 @@ $$
 A=\frac12\sum_{i=1}^n\left(x_iy_{i+1}-x_{i+1}y_i\right),\qquad(x_{n+1},y_{n+1})=(x_1,y_1).
 $$
 
-## 4. Regiones con huecos · 🔵 PROFUNDIZACIÓN
+## 4. Regiones con huecos · Para profundizar
 
 Green vale también para regiones con huecos si el borde se recorre con la región **siempre a la
 izquierda**: el borde exterior en sentido antihorario y cada borde interior en sentido **horario**.
@@ -185,7 +185,7 @@ así que la circulación por $C$ es la misma que por la circunferencia: $2\pi$, 
 forma de $C$. Es la razón por la que, en la ley de Ampère, la circulación de $\mathbf B$ alrededor de
 un alambre no depende del camino elegido.
 
-> 🔗 **Conexión con otras materias.** El área $A=\oint x\,dy$ que da Green es la de la ley de las áreas de Kepler, $dA/dt=\ell/2\mu$ ([U11 de Analítica](../analitica/u11-fuerza-central.ipynb)); la versión plana del teorema de Stokes es el [kit K4 de E&M](../em/kit4-rotacional.ipynb); y la regla $\oint x\,dy=A$ para curvas paramétricas es el ejemplo 4 de la [U4B de Integral](../integral/u4b-parametricas.ipynb).
+> **Conexión con otras materias.** El área $A=\oint x\,dy$ que da Green es la de la ley de las áreas de Kepler, $dA/dt=\ell/2\mu$ ([U11 de Analítica](../analitica/u11-fuerza-central.ipynb)); la versión plana del teorema de Stokes es el [kit K4 de E&M](../em/kit4-rotacional.ipynb); y la regla $\oint x\,dy=A$ para curvas paramétricas es el ejemplo 4 de la [U4B de Integral](../integral/u4b-parametricas.ipynb).
 
 ## Ejercicios
 
@@ -228,7 +228,7 @@ $Q_x-P_y=3x^2+3y^2=3r^2$: $\int_0^{2\pi}\int_0^23r^2\,r\,dr\,d\theta=2\pi\cdot\f
 
 </details>
 
-**4 ★ ⏭️** *(salta si el ejemplo 5 te quedó claro).* Usa $A=\oint x\,dy$ para el área del círculo
+**4 ★ · opcional** *(salta si el ejemplo 5 te quedó claro).* Usa $A=\oint x\,dy$ para el área del círculo
 de radio $R$.
 
 <details>
@@ -296,7 +296,7 @@ parte $(x^2,y^2)$ sí lo es y no aporta.
 
 </details>
 
-**9 ★★★ 🔵.** Calcula $\oint_C\frac{-y\,dx+x\,dy}{x^2+y^2}$ sobre la elipse $\frac{x^2}{4}+y^2=1$
+**9 ★★★ · para profundizar.** Calcula $\oint_C\frac{-y\,dx+x\,dy}{x^2+y^2}$ sobre la elipse $\frac{x^2}{4}+y^2=1$
 (antihoraria), sin parametrizar la elipse. ¿Y sobre la circunferencia $(x-3)^2+y^2=1$?
 
 <details>
@@ -348,35 +348,35 @@ lo rodea: Green se aplica directamente en su interior (donde el campo es suave) 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Green, forma tangencial</summary>
+<summary>Green, forma tangencial</summary>
 
 $\oint_CP\,dx+Q\,dy=\iint_D(Q_x-P_y)\,dA$. Circulación por el borde = rotación de adentro.
 
 </details>
 
 <details>
-<summary>🃏 Green, forma normal</summary>
+<summary>Green, forma normal</summary>
 
 $\oint_C\mathbf F\cdot\mathbf n\,ds=\oint P\,dy-Q\,dx=\iint_D(P_x+Q_y)\,dA$. Flujo por el borde = fuentes de adentro.
 
 </details>
 
 <details>
-<summary>🃏 Orientación</summary>
+<summary>Orientación</summary>
 
 Antihorario, región a la izquierda. Con huecos: exterior antihorario, interiores horario.
 
 </details>
 
 <details>
-<summary>🃏 Área</summary>
+<summary>Área</summary>
 
 $A=\oint x\,dy=-\oint y\,dx=\frac12\oint(x\,dy-y\,dx)$. Polígonos: fórmula del cordón.
 
 </details>
 
 <details>
-<summary>🃏 Por qué funciona</summary>
+<summary>Por qué funciona</summary>
 
 Cuadritos: la circulación de cada uno es (rotación)·(área); los lados interiores se cancelan y
 queda el borde.

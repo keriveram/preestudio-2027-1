@@ -11,7 +11,7 @@ incertidumbres a una magnitud calculada y saber cuándo hace falta una regresió
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En casi todo laboratorio hay una recta. Cuelgas masas de un resorte y mides el estiramiento: $F=kx$. Cambias la longitud de un péndulo y mides el
 período: $T^2=\frac{4\pi^2}{g}L$. Descargas un condensador: $\ln V=\ln V_0-\frac t\tau$. La constante que buscas ($k$, $g$, $\tau$) está en la **pendiente**,
@@ -20,7 +20,7 @@ y los puntos no caen exactamente sobre una recta porque cada medición tiene rui
 La regresión responde tres preguntas: **¿cuál es la mejor recta?** (mínimos cuadrados), **¿qué tan bien describe los datos?** ($R^2$ y residuos) y
 **¿con qué incertidumbre queda la pendiente?** (su error estándar). La última es la que va en tu informe.
 
-## 1. Mínimos cuadrados · 🟢 NÚCLEO
+## 1. Mínimos cuadrados · Esencial
 
 El modelo es $y_i=a+bx_i+\varepsilon_i$, con errores $\varepsilon_i$ independientes, de media $0$ y la misma varianza $\sigma^2$, y con los $x_i$ conocidos sin
 error. Para una recta candidata, el **residuo** de cada punto es $e_i=y_i-(a+bx_i)$, lo que la recta no explica. La recta de **mínimos cuadrados** es la que
@@ -34,14 +34,14 @@ $$b=\frac{\sum(x_i-\bar x)(y_i-\bar y)}{\sum(x_i-\bar x)^2}=\frac{s_{xy}}{s_x^2}
 
 La pendiente es la covarianza de la U03 dividida por la varianza de $x$, y la recta pasa siempre por el punto $(\bar x,\bar y)$.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Minimizar $S(a,b)$ es el problema de extremos de dos variables de la
+> **Conexión con Cálculo Vectorial.** Minimizar $S(a,b)$ es el problema de extremos de dos variables de la
 > [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb): su ejercicio 10 ajusta la recta a $(0,1)$, $(1,3)$, $(2,4)$, $(3,6)$ y obtiene $b=1.6$ y
 > $a=1.1$, con la hessiana que garantiza que es un mínimo. Aquí se usa la fórmula, pero es la misma cuenta.
 
 **¿Por qué cuadrados?** Porque dan fórmulas cerradas, castigan más los residuos grandes y, si los errores son normales, la recta de mínimos cuadrados es
 la de máxima verosimilitud. El precio es que un solo punto muy lejano la arrastra (U03).
 
-## 2. Interpretar la recta · 🟢 NÚCLEO
+## 2. Interpretar la recta · Esencial
 
 **Ejemplo (ley de Hooke).** Se cuelgan masas de $50$ g en pasos y se mide el estiramiento:
 
@@ -57,7 +57,7 @@ El ajuste de $F$ contra $x$ da $b=24.8$ N/m y $a=-0.03$ N.
   puesto en la regla.
 - **No extrapolar.** La recta solo se probó entre $x=0.021$ y $0.119$ m. Un resorte estirado al doble puede dejar de ser lineal.
 
-## 3. $R^2$ y residuos · 🟢 NÚCLEO
+## 3. $R^2$ y residuos · Esencial
 
 La variación total de $y$ se reparte en lo que explica la recta y lo que queda en los residuos:
 
@@ -126,7 +126,7 @@ interact(pendulo,
 Con mucho ruido la curvatura de "$T$ contra $L$" se esconde: con datos malos, un modelo equivocado puede pasar todas las pruebas. Por eso conviene
 linealizar con la teoría, no solo con la vista.
 
-## 4. Incertidumbre de la pendiente y del intercepto · 🟢 NÚCLEO
+## 4. Incertidumbre de la pendiente y del intercepto · Esencial
 
 La pendiente $b$ se calcula con datos ruidosos, así que es una variable aleatoria con su error estándar. Primero se estima $\sigma$ con los residuos,
 dividiendo por $n-2$ porque se gastaron dos grados de libertad en estimar $a$ y $b$ (es el mismo argumento del $n-1$ de la U08):
@@ -146,7 +146,7 @@ $$k=(24.8\pm1.0)\ \text{N/m}\ (95\,\%),\qquad a=(-0.03\pm0.08)\ \text{N}\ (95\,\
 El intervalo del intercepto contiene al $0$: los datos son compatibles con $F=kx$ (U09). En Python, `r = stats.linregress(x, y)` da `r.slope`,
 `r.intercept`, `r.stderr` (la de $b$), `r.intercept_stderr` y `r.rvalue`.
 
-## 5. Propagación de incertidumbres · 🟢 NÚCLEO
+## 5. Propagación de incertidumbres · Esencial
 
 Casi nunca reportas la pendiente misma, sino algo calculado con ella: $g=\frac{4\pi^2}{b}$. Si $f(x_1,\dots,x_k)$ depende de cantidades medidas con
 incertidumbres $\sigma_i$ pequeñas e **independientes**, la aproximación lineal (la diferencial) da
@@ -158,7 +158,7 @@ potencias, $f=Cx^py^q$, queda en **incertidumbres relativas**:
 
 $$\frac{\sigma_f}{|f|}=\sqrt{\left(p\,\frac{\sigma_x}{x}\right)^2+\left(q\,\frac{\sigma_y}{y}\right)^2}.$$
 
-> 🔗 **Conexión con Cálculo Vectorial.** La [U01 de Vectorial](../vectorial/u01-derivadas-parciales.ipynb) dedujo con la diferencial que en
+> **Conexión con Cálculo Vectorial.** La [U01 de Vectorial](../vectorial/u01-derivadas-parciales.ipynb) dedujo con la diferencial que en
 > $g=\frac{4\pi^2L}{T^2}$ el período pesa el doble que la longitud, y adelantó que errores aleatorios e independientes se combinan en cuadratura:
 > $\frac{\sigma_g}{g}=\sqrt{\left(\frac{\sigma_L}{L}\right)^2+\left(2\frac{\sigma_T}{T}\right)^2}$. Las derivadas parciales dicen cuánto pesa cada error; la regla de
 > la varianza de una suma (U05) dice cómo combinarlos. Si los errores no fueran independientes, aparecerían las covarianzas.
@@ -172,7 +172,7 @@ $$g=(9.76\pm0.04)\ \text{m/s}^2,$$
 compatible con el valor de Bogotá, cerca de $9.77$. Ajustar una recta con varias longitudes es mejor que medir una sola: usa todos los puntos y deja ver
 en los residuos si algo no es lineal.
 
-## 6. Regresión ponderada y $\chi^2$ · 🔵 PROFUNDIZACIÓN
+## 6. Regresión ponderada y $\chi^2$ · Para profundizar
 
 La sección 4 supuso que todos los puntos tienen la misma incertidumbre. Si no es así, por ejemplo después de linealizar, los puntos más precisos deben
 pesar más. Con incertidumbres $\sigma_i$ en $y_i$ se minimiza
@@ -189,7 +189,7 @@ o `scipy.optimize.curve_fit(f, x, y, sigma=sigma, absolute_sigma=True)`.
 $\sigma_{\ln V}=\frac{\sigma_V}{V}$, que crece cuando $V$ se hace pequeño. Al final de una descarga, $\ln V$ es mucho menos preciso que al principio, y un
 ajuste sin pesos les da a esos puntos el mismo voto que a los buenos.
 
-> 🧪 **Esto lo mediste en el Lab 5 (carga y descarga de un condensador).** Grabaron el multímetro en video, sacaron $100$ puntos por proceso y linealizaron
+> **En el laboratorio, práctica 5 (carga y descarga de un condensador).** Grabaron el multímetro en video, sacaron $100$ puntos por proceso y linealizaron
 > con logaritmos. Ponderar fue esencial: sin pesos, los puntos finales, cerca de la resolución del voltímetro, sesgaban la pendiente. Con la regresión
 > ponderada, $\tau$ salió un $7.7\,\%$ por encima del teórico **en la carga y en la descarga**; como las dos diferencias van en el mismo sentido, la causa es
 > sistemática: la capacitancia real es de unos $1.08$ mF, dentro de la tolerancia del condensador nominal de $1$ mF. El $\chi^2$ reducido de los cuatro
@@ -225,7 +225,7 @@ podría dejar de ser lineal o deformarse.
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 1).* Con los puntos $(0,1)$, $(1,3)$, $(2,4)$, $(3,6)$ del ejercicio 10 de la U03 de Vectorial, comprueba con la fórmula
+**3 ★ · opcional** *(repite el ejercicio 1).* Con los puntos $(0,1)$, $(1,3)$, $(2,4)$, $(3,6)$ del ejercicio 10 de la U03 de Vectorial, comprueba con la fórmula
 de esta unidad que $b=1.6$ y $a=1.1$.
 
 <details>
@@ -311,7 +311,7 @@ $E=(0.90\pm0.04)$ J. En los tres casos domina la variable con la potencia más a
 
 </details>
 
-**9 ★★.** **El $\mu_0$ del Lab 9.** En el centro de una bobina plana de $N$ espiras y radio $R$, $B=\frac{\mu_0NI}{2R}$. Midieron $B$ contra $NI$ y obtuvieron la
+**9 ★★.** **El $\mu_0$ de la práctica 9.** En el centro de una bobina plana de $N$ espiras y radio $R$, $B=\frac{\mu_0NI}{2R}$. Midieron $B$ contra $NI$ y obtuvieron la
 pendiente $m=(12.6\pm0.2)\ \mu\text{T}/(\text{A}\cdot\text{vuelta})$, con $D\approx12$ cm. (a) Deduce $\mu_0$ de la pendiente. (b) ¿Qué incertidumbre relativa
 aporta $m$? (c) Reportaron $\mu_0=(1.51\pm0.07)\times10^{-6}$ T·m/A. Si el resto de la incertidumbre viniera del diámetro, ¿de cuánto sería $\sigma_D$?
 
@@ -366,7 +366,7 @@ los dos $\tau$.
 <summary>Solución completa</summary>
 
 (a) Sale cerca de $30.09$ s. (b) $29.98$ s. (c) Unos $1.4$, compatible con $1$ para $29$ grados de libertad. (d) Con $2000$ semillas, sin pesos la desviación
-estándar de $\tau$ es de unos $0.56$ s, y con pesos de unos $0.065$ s: casi nueve veces mejor, con los mismos datos. Es lo que encontraron en el Lab 5.
+estándar de $\tau$ es de unos $0.56$ s, y con pesos de unos $0.065$ s: casi nueve veces mejor, con los mismos datos. Es lo que encontraron en la práctica 5.
 
 </details>
 
@@ -413,7 +413,7 @@ estándar de $\tau$ es de unos $0.56$ s, y con pesos de unos $0.065$ s: casi nue
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Mínimos cuadrados</summary>
+<summary>Mínimos cuadrados</summary>
 
 Minimiza $\sum(y_i-a-bx_i)^2$. $b=\frac{s_{xy}}{s_x^2}$, $a=\bar y-b\bar x$; la recta pasa por $(\bar x,\bar y)$ y los residuos suman cero. La pendiente lleva unidades de
 $\frac{y}{x}$.
@@ -421,14 +421,14 @@ $\frac{y}{x}$.
 </details>
 
 <details>
-<summary>🃏 R² y residuos</summary>
+<summary>R² y residuos</summary>
 
 $R^2=1-\frac{\sum e_i^2}{\sum(y_i-\bar y)^2}=r^2$: fracción de la variación explicada. Alto no basta: los residuos deben verse como ruido sin forma.
 
 </details>
 
 <details>
-<summary>🃏 Incertidumbre de la pendiente</summary>
+<summary>Incertidumbre de la pendiente</summary>
 
 $s_e=\sqrt{\frac{\sum e_i^2}{n-2}}$, $\mathrm{se}(b)=\frac{s_e}{\sqrt{S_{xx}}}$, $\mathrm{se}(a)=s_e\sqrt{\frac1n+\frac{\bar x^2}{S_{xx}}}$. Intervalo con $t_{n-2}$. Puntos más
 separados, pendiente más precisa.
@@ -436,14 +436,14 @@ separados, pendiente más precisa.
 </details>
 
 <details>
-<summary>🃏 Propagación</summary>
+<summary>Propagación</summary>
 
 $\sigma_f^2\approx\sum\left(\frac{\partial f}{\partial x_i}\right)^2\sigma_i^2$ para errores independientes. Con $f=Cx^py^q$: $\frac{\sigma_f}{f}=\sqrt{\left(p\frac{\sigma_x}x\right)^2+\left(q\frac{\sigma_y}y\right)^2}$.
 
 </details>
 
 <details>
-<summary>🃏 Ponderar</summary>
+<summary>Ponderar</summary>
 
 Si las $\sigma_i$ difieren, minimizar $\chi^2=\sum\frac{(y_i-a-bx_i)^2}{\sigma_i^2}$. Linealizar cambia los pesos: $\sigma_{\ln V}=\frac{\sigma_V}V$. $\chi^2_{\text{red}}\gg1$:
 incertidumbre externa.
@@ -453,7 +453,7 @@ incertidumbre externa.
 ## Para leer más
 
 - **DeGroot**, *Probability and Statistics*: la sección de mínimos cuadrados y el capítulo de regresión lineal, con la distribución de los estimadores, las
-  pruebas sobre la pendiente y los intervalos. Tienes su manual de soluciones.
+  pruebas sobre la pendiente y los intervalos. Tiene manual de soluciones.
 - La *Guía para la expresión de la incertidumbre de medida* (GUM) del BIPM, para la ley de propagación de incertidumbres; es gratuita en el sitio del BIPM.
 - La documentación de SciPy y NumPy: `scipy.stats.linregress`, `numpy.polyfit` (con `w` y `cov=True`) y `scipy.optimize.curve_fit` (con `sigma` y
   `absolute_sigma`).

@@ -6,7 +6,7 @@
 elíptica a partir de sus componentes, usar la ley de Malus y el ángulo de Brewster, predecir dónde están las franjas de Young y cómo se afinan con $N$ rendijas,
 explicar por qué un láser hace franjas nítidas y el sol casi no, y (en profundización) tratar una línea de transmisión, un conductor y una guía de onda.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U12 de E&M, Maxwell dejó una ecuación de onda para cada componente de $\mathbf E$ y de $\mathbf B$, con velocidad $c$. Todo lo que aprendiste con cuerdas y sonido vale
 para la luz, con una novedad: la onda es **transversal** en tres dimensiones, así que el campo puede oscilar en cualquier dirección perpendicular al viaje. La
@@ -16,12 +16,12 @@ La segunda idea es la **interferencia**. Dos ondas que llegan al mismo punto se 
 oposición, se anulan. Con luz, eso pinta franjas brillantes y oscuras en una pared, y la distancia entre franjas mide la longitud de onda, que es diez mil veces
 más pequeña que un pelo. Ese experimento, el de Young, fue la prueba de que la luz es una onda.
 
-> 🔗 **Conexión con E&M.** La ecuación de onda de esta unidad sale de las ecuaciones de Maxwell en el vacío, en la
+> **Conexión con E&M.** La ecuación de onda de esta unidad sale de las ecuaciones de Maxwell en el vacío, en la
 > [U12 de E&M](../em/u12-maxwell.ipynb): el rotacional de la ley de Faraday combinado con la corrección de Maxwell a la ley de Ampère da
 > $\nabla^2\mathbf E=\mu_0\varepsilon_0\,\partial_t^2\mathbf E$, con $c=1/\sqrt{\mu_0\varepsilon_0}$. Allá se deduce; aquí se usa, y la U12 de E&M remite de vuelta a esta unidad para la
 > polarización, la interferencia y las líneas de transmisión.
 
-## 1. Ondas planas y esféricas · 🟢 NÚCLEO
+## 1. Ondas planas y esféricas · Esencial
 
 En tres dimensiones, una **onda plana** que viaja en la dirección del vector de onda $\mathbf k$ es
 
@@ -61,9 +61,9 @@ una capa antirreflejo.
 ### Ejemplo (la luz del sol)
 
 Al mediodía, sobre la atmósfera, llegan $1361$ W/m². Despejando, $E_0=\sqrt{\frac{2\langle S\rangle}{c\varepsilon_0}}\approx1010$ V/m y $B_0=E_0/c\approx3.4\ \mu$T, una décima del campo magnético de la
-Tierra que mediste en el Lab 8. Un campo eléctrico de $1000$ V/m suena grande, pero oscila $5\times10^{14}$ veces por segundo.
+Tierra medido en la práctica 8 del laboratorio. Un campo eléctrico de $1000$ V/m suena grande, pero oscila $5\times10^{14}$ veces por segundo.
 
-## 2. Polarización · 🟢 NÚCLEO
+## 2. Polarización · Esencial
 
 Para una onda que viaja en $z$, el campo eléctrico puede tener componentes en $x$ y en $y$, cada una con su amplitud y su fase:
 
@@ -82,11 +82,11 @@ acuerdo, así que aquí solo se dice el sentido en el dibujo.
 
 Es exactamente lo que verías con dos osciladores perpendiculares: con $\delta=\frac\pi2$ son las figuras de Lissajous con frecuencias iguales.
 
-> 🔗 **Conexión con Cálculo Integral.** La punta de $\mathbf E$ recorre una **curva paramétrica**
+> **Conexión con Cálculo Integral.** La punta de $\mathbf E$ recorre una **curva paramétrica**
 > con parámetro $t$. Eliminar el parámetro (con $\cos^2+\sin^2=1$) muestra que es una elipse, y
 > el área que encierra sale de $\int x\,y'\,dt$: ver la [U4B de Integral](../integral/u4b-parametricas.ipynb).
 
-> 🔗 **Conexión con Álgebra Lineal.** Una polarización se describe con el vector de dos fasores $(E_{0x},\ E_{0y}e^{i\delta})$, el **vector de Jones**. Un polarizador lineal
+> **Conexión con Álgebra Lineal.** Una polarización se describe con el vector de dos fasores $(E_{0x},\ E_{0y}e^{i\delta})$, el **vector de Jones**. Un polarizador lineal
 > en la dirección $\hat{\mathbf u}$ es la **proyección** sobre $\hat{\mathbf u}$: la matriz $\hat{\mathbf u}\hat{\mathbf u}^{\mathsf T}$, que cumple $P^2=P$. Poner dos polarizadores iguales seguidos es lo mismo que uno.
 
 **Polarizadores y ley de Malus.** Un polarizador deja pasar solo la componente de $\mathbf E$ a lo largo de su eje. Si la luz ya está polarizada linealmente a un ángulo $\theta$
@@ -163,7 +163,7 @@ interact(dibujar_polarizacion, Ex0=FloatSlider(min=0, max=1, step=0.05, value=1,
 2. Pon $\delta=0$: lineal a $45°$. Gira el polarizador y comprueba la ley de Malus: $100\,\%$ a $45°$, $50\,\%$ a $0°$ y a $90°$, $0\,\%$ a $135°$.
 3. Cambia el signo de $\delta$ (de $90$ a $-90$): la curva es la misma pero la flecha roja gira al revés. Con $\delta=45°$ aparece una elipse inclinada.
 
-## 3. Interferencia: el experimento de Young · 🟢 NÚCLEO
+## 3. Interferencia: el experimento de Young · Esencial
 
 Dos rendijas separadas $d$ se iluminan con la misma onda, así que emiten en fase. En un punto de una pantalla lejana (a distancia $L\gg d$), en la dirección $\theta$, la onda
 de una rendija recorre $d\sin\theta$ más que la de la otra, y llega con un desfase
@@ -193,7 +193,7 @@ pantalla es $2I_1$. La interferencia **redistribuye** la energía.
 Un apuntador rojo ($\lambda=650$ nm) sobre dos rendijas con $d=0.25$ mm, y una pared a $2$ m: $\Delta y=\frac{650\times10^{-9}\cdot2}{0.25\times10^{-3}}=5.2$ mm. Las franjas se ven a simple vista. Al revés,
 midiendo $\Delta y$ con una regla se obtiene $\lambda$: una longitud de $0.00065$ mm medida con milímetros.
 
-## 4. Muchas rendijas y la red de difracción · 🟢 NÚCLEO
+## 4. Muchas rendijas y la red de difracción · Esencial
 
 Con $N$ rendijas igualmente espaciadas, cada una desfasada $\varphi$ de la anterior, la suma de fasores es una serie geométrica:
 
@@ -210,10 +210,10 @@ $$
 Una **red de difracción** tiene miles de rendijas, y sus picos son tan finos que separan colores muy parecidos. Es lo que hace un espectrómetro. Un CD es una red: sus
 pistas están separadas $1.6\ \mu$m, y por eso refleja arcoíris.
 
-> 🔗 **Conexión con la U08B.** Que el pico se afine como $\frac1N$ es el principio de incertidumbre de la U08B en el espacio: una red más larga ($Nd$) da una dirección mejor
+> **Conexión con la U08B.** Que el pico se afine como $\frac1N$ es el principio de incertidumbre de la U08B en el espacio: una red más larga ($Nd$) da una dirección mejor
 > definida, igual que un tren de onda más largo da una frecuencia mejor definida. De hecho, el patrón lejano es la transformada de Fourier de la forma de la red.
 
-**El ancho de cada rendija** (🔵 PROFUNDIZACIÓN). Una rendija de ancho $a$ no es un punto: cada pedacito de ella emite, y su suma da una **envolvente** de difracción
+**El ancho de cada rendija** (para profundizar). Una rendija de ancho $a$ no es un punto: cada pedacito de ella emite, y su suma da una **envolvente** de difracción
 $\Big(\frac{\sin\beta}\beta\Big)^2$ con $\beta=\frac{\pi a\sin\theta}\lambda$, la sinc de la U08A. El patrón real es el de $N$ rendijas multiplicado por esa envolvente; donde la envolvente es cero,
 desaparece un máximo principal.
 
@@ -264,7 +264,7 @@ interact(dibujar_rendijas, N=IntSlider(min=1, max=20, value=2, description="N"),
 2. Con $d=5\lambda$ caben $5$ órdenes a cada lado. Baja $d$ a $1.5\lambda$: solo queda el orden $1$. Por eso una red con rendijas muy juntas abre mucho los colores.
 3. Pon $a=2.5\lambda$ con $d=5\lambda$: la envolvente se anula justo donde estaría el orden $2$, y ese máximo desaparece. Es un **orden ausente**.
 
-## 5. Láser contra luz del sol: la coherencia · 🟢 NÚCLEO
+## 5. Láser contra luz del sol: la coherencia · Esencial
 
 Para que haya franjas, las dos ondas tienen que mantener un desfase fijo. Una fuente real no emite un coseno eterno sino trenes de onda de duración $\tau_c$ (U08B),
 con un ancho espectral $\Delta\nu\sim1/\tau_c$. Dos pedazos de luz que recorrieron caminos distintos solo interfieren si la diferencia de camino es menor que la **longitud de
@@ -312,7 +312,7 @@ axs[1].set_xlabel("posición en la pantalla (mm)")
 plt.tight_layout(); plt.show()
 ```
 
-## 6. Línea de transmisión · 🔵 PROFUNDIZACIÓN
+## 6. Línea de transmisión · Para profundizar
 
 La escalera LC de la U06, en el límite de secciones muy pequeñas, es un **cable coaxial**. Con inductancia $L'$ y capacitancia $C'$ por unidad de longitud, el voltaje y la
 corriente cumplen
@@ -333,11 +333,11 @@ $$
 la misma fórmula de la U09 escrita al revés (aquí $Z$ es voltaje sobre corriente, no fuerza sobre velocidad). Línea abierta: $r=+1$. En corto: $r=-1$. Terminada en $Z_0$: no
 hay eco. Un cable coaxial típico de laboratorio (RG-58) tiene $Z_0=50\ \Omega$ y $v\approx0.66c$.
 
-> 🧪 **Esto lo mediste en el Lab 10 (circuito RC con osciloscopio).** Encontraste que la resistencia interna del generador es $\approx50.5\ \Omega$. No es casualidad: los
-> generadores se fabrican con $50\ \Omega$ de salida para que queden acoplados a los cables coaxiales de $50\ \Omega$ y la señal no rebote en la unión. Los efectos raros que viste a
+> **En el laboratorio, práctica 10 (circuito RC con osciloscopio).** Un grupo encontró que la resistencia interna del generador es $\approx50.5\ \Omega$. No es casualidad: los
+> generadores se fabrican con $50\ \Omega$ de salida para que queden acoplados a los cables coaxiales de $50\ \Omega$ y la señal no rebote en la unión. Los efectos raros que se ven a
 > tiempos muy cortos ("la respuesta del cable BNC") son el cable portándose como línea de transmisión.
 
-## 7. Conductores: la profundidad de penetración · 🔵 PROFUNDIZACIÓN
+## 7. Conductores: la profundidad de penetración · Para profundizar
 
 Dentro de un buen conductor, con conductividad $\sigma$, la corriente de conducción domina sobre la de desplazamiento, y la onda deja de propagarse: se **amortigua** en una
 distancia
@@ -350,7 +350,7 @@ la **profundidad de penetración**. Para el cobre ($\sigma=5.96\times10^7$ S/m):
 por la piel del cable (**efecto piel**). En el mar ($\sigma\approx4$ S/m), a $10$ kHz, $\delta\approx2.5$ m: por eso a los submarinos se les comunica con frecuencias muy bajas y casi
 nunca con radio normal.
 
-## 8. Guías de onda · 🔵 PROFUNDIZACIÓN
+## 8. Guías de onda · Para profundizar
 
 Un tubo metálico de sección rectangular $a\times b$ ($a>b$) guía microondas. Las paredes imponen que el campo eléctrico tangencial sea cero, igual que el borde fijo
 de la membrana de la U09, y solo caben ciertos patrones transversales. El más simple, el modo $\text{TE}_{10}$, tiene una **frecuencia de corte**
@@ -402,7 +402,7 @@ $45°$, y esa luz ya tiene componente sobre el eje de $90°$. Dos proyecciones a
 
 </details>
 
-**3 ★ ⏭️** *(repite la sección 3).* Con un láser verde de $532$ nm, rendijas a $0.20$ mm y una pantalla a $1.5$ m, ¿cada cuánto salen las franjas? ¿Y con el láser rojo de
+**3 ★ · opcional** *(repite la sección 3).* Con un láser verde de $532$ nm, rendijas a $0.20$ mm y una pantalla a $1.5$ m, ¿cada cuánto salen las franjas? ¿Y con el láser rojo de
 $650$ nm?
 
 <details>
@@ -488,7 +488,7 @@ de franjas de colores, como en la figura.
 
 </details>
 
-**9 ★★ (🔵 PROFUNDIZACIÓN).** Un coaxial tiene $L'=250$ nH/m y $C'=100$ pF/m. (a) Halla $Z_0$ y $v$ (como fracción de $c$). (b) Se manda un pulso corto por $10$ m de cable
+**9 ★★ (para profundizar).** Un coaxial tiene $L'=250$ nH/m y $C'=100$ pF/m. (a) Halla $Z_0$ y $v$ (como fracción de $c$). (b) Se manda un pulso corto por $10$ m de cable
 abierto al final. ¿Cuándo vuelve el eco y con qué signo? (c) ¿Y si se termina en $50\ \Omega$?
 
 <details>
@@ -517,7 +517,7 @@ $I=-V/Z_0$: la corriente cambia de signo. Por eso, en una carga, la condición $
 
 </details>
 
-**11 ★★★ (🔵 PROFUNDIZACIÓN).** (a) Calcula la profundidad de penetración del cobre a $50$ kHz y a $5$ GHz. (b) Para la guía WR-90, ¿cuál es la velocidad de grupo a $10$ GHz?
+**11 ★★★ (para profundizar).** (a) Calcula la profundidad de penetración del cobre a $50$ kHz y a $5$ GHz. (b) Para la guía WR-90, ¿cuál es la velocidad de grupo a $10$ GHz?
 (c) ¿Por qué una cuchara metálica dentro del microondas puede hacer chispas pero el vidrio de la puerta no deja salir las ondas?
 
 <details>
@@ -582,14 +582,14 @@ intensifica; la rejilla de la puerta tiene agujeros muy por debajo del corte.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Onda EM plana</summary>
+<summary>Onda EM plana</summary>
 
 $\mathbf E\perp\mathbf B\perp\mathbf k$, $B=E/c$, $\langle S\rangle=\frac12c\varepsilon_0E_0^2$, $Z_0=377\ \Omega$. Esférica: amplitud $\propto1/r$, intensidad $\propto1/r^2$. Reflexión normal: $r=\frac{n_1-n_2}{n_1+n_2}$, vidrio $4\,\%$.
 
 </details>
 
 <details>
-<summary>🃏 Polarización</summary>
+<summary>Polarización</summary>
 
 $E_x=E_{0x}\cos(kz-\omega t)$, $E_y=E_{0y}\cos(kz-\omega t+\delta)$. $\delta=0,\pi$: lineal. $\delta=\pm\frac\pi2$ y amplitudes iguales: circular. Otro: elíptica. Malus: $I=I_0\cos^2\theta$. No polarizada: pasa $\frac12$.
 Brewster: $\tan\theta_B=n_2/n_1$.
@@ -597,21 +597,21 @@ Brewster: $\tan\theta_B=n_2/n_1$.
 </details>
 
 <details>
-<summary>🃏 Young</summary>
+<summary>Young</summary>
 
 $\varphi=\frac{2\pi}\lambda d\sin\theta$, $I=4I_1\cos^2\frac\varphi2$. Brillantes en $d\sin\theta=m\lambda$. Ángulos pequeños: $\Delta y=\frac{\lambda L}d$.
 
 </details>
 
 <details>
-<summary>🃏 N rendijas</summary>
+<summary>N rendijas</summary>
 
 $I=I_1\Big(\frac{\sin(N\varphi/2)}{\sin(\varphi/2)}\Big)^2$. Máximos de $N^2I_1$ en $d\sin\theta=m\lambda$, $N-1$ ceros entre ellos, ancho $\propto\frac1N$. Envolvente de una rendija de ancho $a$: $\big(\frac{\sin\beta}\beta\big)^2$.
 
 </details>
 
 <details>
-<summary>🃏 Coherencia y profundización</summary>
+<summary>Coherencia y profundización</summary>
 
 $\ell_c\approx\lambda^2/\Delta\lambda$: sol $\sim1\ \mu$m, láser $\gtrsim0.4$ mm. Línea: $v=\frac1{\sqrt{L'C'}}$, $Z_0=\sqrt{L'/C'}$, $r=\frac{Z_L-Z_0}{Z_L+Z_0}$. Conductor: $\delta=\sqrt{2/(\mu_0\sigma\omega)}$. Guía: $f_c=\frac c{2a}$.
 
@@ -622,5 +622,5 @@ $\ell_c\approx\lambda^2/\Delta\lambda$: sol $\sim1\ \mu$m, láser $\gtrsim0.4$ m
 - **Alonso-Finn**, vol. 2: los capítulos de **ondas electromagnéticas** (energía, polarización, reflexión) y de **interferencia** y **difracción** (dos fuentes, varias
   fuentes, redes).
 - **Apostol**, vol. 2: las proyecciones ortogonales y sus matrices (los polarizadores de la sección 2); **Stewart**: la suma de una serie geométrica finita (la de las $N$ rendijas).
-- Lecturas estándar que no tienes: Hecht, *Óptica*, los capítulos de polarización, interferencia y coherencia; Griffiths, *Introducción a la electrodinámica*, el
+- Otras lecturas estándar: Hecht, *Óptica*, los capítulos de polarización, interferencia y coherencia; Griffiths, *Introducción a la electrodinámica*, el
   capítulo de ondas electromagnéticas (conductores y guías de onda); Crawford, *Ondas* (Berkeley vol. 3), los capítulos de polarización e interferencia.

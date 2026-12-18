@@ -5,7 +5,7 @@ normales y método matricial).
 **Al terminar podrás:** escribir la respuesta forzada de dos osciladores acoplados como suma de las respuestas de sus modos, resolverla también como un
 sistema lineal complejo, reconocer la antirresonancia y los dos picos de absorción, y diseñar un absorbedor dinámico de vibraciones.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U03 vimos que dos osciladores acoplados son, en el fondo, **dos osciladores independientes**: sus modos. Si ahora se empuja una de las masas con
 una fuerza periódica, cada modo responde como el oscilador forzado de la U02, con su propia frecuencia de resonancia. Resultado: el sistema tiene
@@ -13,7 +13,7 @@ una fuerza periódica, cada modo responde como el oscilador forzado de la U02, c
 (la antirresonancia), porque los dos modos se cancelan justo en ella. Esa cancelación es el principio de los absorbedores de vibraciones de
 edificios y máquinas.
 
-## 1. Fricción y fuerza en coordenadas normales · 🟢 NÚCLEO
+## 1. Fricción y fuerza en coordenadas normales · Esencial
 
 Con fricción viscosa y una fuerza externa, el sistema de la U03 queda
 
@@ -46,7 +46,7 @@ $$
 Ahí la masa empujada se queda **quieta** y solo se mueve la otra. Lo curioso es el valor: $\frac{k+\kappa}m$ es la frecuencia natural de la masa 2 sola, con la masa 1
 fija. La masa 2 oscila en su propia resonancia y empuja a la masa 1 con una fuerza que cancela exactamente a $F_0$.
 
-## 2. El método matricial para la respuesta forzada · 🟢 NÚCLEO
+## 2. El método matricial para la respuesta forzada · Esencial
 
 Sin usar modos: con $\mathbf x=\operatorname{Re}(\tilde{\mathbf X}e^{i\omega t})$, la ecuación se vuelve un **sistema lineal complejo**
 
@@ -75,12 +75,12 @@ for w in [0.9, 1.0, np.sqrt(1.2), np.sqrt(1.4), 1.6]:
 Con $\omega_1=1$ y $\omega_2=\sqrt{1.4}=1.18$ rad/s: picos grandes en las frecuencias normales, y en $\omega=\sqrt{1.2}=1.095$ la masa 1 casi no se mueve (no es cero exacto por la
 fricción).
 
-> 🔗 **Conexión con Álgebra Lineal.** La respuesta forzada es la solución de $A\tilde{\mathbf X}=\tilde{\mathbf F}$ con $A=K-\omega^2M+i\omega B$: un sistema lineal, ahora con
+> **Conexión con Álgebra Lineal.** La respuesta forzada es la solución de $A\tilde{\mathbf X}=\tilde{\mathbf F}$ con $A=K-\omega^2M+i\omega B$: un sistema lineal, ahora con
 > números complejos. Los picos son las $\omega$ donde $A$ se vuelve (casi) singular, y la antirresonancia es un cero del cofactor que aparece en la regla de
 > Cramer. **Diagonalizar** con los vectores propios (cambiar a coordenadas normales) convierte ese sistema acoplado en dos ecuaciones de un solo
 > oscilador: es la misma cuenta hecha en una base mejor.
 
-## 3. Potencia absorbida: dos picos · 🟢 NÚCLEO
+## 3. Potencia absorbida: dos picos · Esencial
 
 La fuerza actúa sobre la masa 1, así que la potencia media que entrega es $\langle P\rangle=\frac12\operatorname{Re}(\tilde F\,\overline{\tilde v_1})$ con $\tilde v_1=i\omega\tilde x_1$. Haciendo la cuenta
 (ejercicio 6) sale la **suma de dos lorentzianas**, una por modo:
@@ -145,7 +145,7 @@ interact(dibujar_dos_picos, acople=FloatSlider(min=0.01, max=0.6, step=0.01, val
 2. En $\omega=\omega_1$ las masas van en fase; en $\omega=\omega_2$, en oposición: cada pico es un modo.
 3. Con $\kappa/k=0.02$ y $Q=10$ los dos picos se funden: su separación ($\approx0.02$ rad/s) es menor que el ancho ($\gamma=0.1$). Sube $Q$ a $100$ y se separan.
 
-## 4. El absorbedor dinámico de vibraciones · 🔵 PROFUNDIZACIÓN
+## 4. El absorbedor dinámico de vibraciones · Para profundizar
 
 Una máquina de masa $M$ sobre soportes de rigidez $K$ funciona a una frecuencia $\omega$ que coincide (por mala suerte o por diseño) con su resonancia $\sqrt{K/M}$:
 vibra muchísimo. La solución clásica es **colgarle** un oscilador pequeño, masa $m_a$ y resorte $k_a$, sintonizado para que $k_a/m_a=\omega^2$. Las ecuaciones de amplitud
@@ -198,7 +198,7 @@ frecuencia la masa empujada se mueve más y arrastra a la otra.
 
 </details>
 
-**3 ★★ ⏭️** *(repite la sección 2).* Comprueba que las fórmulas de Cramer y las de los modos dan el mismo $\tilde X_2$.
+**3 ★★ · opcional** *(repite la sección 2).* Comprueba que las fórmulas de Cramer y las de los modos dan el mismo $\tilde X_2$.
 
 <details>
 <summary>Pista 1</summary>
@@ -273,7 +273,7 @@ filtros de "doble sintonía" de los receptores de radio eligen el acople para qu
 
 </details>
 
-**8 ★★★ (🔵, en Python).** Tres masas iguales entre paredes (cuatro resortes $k$), con fricción $b=0.05$ en cada una, y la fuerza sobre la masa 1. Usa
+**8 ★★★ (para profundizar, en Python).** Tres masas iguales entre paredes (cuatro resortes $k$), con fricción $b=0.05$ en cada una, y la fuerza sobre la masa 1. Usa
 `np.linalg.solve` para graficar $|X_3(\omega)|$ entre $0.5$ y $2$ rad/s. ¿Cuántos picos tiene?
 
 <details>
@@ -332,35 +332,35 @@ quieta a la masa 2.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Modos forzados</summary>
+<summary>Modos forzados</summary>
 
 Cada modo es un oscilador forzado por la proyección de la fuerza. Fuerza en la masa 1 del sistema simétrico: $\tilde x_{1,2}=\frac{F_0}{2m}\left(\frac1{p_1}\pm\frac1{p_2}\right)$.
 
 </details>
 
 <details>
-<summary>🃏 Matricial</summary>
+<summary>Matricial</summary>
 
 $(K-\omega^2M+i\omega B)\tilde{\mathbf X}=\tilde{\mathbf F}$; picos donde el determinante es casi cero. Python: `np.linalg.solve` con complejos.
 
 </details>
 
 <details>
-<summary>🃏 Antirresonancia</summary>
+<summary>Antirresonancia</summary>
 
 $\omega_{\text{ar}}^2=\frac{\omega_1^2+\omega_2^2}2=\frac{k+\kappa}m$: la masa empujada no se mueve; la otra oscila en su propia resonancia.
 
 </details>
 
 <details>
-<summary>🃏 Dos picos</summary>
+<summary>Dos picos</summary>
 
 $\langle P\rangle$ = suma de lorentzianas, una por modo. Se separan si $\Delta\omega>\gamma$. Espectroscopía: los picos de absorción son los modos.
 
 </details>
 
 <details>
-<summary>🃏 Absorbedor</summary>
+<summary>Absorbedor</summary>
 
 $k_a/m_a=\omega^2$ → $X_1=0$, $X_2=-F_0/k_a$. Aparecen dos resonancias nuevas: $u^2-(2+\mu)u+1=0$.
 
@@ -371,5 +371,5 @@ $k_a/m_a=\omega^2$ → $X_1=0$, $X_2=-F_0/k_a$. Aparecen dos resonancias nuevas:
 - **Apostol**, vol. 2: los sistemas lineales y la regla de Cramer (con determinantes), y la diagonalización de matrices simétricas.
 - **Kleppner-Kolenkow**: el oscilador forzado amortiguado, en el capítulo del **oscilador armónico**; aquí se aplica modo por modo.
 - **Alonso-Finn**, vol. 1: la sección de **osciladores acoplados** del capítulo de movimiento oscilatorio.
-- Lecturas estándar que no tienes: French, *Vibraciones y ondas*, la parte de osciladores acoplados forzados; Crawford, *Ondas*, el capítulo de sistemas
+- Otras lecturas estándar: French, *Vibraciones y ondas*, la parte de osciladores acoplados forzados; Crawford, *Ondas*, el capítulo de sistemas
   con dos grados de libertad (incluye el forzamiento).

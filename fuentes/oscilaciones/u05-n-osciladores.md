@@ -6,7 +6,7 @@
 de dispersión $\omega(k)=2\omega_0\sin\frac{ka}2$, reconocer el límite de onda larga que lleva a la cuerda continua y la frecuencia de corte, y escribir un movimiento
 cualquiera como suma de modos.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Con dos osciladores hubo dos modos. Con $N$ habrá $N$, y resolver un determinante de $N\times N$ a mano es imposible. Pero una cadena de masas iguales
 tiene tanta simetría que los modos se **adivinan**: son ondas estacionarias, senos muestreados en las posiciones de las masas. La frecuencia de cada
@@ -15,7 +15,7 @@ resto del curso: si la onda es mucho más larga que la separación entre masas, 
 **frecuencia máxima** por encima de la cual la cadena no puede oscilar (U06). Es también el modelo más simple de un sólido: los átomos de un cristal
 unidos por "resortes".
 
-## 1. La cadena de masas y resortes · 🟢 NÚCLEO
+## 1. La cadena de masas y resortes · Esencial
 
 $N$ masas $m$ en línea, separadas una distancia $a$ en equilibrio, unidas por resortes $k$, con los dos extremos fijos a paredes. Si $x_j$ es el desplazamiento
 de la masa $j$ (con $x_0=x_{N+1}=0$ por las paredes), el resorte de la derecha la jala con $k(x_{j+1}-x_j)$ y el de la izquierda con $-k(x_j-x_{j-1})$:
@@ -35,7 +35,7 @@ $$
 
 Por eso todo lo que sigue sirve para las dos: cadena longitudinal y cuerda con cuentas transversal.
 
-## 2. Los modos: senos muestreados · 🟢 NÚCLEO
+## 2. Los modos: senos muestreados · Esencial
 
 Prueba un modo de la forma $x_j=C\sin(j\theta)\cos\omega t$. Con la identidad $\sin(j+1)\theta+\sin(j-1)\theta=2\sin j\theta\cos\theta$:
 
@@ -55,16 +55,16 @@ sola joroba (todas en fase, la más lenta); el modo $n=N$ alterna de signo masa 
 **Verificación con la U03.** Con $N=2$: $\omega_1=2\omega_0\sin\frac\pi6=\omega_0$ y $\omega_2=2\omega_0\sin\frac\pi3=\sqrt3\,\omega_0$, con formas $(\sin\frac\pi3,\sin\frac{2\pi}3)\propto(1,1)$ y
 $(\sin\frac{2\pi}3,\sin\frac{4\pi}3)\propto(1,-1)$. Es el sistema simétrico con $\kappa=k$ ✓.
 
-> 🔗 **Conexión con Álgebra Lineal.** La matriz tridiagonal $A$ (con $2$ en la diagonal y $-1$ al lado) es una de las pocas matrices cuyos valores y
+> **Conexión con Álgebra Lineal.** La matriz tridiagonal $A$ (con $2$ en la diagonal y $-1$ al lado) es una de las pocas matrices cuyos valores y
 > vectores propios tienen fórmula cerrada: $\lambda_n=2-2\cos\frac{n\pi}{N+1}$ con vectores $\left(\sin\frac{jn\pi}{N+1}\right)_j$. Como $A$ es simétrica, esos vectores son
 > ortogonales: $\sum_{j=1}^N\sin\frac{jn\pi}{N+1}\sin\frac{jm\pi}{N+1}=\frac{N+1}{2}\delta_{nm}$. Es la versión discreta de la ortogonalidad de senos que da las series de
 > Fourier en la [U08A](u08a-series-fourier.ipynb).
 
-> 🔗 **Conexión con Mecánica Analítica I.** ¿Por qué senos? En la [U06 de Analítica](../analitica/u06-simetrias-noether.ipynb) las simetrías del lagrangiano
+> **Conexión con Mecánica Analítica I.** ¿Por qué senos? En la [U06 de Analítica](../analitica/u06-simetrias-noether.ipynb) las simetrías del lagrangiano
 > clasifican los modos. Si la cadena se cierra en un anillo, correr todas las masas un sitio deja el lagrangiano igual, y los modos son $e^{ij\theta}$, que esa
 > traslación solo multiplica por $e^{i\theta}$. Las paredes obligan a combinar $e^{ij\theta}$ y $e^{-ij\theta}$ en un seno que se anule en los extremos.
 
-## 3. La relación de dispersión · 🟢 NÚCLEO
+## 3. La relación de dispersión · Esencial
 
 Escribe la posición de la masa $j$ como $z_j=ja$ y el largo total como $L=(N+1)a$. El modo $n$ es $\sin(k_nz_j)$ con **número de onda** $k_n=\frac{n\pi}{L}$ (longitud de onda
 $\lambda_n=2L/n$): una onda estacionaria de la cuerda, **muestreada** en las masas. Y su frecuencia es
@@ -154,7 +154,7 @@ interact(dibujar_modos_cadena, N=IntSlider(min=1, max=30, value=8, description="
    muestras. Es el modo de la frecuencia de corte.
 3. Con $N=30$ y $n=2$ el punto rojo está casi sobre la recta: ese modo es prácticamente el de una cuerda continua.
 
-## 4. Cualquier movimiento como suma de modos · 🟢 NÚCLEO
+## 4. Cualquier movimiento como suma de modos · Esencial
 
 El movimiento general es
 
@@ -227,7 +227,7 @@ interact(dibujar_pulso_cadena, ancho=FloatSlider(min=0.6, max=8, step=0.2, value
 3. En el mapa, cuanto más acostada está una franja, más rápido viaja (avanza más masas por unidad de tiempo). Las franjas de la cola están más paradas
    que las del frente: son más lentas.
 
-## 5. Otras condiciones de frontera y cadenas de dos masas · 🔵 PROFUNDIZACIÓN
+## 5. Otras condiciones de frontera y cadenas de dos masas · Para profundizar
 
 - **Extremo libre.** Si la masa $N$ no está unida a una pared, la condición es $x_{N+1}=x_N$ (no hay resorte que estirar). Los modos siguen siendo senos, pero con
   $\theta_n=\frac{(2n-1)\pi}{2N+1}$: en el extremo libre hay un **antinodo**. Lo mismo pasará con la cuerda libre-fija y el tubo cerrado-abierto (U09).
@@ -279,7 +279,7 @@ detienen en la frecuencia de corte $2\omega_0/2\pi=50.3$ Hz.
 
 </details>
 
-**4 ★★ ⏭️** *(repite el recuadro de Álgebra Lineal).* Comprueba la ortogonalidad para $N=3$ con $n=1$, $m=3$ y calcula $\sum_j\sin^2\frac{j\pi}4$.
+**4 ★★ · opcional** *(repite el recuadro de Álgebra Lineal).* Comprueba la ortogonalidad para $N=3$ con $n=1$, $m=3$ y calcula $\sum_j\sin^2\frac{j\pi}4$.
 
 <details>
 <summary>Solución completa</summary>
@@ -321,7 +321,7 @@ después hace pulsaciones entre $\omega_1$ y $\omega_3$.
 
 </details>
 
-**8 ★★★ (🔵).** En un anillo de $N=6$ masas (condiciones periódicas), halla las frecuencias de los modos. ¿Cuántas distintas hay y cuál es su degeneración?
+**8 ★★★ (para profundizar).** En un anillo de $N=6$ masas (condiciones periódicas), halla las frecuencias de los modos. ¿Cuántas distintas hay y cuál es su degeneración?
 
 <details>
 <summary>Solución completa</summary>
@@ -331,7 +331,7 @@ $\theta=\frac{2\pi n}{6}$, $n=0,\dots,5$: $\omega=2\omega_0\left|\sin\frac{n\pi}
 
 </details>
 
-**9 ★★★ (🔵, en Python).** Arma la matriz $A$ para $N=50$, calcula sus valores propios con `np.linalg.eigvalsh` y compara $\omega_n=\sqrt{\lambda_n}$ con la fórmula.
+**9 ★★★ (para profundizar, en Python).** Arma la matriz $A$ para $N=50$, calcula sus valores propios con `np.linalg.eigvalsh` y compara $\omega_n=\sqrt{\lambda_n}$ con la fórmula.
 Luego cambia la última masa por una de masa $4m$ (usa `eigh(K, M)`): ¿qué pasa con los modos altos?
 
 <details>
@@ -395,35 +395,35 @@ sigue a las vecinas), y la fórmula de senos deja de valer. Ya no hay simetría 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ecuación de la cadena</summary>
+<summary>Ecuación de la cadena</summary>
 
 $m\ddot x_j=k(x_{j+1}-2x_j+x_{j-1})$, $x_0=x_{N+1}=0$. Cuerda con cuentas: igual con $\omega_0^2=T/(ma)$.
 
 </details>
 
 <details>
-<summary>🃏 Modos</summary>
+<summary>Modos</summary>
 
 $x_j^{(n)}=\sin\frac{jn\pi}{N+1}$, $\omega_n=2\omega_0\sin\frac{n\pi}{2(N+1)}$, $n=1..N$. El modo $n$ tiene $n-1$ nodos interiores.
 
 </details>
 
 <details>
-<summary>🃏 Dispersión</summary>
+<summary>Dispersión</summary>
 
 $\omega=2\omega_0|\sin\frac{ka}2|$. Onda larga: $\omega\approx a\omega_0k$ (cuerda, $v=\sqrt{T/\mu}$). Corte: $2\omega_0$ en $ka=\pi$.
 
 </details>
 
 <details>
-<summary>🃏 Superposición</summary>
+<summary>Superposición</summary>
 
 $x_j(t)=\sum C_n\sin\frac{jn\pi}{N+1}\cos\omega_nt$; $C_n=\frac2{N+1}\sum_jx_j(0)\sin\frac{jn\pi}{N+1}$.
 
 </details>
 
 <details>
-<summary>🃏 Velocidades</summary>
+<summary>Velocidades</summary>
 
 $v_f=\omega/k$, $v_g=d\omega/dk=a\omega_0\cos\frac{ka}2$. Pulso angosto → se dispersa; modo de corte → $v_g=0$.
 
@@ -434,5 +434,5 @@ $v_f=\omega/k$, $v_g=d\omega/dk=a\omega_0\cos\frac{ka}2$. Pulso angosto → se d
 - **Apostol**, vol. 2: valores y vectores propios de matrices simétricas; la matriz tridiagonal es un buen ejercicio de ese capítulo.
 - **Kleppner-Kolenkow** y **Alonso-Finn**, vol. 1: los osciladores acoplados, como punto de partida (no llegan a $N$ masas).
 - **Alonso-Finn**, vol. 2: el capítulo de **movimiento ondulatorio**, para el paso de la cadena a la onda.
-- Lecturas estándar que no tienes: Crawford, *Ondas*, el capítulo de sistemas con muchos grados de libertad (la cuerda con cuentas, con este mismo
+- Otras lecturas estándar: Crawford, *Ondas*, el capítulo de sistemas con muchos grados de libertad (la cuerda con cuentas, con este mismo
   cálculo); French, *Vibraciones y ondas*, el capítulo de $N$ osciladores acoplados.

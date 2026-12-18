@@ -6,7 +6,7 @@ e integrales impropias ([U2C](u2c-fracciones-impropias.ipynb)).
 y decidir si una serie converge con los criterios de divergencia, integral, comparación, razón y
 raíz.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 ¿Se pueden sumar infinitos números y obtener un número finito? A veces sí:
 
@@ -33,7 +33,7 @@ Dos palabras que no hay que confundir:
 - una **serie** es la *suma* de una sucesión, $\sum a_n$, y su valor es el límite de las **sumas
   parciales** $S_N=a_1+\cdots+a_N$.
 
-## 1. Sucesiones · 🟢 NÚCLEO
+## 1. Sucesiones · Esencial
 
 $a_n\to L$ significa que, para $n$ grande, $a_n$ queda tan cerca de $L$ como se quiera. Las
 herramientas son las de los límites de funciones:
@@ -69,7 +69,7 @@ $L=\sqrt{2+L}$, o sea $L^2-L-2=0$: $L=2$ (la raíz $-1$ se descarta porque $a_n>
 **Ojo:** tomar límite en la recursión solo es válido **después** de saber que el límite existe.
 La recursión $a_{n+1}=2a_n$ con $a_1=1$ "da" $L=2L$, o sea $L=0$, pero la sucesión diverge.
 
-## 2. Series: geométricas, telescópicas y el criterio de divergencia · 🟢 NÚCLEO
+## 2. Series: geométricas, telescópicas y el criterio de divergencia · Esencial
 
 ### La serie geométrica
 
@@ -118,7 +118,7 @@ $$
 
 Diverge muy despacio: $S_N\approx\ln N+0.5772$, así que mil términos suman apenas $7.49$.
 
-## 3. El criterio de la integral · 🟢 NÚCLEO
+## 3. El criterio de la integral · Esencial
 
 Si $a_n=f(n)$ con $f$ **positiva, continua y decreciente**, la serie y la integral impropia van
 juntas:
@@ -196,7 +196,7 @@ interact(dibujar_series, p=FloatSlider(value=1.0, min=0.5, max=3, step=0.05),
          N=IntSlider(value=1000, min=10, max=100000, step=10));
 ```
 
-## 4. Criterios de comparación · 🟢 NÚCLEO
+## 4. Criterios de comparación · Esencial
 
 Para series de términos **positivos**:
 
@@ -219,7 +219,7 @@ $$
 y como $\sum\frac1{n^2}$ converge, la serie converge. En cambio $\sum\frac{1}{\sqrt{n^2+1}}$ se
 parece a $\sum\frac1n$ y diverge.
 
-## 5. Criterios de la razón y de la raíz · 🟢 NÚCLEO
+## 5. Criterios de la razón y de la raíz · Esencial
 
 $$
 L=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|\qquad\text{o}\qquad L=\lim_{n\to\infty}\sqrt[n]{|a_n|}\,.
@@ -254,14 +254,14 @@ elevado a la $n$.
 | es $f(n)$ con $f$ fácil de integrar | integral |
 | alterna de signo | Leibniz ([U5B](u5b-potencias-taylor.ipynb)) |
 
-> 🔗 **Conexión con Probabilidad.** Una variable aleatoria discreta con infinitos valores tiene
+> **Conexión con Probabilidad.** Una variable aleatoria discreta con infinitos valores tiene
 > probabilidades que forman una serie que debe sumar 1. La distribución geométrica (número de
 > intentos hasta el primer éxito) tiene $P(X=k)=p(1-p)^{k-1}$, y
 > $\sum_{k\ge1}p(1-p)^{k-1}=\frac{p}{1-(1-p)}=1$; su media $\sum k\,p(1-p)^{k-1}=\frac1p$ sale de
 > derivar la serie geométrica. Lo usarás en la
 > [U06A de Probabilidad](../probabilidad/u06a-modelos-discretos.ipynb).
 
-## 6. Estimación del residuo · 🔵 PROFUNDIZACIÓN
+## 6. Estimación del residuo · Para profundizar
 
 Si usas $S_N$ en vez de la suma $S$, el error es el **residuo** $R_N=S-S_N=a_{N+1}+a_{N+2}+\cdots$.
 Con las mismas hipótesis del criterio de la integral (mira otra vez los rectángulos):
@@ -275,12 +275,12 @@ $$
 $\sum\frac1{n^2}$ con 10 términos: $S_{10}=1.5498$. El residuo está entre $\frac1{11}$ y
 $\frac1{10}$, así que $1.6407\le S\le1.6498$. Tomando el punto medio,
 $S\approx1.5498+\frac12\left(\frac1{10}+\frac1{11}\right)=1.6452$, a menos de $0.0003$ del
-valor exacto $\frac{\pi^2}{6}=1.64493$. ¡Mucho mejor que sumar mil términos a ciegas!
+valor exacto $\frac{\pi^2}{6}=1.64493$. Es mucho mejor que sumar mil términos a ciegas.
 
 Para series con criterio de la razón, el residuo se acota con una geométrica: si
 $\left|\frac{a_{n+1}}{a_n}\right|\le r<1$ para $n\ge N+1$, entonces $R_N\le\frac{a_{N+1}}{1-r}$.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Evaluar una serie de Fourier en un punto da series numéricas de este tipo: la cuadrada en $x=\frac\pi2$ da la serie de Leibniz ([U08A de Oscilaciones](../oscilaciones/u08a-series-fourier.ipynb)).
+> **Conexión con Oscilaciones y Ondas.** Evaluar una serie de Fourier en un punto da series numéricas de este tipo: la cuadrada en $x=\frac\pi2$ da la serie de Leibniz ([U08A de Oscilaciones](../oscilaciones/u08a-series-fourier.ipynb)).
 
 ## Ejercicios
 
@@ -295,7 +295,7 @@ $\left|\frac{a_{n+1}}{a_n}\right|\le r<1$ para $n\ge N+1$, entonces $R_N\le\frac
 
 </details>
 
-**2 ★ ⏭️** *(salta si el 1 te salió sin dudar).* (a) $\frac{\ln n}{\sqrt n}$; (b) $n^{1/n}$;
+**2 ★ · opcional** *(salta si el 1 te salió sin dudar).* (a) $\frac{\ln n}{\sqrt n}$; (b) $n^{1/n}$;
 (c) $\frac{2^n}{n!}$.
 
 <details>
@@ -420,7 +420,7 @@ En (c) acota $\sin^2n\le1$.
 
 </details>
 
-**9 ★ ⏭️** *(salta si entendiste el último caso del ejemplo 6).* Criterio de la raíz:
+**9 ★ · opcional** *(salta si entendiste el último caso del ejemplo 6).* Criterio de la raíz:
 (a) $\sum\left(\frac{2n+1}{3n}\right)^n$; (b) $\sum\left(1-\frac1n\right)^{n^2}$.
 
 <details>
@@ -471,7 +471,7 @@ amplitudes con fase, y aparecen las franjas de interferencia que verás en Oscil
 
 </details>
 
-**12 ★★★ 🔵.** ¿Cuántos términos de $\sum\frac1{n^3}$ garantizan un error menor que $0.0005$?
+**12 ★★★ · para profundizar.** ¿Cuántos términos de $\sum\frac1{n^3}$ garantizan un error menor que $0.0005$?
 
 <details>
 <summary>Pista 1</summary>
@@ -488,7 +488,7 @@ $R_{31}\approx0.00050$, justo en el borde).
 
 </details>
 
-**13 ★★.** *(Tipo banco: verdadero o falso.)* Justifica cada una o da un contraejemplo.
+**13 ★★.** *(Tipo parcial: verdadero o falso.)* Justifica cada una o da un contraejemplo.
 (a) Si $a_n\to0$, entonces $\sum a_n$ converge.
 (b) Si $a_n>0$ y $\sum a_n$ converge, entonces $\sum a_n^2$ converge.
 (c) Si $\sum a_n$ y $\sum b_n$ divergen, entonces $\sum(a_n+b_n)$ diverge.
@@ -563,7 +563,7 @@ criterio de la razón pide que el **límite** sea menor que 1.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Sucesiones</summary>
+<summary>Sucesiones</summary>
 
 Monótona y acotada ⇒ converge. $r^n\to0$ si $|r|<1$. $\left(1+\frac xn\right)^n\to e^x$.
 Jerarquía: $\ln n\ll n^p\ll a^n\ll n!\ll n^n$.
@@ -571,21 +571,21 @@ Jerarquía: $\ln n\ll n^p\ll a^n\ll n!\ll n^n$.
 </details>
 
 <details>
-<summary>🃏 Serie geométrica</summary>
+<summary>Serie geométrica</summary>
 
 $\sum_{n\ge0}ar^n=\frac{a}{1-r}$ si $|r|<1$. Suma = primer término / (1 − razón).
 
 </details>
 
 <details>
-<summary>🃏 Divergencia y armónica</summary>
+<summary>Divergencia y armónica</summary>
 
 Si $a_n\not\to0$ diverge. Pero $a_n\to0$ no basta: $\sum\frac1n=\infty$, con $S_N\approx\ln N+0.577$.
 
 </details>
 
 <details>
-<summary>🃏 Integral y series p</summary>
+<summary>Integral y series p</summary>
 
 $f$ positiva y decreciente: $\sum f(n)$ y $\int^\infty f$ van juntas. $\sum\frac1{n^p}$ converge $\iff p>1$.
 Residuo: $\int_{N+1}^\infty f\le R_N\le\int_N^\infty f$.
@@ -593,7 +593,7 @@ Residuo: $\int_{N+1}^\infty f\le R_N\le\int_N^\infty f$.
 </details>
 
 <details>
-<summary>🃏 Comparación, razón y raíz</summary>
+<summary>Comparación, razón y raíz</summary>
 
 Comparación: términos dominantes → serie $p$ o geométrica. Razón/raíz: $L<1$ converge, $L>1$
 diverge, $L=1$ no decide.

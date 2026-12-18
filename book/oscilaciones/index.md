@@ -20,28 +20,28 @@ porque no están en el temario de Cálculo Integral.
 
 ## Unidades
 
-| Unidad | Tema | Tiempo | Prioridad |
+| Unidad | Tema | Tiempo | Cuándo |
 |---|---|---|---|
 | [Mini-diagnóstico](diagnostico.ipynb) | 11 preguntas de lo específico de esta materia, con veredicto | 15 min | — |
-| [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-3 h | 🟢 |
-| [P1](p1-complejos-fasores.ipynb) | Pre-módulo: números complejos y fasores | 2 h | 🟢 |
-| [P2](p2-edo-segundo-orden.ipynb) | Pre-módulo: EDO lineales de 2.º orden | 2.5 h | 🟢 |
-| [U01](u01-osciladores-libres.ipynb) | Osciladores libres y amortiguados | 2.5 h | 🟢 |
-| [U02](u02-forzado-resonancia.ipynb) | Oscilador forzado y resonancia | 2.5 h | 🟢 |
-| [U03](u03-acoplados-modos.ipynb) | Dos osciladores acoplados: modos normales | 2.5 h | 🟢 |
-| [U04](u04-acoplados-forzados.ipynb) | Dos osciladores amortiguados y forzados | 2 h | 🟡 |
-| [U05](u05-n-osciladores.ipynb) | N osciladores acoplados | 2.5 h | 🟡 |
-| [U06](u06-redes-forzadas.ipynb) | Redes forzadas: rango dispersivo y reactivo | 2 h | 🟡 |
-| [U07](u07-limite-continuo.ipynb) | Límite continuo: ecuación de onda | 3 h | 🟡 |
-| [U08A](u08a-series-fourier.ipynb) | Cuerda pulsada y series de Fourier desde cero | 3 h | 🟡 |
-| [U08B](u08b-paquetes-incertidumbre.ipynb) | Transformada de Fourier, paquetes e incertidumbre | 2.5 h | 🟡 |
-| [U09](u09-sonido.ipynb) | Cuerdas, tubos, membranas y sonido; reflexión e impedancia | 3.5 h | 🟡 |
-| [U10](u10-ondas-em.ipynb) | Ondas electromagnéticas: polarización e interferencia (**después de Maxwell en E&M**) | 3.5 h | 🟡 |
+| [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-3 h | Antes |
+| [P1](p1-complejos-fasores.ipynb) | Pre-módulo: números complejos y fasores | 2 h | Antes |
+| [P2](p2-edo-segundo-orden.ipynb) | Pre-módulo: EDO lineales de 2.º orden | 2.5 h | Antes |
+| [U01](u01-osciladores-libres.ipynb) | Osciladores libres y amortiguados | 2.5 h | Antes |
+| [U02](u02-forzado-resonancia.ipynb) | Oscilador forzado y resonancia | 2.5 h | Antes |
+| [U03](u03-acoplados-modos.ipynb) | Dos osciladores acoplados: modos normales | 2.5 h | Antes |
+| [U04](u04-acoplados-forzados.ipynb) | Dos osciladores amortiguados y forzados | 2 h | Más adelante |
+| [U05](u05-n-osciladores.ipynb) | N osciladores acoplados | 2.5 h | Más adelante |
+| [U06](u06-redes-forzadas.ipynb) | Redes forzadas: rango dispersivo y reactivo | 2 h | Más adelante |
+| [U07](u07-limite-continuo.ipynb) | Límite continuo: ecuación de onda | 3 h | Más adelante |
+| [U08A](u08a-series-fourier.ipynb) | Cuerda pulsada y series de Fourier desde cero | 3 h | Más adelante |
+| [U08B](u08b-paquetes-incertidumbre.ipynb) | Transformada de Fourier, paquetes e incertidumbre | 2.5 h | Más adelante |
+| [U09](u09-sonido.ipynb) | Cuerdas, tubos, membranas y sonido; reflexión e impedancia | 3.5 h | Más adelante |
+| [U10](u10-ondas-em.ipynb) | Ondas electromagnéticas: polarización e interferencia (**después de Maxwell en E&M**) | 3.5 h | Más adelante |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
 | [Evaluación final](evaluacion-final.md) | Tipo parcial en dos partes, con soluciones ocultas | 2 × 100 min | — |
 | [Referencias](referencias.md) | Dónde leer cada tema | — | — |
 
-🟢 = antes de empezar el semestre (es el material del primer parcial) · 🟡 = durante el semestre, una semana antes de
+**Antes:** antes de empezar el semestre (es el material del primer parcial) · **Más adelante:** durante el semestre, una semana antes de
 verlo en clase.
 
 ## Cómo estudiar esta materia
@@ -59,10 +59,10 @@ verlo en clase.
 
 ## Conexiones con otras materias
 
-- 🔗 **Electricidad y Magnetismo:** los circuitos LC y RLC son el mismo oscilador amortiguado y forzado
-  ([U10 de E&M](../em/u10-circuitos-rl-lc-rlc.ipynb) ↔ U01-U02); el RLC que mediste en el Lab 11 es la U02. Las ondas
+- **Electricidad y Magnetismo:** los circuitos LC y RLC son el mismo oscilador amortiguado y forzado
+  ([U10 de E&M](../em/u10-circuitos-rl-lc-rlc.ipynb) ↔ U01-U02); el RLC de la práctica 11 del laboratorio es la U02. Las ondas
   electromagnéticas salen de las ecuaciones de Maxwell ([U12 de E&M](../em/u12-maxwell.ipynb) ↔ U10).
-- 🔗 **Cálculo Integral:** las integrales de productos de senos y cosenos son la base de la ortogonalidad de Fourier (U08A);
+- **Cálculo Integral:** las integrales de productos de senos y cosenos son la base de la ortogonalidad de Fourier (U08A);
   la serie de Taylor justifica $\sin\theta\approx\theta$ (U01); la integración numérica aparece en P2 y U08.
-- 🔗 **Álgebra Lineal (ya aprobada):** modos normales = vectores propios; el determinante secular es el polinomio
+- **Álgebra Lineal (materia previa):** modos normales = vectores propios; el determinante secular es el polinomio
   característico (U03, U05).

@@ -6,7 +6,7 @@
 condiciones de equilibrio con el principio del trabajo virtual sin calcular reacciones, definir la fuerza generalizada $Q_j$ y escribir ecuaciones de
 movimiento con el principio de D'Alembert (la fuerza de inercia $-m\mathbf a$).
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Las fuerzas de ligadura (la normal de un riel, la tensión de un hilo, las fuerzas internas de un sólido) tienen una propiedad que las delata: **no hacen
 trabajo** en los movimientos que la ligadura permite. La normal de una superficie lisa es perpendicular a ella; la tensión de un hilo tira igual de
@@ -18,7 +18,7 @@ desplazamiento compatible. D'Alembert dio el paso a la dinámica con un truco: p
 inercia** $-m\mathbf a$. Con ella, el movimiento se vuelve un problema de "equilibrio" y vale el mismo principio. De ahí salen las ecuaciones de Lagrange
 en la [U03](u03-euler-lagrange.ipynb).
 
-## 1. Fuerzas aplicadas y fuerzas de ligadura · 🟢 NÚCLEO
+## 1. Fuerzas aplicadas y fuerzas de ligadura · Esencial
 
 Sobre cada partícula $i$ actúan dos clases de fuerzas: $\mathbf F_i=\mathbf F_i^{(a)}+\mathbf f_i$, las **aplicadas** $\mathbf F_i^{(a)}$, que se conocen de antemano (el peso, un resorte, una fuerza
 eléctrica), y las **de ligadura** $\mathbf f_i$, que valen lo que haga falta para que se cumplan las ligaduras y que no se conocen hasta resolver el problema.
@@ -36,7 +36,7 @@ $$
 | rodar sin deslizar | sí | el punto de contacto está quieto: la fricción estática no hace trabajo |
 | superficie con fricción de deslizamiento | **no** | la fricción tiene componente a lo largo del movimiento; se trata como fuerza aplicada |
 
-## 2. Desplazamientos virtuales · 🟢 NÚCLEO
+## 2. Desplazamientos virtuales · Esencial
 
 Un **desplazamiento virtual** $\delta\mathbf r_i$ es un cambio imaginario e infinitesimal de la configuración, **con el tiempo congelado**, compatible con las ligaduras tal
 como están en ese instante. En coordenadas generalizadas,
@@ -50,7 +50,7 @@ sin el término $\frac{\partial\mathbf r_i}{\partial t}dt$ que tiene el desplaza
 trabajo **real**; pero un desplazamiento virtual va solo a lo largo del aro congelado, perpendicular a la normal, y el trabajo **virtual** de la normal es cero.
 La simulación de la sección 5 lo muestra con números.
 
-## 3. El principio del trabajo virtual · 🟢 NÚCLEO
+## 3. El principio del trabajo virtual · Esencial
 
 En equilibrio, cada partícula tiene fuerza total cero, así que $\sum_i\mathbf F_i\cdot\delta\mathbf r_i=0$. Si las ligaduras son ideales, su parte se cae y queda
 
@@ -113,7 +113,7 @@ Una cuenta de masa $m$ resbala sin fricción por un alambre con forma de parábo
 cero. Con $x$ como coordenada generalizada, $V(x)=mg\frac{x^2}{2a}+\frac12k\left(x^2+\frac{x^4}{4a^2}\right)$. Entonces $V'(x)=x\left(\frac{mg}a+k+\frac{kx^2}{2a^2}\right)$, que solo se anula en $x=0$: el
 único equilibrio es el fondo, y es estable porque $V''(0)>0$. Ni la normal del alambre ni su dirección hicieron falta.
 
-## 4. El principio de D'Alembert · 🟢 NÚCLEO
+## 4. El principio de D'Alembert · Esencial
 
 Fuera del equilibrio, $\mathbf F_i^{(a)}+\mathbf f_i-m_i\mathbf a_i=\mathbf 0$. D'Alembert lee esto como un equilibrio en el que se agregó una fuerza más, la **fuerza de inercia**
 $-m_i\mathbf a_i$. Aplicando el mismo argumento (las ligaduras ideales no hacen trabajo virtual):
@@ -154,7 +154,7 @@ $$
 Los equilibrios ($\ddot\theta=0$ con $\dot\theta=0$) son $\theta=0$ y, si $\omega^2>g/R$, $\cos\theta=\frac{g}{\omega^2R}$: al girar rápido, la cuenta sube a un lado. La normal, que tiene
 componentes en $\rho$, $z$ **y** $\phi$, nunca hizo falta.
 
-## 5. Simulación: trabajo real y trabajo virtual de la normal · 🟢 NÚCLEO
+## 5. Simulación: trabajo real y trabajo virtual de la normal · Esencial
 
 La cuenta del ejemplo 4 con $R=0.2$ m, $g=9.8$ m/s² y $\dot\theta(0)=0$. Por encima de $\omega_c=\sqrt{g/R}=7$ rad/s aparece el equilibrio fuera del fondo. A la derecha, dos
 cantidades por unidad de $mgR$: la **energía** $E=T+V$, que **cambia**, porque la normal empuja la cuenta en la dirección del giro y hace trabajo real (el
@@ -204,7 +204,7 @@ interact(dibujar_aro, omega=FloatSlider(min=0, max=15, step=0.1, value=10, descr
 2. Con $\omega=5$ rad/s (menor que $\omega_c$), la cuenta oscila alrededor del fondo; con $\omega=10$ rad/s, alrededor de $\pm60.7°$.
 3. Pon $\theta(0)$ justo en el equilibrio ($61°$ con $\omega=10$): la cuenta casi no se mueve y $E$ casi no cambia.
 
-## 6. Hacia las ecuaciones de Lagrange · 🔵 PROFUNDIZACIÓN
+## 6. Hacia las ecuaciones de Lagrange · Para profundizar
 
 En coordenadas generalizadas, el término de inercia de D'Alembert se puede escribir **solo con la energía cinética**. Con
 $\delta\mathbf r_i=\sum_j\frac{\partial\mathbf r_i}{\partial q_j}\delta q_j$, hace falta $\sum_im_i\mathbf a_i\cdot\frac{\partial\mathbf r_i}{\partial q_j}$, y dos identidades de la regla de la cadena,
@@ -279,7 +279,7 @@ tres ecuaciones con las dos normales.
 
 </details>
 
-**5 ★★ ⏭️** *(repite el ejemplo de la nivelación).* Dos bloques de $3$ kg y $m_2$ están en planos inclinados de $30°$ y $60°$ unidos por una cuerda sobre la cumbre. ¿Qué $m_2$
+**5 ★★ · opcional** *(repite el ejemplo de la nivelación).* Dos bloques de $3$ kg y $m_2$ están en planos inclinados de $30°$ y $60°$ unidos por una cuerda sobre la cumbre. ¿Qué $m_2$
 los deja en equilibrio?
 
 <details>
@@ -411,7 +411,7 @@ relativa, y no contribuyen). (b) $\frac{dE}{dt}=P=\frac{d}{dt}(mR^2\omega^2\sin^
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ligadura ideal</summary>
+<summary>Ligadura ideal</summary>
 
 Sus fuerzas no hacen trabajo virtual: $\sum\mathbf f_i\cdot\delta\mathbf r_i=0$. Superficies lisas (aun móviles), hilos y varillas, cuerpo rígido, rodar sin deslizar. La fricción de
 deslizamiento no.
@@ -419,28 +419,28 @@ deslizamiento no.
 </details>
 
 <details>
-<summary>🃏 Desplazamiento virtual</summary>
+<summary>Desplazamiento virtual</summary>
 
 $\delta\mathbf r_i=\sum_j\frac{\partial\mathbf r_i}{\partial q_j}\delta q_j$, con $t$ congelado. Con ligaduras reónomas, distinto del real: la normal de un aro que gira hace trabajo real pero no virtual.
 
 </details>
 
 <details>
-<summary>🃏 Trabajo virtual</summary>
+<summary>Trabajo virtual</summary>
 
 Equilibrio $\iff\sum\mathbf F^{(a)}\cdot\delta\mathbf r=0\iff Q_j=0$, con $Q_j=\sum\mathbf F^{(a)}_i\cdot\frac{\partial\mathbf r_i}{\partial q_j}$. Conservativo: $\partial V/\partial q_j=0$. Gato de tijera: $F=W\cot\theta$.
 
 </details>
 
 <details>
-<summary>🃏 D'Alembert</summary>
+<summary>D'Alembert</summary>
 
 $\sum(\mathbf F_i^{(a)}-m_i\mathbf a_i)\cdot\delta\mathbf r_i=0$: dinámica sin fuerzas de ligadura. Atwood: $\ddot x=\frac{m_1-m_2}{m_1+m_2}g$.
 
 </details>
 
 <details>
-<summary>🃏 Hacia Lagrange</summary>
+<summary>Hacia Lagrange</summary>
 
 $\sum m\mathbf a\cdot\frac{\partial\mathbf r}{\partial q_j}=\frac{d}{dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j}$, así que D'Alembert da $\frac{d}{dt}\frac{\partial T}{\partial\dot q_j}-\frac{\partial T}{\partial q_j}=Q_j$.
 
@@ -448,7 +448,7 @@ $\sum m\mathbf a\cdot\frac{\partial\mathbf r}{\partial q_j}=\frac{d}{dt}\frac{\p
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el primer capítulo, en la sección del **principio de D'Alembert** y la deducción de las ecuaciones de Lagrange.
+- **Goldstein**: el primer capítulo, en la sección del **principio de D'Alembert** y la deducción de las ecuaciones de Lagrange.
 - **Kleppner-Kolenkow** y **French** (*Newtonian Mechanics*): los capítulos de sistemas no inerciales, para la fuerza de inercia del ejercicio 9.
-- Lecturas estándar que no tienes: Lanczos, *The Variational Principles of Mechanics*, el capítulo del **principio de los trabajos virtuales** y el de D'Alembert (la
+- Otras lecturas estándar: Lanczos, *The Variational Principles of Mechanics*, el capítulo del **principio de los trabajos virtuales** y el de D'Alembert (la
   exposición más clara de por qué la fuerza de inercia vuelve la dinámica un problema de equilibrio); Marion y Thornton, el capítulo de Lagrange y Hamilton.

@@ -5,7 +5,7 @@
 **Al terminar podrás:** pasar un complejo entre forma binómica y polar, usar la fórmula de Euler para manipular senos y cosenos,
 representar una oscilación con un fasor y sumar oscilaciones de la misma frecuencia sumando números complejos.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Sumar $3\cos(\omega t)+4\cos(\omega t+60°)$ con identidades trigonométricas es una pesadilla. Con complejos es una suma de dos flechas.
 La idea es que una oscilación $A\cos(\omega t+\varphi)$ es la **sombra** (la proyección sobre el eje real) de un vector de largo $A$ que gira con
@@ -19,7 +19,7 @@ El número complejo $\tilde A$ se llama **fasor**: guarda la amplitud (su módul
 frecuencia giran juntas, sumarlas es sumar sus fasores. Y como derivar $e^{i\omega t}$ es multiplicar por $i\omega$, las ecuaciones diferenciales
 de este curso se vuelven álgebra (P2). Es la herramienta que más vas a usar en el semestre.
 
-## 1. Formas de un complejo · 🟢 NÚCLEO
+## 1. Formas de un complejo · Esencial
 
 $$
 z=a+bi=r(\cos\theta+i\sin\theta)=re^{i\theta},\qquad r=|z|=\sqrt{a^2+b^2},\quad\theta=\arg z,\quad a=r\cos\theta,\ b=r\sin\theta.
@@ -37,7 +37,7 @@ $$
 e^{i\theta}=\cos\theta+i\sin\theta,\qquad\cos\theta=\frac{e^{i\theta}+e^{-i\theta}}{2},\qquad\sin\theta=\frac{e^{i\theta}-e^{-i\theta}}{2i}.
 $$
 
-> 🔗 **Conexión con Cálculo Integral.** La fórmula de Euler no es una definición caída del cielo: sale de sumar las series de Taylor de
+> **Conexión con Cálculo Integral.** La fórmula de Euler no es una definición caída del cielo: sale de sumar las series de Taylor de
 > $e^x$, $\cos x$ y $\sin x$ con $x=i\theta$, como se hace en la [U5B de Integral](../integral/u5b-potencias-taylor.ipynb).
 
 ### Ejemplo 1 (identidades gratis)
@@ -49,7 +49,7 @@ $\cos(a+b)=\cos a\cos b-\sin a\sin b$ y $\sin(a+b)=\sin a\cos b+\cos a\sin b$. Y
 
 $(1+i)^8=(\sqrt2e^{i\pi/4})^8=16e^{2\pi i}=16$. En binómica serían ocho multiplicaciones.
 
-## 2. Fasores · 🟢 NÚCLEO
+## 2. Fasores · Esencial
 
 **Receta.** Para trabajar con oscilaciones de frecuencia $\omega$:
 
@@ -78,7 +78,7 @@ Dos ondas de igual amplitud $A$ llegan a un punto con un desfase $\delta$: fasor
 Amplitud $2A|\cos\frac\delta2|$: el doble si están en fase ($\delta=0$), cero si están en oposición ($\delta=\pi$). Es la base de la interferencia de la
 [U10](u10-ondas-em.ipynb).
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Los circuitos de corriente alterna se analizan exactamente así: el voltaje
+> **Conexión con Electricidad y Magnetismo.** Los circuitos de corriente alterna se analizan exactamente así: el voltaje
 > y la corriente son fasores y cada elemento tiene una **impedancia** compleja ($R$, $i\omega L$, $\frac{1}{i\omega C}$). Lo usa la
 > [U10 de E&M](../em/u10-circuitos-rl-lc-rlc.ipynb).
 
@@ -129,7 +129,7 @@ interact(dibujar_fasores, A1=FloatSlider(min=0, max=5, step=0.5, value=3, descri
 2. Mueve $t$: las tres flechas giran juntas como un bloque rígido. Por eso basta con mirar los fasores en $t=0$.
 3. La proyección del punto negro sobre el eje real es la altura de la curva negra en el instante $t$.
 
-## 3. Impedancia compleja · 🔵 PROFUNDIZACIÓN
+## 3. Impedancia compleja · Para profundizar
 
 En un circuito con fuente $\mathcal E_0\cos\omega t$, cada elemento relaciona fasores de voltaje y corriente con un número complejo, su impedancia:
 $\tilde V=Z\tilde I$. Una resistencia, $Z=R$ (en fase); una bobina, $V=L\frac{dI}{dt}$, así que $Z=i\omega L$ (el voltaje adelanta $90°$); un condensador,
@@ -175,7 +175,7 @@ corriente cuando las tres fases están balanceadas.
 
 </details>
 
-**4 ★★ ⏭️** *(repite el Ejemplo 3).* Escribe $\cos(\omega t)+\sqrt3\sin(\omega t)$ como $A\cos(\omega t+\varphi)$.
+**4 ★★ · opcional** *(repite el Ejemplo 3).* Escribe $\cos(\omega t)+\sqrt3\sin(\omega t)$ como $A\cos(\omega t+\varphi)$.
 
 <details>
 <summary>Solución completa</summary>
@@ -258,35 +258,35 @@ va desfasada $90°$, no se entrega potencia en promedio.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Euler</summary>
+<summary>Euler</summary>
 
 $e^{i\theta}=\cos\theta+i\sin\theta$; $\cos\theta=\frac{e^{i\theta}+e^{-i\theta}}{2}$; $\sin\theta=\frac{e^{i\theta}-e^{-i\theta}}{2i}$.
 
 </details>
 
 <details>
-<summary>🃏 Polar</summary>
+<summary>Polar</summary>
 
 $z=re^{i\theta}$; multiplicar: módulos por, ángulos más. $\arg$: mirar el cuadrante.
 
 </details>
 
 <details>
-<summary>🃏 Fasor</summary>
+<summary>Fasor</summary>
 
 $A\cos(\omega t+\varphi)=\operatorname{Re}(\tilde Ae^{i\omega t})$, $\tilde A=Ae^{i\varphi}$. $\sin\to$ fasor $-i$.
 
 </details>
 
 <details>
-<summary>🃏 Operar</summary>
+<summary>Operar</summary>
 
 Sumar oscilaciones = sumar fasores. Derivar = $\times i\omega$ (adelanta $90°$). No multiplicar oscilaciones con fasores.
 
 </details>
 
 <details>
-<summary>🃏 Potencia media</summary>
+<summary>Potencia media</summary>
 
 $\langle P\rangle=\frac12\operatorname{Re}(\tilde V\bar{\tilde I})=\frac12V_0I_0\cos\phi$. Interferencia: $|A_1+A_2e^{i\delta}|$.
 
@@ -298,4 +298,4 @@ $\langle P\rangle=\frac12\operatorname{Re}(\tilde V\bar{\tilde I})=\frac12V_0I_0
 - **Apostol**, vol. 1: el capítulo de **números complejos**, con la exponencial compleja definida con cuidado.
 - **French** (*Newtonian Mechanics*): en el capítulo de **movimiento armónico simple**, la representación del MAS como proyección de un
   movimiento circular uniforme.
-- Lecturas estándar que no tienes: Crawford, *Ondas* (Berkeley vol. 3), el apéndice sobre números complejos y el primer capítulo.
+- Otras lecturas estándar: Crawford, *Ondas* (Berkeley vol. 3), el apéndice sobre números complejos y el primer capítulo.

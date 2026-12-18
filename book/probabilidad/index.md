@@ -3,7 +3,7 @@
 **Código 1000013 · 3 créditos.** Asignatura del Departamento de Estadística. El temario de estas unidades es el de un primer curso de probabilidad y estadística: estadística descriptiva,
 probabilidad, variables aleatorias y modelos, y la inferencia básica (intervalos, pruebas y regresión). Los ejemplos son de
 física: mediciones de péndulos, tiempos de caída, conteos radiactivos, resistencias. Casi todos son **datos simulados** con
-semilla fija, y así se dice en cada caso. Los que vienen de tu laboratorio de Mediciones Electromagnéticas se marcan aparte.
+semilla fija, y así se dice en cada caso. Los que vienen de un laboratorio de Mediciones Electromagnéticas se marcan aparte.
 
 **De qué se trata.** Una medición nunca da dos veces el mismo número. La estadística dice qué hacer con esa variación:
 resumirla (la media, la desviación estándar, un histograma), modelarla (la probabilidad, las distribuciones binomial,
@@ -18,26 +18,26 @@ página [Antes de empezar](nivelacion.ipynb) traen lo indispensable. El conteo (
 
 ## Unidades
 
-| Unidad | Tema | Tiempo | Prioridad |
+| Unidad | Tema | Tiempo | Cuándo |
 |---|---|---|---|
 | [Mini-diagnóstico](diagnostico.ipynb) | 11 preguntas de lo específico de esta materia, con veredicto | 15 min | — |
-| [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-3 h | 🟢 |
-| [U01](u01-conceptos-variables.ipynb) | Conceptos básicos: población, muestra, tipos de variables y escalas | 1.5 h | 🟢 |
-| [U02](u02-descriptiva-una-variable.ipynb) | Datos de una variable: tablas, histogramas, media, desviación, cuartiles | 2.5 h | 🟢 |
-| [U03](u03-dos-variables-correlacion.ipynb) | Datos de dos variables: dispersión, covarianza y correlación | 2 h | 🟢 |
-| [U04](u04-probabilidad-bayes.ipynb) | Probabilidad: axiomas, conteo, condicional, Bayes | 3 h | 🟢 |
-| [U05](u05-variables-aleatorias.ipynb) | Variables aleatorias: densidad, acumulada, esperanza y varianza | 2.5 h | 🟢 |
-| [U06A](u06a-modelos-discretos.ipynb) | Modelos discretos: binomial, hipergeométrica, Poisson | 2.5 h | 🟢 |
-| [U06B](u06b-modelos-continuos.ipynb) | Modelos continuos: uniforme, exponencial, normal | 2.5 h | 🟢 |
-| [U07](u07-muestreo-tcl.ipynb) | Muestreo y teorema central del límite; $t$ y $\chi^2$ | 2.5 h | 🟡 |
-| [U08](u08-estimacion-intervalos.ipynb) | Estimación e intervalos de confianza | 3 h | 🟡 |
-| [U09](u09-pruebas-hipotesis.ipynb) | Pruebas de hipótesis y valor $p$ | 3 h | 🟡 |
-| [U10](u10-regresion.ipynb) | Regresión lineal simple e incertidumbre de la pendiente | 3 h | 🟡 |
+| [Antes de empezar](nivelacion.ipynb) | Nivelación: prerrequisitos, glosario, notación, primeras semanas | 2-3 h | Antes |
+| [U01](u01-conceptos-variables.ipynb) | Conceptos básicos: población, muestra, tipos de variables y escalas | 1.5 h | Antes |
+| [U02](u02-descriptiva-una-variable.ipynb) | Datos de una variable: tablas, histogramas, media, desviación, cuartiles | 2.5 h | Antes |
+| [U03](u03-dos-variables-correlacion.ipynb) | Datos de dos variables: dispersión, covarianza y correlación | 2 h | Antes |
+| [U04](u04-probabilidad-bayes.ipynb) | Probabilidad: axiomas, conteo, condicional, Bayes | 3 h | Antes |
+| [U05](u05-variables-aleatorias.ipynb) | Variables aleatorias: densidad, acumulada, esperanza y varianza | 2.5 h | Antes |
+| [U06A](u06a-modelos-discretos.ipynb) | Modelos discretos: binomial, hipergeométrica, Poisson | 2.5 h | Antes |
+| [U06B](u06b-modelos-continuos.ipynb) | Modelos continuos: uniforme, exponencial, normal | 2.5 h | Antes |
+| [U07](u07-muestreo-tcl.ipynb) | Muestreo y teorema central del límite; $t$ y $\chi^2$ | 2.5 h | Más adelante |
+| [U08](u08-estimacion-intervalos.ipynb) | Estimación e intervalos de confianza | 3 h | Más adelante |
+| [U09](u09-pruebas-hipotesis.ipynb) | Pruebas de hipótesis y valor $p$ | 3 h | Más adelante |
+| [U10](u10-regresion.ipynb) | Regresión lineal simple e incertidumbre de la pendiente | 3 h | Más adelante |
 | [Formulario](formulario.md) | Una página imprimible | — | — |
 | [Evaluación final](evaluacion-final.md) | Tipo parcial, con soluciones ocultas | 2 h | — |
 | [Referencias](referencias.md) | Dónde leer cada tema | — | — |
 
-🟢 = antes de empezar el semestre · 🟡 = durante el semestre, una semana antes de verlo en clase.
+**Antes:** antes de empezar el semestre · **Más adelante:** durante el semestre, una semana antes de verlo en clase.
 
 ## Cómo estudiar esta materia
 
@@ -54,11 +54,11 @@ página [Antes de empezar](nivelacion.ipynb) traen lo indispensable. El conteo (
 
 ## Conexiones con otras materias
 
-- 🔗 **Cálculo Integral:** una densidad de probabilidad es una función cuya integral vale 1. La esperanza y la varianza son
+- **Cálculo Integral:** una densidad de probabilidad es una función cuya integral vale 1. La esperanza y la varianza son
   integrales (U05); la exponencial y la normal piden integrales impropias (U06B ↔
   [U2C de Integral](../integral/u2c-fracciones-impropias.ipynb)).
-- 🔗 **Laboratorio de Mediciones Electromagnéticas:** la media ponderada, la incertidumbre interna y externa, la regresión
-  ponderada y el $\chi^2$ reducido de tus informes son la U08 y la U10, con tus propios resultados como ejemplos.
-- 🔗 **Oscilaciones y Ondas:** el pulso gaussiano de la
+- **Laboratorio de Mediciones Electromagnéticas:** la media ponderada, la incertidumbre interna y externa, la regresión
+  ponderada y el $\chi^2$ reducido de los informes de laboratorio son la U08 y la U10, con resultados de un laboratorio real como ejemplos.
+- **Oscilaciones y Ondas:** el pulso gaussiano de la
   [U08B de Oscilaciones](../oscilaciones/u08b-paquetes-incertidumbre.ipynb) tiene la forma de la distribución normal de la U06B, y su
   ancho $\sigma_t$ es una desviación estándar; de ahí sale la relación $\sigma_t\sigma_\omega=1$.

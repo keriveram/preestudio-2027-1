@@ -6,7 +6,7 @@ encontrar centros de masa de varillas y láminas, calcular el trabajo de fuerzas
 (resortes, bombeo) y resolver ecuaciones diferenciales separables como el decaimiento
 radiactivo, el enfriamiento de Newton y la carga de un condensador.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Es la misma receta de la U3A (rebanar, aproximar, sumar) con otros pedazos típicos:
 
@@ -23,7 +23,7 @@ ejemplo "la rapidez con que se desintegra una muestra es proporcional a cuánta 
 encontrar la cantidad misma hay que **integrar**. Las más sencillas, las *separables*, se
 resuelven con lo que ya sabes.
 
-## 1. Longitud de arco · 🟢 NÚCLEO
+## 1. Longitud de arco · Esencial
 
 Un pedazo muy corto de curva es casi un segmento recto de longitud
 $ds=\sqrt{dx^2+dy^2}=\sqrt{1+f'(x)^2}\,dx$:
@@ -45,7 +45,7 @@ $$
 Un cable colgante toma la forma $y=a\cosh\frac xa$. Como $1+\sinh^2u=\cosh^2u$, el integrando
 queda sin raíz: la longitud entre $-b$ y $b$ es $\int_{-b}^{b}\cosh\frac xa\,dx=2a\sinh\frac ba$.
 
-> 🔗 **Conexión con Mecánica Analítica I.** ¿Por qué un cable cuelga en forma de $\cosh$? En la
+> **Conexión con Mecánica Analítica I.** ¿Por qué un cable cuelga en forma de $\cosh$? En la
 > [U08 de Analítica](../analitica/u08-problemas-variacionales.ipynb) la integral de longitud se vuelve un **funcional**: la catenaria es la curva
 > que hace mínima la energía potencial $\int y\,ds$ con la longitud fija, y la curva más corta entre dos puntos sale de minimizar esta
 > misma $\int\sqrt{1+f'^2}\,dx$. La fórmula $2a\sinh\frac ba$ de este ejemplo es la que fija el parámetro $a$ de la cadena.
@@ -80,7 +80,7 @@ dibujar_arco()
 interact(dibujar_arco, n=IntSlider(value=4, min=1, max=40));
 ```
 
-## 2. Área de una superficie de revolución · 🟢 NÚCLEO
+## 2. Área de una superficie de revolución · Esencial
 
 Al girar un pedacito de curva de longitud $ds$ alrededor del eje $x$, barre un anillo (la franja
 lateral de un cono truncado) de área $2\pi y\,ds$:
@@ -103,7 +103,7 @@ Dato curioso (Arquímedes): cada franja de la esfera entre dos planos paralelos 
 área que la franja correspondiente del cilindro que la envuelve, porque el integrando es
 constante.
 
-## 3. Momentos y centros de masa · 🟢 NÚCLEO
+## 3. Momentos y centros de masa · Esencial
 
 **Varilla** sobre el eje $x$, con densidad lineal $\rho(x)$ (kg/m):
 
@@ -133,7 +133,7 @@ $$
 \bar y=\frac{1}{\pi R^2/2}\int_{-R}^{R}\frac12(R^2-x^2)\,dx=\frac{2R^3/3}{\pi R^2/2}=\frac{4R}{3\pi}\approx0.42R .
 $$
 
-## 4. Trabajo · 🟢 NÚCLEO
+## 4. Trabajo · Esencial
 
 Si la fuerza depende de la posición, $W=\int_a^bF(x)\,dx$. Dos casos típicos:
 
@@ -151,7 +151,7 @@ $$
 W=\int_0^3\rho g\pi(3-y)\,dy=\rho g\pi\cdot\frac92\approx1.39\times10^5\ \text{J}.
 $$
 
-## 5. Introducción a las ecuaciones diferenciales · 🟢 NÚCLEO
+## 5. Introducción a las ecuaciones diferenciales · Esencial
 
 Una ecuación **separable** tiene la forma $\frac{dy}{dx}=g(x)\,h(y)$. Se separan las variables y
 se integra cada lado:
@@ -184,7 +184,7 @@ Un tinto a 90 °C en una oficina a 20 °C baja a 60 °C en 10 minutos. Entonces
 $40=70e^{-10k}$, $k=\frac{\ln(7/4)}{10}\approx0.056$ min⁻¹. ¿Cuándo llega a 40 °C? De
 $20=70e^{-kt}$: $t=\frac{\ln3.5}{k}\approx22.4$ min.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** Al cargar un condensador $C$ a través de una
+> **Conexión con Electricidad y Magnetismo.** Al cargar un condensador $C$ a través de una
 > resistencia $R$ con una batería $\varepsilon$, la ley de Kirchhoff da
 > $R\frac{dq}{dt}+\frac qC=\varepsilon$, una EDO separable (ejercicio 10). Su solución,
 > $q=C\varepsilon\left(1-e^{-t/RC}\right)$, es el circuito RC de la
@@ -227,12 +227,12 @@ interact(dibujar_enfriamiento, k=FloatSlider(min=0.01, max=0.2, step=0.002, valu
 
 Si $kh>1$, Euler "se pasa" del ambiente y oscila; si $kh>2$, explota.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Con un oscilador ($\ddot x=-\omega^2x$) Euler es todavía peor:
+> **Conexión con Oscilaciones y Ondas.** Con un oscilador ($\ddot x=-\omega^2x$) Euler es todavía peor:
 > la energía crece en cada paso por un factor $1+\omega^2h^2$, con **cualquier** $h$. El
 > [pre-módulo P2 de Oscilaciones](../oscilaciones/p2-edo-segundo-orden.ipynb) lo demuestra y muestra los
 > remedios: Euler-Cromer y Runge-Kutta (`solve_ivp`).
 
-## 6. Teorema de Pappus y la trompeta de Gabriel · 🔵 PROFUNDIZACIÓN
+## 6. Teorema de Pappus y la trompeta de Gabriel · Para profundizar
 
 **Pappus.** Si una región plana de área $A$ gira alrededor de un eje que no la corta, el
 volumen es $V=2\pi\bar d\,A$, donde $\bar d$ es la distancia del centroide al eje. (Para una
@@ -244,7 +244,7 @@ $\pi\int_1^\infty\frac{dx}{x^2}=\pi$ (finito), pero la superficie es
 $2\pi\int_1^\infty\frac1x\sqrt{1+\frac1{x^4}}\,dx\ge2\pi\int_1^\infty\frac{dx}{x}=\infty$.
 "Se puede llenar con pintura, pero no pintar."
 
-> 🔗 **Conexión con Mecánica Analítica I (momentos de inercia).** Los centros de masa de esta unidad son integrales del mismo tipo que los momentos de inercia $I=\int\rho\,r^2\,dm$ del tensor de la [U15 de Analítica](../analitica/u15-cuerpo-rigido.ipynb), una dimensión más arriba.
+> **Conexión con Mecánica Analítica I (momentos de inercia).** Los centros de masa de esta unidad son integrales del mismo tipo que los momentos de inercia $I=\int\rho\,r^2\,dm$ del tensor de la [U15 de Analítica](../analitica/u15-cuerpo-rigido.ipynb), una dimensión más arriba.
 
 ## Ejercicios
 
@@ -300,7 +300,7 @@ $A=\frac13$; $\bar x=3\int_0^1x^3dx=\frac34$; $\bar y=3\int_0^1\frac{x^4}{2}dx=\
 
 </details>
 
-**5 ★ ⏭️** *(salta si hiciste el ejemplo 4).* Centro de masa de una varilla en $[0,L]$ con
+**5 ★ · opcional** *(salta si hiciste el ejemplo 4).* Centro de masa de una varilla en $[0,L]$ con
 $\rho(x)=cx$.
 
 <details>
@@ -396,7 +396,7 @@ cuando $e^{-t}=0.01$: $t=\ln100\approx4.6$ s (unas cinco constantes de tiempo).
 
 </details>
 
-**11 ★★★ 🔵.** Usa Pappus para obtener el área de la superficie del toro (círculo de radio $a$
+**11 ★★★ · para profundizar.** Usa Pappus para obtener el área de la superficie del toro (círculo de radio $a$
 cuyo centro gira a distancia $R$).
 
 <details>
@@ -447,35 +447,35 @@ $S=2\pi R\cdot2\pi a=4\pi^2Ra$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Longitud de arco y superficie de revolución</summary>
+<summary>Longitud de arco y superficie de revolución</summary>
 
 $L=\int\sqrt{1+f'^2}\,dx$; $S=2\pi\int f\sqrt{1+f'^2}\,dx$.
 
 </details>
 
 <details>
-<summary>🃏 Centro de masa de una varilla y de una lámina</summary>
+<summary>Centro de masa de una varilla y de una lámina</summary>
 
 $\bar x=\frac{\int x\rho\,dx}{\int\rho\,dx}$; lámina: $\bar x=\frac1A\int x(f-g)$, $\bar y=\frac1A\int\frac12(f^2-g^2)$.
 
 </details>
 
 <details>
-<summary>🃏 Trabajo</summary>
+<summary>Trabajo</summary>
 
 $W=\int F(x)\,dx$. Resorte: $\frac12k(x_2^2-x_1^2)$. Bombeo: rebanar en capas que suben distancias distintas.
 
 </details>
 
 <details>
-<summary>🃏 EDO separable</summary>
+<summary>EDO separable</summary>
 
 $\frac{dy}{dx}=g(x)h(y)\Rightarrow\int\frac{dy}{h(y)}=\int g(x)\,dx$, una sola constante.
 
 </details>
 
 <details>
-<summary>🃏 Tres soluciones exponenciales</summary>
+<summary>Tres soluciones exponenciales</summary>
 
 $y=y_0e^{kt}$; $T=T_a+(T_0-T_a)e^{-kt}$; $q=C\varepsilon(1-e^{-t/RC})$.
 

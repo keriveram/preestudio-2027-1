@@ -6,7 +6,7 @@ holónomas y no holónomas) y los multiplicadores de la [U03 de Cálculo Vectori
 una cuerda), incluir fricción y arrastre en las ecuaciones de Lagrange con la fuerza generalizada o la función de disipación de Rayleigh, y escribir las
 ecuaciones de un sistema no holónomo como la moneda que rueda.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 La [U03](u03-euler-lagrange.ipynb) eliminó de entrada las fuerzas de ligadura y todo lo que no sale de un potencial. Eso es una ventaja hasta que se
 necesita justo lo que se eliminó: **¿en qué punto se despega un esquiador de una loma?** (la normal se anula), **¿cuánta tensión aguanta la cuerda?**, **¿cómo
@@ -17,7 +17,7 @@ Las tres primeras tienen la misma salida: no eliminar la ligadura y dejar que el
 a la superficie $g=c$. Aquí, la fuerza de ligadura es $\lambda\nabla g$: perpendicular a la superficie, con la magnitud que haga falta. Y la fricción, que no
 viene de ningún potencial, entra como fuerza generalizada en el lado derecho.
 
-## 1. Fuerzas de ligadura con multiplicadores · 🟢 NÚCLEO
+## 1. Fuerzas de ligadura con multiplicadores · Esencial
 
 Usa **más** coordenadas de las necesarias, $q_1,\dots,q_n$, sujetas a $k$ ligaduras holónomas $f_a(q,t)=0$. Las $\delta q_j$ ya no son independientes:
 cumplen $\sum_j\frac{\partial f_a}{\partial q_j}\delta q_j=0$ para cada $a$. Multiplicando cada una de estas relaciones por un número $\lambda_a$ y sumándolas a D'Alembert, se pueden elegir las
@@ -30,7 +30,7 @@ $$
 Son $n+k$ ecuaciones para $n+k$ incógnitas (las $q_j$ y las $\lambda_a$). El lado derecho es la **fuerza generalizada de ligadura**: si $q_j$ es cartesiana y $f$ es una
 superficie, $\lambda\nabla f$ es la normal. Con una sola $f$ normalizada ($|\nabla f|=1$, como $f=r-R$), $\lambda$ es directamente la magnitud de la fuerza, con signo.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Es el mismo $\lambda$ de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb). Allá $\nabla f=\lambda\nabla g$ decía que en el óptimo el gradiente
+> **Conexión con Cálculo Vectorial.** Es el mismo $\lambda$ de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb). Allá $\nabla f=\lambda\nabla g$ decía que en el óptimo el gradiente
 > de la función apunta perpendicular a la restricción; aquí, en cada instante, lo que la dinámica "quiere" ($\frac d{dt}\frac{\partial L}{\partial\dot q}-\frac{\partial L}{\partial q}$) y no cabe en la
 > restricción lo absorbe una fuerza $\lambda\nabla f$ perpendicular a ella. Y la lectura de la sección 6 de esa unidad ($\lambda=\frac{df^*}{dc}$, cuánto cuesta la restricción) tiene
 > aquí su versión física: $\lambda$ es la fuerza que hay que hacer para sostenerla.
@@ -65,7 +65,7 @@ Con las dos alturas bajadas $x_1$, $x_2$ y la cuerda $f=x_1+x_2-c=0$: $m_1\ddot 
 sale $\ddot x_1=\frac{m_1-m_2}{m_1+m_2}g$, y de cualquiera de las dos, $\lambda=-\frac{2m_1m_2}{m_1+m_2}g$. El multiplicador es **menos la tensión** (la cuerda tira hacia arriba, contra $x$ creciente):
 $T=\frac{2m_1m_2g}{m_1+m_2}$, que en la U02 hubo que sacar aparte con Newton.
 
-## 2. Fuerzas que no vienen de un potencial · 🟢 NÚCLEO
+## 2. Fuerzas que no vienen de un potencial · Esencial
 
 Si alguna fuerza aplicada no sale de un potencial (fricción, arrastre del aire, una fuerza que alguien hace a mano), se deja $L=T-V$ con lo que sí lo
 tiene y el resto va al lado derecho como fuerza generalizada:
@@ -101,7 +101,7 @@ Un bloque sobre una mesa unido a un resorte, con fricción de Coulomb: $Q_x=-\mu
 Rayleigh (la fuerza no es proporcional a la velocidad) y su comportamiento es distinto: la amplitud baja una cantidad **fija**, $\frac{2\mu mg}k$, en cada medio ciclo,
 en lugar de decaer exponencialmente (ejercicio 6).
 
-## 3. Simulación: la normal es un multiplicador · 🟢 NÚCLEO
+## 3. Simulación: la normal es un multiplicador · Esencial
 
 La partícula sobre la esfera de radio $R=1$ m, que ahora sale de la cima con rapidez $v_0$ y puede tener fricción de coeficiente $\mu$. La fricción depende de la
 normal, $\mu N$, y la normal es el multiplicador $\lambda=mg\cos\theta-mR\dot\theta^2$: el multiplicador entra en la ecuación de movimiento. Mientras $N>0$,
@@ -173,7 +173,7 @@ interact(dibujar_esfera, v0=FloatSlider(min=0.05, max=3.5, step=0.05, value=0.5,
    y con $\mu\approx0.3$ la partícula se queda pegada cerca de la cima.
 3. La curva azul coincide con la gris cuando $\mu=0$: el multiplicador calculado numéricamente es la normal de la fórmula.
 
-## 4. Ligaduras no holónomas: la moneda que rueda · 🟢 NÚCLEO
+## 4. Ligaduras no holónomas: la moneda que rueda · Esencial
 
 Una ligadura no holónoma relaciona velocidades sin poder integrarse ([U01](u01-configuracion-ligaduras.ipynb)): $\sum_ja_{aj}(q)\,\dot q_j+a_{at}(q)=0$. No permite eliminar coordenadas,
 pero sí restringe los desplazamientos virtuales ($\sum_ja_{aj}\delta q_j=0$), y el mismo argumento de la sección 1 da
@@ -204,7 +204,7 @@ La tercera da $\theta=\theta_0+\Omega t$. Derivando las ligaduras, $\ddot x\cos\
 rapidez constante $v=R\dot\varphi$ y gira con $\Omega$ constante: recorre un **círculo** de radio $\rho=\frac v\Omega$. Los multiplicadores son la fuerza de fricción estática de la mesa:
 $(\lambda_1,\lambda_2)=mv\Omega\,(-\sin\theta,\cos\theta)$, perpendicular al rumbo y de magnitud $mv\Omega=\frac{mv^2}\rho$. Es la fuerza centrípeta, y no hace trabajo.
 
-## 5. Multiplicadores en SymPy · 🔵 PROFUNDIZACIÓN
+## 5. Multiplicadores en SymPy · Para profundizar
 
 ¿Y si se quiere integrar numéricamente con multiplicadores? Las ecuaciones de la sección 1 tienen las $\ddot q$ y las $\lambda$, pero la ligadura $f=0$ no tiene
 ninguna de ellas. El truco es **derivarla dos veces**: $\ddot f=0$ es lineal en las $\ddot q$, y con ella el sistema se despeja. El péndulo en cartesianas, con
@@ -330,7 +330,7 @@ fricción estática.
 
 </details>
 
-**7 ★★ ⏭️** *(es la sección 4 con números).* Una moneda de $R=1$ cm rueda a $0.5$ m/s y su rumbo gira a $2$ rad/s. ¿De qué radio es el círculo que recorre y qué aceleración
+**7 ★★ · opcional** *(es la sección 4 con números).* Una moneda de $R=1$ cm rueda a $0.5$ m/s y su rumbo gira a $2$ rad/s. ¿De qué radio es el círculo que recorre y qué aceleración
 centrípeta tiene?
 
 <details>
@@ -437,35 +437,35 @@ mal en general: en un sistema no holónomo, reemplazar la ligadura en $L$ y lueg
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Lagrange con multiplicadores</summary>
+<summary>Lagrange con multiplicadores</summary>
 
 $\frac{d}{dt}\frac{\partial L}{\partial\dot q_j}-\frac{\partial L}{\partial q_j}=\sum_a\lambda_a\frac{\partial f_a}{\partial q_j}$, con $f_a=0$. $n+k$ ecuaciones, $n+k$ incógnitas. $\lambda\nabla f$ es la fuerza de ligadura.
 
 </details>
 
 <details>
-<summary>🃏 Partícula sobre una esfera</summary>
+<summary>Partícula sobre una esfera</summary>
 
 $N=\lambda=mg\cos\theta-mR\dot\theta^2=mg(3\cos\theta-2)$ desde el reposo: se despega en $\cos\theta=\frac23$ ($48.2°$). Con $v_0$: $\cos\theta=\frac13\left(2+\frac{v_0^2}{gR}\right)$.
 
 </details>
 
 <details>
-<summary>🃏 Fuerzas no conservativas</summary>
+<summary>Fuerzas no conservativas</summary>
 
 $\frac{d}{dt}\frac{\partial L}{\partial\dot q_j}-\frac{\partial L}{\partial q_j}=Q_j^{(\text{nc})}$. Rayleigh: $\mathcal F=\frac12\sum bv^2$, $Q_j=-\partial\mathcal F/\partial\dot q_j$, $\frac{dE}{dt}=-2\mathcal F$. Fricción seca: amplitud que baja $\frac{2\mu mg}k$ por medio ciclo.
 
 </details>
 
 <details>
-<summary>🃏 No holónomas (Lagrange-D'Alembert)</summary>
+<summary>No holónomas (Lagrange-D'Alembert)</summary>
 
 Ligadura $\sum a_{aj}\dot q_j+a_{at}=0$: $\frac{d}{dt}\frac{\partial L}{\partial\dot q_j}-\frac{\partial L}{\partial q_j}=\sum\lambda_aa_{aj}$. No se reemplaza dentro de $L$.
 
 </details>
 
 <details>
-<summary>🃏 Moneda que rueda</summary>
+<summary>Moneda que rueda</summary>
 
 $\dot x=R\dot\varphi\cos\theta$, $\dot y=R\dot\varphi\sin\theta$. Resultado: $\dot\varphi$ y $\dot\theta=\Omega$ constantes, círculo de radio $v/\Omega$; los $\lambda$ son la fricción estática centrípeta $mv\Omega$.
 
@@ -473,9 +473,9 @@ $\dot x=R\dot\varphi\cos\theta$, $\dot y=R\dot\varphi\sin\theta$. Resultado: $\d
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el segundo capítulo, en la sección de **ligaduras y multiplicadores de Lagrange** (con el aro que rueda como ejemplo), y el
+- **Goldstein**: el segundo capítulo, en la sección de **ligaduras y multiplicadores de Lagrange** (con el aro que rueda como ejemplo), y el
   primer capítulo para la **función de disipación de Rayleigh**.
 - **Kleppner-Kolenkow** y **Alonso-Finn**: el problema de la partícula sobre la esfera y el del cilindro que rueda, resueltos con Newton, para comparar.
 - **Marsden-Tromba** o **Apostol 2**: la sección de **multiplicadores de Lagrange**, para la geometría de $\lambda\nabla f$.
-- Lecturas estándar que no tienes: Lanczos, *The Variational Principles of Mechanics*, donde están los nombres de fuerzas monógenas y poligénicas y la
+- Otras lecturas estándar: Lanczos, *The Variational Principles of Mechanics*, donde están los nombres de fuerzas monógenas y poligénicas y la
   discusión de las ligaduras no holónomas; Marion y Thornton, el capítulo de Lagrange, en la sección de las fuerzas de ligadura.

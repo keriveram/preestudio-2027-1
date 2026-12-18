@@ -4,7 +4,7 @@
 prerrequisitos frescos, el vocabulario de las primeras clases y la notación a la mano. Varios temas ya tienen un mini-repaso en el
 Módulo 0; aquí se enlazan y se agrega lo que falta.
 
-## 1. Qué vas a ver y por qué · 🟢 NÚCLEO
+## 1. Qué vas a ver y por qué · Esencial
 
 En Cálculo de una variable todo era $y=f(x)$: una entrada, una salida, una gráfica en el plano. En la física casi nada es así: la
 temperatura de un cuarto depende de tres coordenadas, $T(x,y,z)$; el campo eléctrico asigna un **vector** a cada punto del espacio. Cálculo
@@ -15,7 +15,7 @@ más rápido) y los máximos y mínimos con restricciones. La segunda mitad inte
 curvas y sobre superficies. Termina con los teoremas de **Green, Stokes y Gauss**, que son el idioma de las ecuaciones de Maxwell: lo
 que vas a usar en E&M en paralelo.
 
-## 2. Lo que necesitas saber · 🟢 NÚCLEO
+## 2. Lo que necesitas saber · Esencial
 
 <a id="nivel-vectores"></a>
 
@@ -161,7 +161,7 @@ interact(dibujar_niveles, funcion=Dropdown(options=list(FUNCS_2D)),
          c=FloatSlider(min=-3, max=6, step=0.1, value=0.5, description="nivel c"));
 ```
 
-## 3. Glosario de las primeras semanas · 🟢 NÚCLEO
+## 3. Glosario de las primeras semanas · Esencial
 
 | Término | Qué significa | Ejemplo |
 |---|---|---|
@@ -183,7 +183,7 @@ interact(dibujar_niveles, funcion=Dropdown(options=list(FUNCS_2D)),
 | **jacobiano** | factor de escala de un cambio de variables | $r$ en polares |
 | **región tipo I / tipo II** | región entre dos curvas en $y$ (o en $x$) | para escribir los límites de una doble |
 
-## 4. Notación que vas a ver · 🟢 NÚCLEO
+## 4. Notación que vas a ver · Esencial
 
 | Símbolo | Se lee | Significa |
 |---|---|---|
@@ -202,7 +202,7 @@ interact(dibujar_niveles, funcion=Dropdown(options=list(FUNCS_2D)),
 ángulo **azimutal** y $\phi$ el **polar** (desde el eje $z$). En física (E&M, Purcell, Griffiths) es al revés: $(r,\theta,\phi)$ con $\theta$ polar. La
 [U05](u05-triples-cambio-variables.ipynb) trae una tabla comparativa (decisión anotada en el registro del proyecto).
 
-## 5. Cómo se ven las dos primeras semanas · 🟢 NÚCLEO
+## 5. Cómo se ven las dos primeras semanas · Esencial
 
 **Temas:** funciones de varias variables, dominios, gráficas y curvas de nivel; límites y continuidad (con el truco de los caminos);
 derivadas parciales y de orden superior; plano tangente y aproximación lineal. **Tipo de ejercicio:** dibujar dominios y curvas de

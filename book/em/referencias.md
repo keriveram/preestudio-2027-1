@@ -1,11 +1,11 @@
 # Referencias · Electricidad y Magnetismo
 
-Solo libros que tienes, más dos lecturas estándar que conviene conocer de nombre. Las secciones se nombran por su
+Libros de uso común en estos cursos, más dos lecturas estándar que conviene conocer de nombre. Las secciones se nombran por su
 tema (los números cambian entre ediciones y traducciones).
 
 ## Cómo usar cada libro
 
-- **Alonso-Finn, *Física*, vol. II (campos y ondas).** El texto principal de los que tienes para este curso: cubre
+- **Alonso-Finn, *Física*, vol. II (campos y ondas).** El texto principal de esta lista para este curso: cubre
   todo el temario, de la interacción eléctrica a las ondas electromagnéticas, con el nivel de un primer curso para
   físicos. Úsalo como **libro de lectura** de cada unidad.
 - **Marsden-Tromba, *Cálculo vectorial*** y **Stewart, *Cálculo de varias variables*.** Para la matemática del kit
@@ -15,7 +15,7 @@ tema (los números cambian entre ediciones y traducciones).
   y con qué hipótesis.
 - **Kleppner-Kolenkow** y **French** (*Newtonian Mechanics*). La mecánica de fondo: trabajo, energía potencial y
   fuerzas conservativas (base del potencial eléctrico), movimiento circular (ciclotrón) y oscilador armónico (LC).
-- **Lecturas estándar que no tienes:** Purcell (*Electricidad y magnetismo*, Berkeley vol. 2) y Griffiths
+- **Otras lecturas estándar:** Purcell (*Electricidad y magnetismo*, Berkeley vol. 2) y Griffiths
   (*Introducción a la electrodinámica*, capítulos 1-7). Son los dos libros que más se usan en el mundo para este
   curso; si los consigues en la biblioteca de la U, Purcell es el de la intuición y Griffiths el de los ejercicios.
 
@@ -47,3 +47,9 @@ tema (los números cambian entre ediciones y traducciones).
   reducir con serie y paralelo: en el parcial suelen poner uno que no se puede reducir.
 - **Inducción (U09).** El error más frecuente es el sentido de la corriente. Para cada problema, dibuja el campo
   original, di si el flujo sube o baja y dibuja el campo inducido antes de usar la mano derecha.
+
+## Sobre los ejercicios
+
+Los ejercicios marcados *tipo parcial* imitan el estilo de los bancos de ejercicios y parciales
+que circulan en los cursos de la UNAL (qué se pregunta y con qué dificultad), con enunciados
+escritos para estos cuadernos. No son copias de exámenes reales.

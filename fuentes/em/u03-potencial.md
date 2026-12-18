@@ -6,7 +6,7 @@ la [U02](u02-gauss.ipynb) y el [kit K3](kit3-integral-linea.ipynb) (integral de 
 puntuales y distribuciones continuas, obtener $\mathbf E=-\nabla V$, dibujar equipotenciales e interpretar la
 energía potencial de un sistema de cargas.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 El campo eléctrico es un vector: para una distribución de cargas hay que sumar tres componentes y cuidar
 direcciones. El **potencial** $V$ es un **escalar** que contiene la misma información. Como el campo
@@ -24,7 +24,7 @@ voltios ($1\ \mathrm V=1\ \mathrm{J/C}$) y el campo apunta "cuesta abajo", hacia
 carga positiva suelta se mueve hacia potenciales menores; una negativa, hacia mayores. Lo que se mide con un
 voltímetro es siempre una **diferencia** de potencial: el cero es una convención.
 
-## 1. Del campo al potencial · 🟢 NÚCLEO
+## 1. Del campo al potencial · Esencial
 
 Se escoge un punto de referencia $\mathcal O$ donde $V=0$ y se define $V(P)=-\int_{\mathcal O}^P\mathbf E\cdot d\mathbf l$. Para
 distribuciones **finitas** de carga se toma $\mathcal O$ en el infinito.
@@ -57,7 +57,7 @@ Entre dos placas con $\pm\sigma$ el campo es uniforme, $E=\sigma/\varepsilon_0$ 
 diferencia de potencial es $\Delta V=Ed$. Esta relación $E=\Delta V/d$ es la que se usa en el laboratorio: entre dos
 placas a 100 V separadas 1 cm hay $10^4$ V/m.
 
-## 2. Del potencial al campo · 🟢 NÚCLEO
+## 2. Del potencial al campo · Esencial
 
 Si se conoce $V(x,y,z)$, el campo sale derivando: $\mathbf E=-\nabla V=-\left(\frac{\partial V}{\partial x},\frac{\partial V}{\partial y},\frac{\partial V}{\partial z}\right)$. Por eso
 muchas veces conviene **calcular $V$ (un escalar) y derivar**, en vez de sumar vectores.
@@ -97,12 +97,12 @@ $$
 Cae como $1/r^2$ (una carga puntual cae como $1/r$): de lejos, el dipolo es "casi neutro". El campo, con el
 gradiente en esféricas ($E_r=-\partial_rV$, $E_\theta=-\frac1r\partial_\theta V$), es $\mathbf E=\frac{kp}{r^3}(2\cos\theta\,\hat{\mathbf r}+\sin\theta\,\hat{\boldsymbol\theta})$.
 
-> 🔗 **Conexión con Cálculo Vectorial.** $\mathbf E=-\nabla V$ es el gradiente de la
+> **Conexión con Cálculo Vectorial.** $\mathbf E=-\nabla V$ es el gradiente de la
 > [U02 de Vectorial](../vectorial/u02-gradiente-cadena.ipynb): $\mathbf E$ es perpendicular a las curvas de nivel de $V$
 > (las equipotenciales) y apunta hacia donde $V$ decrece más rápido. Que $V$ exista es el teorema de los
 > campos conservativos de la [U06](../vectorial/u06-campos-integrales-linea.ipynb): $\nabla\times\mathbf E=\mathbf 0$.
 
-## 3. Equipotenciales · 🟢 NÚCLEO
+## 3. Equipotenciales · Esencial
 
 Una **superficie equipotencial** es un conjunto de puntos con el mismo $V$ (en 2D, una curva de nivel). Tres
 hechos que salen del gradiente:
@@ -115,11 +115,11 @@ hechos que salen del gradiente:
 Para una carga puntual son esferas; para placas paralelas, planos paralelos a las placas; en un conductor en
 equilibrio, todo el conductor es una equipotencial (U04).
 
-> 🧪 **Esto lo mediste en el Lab 3 (líneas equipotenciales).** En el mismo montaje del Lab 2 mapeaste las equipotenciales de
+> **En el laboratorio, práctica 3 (líneas equipotenciales).** En el mismo montaje de la práctica 2 se mapearon las equipotenciales de
 > 2, 5, 10, 15 y 18 V con 100 puntos. Cerca del plano eran casi rectas y cerca del anillo se curvaban y lo rodeaban. Con
 > $E\approx\Delta V/\Delta n$, el campo sobre el eje creció de $(72\pm1)$ V/m a $(132\pm4)$ V/m al acercarse al anillo, y el promedio
-> (≈ 91 V/m) coincidió en un 4 % con los 94 V/m del Lab 2, medidos trazando líneas de campo. Dos métodos independientes
-> dieron el mismo campo: es $\mathbf E=-\nabla V$ con datos. El ejercicio 11 usa tus números.
+> (≈ 91 V/m) coincidió en un 4 % con los 94 V/m de la práctica 2, medidos trazando líneas de campo. Dos métodos independientes
+> dieron el mismo campo: es $\mathbf E=-\nabla V$ con datos. El ejercicio 11 usa estos números.
 
 ## Simulación: equipotenciales y líneas de campo
 
@@ -178,7 +178,7 @@ interact(dibujar_equipotenciales,
 3. $q_1=2$, $q_2=-1$: lejos, las equipotenciales vuelven a ser casi círculos, como las de una sola carga de $+1$.
 4. Mira el perfil: cerca de cada carga $V$ se dispara, y la pendiente del perfil es $-E_x$.
 
-## 4. Energía potencial de un sistema de cargas · 🟢 NÚCLEO
+## 4. Energía potencial de un sistema de cargas · Esencial
 
 Para traer una carga $q_2$ desde el infinito hasta distancia $r$ de $q_1$ hay que hacer un trabajo $W=q_2V_1=\frac{kq_1q_2}{r}$.
 Esa es la **energía de la pareja**. Para un sistema, se suma sobre **cada pareja una sola vez**:
@@ -201,7 +201,7 @@ Un electrón acelerado desde el reposo por una diferencia de potencial de $1$ V 
 $e\cdot1\ \mathrm V=1.602\times10^{-19}$ J $=1$ eV. En un tubo con $\Delta V=2000$ V: $K=2000$ eV y
 $v=\sqrt{2K/m}=\sqrt{2\cdot3.2\times10^{-16}/9.11\times10^{-31}}\approx2.65\times10^7$ m/s (todavía no relativista).
 
-## 5. Energía en el campo y ecuaciones de Poisson y Laplace · 🔵 PROFUNDIZACIÓN
+## 5. Energía en el campo y ecuaciones de Poisson y Laplace · Para profundizar
 
 **Energía en el campo.** La energía de una distribución continua, $U=\frac12\int\rho V\,dV$, se puede reescribir
 (con $\rho=\varepsilon_0\nabla\cdot\mathbf E$ y el teorema de la divergencia) como
@@ -226,7 +226,7 @@ electrostático: **teorema de Earnshaw**), y el valor de $V$ en un punto es el p
 esfera centrada en él. El método numérico más simple ("relajación": reemplazar cada punto por el promedio de sus
 vecinos) sale de ahí (ejercicio 10).
 
-> 🔗 **Conexión con Cálculo Vectorial.** La hessiana del potencial de una carga tiene traza cero ($\nabla^2V=0$ en el vacío), de ahí que no haya mínimos y el teorema de Earnshaw: es el ejercicio 14 de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb).
+> **Conexión con Cálculo Vectorial.** La hessiana del potencial de una carga tiene traza cero ($\nabla^2V=0$ en el vacío), de ahí que no haya mínimos y el teorema de Earnshaw: es el ejercicio 14 de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb).
 
 ## Ejercicios
 
@@ -251,7 +251,7 @@ $V(0.1)-V(0.3)=kq\left(\frac1{0.1}-\frac1{0.3}\right)=8.99\times10^9\cdot3\times
 
 </details>
 
-**3 ★ ⏭️** *(repite el Ejemplo 7).* Tres cargas $q$, $q$ y $-2q$ en los vértices de un triángulo equilátero de lado
+**3 ★ · opcional** *(repite el Ejemplo 7).* Tres cargas $q$, $q$ y $-2q$ en los vértices de un triángulo equilátero de lado
 $a$. Halla la energía del sistema.
 
 <details>
@@ -341,7 +341,7 @@ pero la altura no es cero.
 
 </details>
 
-**9 ★★★ ⏭️.** Comprueba el campo del dipolo: a partir de $V=\frac{kp\cos\theta}{r^2}$, halla $E_r$ y $E_\theta$. ¿Dónde es
+**9 ★★★ · opcional.** Comprueba el campo del dipolo: a partir de $V=\frac{kp\cos\theta}{r^2}$, halla $E_r$ y $E_\theta$. ¿Dónde es
 horizontal el campo (perpendicular al eje del dipolo)?
 
 <details>
@@ -395,8 +395,8 @@ ax.set_title(f"Laplace por relajación: V(centro) = {V[N//2, N//2]:.3f}", fontsi
 plt.show()
 ```
 
-**11 ★ (con tus números, Lab 3).** Donde mediste $E=72$ V/m, ¿qué distancia separa dos equipotenciales que difieren en
-$5$ V? ¿Y donde mediste $132$ V/m? ¿Cuántas veces más juntas quedan cerca del anillo?
+**11 ★ (datos de la práctica 3).** Donde se midió $E=72$ V/m, ¿qué distancia separa dos equipotenciales que difieren en
+$5$ V? ¿Y donde se midió $132$ V/m? ¿Cuántas veces más juntas quedan cerca del anillo?
 
 <details>
 <summary>Solución completa</summary>
@@ -406,7 +406,7 @@ $\frac{132}{72}\approx1.8$ veces más juntas: en el mapa se ve como equipotencia
 
 </details>
 
-**12 ★★★ (tipo complemento: potencial con una cavidad).** Sigue con el cilindro con agujero del
+**12 ★★★ (tipo parcial: potencial con una cavidad).** Sigue con el cilindro con agujero del
 [ejercicio 12 de la U02](u02-gauss.ipynb): radio $R$, densidad $\rho$, agujero de radio $a$ con su eje a distancia $d$ del eje
 del cilindro, con $a<d$ y $d+a<R$. (a) Halla la diferencia de potencial entre el centro del agujero y el eje del cilindro.
 (b) Comprueba que con $a\to0$ recuperas el cilindro lleno. (c) ¿Cuál de los dos puntos está a mayor potencial si $\rho>0$?
@@ -491,35 +491,35 @@ hacia el agujero, como encontraste en la U02.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Definición</summary>
+<summary>Definición</summary>
 
 $V(B)-V(A)=-\int_A^B\mathbf E\cdot d\mathbf l$; $\mathbf E=-\nabla V$. $U=qV$. $1$ V $=1$ J/C; $1$ eV $=1.602\times10^{-19}$ J.
 
 </details>
 
 <details>
-<summary>🃏 Potenciales clave</summary>
+<summary>Potenciales clave</summary>
 
 Puntual $\frac{kq}{r}$. Anillo en el eje $\frac{kQ}{\sqrt{a^2+z^2}}$. Disco $\frac{\sigma}{2\varepsilon_0}(\sqrt{a^2+z^2}-|z|)$. Dipolo $\frac{kp\cos\theta}{r^2}$. Placas $\Delta V=Ed$.
 
 </details>
 
 <details>
-<summary>🃏 Equipotenciales</summary>
+<summary>Equipotenciales</summary>
 
 $\mathbf E\perp$ equipotenciales; moverse sobre ellas no cuesta trabajo; más juntas = campo más intenso.
 
 </details>
 
 <details>
-<summary>🃏 Energía de un sistema</summary>
+<summary>Energía de un sistema</summary>
 
 $U=\sum_{i<j}\frac{kq_iq_j}{r_{ij}}=\frac12\sum_iq_iV_i$. En el campo: $u=\frac{\varepsilon_0}{2}E^2$.
 
 </details>
 
 <details>
-<summary>🃏 Poisson y Laplace</summary>
+<summary>Poisson y Laplace</summary>
 
 $\nabla^2V=-\rho/\varepsilon_0$; sin carga, $\nabla^2V=0$: sin máximos ni mínimos interiores, $V$ = promedio de sus vecinos.
 
@@ -532,5 +532,5 @@ $\nabla^2V=-\rho/\varepsilon_0$; sin carga, $\nabla^2V=0$: sin máximos ni míni
 - **Kleppner-Kolenkow**: el capítulo de **energía** (fuerzas conservativas y energía potencial) es la base mecánica
   del potencial.
 - **Marsden-Tromba**: la sección de **campos gradiente** (campos conservativos e independencia del camino).
-- Lecturas estándar que no tienes: Purcell, el capítulo de potencial eléctrico; Griffiths, la sección sobre el
+- Otras lecturas estándar: Purcell, el capítulo de potencial eléctrico; Griffiths, la sección sobre el
   potencial eléctrico y la ecuación de Laplace.

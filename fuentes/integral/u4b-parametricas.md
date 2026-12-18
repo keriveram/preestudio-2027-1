@@ -7,7 +7,7 @@ coseno). La [U4](u4-polares.ipynb) ayuda pero no es indispensable.
 calcular pendientes y concavidad sin despejar $y$, calcular áreas, longitudes y superficies de
 revolución de curvas paramétricas, y leer la cicloide como la trayectoria de un punto de una rueda.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Hasta ahora las curvas eran gráficas $y=f(x)$: a cada $x$ le toca un solo $y$. Pero la trayectoria
 de algo que se mueve no tiene por qué ser así. Un punto pegado al borde de una llanta de
@@ -23,7 +23,7 @@ $t$ es el **parámetro** (casi siempre se lee como tiempo). Con esa descripción
 todas las herramientas de la U3: la pendiente es un cociente de velocidades, el área es
 $\int y\,dx$ escrita con $dx=x'(t)\,dt$ y la longitud es la integral de la rapidez.
 
-## 1. Curvas paramétricas y cómo eliminar el parámetro · 🟢 NÚCLEO
+## 1. Curvas paramétricas y cómo eliminar el parámetro · Esencial
 
 Una curva paramétrica trae más información que su dibujo: dice **por dónde** pasa el punto,
 **en qué sentido** y **con qué rapidez**. Dos parametrizaciones pueden dar el mismo dibujo:
@@ -77,7 +77,7 @@ plt.tight_layout(); plt.show()
 El punto rojo marca dónde empieza cada curva y la flecha el sentido de recorrido. La última es una
 **figura de Lissajous**: dos oscilaciones perpendiculares con frecuencias $3$ y $2$.
 
-## 2. La cicloide · 🟢 NÚCLEO
+## 2. La cicloide · Esencial
 
 Una rueda de radio $a$ rueda sin deslizar sobre el eje $x$. ¿Qué curva dibuja un punto de su
 borde que empieza tocando el piso?
@@ -97,12 +97,12 @@ punta (un *cúspide*). La cicloide es famosa por dos propiedades de la mecánica
 descenso más rápido entre dos puntos (la *braquistócrona*) y un péndulo que oscila sobre ella
 tiene un período que no depende de la amplitud (la *tautócrona*).
 
-> 🔗 **Conexión con Mecánica Analítica I.** Las dos propiedades se demuestran en la
+> **Conexión con Mecánica Analítica I.** Las dos propiedades se demuestran en la
 > [U08 de Analítica](../analitica/u08-problemas-variacionales.ipynb), con la cicloide colgando hacia abajo: la ecuación de la curva más
 > rápida se integra justo con esta parametrización, $y=a(1-\cos t)$, y una simulación pone a competir una bolita por la cicloide contra
 > una por la recta y otra por una parábola.
 
-## 3. Tangentes y concavidad · 🟢 NÚCLEO
+## 3. Tangentes y concavidad · Esencial
 
 Si $x'(t)\neq0$, la regla de la cadena $\frac{dy}{dt}=\frac{dy}{dx}\frac{dx}{dt}$ da la pendiente
 sin despejar $y$:
@@ -140,7 +140,7 @@ $$
 
 cada arco es cóncavo hacia abajo en todo su recorrido.
 
-## 4. Área bajo una curva paramétrica · 🟢 NÚCLEO
+## 4. Área bajo una curva paramétrica · Esencial
 
 El área bajo una gráfica es $\int y\,dx$. Si $x$ y $y$ dependen de $t$, se cambia $dx$ por
 $x'(t)\,dt$:
@@ -220,7 +220,7 @@ sección siguiente), más que los $2\pi\approx6.283$ del eje. En el instante en 
 piso la flecha desaparece: la velocidad es cero. Con $d>1$ la curva hace un **lazo** y el punto
 llega a ir **hacia atrás** mientras está abajo, aunque el tren vaya hacia adelante.
 
-## 5. Longitud de arco · 🟢 NÚCLEO
+## 5. Longitud de arco · Esencial
 
 En un paso $dt$ el punto se mueve $dx=x'\,dt$ y $dy=y'\,dt$; por Pitágoras avanza
 $\sqrt{x'^2+y'^2}\,dt$. Sumando:
@@ -259,7 +259,7 @@ $$
 
 Un número entero sin $\pi$, aunque la curva sale de una rueda.
 
-## 6. Superficies de revolución · 🔵 PROFUNDIZACIÓN
+## 6. Superficies de revolución · Para profundizar
 
 Si la curva (con $y\ge0$) gira alrededor del eje $x$, cada pedacito de longitud $ds$ barre una
 banda de radio $y$:
@@ -278,7 +278,7 @@ $$
 S=2\pi\int_0^\pi R\sin t\cdot R\,dt=2\pi R^2\left[-\cos t\right]_0^\pi=4\pi R^2 .
 $$
 
-> 🔗 **Conexión con Cálculo Vectorial.** Todo lo de esta unidad se vuelve vectorial en la
+> **Conexión con Cálculo Vectorial.** Todo lo de esta unidad se vuelve vectorial en la
 > [U06 de Vectorial](../vectorial/u06-campos-integrales-linea.ipynb): la curva es
 > $\mathbf r(t)=(x(t),y(t))$, la velocidad $\mathbf r'(t)$ es tangente a ella y la longitud es
 > $\int|\mathbf r'(t)|\,dt$. Con eso se definen las integrales de línea, como el trabajo
@@ -286,7 +286,7 @@ $$
 > ($\oint x\,dy=A$ en sentido antihorario) es un caso del teorema de Green de la
 > [U07](../vectorial/u07-green.ipynb).
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Dos oscilaciones perpendiculares,
+> **Conexión con Oscilaciones y Ondas.** Dos oscilaciones perpendiculares,
 > $x=A\cos\omega_1t$ y $y=B\cos(\omega_2t+\delta)$, dibujan una curva paramétrica. Con
 > $\omega_1=\omega_2$ es una elipse, y eso es exactamente la **polarización** de una onda
 > electromagnética: la punta del campo eléctrico recorre esa elipse
@@ -308,7 +308,7 @@ izquierda a derecha.
 
 </details>
 
-**2 ★ ⏭️** *(salta si el 1 te salió sin dudar).* Elimina el parámetro de $x=\sec t$, $y=\tan t$,
+**2 ★ · opcional** *(salta si el 1 te salió sin dudar).* Elimina el parámetro de $x=\sec t$, $y=\tan t$,
 $-\frac\pi2<t<\frac\pi2$. ¿Qué parte de la curva se dibuja?
 
 <details>
@@ -354,7 +354,7 @@ $\frac{d^2y}{dx^2}=(2t-3)e^{-3t}$. Es positiva para $t>\frac32$.
 
 </details>
 
-**4 ★★.** *(Tipo banco: halla el parámetro.)* ¿En qué puntos de la curva $x=t^2$, $y=t^3$ la
+**4 ★★.** *(Tipo parcial: halla el parámetro.)* ¿En qué puntos de la curva $x=t^2$, $y=t^3$ la
 recta tangente pasa por el punto $(4,0)$?
 
 <details>
@@ -442,7 +442,7 @@ $[0,2\pi]$ daría $0$.
 
 </details>
 
-**7 ★ ⏭️** *(salta si hiciste el 6).* Longitud de $x=t^2$, $y=\frac23t^3$ entre $t=0$ y
+**7 ★ · opcional** *(salta si hiciste el 6).* Longitud de $x=t^2$, $y=\frac23t^3$ entre $t=0$ y
 $t=\sqrt3$.
 
 <details>
@@ -453,7 +453,7 @@ $L=\left[\frac23(1+t^2)^{3/2}\right]_0^{\sqrt3}=\frac23(8-1)=\frac{14}{3}$.
 
 </details>
 
-**8 ★★.** *(Tipo banco: halla el parámetro.)* La rueda de la cicloide tiene radio $k$. ¿Qué valor
+**8 ★★.** *(Tipo parcial: halla el parámetro.)* La rueda de la cicloide tiene radio $k$. ¿Qué valor
 de $k$ hace que el área bajo un arco sea $12\pi$? Con ese $k$, ¿cuánto mide el arco?
 
 <details>
@@ -488,7 +488,7 @@ elemental (es una integral elíptica); por eso se calcula numéricamente.
 
 </details>
 
-**10 ★★ 🔵.** Gira la astroide alrededor del eje $x$. Calcula el área de la superficie.
+**10 ★★ · para profundizar.** Gira la astroide alrededor del eje $x$. Calcula el área de la superficie.
 
 <details>
 <summary>Solución completa</summary>
@@ -501,7 +501,7 @@ $$
 
 </details>
 
-**11 ★★.** *(Tipo banco: verdadero o falso.)* Justifica o da un contraejemplo.
+**11 ★★.** *(Tipo parcial: verdadero o falso.)* Justifica o da un contraejemplo.
 (a) Si $x'(t_0)=0$, la tangente en $t_0$ es vertical.
 (b) $\int_0^{2\pi}\sqrt{x'^2+y'^2}\,dt$ con $x=\cos2t$, $y=\sin2t$ es la longitud del círculo
 unitario.
@@ -567,7 +567,7 @@ su valor absoluto.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Eliminar el parámetro</summary>
+<summary>Eliminar el parámetro</summary>
 
 Despeja $t$ o usa $\cos^2+\sin^2=1$ (o $\sec^2-\tan^2=1$). Después revisa qué parte de la curva
 se dibuja de verdad y en qué sentido.
@@ -575,7 +575,7 @@ se dibuja de verdad y en qué sentido.
 </details>
 
 <details>
-<summary>🃏 Pendiente y concavidad</summary>
+<summary>Pendiente y concavidad</summary>
 
 $\frac{dy}{dx}=\frac{y'}{x'}$. Horizontal: $y'=0$; vertical: $x'=0$.
 $\frac{d^2y}{dx^2}=\frac{\frac{d}{dt}(dy/dx)}{x'}$.
@@ -583,7 +583,7 @@ $\frac{d^2y}{dx^2}=\frac{\frac{d}{dt}(dy/dx)}{x'}$.
 </details>
 
 <details>
-<summary>🃏 Área</summary>
+<summary>Área</summary>
 
 $A=\int y\,x'\,dt$ con $x$ creciendo. Curva cerrada antihoraria: $\int x\,y'\,dt=A$ y
 $\int y\,x'\,dt=-A$. Elipse: $\pi ab$.
@@ -591,7 +591,7 @@ $\int y\,x'\,dt=-A$. Elipse: $\pi ab$.
 </details>
 
 <details>
-<summary>🃏 Longitud y superficie</summary>
+<summary>Longitud y superficie</summary>
 
 $L=\int\sqrt{x'^2+y'^2}\,dt$ (la integral de la rapidez). $S=2\pi\int y\sqrt{x'^2+y'^2}\,dt$
 alrededor del eje $x$.
@@ -599,7 +599,7 @@ alrededor del eje $x$.
 </details>
 
 <details>
-<summary>🃏 Cicloide</summary>
+<summary>Cicloide</summary>
 
 $x=a(t-\sin t)$, $y=a(1-\cos t)$. Un arco: área $3\pi a^2$, longitud $8a$, pendiente
 $\cot\frac t2$, punta donde toca el piso.

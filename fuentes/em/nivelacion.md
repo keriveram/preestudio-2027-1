@@ -4,7 +4,7 @@
 mecánica, los vectores y las integrales que E&M da por sabidos desde la primera clase, y con el vocabulario y la notación de las
 primeras semanas.
 
-## 1. Qué vas a ver y por qué · 🟢 NÚCLEO
+## 1. Qué vas a ver y por qué · Esencial
 
 Mecánica Newtoniana te enseñó a predecir el movimiento cuando conoces las fuerzas. E&M estudia **una** fuerza, la electromagnética,
 que es la responsable de casi todo lo que ves a tu alrededor: la química, la luz, la electrónica, la fricción y la rigidez de una
@@ -13,10 +13,10 @@ las demás cargas. Si las cargas se mueven, aparece además un campo $\mathbf B$
 
 El curso va de la ley de Coulomb (muy parecida a la gravedad de Newton) a las cuatro **ecuaciones de Maxwell**, que contienen toda la
 electricidad, el magnetismo y la luz. Por el camino calcularás campos de distribuciones de carga (con integrales), potenciales (con
-energía), circuitos (con Kirchhoff) y fenómenos de inducción. Y verás por qué funcionan las cosas que mediste en el laboratorio de
+energía), circuitos (con Kirchhoff) y fenómenos de inducción. Y verás por qué funcionan las cosas que se miden en el laboratorio de
 Mediciones Electromagnéticas.
 
-## 2. Lo que necesitas saber · 🟢 NÚCLEO
+## 2. Lo que necesitas saber · Esencial
 
 <a id="nivel-vectores"></a>
 
@@ -159,18 +159,18 @@ interact(dibujar_suma_campos, xP=FloatSlider(min=-2.5, max=2.5, step=0.1, value=
          q2=Dropdown(options=[1.0, -1.0], description="q₂"));
 ```
 
-## 3. Glosario de las primeras semanas · 🟢 NÚCLEO
+## 3. Glosario de las primeras semanas · Esencial
 
 | Término | Qué significa | Ejemplo |
 |---|---|---|
 | **carga eléctrica** | propiedad que produce y siente fuerzas eléctricas; se conserva | $e=1.602\times10^{-19}$ C |
 | **cuantización** | toda carga libre es múltiplo entero de $e$ | un ion tiene $\pm e$, $\pm2e$… |
 | **conductor / aislante** | con o sin cargas libres que se mueven | cobre / vidrio |
-| **inducción (electrostática)** | separar cargas de un objeto sin tocarlo | el electróforo del Lab 1 |
+| **inducción (electrostática)** | separar cargas de un objeto sin tocarlo | el electróforo de la práctica 1 |
 | **carga de prueba** | carga pequeña que mide el campo sin alterarlo | $\mathbf E=\mathbf F/q_0$ |
 | **campo eléctrico** | fuerza por unidad de carga en cada punto | $\frac{kq}{r^2}\hat{\mathbf r}$ |
 | **principio de superposición** | el campo total es la suma vectorial | dos cargas, dipolo |
-| **línea de campo** | curva tangente a $\mathbf E$ en cada punto | las que trazaste en el Lab 2 |
+| **línea de campo** | curva tangente a $\mathbf E$ en cada punto | las que se trazan en la práctica 2 |
 | **densidad lineal de carga $\lambda$** | carga por unidad de largo (C/m) | hilo, varilla, anillo |
 | **densidad superficial $\sigma$** | carga por unidad de área (C/m²) | disco, plano, placa |
 | **densidad volumétrica $\rho$** | carga por unidad de volumen (C/m³) | esfera maciza |
@@ -179,9 +179,9 @@ interact(dibujar_suma_campos, xP=FloatSlider(min=-2.5, max=2.5, step=0.1, value=
 | **flujo eléctrico** | "cuánto campo atraviesa" una superficie | $\Phi=\iint\mathbf E\cdot d\mathbf a$ |
 | **superficie gaussiana** | superficie cerrada imaginaria escogida con simetría | esfera alrededor de una carga |
 | **potencial eléctrico** | energía potencial por unidad de carga (V) | $\frac{kq}{r}$ |
-| **equipotencial** | superficie de potencial constante | las que mapeaste en el Lab 3 |
+| **equipotencial** | superficie de potencial constante | las que se mapean en la práctica 3 |
 
-## 4. Notación que vas a ver · 🟢 NÚCLEO
+## 4. Notación que vas a ver · Esencial
 
 | Símbolo | Se lee | Significa |
 |---|---|---|
@@ -201,7 +201,7 @@ interact(dibujar_suma_campos, xP=FloatSlider(min=-2.5, max=2.5, step=0.1, value=
 potencial" ($U=qV$, en julios) no son lo mismo. La letra $\rho$ es densidad de carga en E&M, resistividad en circuitos y coordenada radial en
 Vectorial: mira el contexto.
 
-## 5. Cómo se ven las dos primeras semanas · 🟢 NÚCLEO
+## 5. Cómo se ven las dos primeras semanas · Esencial
 
 **Temas:** carga, conductores y aislantes, ley de Coulomb y superposición de cargas puntuales; campo eléctrico, líneas de campo, dipolo;
 campos de distribuciones continuas (varilla, anillo, disco). **Tipo de ejercicio:** sumar vectorialmente campos de 2-4 cargas puntuales

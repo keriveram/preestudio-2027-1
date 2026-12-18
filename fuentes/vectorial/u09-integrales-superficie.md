@@ -7,7 +7,7 @@
 elemento de área, hallar áreas de superficies curvas, integrar una densidad sobre una superficie y
 calcular el **flujo** de un campo vectorial a través de una superficie orientada.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Una curva se recorre con **un** parámetro, $\mathbf r(t)$; una superficie es una hoja que se describe
 con **dos**, $\mathbf r(u,v)$, como un mapa: la latitud y la longitud ubican cualquier punto de la
@@ -26,7 +26,7 @@ La pieza clave es un vector: $\mathbf r_u\times\mathbf r_v$. Su **dirección** e
 superficie y su **tamaño** es el factor que convierte $du\,dv$ en área. Es lo mismo que el $|J|$ de la
 U05, pero para una hoja doblada dentro del espacio.
 
-## 1. Superficies parametrizadas · 🟢 NÚCLEO
+## 1. Superficies parametrizadas · Esencial
 
 Una **superficie parametrizada** es una función $\mathbf r:D\subset\mathbb R^2\to\mathbb R^3$,
 
@@ -52,7 +52,7 @@ los nombres se intercambian; la tabla de la [U05](u05-triples-cambio-variables.i
 convenciones). Es la parametrización esférica de la U05 con $\rho=a$ fijo: **se congela una coordenada**
 y las otras dos recorren la superficie. Igual con el cilindro ($r=a$ fijo).
 
-> 🔗 **Conexión con Mecánica Analítica I.** Una partícula obligada a moverse sobre una superficie tiene exactamente dos grados
+> **Conexión con Mecánica Analítica I.** Una partícula obligada a moverse sobre una superficie tiene exactamente dos grados
 > de libertad, y los parámetros $(u,v)$ de una parametrización son sus **coordenadas generalizadas** (la
 > [U01 de Analítica](../analitica/u01-configuracion-ligaduras.ipynb)). Su rapidez sale con los mismos vectores $\mathbf r_u$ y $\mathbf r_v$ de la
 > sección 2: $v^2=|\mathbf r_u|^2\dot u^2+2\,\mathbf r_u\cdot\mathbf r_v\,\dot u\dot v+|\mathbf r_v|^2\dot v^2$.
@@ -66,7 +66,7 @@ más cómodo usar polares para los parámetros: $\mathbf r(s,\theta)=(s\cos\thet
 con $0\le s\le2$, $0\le\theta\le2\pi$. Una misma superficie admite muchas parametrizaciones; se escoge la
 que haga rectangular el dominio.
 
-## 2. Vector normal y elemento de área · 🟢 NÚCLEO
+## 2. Vector normal y elemento de área · Esencial
 
 Los vectores
 
@@ -115,7 +115,7 @@ El de la gráfica sale de $\mathbf r_x=(1,0,f_x)$ y $\mathbf r_y=(0,1,f_y)$. El 
 dice cuánto más grande es un trozo inclinado que su sombra: es $1/\cos\gamma$, donde $\gamma$ es el ángulo
 entre la normal y el eje $z$.
 
-## 3. Área de superficie · 🟢 NÚCLEO
+## 3. Área de superficie · Esencial
 
 $$
 A(S)=\iint_S dS=\iint_D|\mathbf r_u\times\mathbf r_v|\,du\,dv .
@@ -146,13 +146,13 @@ $$
 A=\int_0^{2\pi}\!\int_{\phi_2}^{\phi_1}a^2\sin\phi\,d\phi\,d\theta=2\pi a^2(\cos\phi_2-\cos\phi_1)=2\pi a^2\cdot\frac{h}{a}=2\pi a h,
 $$
 
-porque $z=a\cos\phi$. ¡No depende de dónde esté la franja, solo de su grosor $h$! Una franja junto al
+porque $z=a\cos\phi$. No depende de dónde esté la franja, solo de su grosor $h$. Una franja junto al
 ecuador y un casquete polar del mismo grosor tienen la misma área: el casquete es más angosto, pero
 está más inclinado. Arquímedes lo dijo así: la esfera tiene la misma área que el cilindro que la
 envuelve ($2\pi a\cdot2a=4\pi a^2$), franja por franja. Consecuencia física: una fuente que emite igual
 en todas las direcciones manda la misma energía por cada franja de igual grosor.
 
-## 4. Integral de superficie de un campo escalar · 🟢 NÚCLEO
+## 4. Integral de superficie de un campo escalar · Esencial
 
 Si $f$ es una densidad sobre la superficie (masa por unidad de área, carga por unidad de área
 $\sigma$, temperatura…), la suma de $f\,\Delta S$ sobre los trocitos tiende a
@@ -176,7 +176,7 @@ $$
 Como el área es $2\pi a^2$, el centroide está en $\bar z=\frac{\pi a^3}{2\pi a^2}=\frac a2$. Para la
 **semiesfera maciza** es $\frac{3a}{8}$ (una integral triple como las de la U05): la cáscara tiene su masa más lejos del plano base.
 
-## 5. Orientación y flujo · 🟢 NÚCLEO
+## 5. Orientación y flujo · Esencial
 
 **El problema físico.** Un fluido de densidad uniforme se mueve con velocidad $\mathbf v$. ¿Cuánto
 volumen atraviesa por segundo una ventanita plana de área $\Delta S$ con normal unitaria $\mathbf n$?
@@ -231,7 +231,7 @@ El campo se debilita como $1/r^2$ y el área crece como $r^2$: se compensan exac
 geométrica de la ley de Gauss, y de que en la U08 la divergencia de este campo sea cero fuera del
 origen: entre dos esferas no se crea ni se pierde flujo.
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** El **flujo eléctrico** a través de una superficie es
+> **Conexión con Electricidad y Magnetismo.** El **flujo eléctrico** a través de una superficie es
 > $\Phi_E=\iint_S\mathbf E\cdot d\mathbf a$. Para una carga puntual,
 > $\mathbf E=\frac{q}{4\pi\varepsilon_0}\frac{\hat{\mathbf r}}{r^2}$, y el Ejemplo 8 da $\Phi_E=\frac{q}{4\pi\varepsilon_0}\cdot4\pi=\frac{q}{\varepsilon_0}$
 > por cualquier esfera centrada en la carga: es la **ley de Gauss**. En E&M lo verás en el
@@ -388,7 +388,7 @@ Valores exactos para comparar con la simulación:
 4. El giro da cero en todo: es tangente a las cuatro superficies (en el disco inclinado, los aportes
    positivos y negativos se cancelan). Mira el panel derecho.
 
-## 6. Superficies a trozos y superficies cerradas · 🔵 PROFUNDIZACIÓN
+## 6. Superficies a trozos y superficies cerradas · Para profundizar
 
 Un cubo, un cilindro con tapas o un cono con su base son **superficies suaves a trozos**: varias caras
 suaves pegadas por aristas. Las integrales se suman cara por cara, cada una con su parametrización y,
@@ -467,7 +467,7 @@ multiplica el área de su sombra por $1/\cos\gamma$, y aquí $\cos\gamma=1/3$.
 
 </details>
 
-**4 ★★ ⏭️** *(salta si el 3 te salió sin dudar).* Área lateral del cono $z=\sqrt{x^2+y^2}$, $0\le z\le h$.
+**4 ★★ · opcional** *(salta si el 3 te salió sin dudar).* Área lateral del cono $z=\sqrt{x^2+y^2}$, $0\le z\le h$.
 Compárala con la fórmula de geometría $\pi rL$ ($r$ el radio de la base, $L$ la generatriz).
 
 <details>
@@ -576,7 +576,7 @@ visto desde la carga: la mitad de las "líneas de campo" lo atraviesan.
 
 </details>
 
-**10 ★★★ ⏭️.** El toro: $\mathbf r(\theta,\psi)=\big((R+a\cos\psi)\cos\theta,\ (R+a\cos\psi)\sin\theta,\ a\sin\psi\big)$
+**10 ★★★ · opcional.** El toro: $\mathbf r(\theta,\psi)=\big((R+a\cos\psi)\cos\theta,\ (R+a\cos\psi)\sin\theta,\ a\sin\psi\big)$
 con $0<a<R$ y los dos ángulos en $[0,2\pi]$. Muestra que $|\mathbf r_\theta\times\mathbf r_\psi|=a(R+a\cos\psi)$ y
 calcula el área.
 
@@ -648,7 +648,7 @@ por el camino que recorre su centro (teorema de Pappus).
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Superficie parametrizada y normal</summary>
+<summary>Superficie parametrizada y normal</summary>
 
 $\mathbf r(u,v)$; $\mathbf N=\mathbf r_u\times\mathbf r_v$ es normal y $dS=|\mathbf r_u\times\mathbf r_v|\,du\,dv$.
 Gráfica: $\mathbf N=(-f_x,-f_y,1)$. Esfera: $\mathbf N=a^2\sin\phi\,\hat{\mathbf r}$. Cilindro: $\mathbf N=a(\cos\theta,\sin\theta,0)$.
@@ -656,7 +656,7 @@ Gráfica: $\mathbf N=(-f_x,-f_y,1)$. Esfera: $\mathbf N=a^2\sin\phi\,\hat{\mathb
 </details>
 
 <details>
-<summary>🃏 Área e integral escalar</summary>
+<summary>Área e integral escalar</summary>
 
 $A=\iint_D|\mathbf r_u\times\mathbf r_v|\,du\,dv$; $\iint_Sf\,dS=\iint_Df(\mathbf r)\,|\mathbf r_u\times\mathbf r_v|\,du\,dv$ (masa,
 carga, centroide). Esfera: $4\pi a^2$; franja de grosor $h$: $2\pi ah$ (Arquímedes).
@@ -664,7 +664,7 @@ carga, centroide). Esfera: $4\pi a^2$; franja de grosor $h$: $2\pi ah$ (Arquíme
 </details>
 
 <details>
-<summary>🃏 Flujo</summary>
+<summary>Flujo</summary>
 
 $\Phi=\iint_S\mathbf F\cdot\mathbf n\,dS=\iint_D\mathbf F(\mathbf r)\cdot(\mathbf r_u\times\mathbf r_v)\,du\,dv$. Caudal: solo cuenta la
 componente normal. Gráfica hacia arriba: $\iint(-Pf_x-Qf_y+R)\,dA$.
@@ -672,7 +672,7 @@ componente normal. Gráfica hacia arriba: $\iint(-Pf_x-Qf_y+R)\,dA$.
 </details>
 
 <details>
-<summary>🃏 Orientación</summary>
+<summary>Orientación</summary>
 
 Escoger $\mathbf n$ de forma continua; en superficies cerradas, hacia afuera. Invertirla cambia el signo
 del flujo. La banda de Möbius no es orientable.
@@ -680,7 +680,7 @@ del flujo. La banda de Möbius no es orientable.
 </details>
 
 <details>
-<summary>🃏 Coulomb y la ley de Gauss</summary>
+<summary>Coulomb y la ley de Gauss</summary>
 
 Flujo de $\hat{\mathbf r}/r^2$ por una esfera centrada en el origen: $4\pi$, sin importar el radio. Con
 $\mathbf E=\frac{q}{4\pi\varepsilon_0}\frac{\hat{\mathbf r}}{r^2}$: $\Phi_E=\frac q{\varepsilon_0}$. Por una superficie abierta: depende

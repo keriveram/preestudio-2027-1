@@ -13,7 +13,7 @@ saber programar en serio: basta con tres herramientas.
 arriba de cada página: el cuaderno se abre en una pestaña nueva con Python corriendo en tu propio
 navegador, sin instalar nada. La primera vez tarda uno o dos minutos en cargar (descarga Python y
 las librerías); después es más rápido. Corre las celdas en orden con `Shift+Enter`, o todas con
-*Run → Run All Cells*; la celda ⚙️ *Configuración* va primero. Tus cambios se guardan solo en tu
+*Run → Run All Cells*; la celda *Configuración* va primero. Tus cambios se guardan solo en tu
 navegador. Alternativa: **Abrir en Colab** (si algo falla allí, *Entorno de ejecución → Reiniciar
 y ejecutar todo*).
 
@@ -215,7 +215,7 @@ print(np.sum(1/k**2), np.pi**2/6)   # 1.6350 vs 1.6449: la serie converge despac
 
 ## Errores comunes
 
-- **Olvidar ejecutar la celda ⚙️ de configuración** → `NameError: name 'np' is not defined`.
+- **Olvidar ejecutar la celda de configuración** → `NameError: name 'np' is not defined`.
 - **Usar `^` para potencias.** En Python la potencia es `**`; `^` es otra cosa (XOR de bits).
 - **Mezclar `math` y `numpy`.** `math.sin` no acepta arreglos; usa siempre `np.sin`.
 - **`np.arange(0, 1, 0.1)` no incluye el 1.** Si necesitas el extremo, usa `np.linspace(0, 1, 11)`.
@@ -243,36 +243,36 @@ print(np.sum(1/k**2), np.pi**2/6)   # 1.6350 vs 1.6449: la serie converge despac
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 ¿Cómo creo 200 puntos entre 0 y 10 para graficar?</summary>
+<summary>¿Cómo creo 200 puntos entre 0 y 10 para graficar?</summary>
 
 `x = np.linspace(0, 10, 200)`
 
 </details>
 
 <details>
-<summary>🃏 ¿Cuál es la potencia en Python?</summary>
+<summary>¿Cuál es la potencia en Python?</summary>
 
 `x**2`, nunca `x^2`.
 
 </details>
 
 <details>
-<summary>🃏 Las cuatro líneas mínimas de una gráfica</summary>
+<summary>Las cuatro líneas mínimas de una gráfica</summary>
 
 `plt.plot(x, y)`, `plt.xlabel(...)`, `plt.ylabel(...)`, `plt.show()`.
 
 </details>
 
 <details>
-<summary>🃏 ¿Cómo agrego un deslizador?</summary>
+<summary>¿Cómo agrego un deslizador?</summary>
 
 Escribo una función `dibujar(p=...)` y llamo `interact(dibujar, p=(min, max, paso))`.
 
 </details>
 
 <details>
-<summary>🃏 ¿Qué hago si sale `NameError` (en el modo interactivo o en Colab)?</summary>
+<summary>¿Qué hago si sale `NameError` (en el modo interactivo o en Colab)?</summary>
 
-Ejecutar primero la celda ⚙️ de configuración (o *Reiniciar y ejecutar todo*).
+Ejecutar primero la celda de configuración (o *Reiniciar y ejecutar todo*).
 
 </details>

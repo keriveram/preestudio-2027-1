@@ -4,7 +4,7 @@
 [P1](p1-complejos-fasores.ipynb) y [P2](p2-edo-segundo-orden.ipynb) con lo que el curso da por sabido de Mecánica, Diferencial y Álgebra Lineal, y
 con el vocabulario y la notación de las primeras clases.
 
-## 1. Qué vas a ver y por qué · 🟢 NÚCLEO
+## 1. Qué vas a ver y por qué · Esencial
 
 Mueve cualquier sistema un poquito de su equilibrio estable y suéltalo: oscila. Un péndulo, un puente, una molécula, el aire dentro de
 una guitarra, el voltaje de un circuito. La razón es matemática: cerca de un mínimo, **toda energía potencial parece una parábola**,
@@ -15,7 +15,7 @@ que intercambian energía y tienen "modos normales". Luego **N**, y en el límit
 **ecuación de onda**. Con ella llegan Fourier (toda forma es suma de modos), el sonido y, al final, la luz. Un físico usa esto en
 mecánica cuántica (el átomo es un oscilador), en óptica, en materia condensada (fonones) y en cualquier laboratorio con señales.
 
-## 2. Lo que necesitas saber · 🟢 NÚCLEO
+## 2. Lo que necesitas saber · Esencial
 
 <a id="nivel-mas"></a>
 
@@ -178,7 +178,7 @@ interact(dibujar_pulsaciones, f1=FloatSlider(min=5, max=15, step=0.1, value=10, 
          f2=FloatSlider(min=5, max=15, step=0.1, value=11, description="f₂ (Hz)"));
 ```
 
-## 3. Glosario de las primeras semanas · 🟢 NÚCLEO
+## 3. Glosario de las primeras semanas · Esencial
 
 | Término | Qué significa | Ejemplo |
 |---|---|---|
@@ -193,14 +193,14 @@ interact(dibujar_pulsaciones, f1=FloatSlider(min=5, max=15, step=0.1, value=10, 
 | **factor de calidad** $Q$ | cuántas oscilaciones hace antes de apagarse | $Q=\omega_0/\gamma$ |
 | **oscilación forzada** | empujada por una fuerza periódica externa | un niño en un columpio |
 | **transitorio / estacionario** | la parte que se apaga / la que queda | el RLC al encenderlo |
-| **resonancia** | respuesta máxima cuando $\omega\approx\omega_0$ | el Lab 11 (RLC a 82.5 kHz) |
+| **resonancia** | respuesta máxima cuando $\omega\approx\omega_0$ | la práctica 11 (RLC a 82.5 kHz) |
 | **fasor** | número complejo que representa una oscilación | $\tilde A=Ae^{i\varphi}$ |
 | **acoplamiento** | conexión que transfiere energía entre osciladores | resorte entre dos péndulos |
 | **modo normal** | movimiento en que todo oscila a una sola frecuencia | las dos masas en fase |
 | **pulsaciones (batidos)** | suma de dos frecuencias cercanas | dos guitarras casi afinadas |
 | **relación de dispersión** | cómo depende $\omega$ del número de onda $k$ | $\omega=vk$ en una cuerda |
 
-## 4. Notación que vas a ver · 🟢 NÚCLEO
+## 4. Notación que vas a ver · Esencial
 
 | Símbolo | Se lee | Significa |
 |---|---|---|
@@ -219,7 +219,7 @@ interact(dibujar_pulsaciones, f1=FloatSlider(min=5, max=15, step=0.1, value=10, 
 **Convenciones que confunden:** algunos libros escriben $e^{-i\omega t}$ en vez de $e^{i\omega t}$ (cambia el signo de las fases, no la física). Crawford y
 French usan $\Gamma$ o $\gamma$ para el amortiguamiento con definiciones que difieren en un factor 2; aquí $\gamma=b/m$ y la amplitud decae como $e^{-\gamma t/2}$.
 
-## 5. Cómo se ven las dos primeras semanas · 🟢 NÚCLEO
+## 5. Cómo se ven las dos primeras semanas · Esencial
 
 **Temas** (orden del curso real): oscilaciones libres del péndulo y el resorte; energía potencial $U(\theta)=mgL(1-\cos\theta)$ y la región de
 pequeñas oscilaciones; energía del oscilador y su promedio en un período; oscilador amortiguado y decaimiento de la energía. **Tipo de

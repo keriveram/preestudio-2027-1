@@ -5,7 +5,7 @@
 variable (cualitativa o cuantitativa, discreta o continua), decir en qué escala está medida y qué cuentas tienen sentido con ella, reconocer un
 muestreo con sesgo y explicar por qué una variable continua medida con un instrumento de resolución finita se ve discreta.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Antes de calcular cualquier cosa hay que saber **de qué** se habla. Si mides $20$ resistencias de un lote de $10\,000$, ¿tu promedio habla de esas $20$
 o del lote? Si anotas el color de las bandas y también el valor en ohmios, ¿puedes promediar los dos? Si un día hace $30\ °$C y otro $15\ °$C, ¿hizo
@@ -19,7 +19,7 @@ Dos ideas organizan todo:
 2. **No todos los datos son números de verdad.** Un código de colores, un estrato o una temperatura en Celsius se escriben con números, pero no
    todas las operaciones tienen sentido con ellos. La **escala** de la variable dice cuáles sí.
 
-## 1. Población, muestra, parámetro y estadístico · 🟢 NÚCLEO
+## 1. Población, muestra, parámetro y estadístico · Esencial
 
 - La **población** es el conjunto completo de individuos (personas, objetos, mediciones) sobre el que se quiere concluir.
 - La **muestra** es la parte de la población que de verdad se observa.
@@ -90,7 +90,7 @@ interact(dibujar_muestra, n=IntSlider(min=2, max=200, step=1, value=10, descript
 Lo que muestra el panel derecho tiene nombre: es la **distribución muestral** de $\bar x$, el tema de la [U07](u07-muestreo-tcl.ipynb). Allí se demuestra
 que su dispersión es $\frac{\sigma}{\sqrt n}$: con $\sigma=20\ \Omega$, unos $6.3\ \Omega$ para $n=10$ y $2\ \Omega$ para $n=100$. Compruébalo con los deslizadores.
 
-## 2. Tipos de variables · 🟢 NÚCLEO
+## 2. Tipos de variables · Esencial
 
 Una **variable** es una característica que se observa en cada individuo. Hay dos grandes tipos, cada uno con dos subtipos:
 
@@ -110,7 +110,7 @@ significa nada. La prueba es preguntarse si tiene sentido decir "el doble" o "la
 **Ejemplo.** En un informe de laboratorio se anotan, para cada resistencia: su código de colores (nominal), si quedó "dentro", "en el límite" o
 "fuera" de tolerancia (ordinal), cuántos ensayos se hicieron (cuantitativa discreta) y su valor medido en ohmios (cuantitativa continua).
 
-## 3. Escalas de medición · 🟢 NÚCLEO
+## 3. Escalas de medición · Esencial
 
 Las variables también se clasifican por la **escala** en que se miden, que dice qué operaciones tienen sentido. Son cuatro, de menos a más
 información:
@@ -133,7 +133,7 @@ temperatura", y el año $0$ no es el comienzo del tiempo. Por eso:
 $2.9$, se puede calcular pero es dudosa: supone que la distancia entre el estrato $1$ y el $2$ es igual a la que hay entre el $5$ y el $6$, y nada
 lo garantiza. En el parcial, la respuesta esperada es "con datos ordinales se reporta la mediana".
 
-## 4. Cómo se obtienen los datos: muestreo y diseño · 🔵 PROFUNDIZACIÓN
+## 4. Cómo se obtienen los datos: muestreo y diseño · Para profundizar
 
 Un estadístico solo dice algo de la población si la muestra la **representa**. La forma más sencilla de lograrlo es el **muestreo aleatorio
 simple**: cada subconjunto de tamaño $n$ tiene la misma probabilidad de salir, como sacar papelitos de una bolsa o usar
@@ -154,7 +154,7 @@ notas?). En un **experimento** se controla una variable y se mide el efecto (cam
 experimento, con asignación aleatoria cuando hay individuos de por medio, permite hablar de causa y efecto; la [U03](u03-dos-variables-correlacion.ipynb)
 vuelve a esto con "correlación no es causalidad".
 
-## 5. Variables continuas medidas con resolución finita · 🔵 PROFUNDIZACIÓN
+## 5. Variables continuas medidas con resolución finita · Para profundizar
 
 El tiempo es continuo, pero un cronómetro de resolución $0.01$ s solo puede anotar $0.45$, $0.46$, $0.47$…: en los datos, una variable continua se
 ve **discreta**. En la práctica esto no cambia su clasificación (sigue siendo continua), pero tiene dos consecuencias:
@@ -233,7 +233,7 @@ continua, razón). Parámetro: la media $\mu$ de horas de estudio de **todos** l
 
 </details>
 
-**3 ★ ⏭️** *(repite la sección 2).* Clasifica: (a) el número de la práctica de laboratorio (1 a 12); (b) el voltaje leído en un multímetro; (c) si
+**3 ★ · opcional** *(repite la sección 2).* Clasifica: (a) el número de la práctica de laboratorio (1 a 12); (b) el voltaje leído en un multímetro; (c) si
 un circuito "funciona" o "no funciona"; (d) el número de resistencias defectuosas en una caja de $50$.
 
 <details>
@@ -458,7 +458,7 @@ tienda.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Población y muestra</summary>
+<summary>Población y muestra</summary>
 
 Población: todo el conjunto de interés (en física, a menudo todas las mediciones posibles). Muestra: lo que se observa. Parámetro ($\mu$, $\sigma$, $p$):
 de la población, desconocido, fijo. Estadístico ($\bar x$, $s$, $\hat p$): de la muestra, conocido, cambia de muestra en muestra.
@@ -466,7 +466,7 @@ de la población, desconocido, fijo. Estadístico ($\bar x$, $s$, $\hat p$): de 
 </details>
 
 <details>
-<summary>🃏 Tipos de variables</summary>
+<summary>Tipos de variables</summary>
 
 Cualitativa: nominal (sin orden) u ordinal (con orden). Cuantitativa: discreta (se cuenta) o continua (se mide). Los números que son etiquetas
 (cédula, código) son nominales.
@@ -474,14 +474,14 @@ Cualitativa: nominal (sin orden) u ordinal (con orden). Cuantitativa: discreta (
 </details>
 
 <details>
-<summary>🃏 Escalas</summary>
+<summary>Escalas</summary>
 
 Nominal ($=$): moda. Ordinal ($<$): mediana. Intervalo ($-$): media, $s$. Razón ($\div$, cero verdadero): además, $CV=s/\bar x$. °C es de intervalo; K, m, s, kg son de razón.
 
 </details>
 
 <details>
-<summary>🃏 Muestreo</summary>
+<summary>Muestreo</summary>
 
 Aleatorio simple, sistemático, estratificado, por conveniencia. Sesgo: la forma de escoger favorece a una parte; no se arregla con más datos.
 Observacional frente a experimento: solo el experimento permite hablar de causa.
@@ -489,7 +489,7 @@ Observacional frente a experimento: solo el experimento permite hablar de causa.
 </details>
 
 <details>
-<summary>🃏 Resolución</summary>
+<summary>Resolución</summary>
 
 Un instrumento de resolución $\Delta$ hace que una variable continua se vea discreta y añade un error de lectura uniforme con desviación $\Delta/\sqrt{12}\approx0.29\Delta$.
 
@@ -500,6 +500,6 @@ Un instrumento de resolución $\Delta$ hace que una variable continua se vea dis
 - **DeGroot**, *Probability and Statistics*: la introducción a la inferencia estadística (qué es un parámetro, qué es un estadístico), al comienzo de la
   parte de estadística. **Ross**, *A First Course in Probability*, empieza directamente en el conteo (la U04) y no trata esta unidad.
 - La documentación de NumPy, `numpy.random.Generator.choice` (muestreo con y sin reemplazo).
-- Lecturas estándar que no tienes: Walpole, Myers y Myers, *Probabilidad y estadística para ingeniería y ciencias*, el primer capítulo (población, muestra,
+- Otras lecturas estándar: Walpole, Myers y Myers, *Probabilidad y estadística para ingeniería y ciencias*, el primer capítulo (población, muestra,
   tipos de datos, muestreo); Devore, *Probabilidad y estadística para ingeniería y ciencias*, el primer capítulo. Cualquiera de los dos suele estar en la
   biblioteca de la U.

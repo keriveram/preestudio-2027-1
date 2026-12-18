@@ -6,7 +6,7 @@
 resonancia, inercia), calcular la energía y la potencia absorbida promedio, leer $Q$ en el ancho de una curva de resonancia y usar la superposición
 para fuerzas que no son sinusoidales.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Para subir alto en un columpio no hace falta empujar fuerte: hay que empujar **al ritmo** del columpio. Un oscilador forzado responde poco a una
 fuerza que va demasiado lento o demasiado rápido, y mucho a una que va a su frecuencia natural. Eso es la **resonancia**, y aparece en todas partes:
@@ -16,7 +16,7 @@ El plan es el de la [P2](p2-edo-segundo-orden.ipynb): la solución es transitori
 orden de $1/\gamma$ y queda una oscilación **a la frecuencia de la fuerza**, con una amplitud y un atraso que dependen de cuán cerca está $\omega$ de
 $\omega_0$. Como en el curso real, al final de cada cálculo miramos la **energía**: cuánta guarda el oscilador y cuánta potencia absorbe de la fuerza.
 
-## 1. El estado estacionario · 🟢 NÚCLEO
+## 1. El estado estacionario · Esencial
 
 $$
 m\ddot x+b\dot x+kx=F_0\cos\omega t\qquad\Longleftrightarrow\qquad\ddot x+\gamma\dot x+\omega_0^2x=\frac{F_0}{m}\cos\omega t .
@@ -107,7 +107,7 @@ interact(dibujar_respuesta, Q=FloatSlider(min=0.3, max=30, step=0.1, value=5, de
 2. En $\omega/\omega_0=1$ el atraso es $90°$ para **cualquier** $Q$: el máximo de la respuesta coincide con el cero de la fuerza.
 3. Con $Q=30$, mueve $\omega/\omega_0$ entre $0.97$ y $1.03$: la fase da casi toda la vuelta de $0°$ a $180°$ en esa franja angosta.
 
-## 2. Energía y potencia absorbida · 🟢 NÚCLEO
+## 2. Energía y potencia absorbida · Esencial
 
 **Energía guardada.** Con $x=A\cos(\omega t-\delta)$, $\langle U\rangle=\frac14kA^2$ y $\langle K\rangle=\frac14m\omega^2A^2$ (la velocidad tiene amplitud $\omega A$):
 
@@ -157,18 +157,18 @@ ax.set_title("potencia absorbida: el ancho a media potencia es Δω = γ = ω₀
 ax.legend(fontsize=9); plt.tight_layout(); plt.show()
 ```
 
-> 🔗 **Conexión con Electricidad y Magnetismo.** El RLC en serie con una fuente $\mathcal E_0\cos\omega t$ es este mismo oscilador con $q$ en lugar de $x$:
+> **Conexión con Electricidad y Magnetismo.** El RLC en serie con una fuente $\mathcal E_0\cos\omega t$ es este mismo oscilador con $q$ en lugar de $x$:
 > $\gamma=R/L$, $\omega_0=1/\sqrt{LC}$ y $Q=\frac1R\sqrt{L/C}$. La amplitud de la **corriente** (la "velocidad" $\dot q$) tiene su máximo exactamente en $\omega_0$, y la
 > potencia media es $\frac12|\tilde I|^2R$, la curva de esta sección. La [U10 de E&M](../em/u10-circuitos-rl-lc-rlc.ipynb) lo hace con la impedancia
 > $Z=R+i\left(\omega L-\frac1{\omega C}\right)$.
 
-## 3. El RLC del laboratorio · 🟢 NÚCLEO
+## 3. El RLC del laboratorio · Esencial
 
-> 🧪 **Esto lo mediste en el Lab 11 (circuito RLC en serie: resonancia).** Barrieron la frecuencia del generador y midieron con el osciloscopio el
+> **En el laboratorio, práctica 11 (circuito RLC en serie: resonancia).** Barrieron la frecuencia del generador y midieron con el osciloscopio el
 > voltaje en la resistencia (proporcional a la corriente) y su desfase respecto a la fuente. La potencia fue máxima, $\approx29$ mW, en $f_0\approx82.5$ kHz, y
 > ahí el desfase era mínimo ($\approx4.5°$ a $83$ kHz): corriente y fuente casi en fase, como en $\omega=\omega_0$ de la sección 1. Del ancho a media potencia
 > salió $Q\approx4.75$, frente a $7.07$ calculado con los valores nominales. Esta unidad explica el porqué: $Q=\omega_0/\Delta\omega$ y, en un RLC, $\Delta\omega=R_{\text{total}}/L$.
-> Toda resistencia en serie ensancha el pico: los $\approx50\ \Omega$ internos del generador (Lab 10), la resistencia del alambre de la bobina y las pérdidas.
+> Toda resistencia en serie ensancha el pico: los $\approx50\ \Omega$ internos del generador (práctica 10), la resistencia del alambre de la bobina y las pérdidas.
 > Una $R_{\text{total}}$ un 49 % mayor que la nominal basta para pasar de $7.07$ a $4.75$ (ejercicio 5).
 
 La simulación usa solo lo que se midió: $f_0=82.5$ kHz y $Q=7.07$ cuando la única resistencia es la nominal $R$. El deslizador agrega resistencia en serie
@@ -212,7 +212,7 @@ interact(dibujar_lab11, Rtot_sobre_R=FloatSlider(min=1, max=2.5, step=0.01, valu
 **Para explorar:** con $R_{\text{total}}/R=1$ el ancho es $11.7$ kHz; con $1.49$, $17.4$ kHz. El pico baja como $(R/R_{\text{total}})^2$ porque la corriente en resonancia es
 $\mathcal E_0/R_{\text{total}}$, y la potencia en $R$ va como su cuadrado. La frecuencia de resonancia **no** se mueve: $f_0$ solo depende de $L$ y $C$.
 
-## 4. Superposición de fuerzas · 🟢 NÚCLEO
+## 4. Superposición de fuerzas · Esencial
 
 La ecuación es lineal: si $F_1(t)$ produce $x_1(t)$ y $F_2(t)$ produce $x_2(t)$, la suma $F_1+F_2$ produce $x_1+x_2$. Con varias frecuencias, cada una tiene su
 propia amplitud $A(\omega_n)$ y su propio atraso, y **el oscilador amplifica las que están cerca de $\omega_0$**: funciona como un filtro.
@@ -246,7 +246,7 @@ a2.axhline(0, color="0.5", lw=0.8); plt.tight_layout(); plt.show()
 En cada período de la fuerza caben tres oscilaciones de la respuesta. Es lo que pasa cuando se empuja un columpio cada dos o tres vueltas: también
 funciona, aunque con menos eficacia.
 
-## 5. Impedancia mecánica · 🔵 PROFUNDIZACIÓN
+## 5. Impedancia mecánica · Para profundizar
 
 Con la velocidad como variable, $\tilde v=i\omega\tilde A$, la ecuación queda $\left[b+i\left(m\omega-\frac k\omega\right)\right]\tilde v=\tilde F$. El número
 
@@ -270,7 +270,7 @@ $\omega_0=10$ rad/s, $\gamma=2$ s⁻¹, $Q=5$. $F_0/k=4$ cm; en resonancia $A=\f
 
 </details>
 
-**2 ★ ⏭️** *(repite la sección 1).* El mismo sistema con $\omega=5$ rad/s y con $\omega=20$ rad/s. Halla $A$ y $\delta$ en cada caso.
+**2 ★ · opcional** *(repite la sección 1).* El mismo sistema con $\omega=5$ rad/s y con $\omega=20$ rad/s. Halla $A$ y $\delta$ en cada caso.
 
 <details>
 <summary>Solución completa</summary>
@@ -314,7 +314,7 @@ $\approx\gamma\sqrt3$, y el ancho a $A_{\max}/\sqrt2$ es $\gamma$ solo aproximad
 
 </details>
 
-**5 ★★ (con tus números del Lab 11).** Con $f_0=82.5$ kHz: (a) ¿cuál es el ancho a media potencia para $Q=7.07$ y para $Q=4.75$? (b) Si $L$ y $C$ no
+**5 ★★ (datos de la práctica 11).** Con $f_0=82.5$ kHz: (a) ¿cuál es el ancho a media potencia para $Q=7.07$ y para $Q=4.75$? (b) Si $L$ y $C$ no
 cambian, ¿cuánto vale $R_{\text{total}}/R$? (c) Con $Q=4.75$, ¿qué desfase predice la teoría a $83$ kHz? Compáralo con los $4.5°$ medidos.
 
 <details>
@@ -451,35 +451,35 @@ de los movimientos que mide (resorte rígido, un micro-resorte de silicio).
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Estado estacionario</summary>
+<summary>Estado estacionario</summary>
 
 $\tilde A=\frac{F_0/m}{\omega_0^2-\omega^2+i\gamma\omega}$; $A=\frac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2+\gamma^2\omega^2}}$; $\tan\delta=\frac{\gamma\omega}{\omega_0^2-\omega^2}$; oscila a $\omega$.
 
 </details>
 
 <details>
-<summary>🃏 Tres regímenes</summary>
+<summary>Tres regímenes</summary>
 
 $\omega\ll\omega_0$: $A\approx F_0/k$, $\delta\approx0$ (resorte). $\omega=\omega_0$: $A=QF_0/k$, $\delta=90°$ (fricción). $\omega\gg\omega_0$: $A\approx F_0/m\omega^2$, $\delta\approx180°$ (inercia).
 
 </details>
 
 <details>
-<summary>🃏 Energía</summary>
+<summary>Energía</summary>
 
 $\langle E\rangle=\frac14mA^2(\omega^2+\omega_0^2)$; $\langle K\rangle/\langle U\rangle=\omega^2/\omega_0^2$. $\langle P\rangle=\frac12m\gamma\omega^2A^2$, máxima en $\omega_0$: $P_{\max}=\frac{F_0^2}{2b}$.
 
 </details>
 
 <details>
-<summary>🃏 Ancho y Q</summary>
+<summary>Ancho y Q</summary>
 
 Lorentziana; ancho a media potencia $\Delta\omega=\gamma$ (exacto); $Q=\omega_0/\Delta\omega=\omega_0\tau$. RLC: $\Delta\omega=R_{\text{total}}/L$.
 
 </details>
 
 <details>
-<summary>🃏 Superposición</summary>
+<summary>Superposición</summary>
 
 Fuerza = suma de cosenos → respuesta = suma de respuestas. El oscilador filtra: amplifica los armónicos cerca de $\omega_0$. $Z_m=b+i(m\omega-k/\omega)$.
 
@@ -491,5 +491,5 @@ Fuerza = suma de cosenos → respuesta = suma de respuestas. El oscilador filtra
 - **Alonso-Finn**, vol. 1: el capítulo de **movimiento oscilatorio**, en las secciones de oscilaciones forzadas e impedancia de un oscilador.
 - **Alonso-Finn**, vol. 2: el capítulo de **campos electromagnéticos dependientes del tiempo**, en la parte de circuitos oscilantes y del RLC con
   fuente alterna: la versión eléctrica de esta unidad.
-- Lecturas estándar que no tienes: French, *Vibraciones y ondas*, el capítulo de vibraciones forzadas y resonancia; Crawford, *Ondas*, la sección
+- Otras lecturas estándar: French, *Vibraciones y ondas*, el capítulo de vibraciones forzadas y resonancia; Crawford, *Ondas*, la sección
   del oscilador forzado amortiguado.

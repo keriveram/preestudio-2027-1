@@ -6,7 +6,7 @@
 cambiar los límites en integrales definidas, resolver integrales "cíclicas" y comprobar
 cualquier primitiva derivándola.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Derivar es mecánico: hay reglas para todo. Integrar **no**: es reconocer patrones, y hay
 funciones sencillas cuya primitiva no se puede escribir con funciones elementales
@@ -22,7 +22,7 @@ unidades o mides el tiempo desde otro instante. La integración por partes **pas
 un factor al otro**; es la herramienta para productos como $x\,e^{x}$ o $t\,e^{-t/\tau}$, y
 reaparece en Oscilaciones (series de Fourier) y en Probabilidad (esperanzas).
 
-## 1. Sustitución · 🟢 NÚCLEO
+## 1. Sustitución · Esencial
 
 $$
 \int f\big(g(x)\big)\,g'(x)\,dx=\int f(u)\,du\qquad\text{con }u=g(x),\ du=g'(x)\,dx .
@@ -105,7 +105,7 @@ dibujar_sustitucion()
 interact(dibujar_sustitucion, b=FloatSlider(min=0.1, max=2.6, step=0.05, value=1.5));
 ```
 
-## 2. Integración por partes · 🟢 NÚCLEO
+## 2. Integración por partes · Esencial
 
 Integrando la regla del producto, $(uv)'=u'v+uv'$:
 
@@ -166,7 +166,7 @@ $$
 
 (La segunda integral sale por sustitución con $u=1+x^2$.)
 
-> 🔗 **Conexión con Probabilidad.** El tiempo de vida de un núcleo radiactivo tiene densidad
+> **Conexión con Probabilidad.** El tiempo de vida de un núcleo radiactivo tiene densidad
 > $f(t)=\frac1\tau e^{-t/\tau}$ y su vida media es $E[T]=\int_0^\infty t\,\frac1\tau e^{-t/\tau}dt$,
 > una integral por partes (ejercicio 10). Es la distribución exponencial de la
 > [U06B de Probabilidad](../probabilidad/u06b-modelos-continuos.ipynb).
@@ -191,7 +191,7 @@ comprobar(lambda x: -x**2*np.cos(x) + 2*x*np.sin(x) + 2*np.cos(x),
           lambda x: x**2*np.sin(x), titulo="Ejemplo 7: ∫ x² sin x dx")
 ```
 
-## 3. Fórmulas de reducción · 🔵 PROFUNDIZACIÓN
+## 3. Fórmulas de reducción · Para profundizar
 
 Por partes se obtienen fórmulas que bajan un exponente cada vez. Por ejemplo, con $u=\sin^{n-1}x$
 y $dv=\sin x\,dx$:
@@ -223,7 +223,7 @@ El numerador es la derivada del denominador: $\ln|x^3+x+5|+C$.
 
 </details>
 
-**2 ★ ⏭️** *(salta si hiciste el ejemplo 2).* $\displaystyle\int\sin x\cos^4x\,dx$
+**2 ★ · opcional** *(salta si hiciste el ejemplo 2).* $\displaystyle\int\sin x\cos^4x\,dx$
 
 <details>
 <summary>Solución completa</summary>
@@ -303,7 +303,7 @@ Primitiva: $-e^{-x}(x^2+2x+2)$. Entre 0 y 1: $-5e^{-1}+2=2-\frac5e\approx0.161$.
 
 </details>
 
-**7 ★★ ⏭️** *(salta si hiciste el ejemplo 6).* $\displaystyle\int x\ln x\,dx$
+**7 ★★ · opcional** *(salta si hiciste el ejemplo 6).* $\displaystyle\int x\ln x\,dx$
 
 <details>
 <summary>Solución completa</summary>
@@ -384,7 +384,7 @@ La vida media es $\tau$ (y la semivida es $\tau\ln2$, que es menor).
 
 </details>
 
-**11 ★★.** *(Tipo banco: función definida por propiedades.)* $f$ es continua, cumple
+**11 ★★.** *(Tipo parcial: función definida por propiedades.)* $f$ es continua, cumple
 $f(3x)=5f(x)$ para todo $x$ y $\int_0^1f(x)\,dx=2$. Calcula $\int_0^3f(x)\,dx$ y
 $\int_0^{1/3}f(x)\,dx$. No necesitas saber quién es $f$.
 
@@ -468,7 +468,7 @@ $2I=\int_0^{\pi/2}1\,dx=\frac\pi2$, así que $I=\frac\pi4$.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Sustitución: fórmula y cuándo usarla</summary>
+<summary>Sustitución: fórmula y cuándo usarla</summary>
 
 $\int f(g(x))g'(x)\,dx=\int f(u)\,du$. Cuando aparece una función "de adentro" y su derivada
 multiplicando.
@@ -476,14 +476,14 @@ multiplicando.
 </details>
 
 <details>
-<summary>🃏 Sustitución en integrales definidas</summary>
+<summary>Sustitución en integrales definidas</summary>
 
 Se cambian los límites: $\int_a^b\to\int_{g(a)}^{g(b)}$, y no se vuelve a $x$.
 
 </details>
 
 <details>
-<summary>🃏 Por partes y LIATE</summary>
+<summary>Por partes y LIATE</summary>
 
 $\int u\,dv=uv-\int v\,du$. $u$ = el primero de Logarítmicas, Inversas trig., Algebraicas,
 Trigonométricas, Exponenciales.
@@ -491,14 +491,14 @@ Trigonométricas, Exponenciales.
 </details>
 
 <details>
-<summary>🃏 $\int\frac{g'}{g}\,dx$ y $\int\tan x\,dx$</summary>
+<summary>$\int\frac{g'}{g}\,dx$ y $\int\tan x\,dx$</summary>
 
 $\ln|g(x)|+C$; $\int\tan x\,dx=\ln|\sec x|+C$.
 
 </details>
 
 <details>
-<summary>🃏 ¿Qué hago con $\int e^{ax}\sin bx\,dx$?</summary>
+<summary>¿Qué hago con $\int e^{ax}\sin bx\,dx$?</summary>
 
 Partes dos veces hasta que reaparezca la integral original, y se despeja (integral cíclica).
 

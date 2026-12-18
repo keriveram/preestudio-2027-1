@@ -4,7 +4,7 @@
 lo que el curso da por sabido de Mecánica Newtoniana, Cálculo Vectorial, Álgebra Lineal, Ecuaciones Diferenciales y E&M, y con el vocabulario y la
 notación de las primeras clases. Si estás viendo Ecuaciones Diferenciales al mismo tiempo, la sección 2.5 trae lo mínimo para no quedarte atrás.
 
-## 1. Qué vas a ver y por qué · 🟢 NÚCLEO
+## 1. Qué vas a ver y por qué · Esencial
 
 En Newtoniana, el camino era siempre el mismo: dibujar las fuerzas, escribir $\mathbf F=m\mathbf a$ en componentes y resolver. Funciona, pero
 se complica rápido. En un péndulo doble hay que lidiar con dos tensiones que no se conocen; en una cuenta que resbala por un aro que gira,
@@ -21,7 +21,7 @@ puntos?" o "¿por qué rampa baja más rápido una bolita?". De ahí salen las l
 el teorema de Noether), la formulación de Hamilton, que es el punto de partida de la mecánica cuántica y de la estadística, y, en el
 Capítulo 3-4, una manera ordenada de tratar las órbitas de los planetas, la dispersión de partículas y el movimiento de un trompo.
 
-## 2. Lo que necesitas saber · 🟢 NÚCLEO
+## 2. Lo que necesitas saber · Esencial
 
 <a id="nivel-newton"></a>
 
@@ -166,7 +166,7 @@ $v^2=R^2\dot\theta^2+R^2\omega^2\sin^2\theta$. Es el sistema de un ejemplo de la
 
 </details>
 
-**Ejercicio C2 ★★ ⏭️** *(repite el ejemplo).* El soporte de un péndulo sube y baja según $y_s(t)$. Escribe $v^2$.
+**Ejercicio C2 ★★ · opcional** *(repite el ejemplo).* El soporte de un péndulo sube y baja según $y_s(t)$. Escribe $v^2$.
 
 <details>
 <summary>Solución completa</summary>
@@ -368,7 +368,7 @@ dibujar_retorno()
 interact(dibujar_retorno, E=FloatSlider(min=-0.95, max=2.0, step=0.01, value=-0.5, description="E"));
 ```
 
-## 3. Glosario de las primeras semanas · 🟢 NÚCLEO
+## 3. Glosario de las primeras semanas · Esencial
 
 | Término | Qué significa | Ejemplo |
 |---|---|---|
@@ -391,7 +391,7 @@ interact(dibujar_retorno, E=FloatSlider(min=-0.95, max=2.0, step=0.01, value=-0.
 | **hamiltoniano** $H$ | $\sum p_j\dot q_j-L$, en función de $q$ y $p$ | casi siempre, la energía |
 | **espacio de fases** | el plano (o espacio) de las $q$ y las $p$ | la curva de la visualización |
 
-## 4. Notación que vas a ver · 🟢 NÚCLEO
+## 4. Notación que vas a ver · Esencial
 
 | Símbolo | Se lee | Significa |
 |---|---|---|
@@ -413,7 +413,7 @@ interact(dibujar_retorno, E=FloatSlider(min=-0.95, max=2.0, step=0.01, value=-0.
 llaman $\mathcal L$ al lagrangiano para no confundirlo con el momento angular $L$; aquí el momento angular es $\mathbf L$ en negrilla o $\ell$ por unidad de masa, y
 se dice en cada caso. El signo del término magnético del lagrangiano depende de la convención de E&M; aquí, $L=\frac12mv^2-q\phi+q\,\mathbf v\cdot\mathbf A$ (SI).
 
-## 5. Cómo se ven las dos primeras semanas · 🟢 NÚCLEO
+## 5. Cómo se ven las dos primeras semanas · Esencial
 
 **Temas** (orden del programa): espacio de configuración y grados de libertad; clasificación de ligaduras (holónomas, no holónomas, reónomas,
 esclerónomas); desplazamientos virtuales y trabajo virtual; fuerza de inercia y principio de D'Alembert. **Tipo de ejercicio:** contar grados de libertad,

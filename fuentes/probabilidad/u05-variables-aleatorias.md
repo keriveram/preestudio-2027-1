@@ -6,7 +6,7 @@
 función de distribución acumulada, pasar de una a otra, calcular la esperanza, la varianza, la mediana y cualquier percentil, y usar la linealidad de la
 esperanza para variables transformadas o sumadas.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U04 los resultados de un experimento eran eventos: "sale par", "la resistencia es defectuosa". Pero en física casi siempre el resultado **es un
 número**: cuántas cuentas marca el Geiger, cuánto dura un núcleo antes de desintegrarse, cuánto vale el error de una medición. Una **variable aleatoria**
@@ -26,7 +26,7 @@ Esta unidad es el puente entre la U02 y la U04:
 La columna de la izquierda describe lo que mediste; la de la derecha, lo que **esperarías** medir si repitieras el experimento muchas veces. Con muchos
 datos, la izquierda se parece a la derecha. Medir qué tanto se parecen con pocos datos es el trabajo de la U07 en adelante.
 
-## 1. Qué es una variable aleatoria · 🟢 NÚCLEO
+## 1. Qué es una variable aleatoria · Esencial
 
 Formalmente, una variable aleatoria $X$ es una **función** que le asigna un número real a cada resultado del espacio muestral: $X:\Omega\to\mathbb R$.
 Al lanzar dos dados, $\Omega$ tiene $36$ parejas, y $X=$ "la suma" le asigna a $(3,5)$ el número $8$. Se usa una mayúscula para la variable y una
@@ -35,7 +35,7 @@ minúscula para un valor concreto: $P(X=8)$ es "la probabilidad de que la suma v
 - **Discreta:** toma valores que se pueden listar, finitos o infinitos: $0,1,2,\dots$ (cuentas, número de defectos, número de intentos).
 - **Continua:** toma cualquier valor de un intervalo (tiempos, longitudes, voltajes). Como en la U01, el instrumento redondea, pero el modelo es continuo.
 
-## 2. Variables discretas: la función de probabilidad · 🟢 NÚCLEO
+## 2. Variables discretas: la función de probabilidad · Esencial
 
 La **función de probabilidad** (o de masa) de una discreta es $p(x)=P(X=x)$. Cumple
 
@@ -49,7 +49,7 @@ $$p(x)\ge0\qquad\text{y}\qquad\sum_x p(x)=1.$$
 
 La probabilidad de un evento es la suma de $p(x)$ sobre los valores que lo forman: $P(X\ge10)=\frac{3+2+1}{36}=\frac16$.
 
-## 3. Variables continuas: la función de densidad · 🟢 NÚCLEO
+## 3. Variables continuas: la función de densidad · Esencial
 
 Para una continua, la probabilidad de **un valor exacto** es cero: la probabilidad de que un núcleo dure exactamente $2.000000\ldots$ μs es nula. Lo que
 tiene probabilidad son los **intervalos**, y se calcula con una **función de densidad** $f$:
@@ -66,7 +66,7 @@ $$P(a\le X\le b)=\int_a^bf(x)\,dx,\qquad f(x)\ge0,\qquad\int_{-\infty}^{\infty}f
 $\int_0^2c\,x^2dx=\frac{8c}3=1$, así que $c=\frac38$. Entonces $P(X\le1)=\int_0^1\frac38x^2dx=\frac18$: aunque $1$ es la mitad del intervalo, solo hay un
 $12.5\,\%$ de probabilidad a la izquierda, porque la densidad crece hacia el $2$.
 
-## 4. La función de distribución acumulada · 🟢 NÚCLEO
+## 4. La función de distribución acumulada · Esencial
 
 Para cualquier variable, discreta o continua,
 
@@ -82,7 +82,7 @@ $$F'(x)=f(x).$$
 En el modelo de juguete, para $0\le x\le2$: $F(x)=\int_0^x\frac38t^2dt=\frac{x^3}8$, con $F=0$ antes del $0$ y $F=1$ después del $2$. Comprueba que
 $F(1)=\frac18$, como antes, y que $F'(x)=\frac38x^2=f(x)$.
 
-> 🔗 **Conexión con Cálculo Integral.** La acumulada es la **función de área** de la
+> **Conexión con Cálculo Integral.** La acumulada es la **función de área** de la
 > [U1B de Integral](../integral/u1b-tfc-numerica.ipynb): $F(x)=\int_{-\infty}^xf(t)\,dt$, y el teorema fundamental dice que $F'=f$. Allí la integral
 > acumulaba área bajo una curva; aquí acumula probabilidad. La esperanza $E[X]=\int x\,f(x)\,dx$ es además el **valor promedio ponderado** de la sección
 > 2 de esa unidad, con $f$ como peso, y la varianza de la sección 5 de esta es otra integral del mismo tipo.
@@ -104,7 +104,7 @@ a2.set_title("Acumulada: una escalera con saltos de altura p(x)", fontsize=10)
 plt.tight_layout(); plt.show()
 ```
 
-## 5. Esperanza y varianza · 🟢 NÚCLEO
+## 5. Esperanza y varianza · Esencial
 
 La **esperanza** (media, valor esperado) es el promedio de los valores, cada uno pesado por su probabilidad:
 
@@ -134,7 +134,7 @@ así que $\mathrm{Var}(X)=2.4-2.25=0.15$ y $\sigma=0.39$.
 $f(x)=\frac{1}{\pi(1+x^2)}$, que tiene la forma de la curva de resonancia de un oscilador y la de una línea espectral: $\int x\,f(x)\,dx$ no converge,
 porque las colas son demasiado gordas. Es una integral impropia que diverge, como las de la Integral U2C.
 
-## 6. Mediana y percentiles · 🟢 NÚCLEO
+## 6. Mediana y percentiles · Esencial
 
 El **percentil** $p$ (o cuantil $q=p/100$) es el valor $x_q$ que deja probabilidad $q$ a su izquierda: $F(x_q)=q$. La **mediana** es $x_{0.5}$, y los
 cuartiles son $x_{0.25}$ y $x_{0.75}$.
@@ -190,7 +190,7 @@ interact(dibujar_densidad,
          b=FloatSlider(min=0, max=1, step=0.01, value=0.8, description="b"));
 ```
 
-## 7. Linealidad y cambios de variable · 🟢 NÚCLEO
+## 7. Linealidad y cambios de variable · Esencial
 
 Las mismas reglas de la U02, sección 8, ahora para el modelo:
 
@@ -208,7 +208,7 @@ Salen en un renglón de la linealidad de la suma y de la integral (ejercicio 11)
 $\sigma=\sqrt{4\cdot2^2}=4\ \Omega$, no $8\ \Omega$. Con $n$ resistencias, la media crece como $n$ y la desviación como $\sqrt n$: la dispersión
 **relativa** baja como $\frac1{\sqrt n}$. Es la semilla del $\frac{\sigma}{\sqrt n}$ de la U07.
 
-## 8. Simular cualquier variable con la acumulada · 🔵 PROFUNDIZACIÓN
+## 8. Simular cualquier variable con la acumulada · Para profundizar
 
 Si $U$ es uniforme en $[0,1]$ y $F$ es una acumulada continua y creciente, entonces $X=F^{-1}(U)$ tiene acumulada $F$. La prueba es un renglón:
 $P(X\le x)=P\big(F^{-1}(U)\le x\big)=P\big(U\le F(x)\big)=F(x)$, porque para la uniforme $P(U\le u)=u$.
@@ -258,7 +258,7 @@ Las probabilidades suman $1$: $c(1+2+3+4)=1$.
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 2).* Sea $p(x)=c\,x^2$ para $x=1,2,3$. Encuentra $c$ y $E[X]$.
+**3 ★ · opcional** *(repite el ejercicio 2).* Sea $p(x)=c\,x^2$ para $x=1,2,3$. Encuentra $c$ y $E[X]$.
 
 <details>
 <summary>Solución completa</summary>
@@ -505,7 +505,7 @@ centro de masa más $Md^2$. Y dice que $c=\mu$ es el número que mejor "predice"
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Discreta frente a continua</summary>
+<summary>Discreta frente a continua</summary>
 
 Discreta: $p(x)=P(X=x)\ge0$, $\sum p(x)=1$. Continua: densidad $f\ge0$, $\int f=1$, $P(a\le X\le b)=\int_a^bf$, $P(X=a)=0$; $f$ tiene unidades $1/[x]$ y
 puede pasar de $1$.
@@ -513,21 +513,21 @@ puede pasar de $1$.
 </details>
 
 <details>
-<summary>🃏 Acumulada</summary>
+<summary>Acumulada</summary>
 
 $F(x)=P(X\le x)$, crece de $0$ a $1$; $P(a<X\le b)=F(b)-F(a)$. Discreta: escalera con saltos $p(x)$. Continua: $F(x)=\int_{-\infty}^xf$ y $F'=f$.
 
 </details>
 
 <details>
-<summary>🃏 Esperanza</summary>
+<summary>Esperanza</summary>
 
 $E[X]=\sum xp(x)=\int xf(x)\,dx$, el centro de masa. $E[g(X)]=\sum g(x)p(x)=\int g(x)f(x)\,dx$. Puede no existir (Cauchy).
 
 </details>
 
 <details>
-<summary>🃏 Varianza</summary>
+<summary>Varianza</summary>
 
 $\mathrm{Var}(X)=E[(X-\mu)^2]=E[X^2]-\mu^2$, el momento de inercia. $\sigma=\sqrt{\mathrm{Var}}$. Independientes: $\mathrm{Var}(X+Y)=\mathrm{Var}(X)+\mathrm{Var}(Y)$,
 suma en cuadratura.
@@ -535,7 +535,7 @@ suma en cuadratura.
 </details>
 
 <details>
-<summary>🃏 Linealidad y percentiles</summary>
+<summary>Linealidad y percentiles</summary>
 
 $E[aX+b]=aE[X]+b$, $\mathrm{Var}(aX+b)=a^2\mathrm{Var}(X)$; $Z=\frac{X-\mu}\sigma$ tiene media $0$ y varianza $1$. Percentil: $F(x_q)=q$ (discreta: el menor $x$
 con $F(x)\ge q$). Transformada inversa: $X=F^{-1}(U)$.
@@ -548,6 +548,6 @@ con $F(x)\ge q$). Transformada inversa: $X=F^{-1}(U)$.
   acumulada) y el de variables aleatorias continuas (densidad, esperanza de una continua y la distribución de una función de $X$). La propiedad
   $E[X+Y]=E[X]+E[Y]$ y la varianza de una suma están en el de propiedades de la esperanza.
 - **DeGroot**, *Probability and Statistics*: el capítulo de variables aleatorias y distribuciones y el de esperanza (con la varianza, los momentos y la
-  mediana como el valor que minimiza el error absoluto). Tienes su manual de soluciones.
+  mediana como el valor que minimiza el error absoluto). Tiene manual de soluciones.
 - La documentación de SciPy, `scipy.stats.rv_continuous` (cada distribución tiene `.pdf`, `.cdf`, `.ppf` para percentiles, `.mean` y `.var`), y de
   `scipy.integrate.quad`, para comprobar integrales de densidades.

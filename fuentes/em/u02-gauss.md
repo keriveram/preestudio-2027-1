@@ -6,7 +6,7 @@ flujo del [kit K1](kit1-flujo.ipynb) y la divergencia del [kit K2](kit2-divergen
 distribuciones con simetría esférica, cilíndrica o plana, calcular con ella el campo en pocas líneas, y
 pasar de la forma integral a la diferencial $\nabla\cdot\mathbf E=\rho/\varepsilon_0$.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En la U01 el campo de una varilla infinita costó una sustitución trigonométrica, y el de un plano, una
 integral doble. Con la ley de Gauss, cada uno cabe en un renglón. La ley dice:
@@ -24,7 +24,7 @@ permite sacarlo de la integral: si en la superficie gaussiana $\mathbf E$ es per
 constante, el flujo es $E\cdot(\text{área})$, y se despeja $E$. Hay exactamente tres simetrías que lo
 permiten: **esférica, cilíndrica y plana**.
 
-## 1. La receta · 🟢 NÚCLEO
+## 1. La receta · Esencial
 
 1. **Simetría.** ¿Hacia dónde puede apuntar $\mathbf E$ y de qué variable puede depender? (Argumento
    típico: si girar o desplazar la distribución la deja igual, el campo también debe quedar igual.)
@@ -41,7 +41,7 @@ permiten: **esférica, cilíndrica y plana**.
 | cilíndrica | cilindro coaxial de radio $s$ y largo $L$ (las tapas no aportan) | $E\cdot2\pi sL$ | hilo, cilindro, cable coaxial |
 | plana | "caja de pastillas": cilindro corto que atraviesa el plano | $E\cdot2A$ (dos tapas) | plano, placa gruesa |
 
-## 2. Simetría esférica · 🟢 NÚCLEO
+## 2. Simetría esférica · Esencial
 
 ### Ejemplo 1 (esfera maciza con carga uniforme)
 
@@ -63,7 +63,7 @@ en todo el interior. Es el "teorema de la cáscara" de Newton, que a él le cost
 razón: desde cualquier punto interior, la carga que está cerca (pero ocupa poca área del cielo) y la
 que está lejos (pero ocupa mucha) se compensan exactamente, gracias al $1/r^2$.
 
-## 3. Simetría cilíndrica · 🟢 NÚCLEO
+## 3. Simetría cilíndrica · Esencial
 
 ### Ejemplo 3 (hilo infinito)
 
@@ -83,7 +83,7 @@ Cilindro infinito de radio $a$ con densidad uniforme $\rho$. Afuera, como un hil
 $E=\frac{\rho a^2}{2\varepsilon_0s}$. Adentro, $Q_{\text{enc}}=\rho\pi s^2L$ y $E=\frac{\rho\,s}{2\varepsilon_0}$. Es el último campo de la
 simulación del K2.
 
-## 4. Simetría plana · 🟢 NÚCLEO
+## 4. Simetría plana · Esencial
 
 ### Ejemplo 5 (plano infinito)
 
@@ -98,7 +98,7 @@ $$
 Otra vez el resultado de la U01 (disco con $a\to\infty$), en un renglón. Con dos planos de $+\sigma$ y $-\sigma$:
 $E=\sigma/\varepsilon_0$ entre ellos y $0$ afuera (superposición): el condensador de la U04.
 
-> 🔗 **Conexión con Cálculo Vectorial.** La carga encerrada es una integral triple: con simetría esférica,
+> **Conexión con Cálculo Vectorial.** La carga encerrada es una integral triple: con simetría esférica,
 > $Q_{\text{enc}}=\int_0^r\rho(r')\,4\pi r'^2\,dr'$, como en la [U05 de Vectorial](../vectorial/u05-triples-cambio-variables.ipynb);
 > el flujo por las superficies gaussianas es la integral de superficie de la
 > [U09](../vectorial/u09-integrales-superficie.ipynb); y el paso a la forma diferencial (sección 5) es el teorema
@@ -184,7 +184,7 @@ interact(dibujar_gauss_esferico, perfil=Dropdown(options=list(PERFILES)),
 5. Átomo de hidrógeno: lejos del núcleo, la nube encierra casi toda la carga del protón y el campo cae
    **mucho** más rápido que $1/r^2$: un átomo neutro casi no produce campo afuera.
 
-## 5. La forma diferencial · 🟢 NÚCLEO
+## 5. La forma diferencial · Esencial
 
 Con el teorema de la divergencia ([K2](kit2-divergencia.ipynb)),
 $\oint_S\mathbf E\cdot d\mathbf a=\iiint_V\nabla\cdot\mathbf E\,dV$; y $Q_{\text{enc}}=\iiint_V\rho\,dV$. Como la ley de Gauss vale para
@@ -206,7 +206,7 @@ Por fuera: $\mathbf E\propto\hat{\mathbf r}/r^2$, de divergencia cero, y ahí $\
 sigue siendo cierta, pero no hay superficie donde $E$ sea constante y perpendicular: no se puede despejar
 $E$. Para esos casos queda la integral de la U01 o el potencial de la U03.
 
-## 6. Densidades no uniformes · 🔵 PROFUNDIZACIÓN
+## 6. Densidades no uniformes · Para profundizar
 
 Con simetría esférica, cualquier $\rho(r)$ se maneja igual: $Q_{\text{enc}}(r)=\int_0^r\rho(r')\,4\pi r'^2\,dr'$ y
 $E(r)=\frac{Q_{\text{enc}}(r)}{4\pi\varepsilon_0r^2}$. Al revés, si se conoce $E(r)$, la densidad sale de la forma
@@ -217,7 +217,7 @@ Un caso físico importante es el **átomo de hidrógeno** en su estado fundament
 carga encerrada resulta $Q_{\text{enc}}(r)=e\,e^{-2r/a}\left(1+\frac{2r}{a}+\frac{2r^2}{a^2}\right)$ (ejercicio 9): el campo del protón
 queda **apantallado** por la nube y desaparece exponencialmente lejos del átomo.
 
-> 🔗 **Conexión con Oscilaciones y Ondas.** Un objeto que cae por un túnel que atraviesa una esfera uniforme siente una fuerza lineal en $r$ (por Gauss) y oscila como un resorte: el oscilador de la [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb).
+> **Conexión con Oscilaciones y Ondas.** Un objeto que cae por un túnel que atraviesa una esfera uniforme siente una fuerza lineal en $r$ (por Gauss) y oscila como un resorte: el oscilador de la [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb).
 
 ## Ejercicios
 
@@ -301,7 +301,7 @@ cáscara (en $\sigma/\varepsilon_0$, como al cruzar un plano cargado).
 
 </details>
 
-**7 ★★ ⏭️** *(salta si la sección 5 te convenció).* ¿Por qué la ley de Gauss no sirve para calcular el campo de
+**7 ★★ · opcional** *(salta si la sección 5 te convenció).* ¿Por qué la ley de Gauss no sirve para calcular el campo de
 una varilla **finita** cargada, si la ley es cierta para cualquier superficie?
 
 <details>
@@ -333,7 +333,7 @@ $Q_{\text{enc}}(r)=4\pi\rho_0\int_0^r\left(r'^2-\frac{r'^3}{R}\right)dr'$.
 
 </details>
 
-**9 ★★★ ⏭️.** Para el átomo de hidrógeno de la sección 6, comprueba la fórmula de $Q_{\text{enc}}(r)$ y calcula qué
+**9 ★★★ · opcional.** Para el átomo de hidrógeno de la sección 6, comprueba la fórmula de $Q_{\text{enc}}(r)$ y calcula qué
 fracción de la carga del protón "se ve" a una distancia $r=2a$.
 
 <details>
@@ -377,7 +377,7 @@ cero ✓.
 
 </details>
 
-**12 ★★★ (tipo complemento: superposición con una cavidad).** Un cilindro infinito de radio $R$ tiene densidad volumétrica
+**12 ★★★ (tipo parcial: superposición con una cavidad).** Un cilindro infinito de radio $R$ tiene densidad volumétrica
 uniforme $\rho$, salvo un agujero cilíndrico de radio $a$, paralelo al eje, cuyo eje está a una distancia $d$ del eje del
 cilindro ($d+a<R$). (a) Escribe en forma vectorial el campo dentro de un cilindro lleno: $\mathbf E=\frac{\rho}{2\varepsilon_0}\mathbf s$, con $\mathbf s$
 el vector perpendicular que va del eje al punto. (b) Muestra que **dentro del agujero el campo es uniforme**, y da su magnitud
@@ -462,14 +462,14 @@ problema sigue en el [ejercicio 12 de la U03](u03-potencial.ipynb).
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Ley de Gauss</summary>
+<summary>Ley de Gauss</summary>
 
 $\oint\mathbf E\cdot d\mathbf a=Q_{\text{enc}}/\varepsilon_0$, para toda superficie cerrada. Diferencial: $\nabla\cdot\mathbf E=\rho/\varepsilon_0$.
 
 </details>
 
 <details>
-<summary>🃏 Receta</summary>
+<summary>Receta</summary>
 
 Simetría → dirección y dependencia de $\mathbf E$. Gaussiana con $\mathbf E$ perpendicular y constante (o paralelo).
 Flujo $=EA_\perp$. Carga encerrada. Despejar. Revisar límites.
@@ -477,14 +477,14 @@ Flujo $=EA_\perp$. Carga encerrada. Despejar. Revisar límites.
 </details>
 
 <details>
-<summary>🃏 Esfera</summary>
+<summary>Esfera</summary>
 
 Uniforme: adentro $\frac{\rho r}{3\varepsilon_0}$, afuera $\frac{kQ}{r^2}$. Cáscara: adentro $0$, afuera $\frac{kQ}{r^2}$.
 
 </details>
 
 <details>
-<summary>🃏 Cilindro y plano</summary>
+<summary>Cilindro y plano</summary>
 
 Hilo: $\frac{\lambda}{2\pi\varepsilon_0s}$. Cilindro macizo: adentro $\frac{\rho s}{2\varepsilon_0}$. Plano: $\frac{\sigma}{2\varepsilon_0}$. Dos planos opuestos:
 $\frac{\sigma}{\varepsilon_0}$ entre ellos, $0$ afuera.
@@ -492,7 +492,7 @@ $\frac{\sigma}{\varepsilon_0}$ entre ellos, $0$ afuera.
 </details>
 
 <details>
-<summary>🃏 Límites de Gauss</summary>
+<summary>Límites de Gauss</summary>
 
 $Q_{\text{enc}}=0$ no implica $E=0$. Sin simetría la ley es cierta pero no permite despejar $E$ (varilla finita,
 cubo, dipolo).
@@ -506,5 +506,5 @@ cubo, dipolo).
   diferencial**.
 - **Stewart** (*Cálculo de varias variables*): la sección **"Teorema de la divergencia"** termina con la
   ley de Gauss como aplicación.
-- Lecturas estándar que no tienes: Purcell, el capítulo de electrostática (flujo y ley de Gauss);
+- Otras lecturas estándar: Purcell, el capítulo de electrostática (flujo y ley de Gauss);
   Griffiths, la sección sobre la ley de Gauss y sus aplicaciones.

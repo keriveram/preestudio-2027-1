@@ -1,8 +1,8 @@
 # Mini-repasos de prerrequisitos
 
-Cada mini-repaso toma **20-40 minutos** y cubre solo lo que se usa en las materias de 2027-1.
-Haz los que te haya señalado el [diagnóstico general](../diagnostico-general.ipynb): primero los
-🔴, después los 🟡. Todos tienen la misma estructura: ideas clave, un par de ejemplos, una
+Cada mini-repaso toma **20-40 minutos** y cubre solo lo que se usa en las materias de este cuaderno.
+Haz los que te haya señalado el [diagnóstico general](../diagnostico-general.ipynb): primero los marcados
+«Repasar con calma», después los de «Repaso rápido». Todos tienen la misma estructura: ideas clave, un par de ejemplos, una
 gráfica, tres ejercicios con pistas y un quiz de control.
 
 | Mini-repaso | Lo usan | Qué contiene |

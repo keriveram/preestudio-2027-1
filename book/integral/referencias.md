@@ -1,6 +1,6 @@
 # Referencias · Cálculo Integral
 
-Solo libros que tienes. Las secciones se nombran por su tema (los números cambian entre
+Libros de uso común en estos cursos. Las secciones se nombran por su tema (los números cambian entre
 ediciones y traducciones). Para cada unidad, lo más útil va primero.
 
 ## Cómo usar cada libro
@@ -39,3 +39,9 @@ ediciones y traducciones). Para cada unidad, lo más útil va primero.
   los criterios de convergencia.
 - **Problemas más difíciles.** Los capítulos de Spivak sobre integrales y series traen
   problemas de demostración; vale la pena intentar al menos uno por capítulo.
+
+## Sobre los ejercicios
+
+Los ejercicios marcados *tipo parcial* imitan el estilo de los bancos de ejercicios y parciales
+que circulan en los cursos de la UNAL (qué se pregunta y con qué dificultad), con enunciados
+escritos para estos cuadernos. No son copias de exámenes reales.

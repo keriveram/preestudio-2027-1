@@ -5,7 +5,7 @@
 **Al terminar podrás:** reconocer un funcional, calcular su primera variación, deducir la ecuación de Euler y sus dos primeras integrales (cuando $f$ no
 depende de $y$ y la identidad de Beltrami cuando no depende de $x$), y resolver problemas con ligaduras integrales usando un multiplicador.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Una función toma un número y devuelve un número. Un **funcional** toma una **función entera** y devuelve un número: la longitud de una curva, el tiempo que
 tarda una bolita en bajar por un riel de cierta forma, el área de una superficie de revolución. La pregunta del cálculo variacional es cuál de todas las
@@ -16,7 +16,7 @@ $y(x)$ por sus alturas en $N$ puntos, el funcional se vuelve una función de $N$
 ecuaciones se juntan en una sola ecuación diferencial: la **ecuación de Euler**. Tiene exactamente la forma de las ecuaciones de Lagrange, y eso no es casualidad:
 en la [U09](u09-hamilton-legendre.ipynb), la mecánica entera sale de pedir que un funcional, la acción, sea estacionario.
 
-## 1. Funcionales · 🟢 NÚCLEO
+## 1. Funcionales · Esencial
 
 El tipo de funcional de este curso es
 
@@ -33,7 +33,7 @@ sobre curvas con extremos fijos, $y(x_1)=y_1$ y $y(x_2)=y_2$. Algunos ejemplos, 
 | área de la superficie que barre $y(x)$ al girar alrededor del eje $x$ | $2\pi y\sqrt{1+y'^2}$ |
 | tiempo de la luz en un medio de índice $n(x,y)$ | $\frac1c\,n(x,y)\sqrt{1+y'^2}$ |
 
-## 2. La variación y la ecuación de Euler · 🟢 NÚCLEO
+## 2. La variación y la ecuación de Euler · Esencial
 
 Supón que $y(x)$ hace $J$ estacionario y compárala con curvas vecinas que tienen los mismos extremos:
 
@@ -67,7 +67,7 @@ y $y'(x)$; la ecuación es, en general, de segundo orden.
 Las soluciones se llaman **extremales**. Estacionario no quiere decir mínimo: igual que un punto crítico de una función puede ser un punto de silla
 (simulación y sección 7).
 
-> 🔗 **Conexión con Cálculo Vectorial.** Discretiza $y(x)$ en $N$ alturas $y_1,\dots,y_N$ separadas $\Delta x$ y aproxima $J\approx\sum_kf\left(y_k,\frac{y_{k+1}-y_k}{\Delta x},x_k\right)\Delta x$. El
+> **Conexión con Cálculo Vectorial.** Discretiza $y(x)$ en $N$ alturas $y_1,\dots,y_N$ separadas $\Delta x$ y aproxima $J\approx\sum_kf\left(y_k,\frac{y_{k+1}-y_k}{\Delta x},x_k\right)\Delta x$. El
 > punto crítico de esta función de $N$ variables, $\frac{\partial J}{\partial y_k}=0$, es la versión discreta de la ecuación de Euler: $\frac{\partial f}{\partial y}$ sale del término $k$, y la diferencia
 > de los dos términos que contienen $y_k$ en la derivada da $-\frac{d}{dx}\frac{\partial f}{\partial y'}$. La ecuación de Euler es $\nabla J=\mathbf 0$ en un espacio de infinitas dimensiones, el de la
 > [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb) llevado al límite.
@@ -82,7 +82,7 @@ $$
 
 Una recta ($y=x$) da $J=1+\frac13\approx1.333$: un poco más, como debe ser. La simulación muestra cómo cambia $J$ alrededor de la extremal.
 
-## 3. Dos primeras integrales · 🟢 NÚCLEO
+## 3. Dos primeras integrales · Esencial
 
 La ecuación de Euler es de segundo orden, pero en dos casos frecuentes se integra una vez sin esfuerzo.
 
@@ -119,13 +119,13 @@ $$
 con $R=1/C$. Despejando, $y'^2=\frac{R^2-y^2}{y^2}$, cuya solución es $(x-a)^2+y^2=R^2$: **semicírculos centrados en el eje $x$**. (Son las "rectas" del plano hiperbólico de
 Poincaré, donde la distancia se mide justamente con este $f$.)
 
-## 4. Varias funciones y curvas paramétricas · 🟢 NÚCLEO
+## 4. Varias funciones y curvas paramétricas · Esencial
 
 Si el funcional depende de varias funciones, $J=\int f(y_1,\dots,y_n,y_1',\dots,y_n',x)\,dx$, cada una se varía por separado y hay una ecuación de Euler para cada una. Es el caso de
 la mecánica con $n$ grados de libertad. Un uso importante: describir la curva en forma **paramétrica**, $(x(t),y(t))$, cuando no es una gráfica $y(x)$ (porque se
 devuelve o tiene tramos verticales). La longitud es $\int\sqrt{\dot x^2+\dot y^2}\,dt$, con dos ecuaciones de Euler (ejercicio 8). La braquistócrona de la U08 se describe así.
 
-## 5. Ligaduras en el cálculo variacional · 🟢 NÚCLEO
+## 5. Ligaduras en el cálculo variacional · Esencial
 
 **Ligaduras integrales (problemas isoperimétricos).** Hacer $J[y]=\int f\,dx$ estacionario entre las curvas con $K[y]=\int g\,dx=\ell$ fijo. Como en la
 [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb), se introduce un multiplicador **constante** $\lambda$ y se aplica Euler a
@@ -145,7 +145,7 @@ perímetro fijo) en la [U08](u08-problemas-variacionales.ipynb).
 Minimizar $\int_0^1y'^2\,dx$ con $y(0)=y(1)=0$ y área fija bajo la curva, $\int_0^1y\,dx=A$. Con $f-\lambda g=y'^2-\lambda y$, Euler da $-\lambda-2y''=0$: $y''=-\frac\lambda2$, una parábola. Con los extremos,
 $y=\frac\lambda4x(1-x)$, y el área es $\frac\lambda{24}=A$, así que $\lambda=24A$ e $y=6A\,x(1-x)$. Una cuerda tensa con carga uniforme toma esta forma.
 
-## 6. Simulación: estacionario no siempre es mínimo · 🟢 NÚCLEO
+## 6. Simulación: estacionario no siempre es mínimo · Esencial
 
 Para tres funcionales, la extremal exacta (en negro) y una curva vecina $y+\varepsilon\eta$ con $\eta=\sin\frac{k\pi x}{x_2}$, que se anula en los extremos. A la derecha, $J[y+\varepsilon\eta]$ como función de $\varepsilon$:
 siempre tiene pendiente cero en $\varepsilon=0$ (eso es $\delta J=0$), pero puede ser un mínimo o un máximo según la dirección $\eta$.
@@ -202,7 +202,7 @@ interact(dibujar_variacion, caso=Dropdown(options=list(CASOS), value="∫(y'² +
 2. En el tercero, con $k=1$ la curva $J(\varepsilon)$ tiene un **máximo** en $\varepsilon=0$, y con $k=2$ un mínimo: la extremal $y=\frac{\sin x}{\sin4}$ es un **punto de silla** del funcional.
 3. Fíjate en que, en todos los casos, la pendiente en $\varepsilon=0$ es cero: la ecuación de Euler solo garantiza eso.
 
-## 7. ¿Mínimo o punto de silla? · 🔵 PROFUNDIZACIÓN
+## 7. ¿Mínimo o punto de silla? · Para profundizar
 
 La segunda derivada en $\varepsilon$ es la **segunda variación**: $\delta^2J=\int\left(f_{yy}\eta^2+2f_{yy'}\eta\eta'+f_{y'y'}\eta'^2\right)dx$. Dos criterios clásicos:
 
@@ -282,7 +282,7 @@ Del ejemplo 4 con $A=\frac12$: $y=3x(1-x)$, $y'=3-6x$, y $\int_0^1(3-6x)^2dx=9-1
 
 </details>
 
-**8 ★★ ⏭️** *(la recta, en paramétricas).* Con $J=\int_0^1\sqrt{\dot x^2+\dot y^2}\,dt$ y dos funciones $x(t)$, $y(t)$, muestra que las ecuaciones de Euler dicen que el vector tangente unitario es
+**8 ★★ · opcional** *(la recta, en paramétricas).* Con $J=\int_0^1\sqrt{\dot x^2+\dot y^2}\,dt$ y dos funciones $x(t)$, $y(t)$, muestra que las ecuaciones de Euler dicen que el vector tangente unitario es
 constante.
 
 <details>
@@ -375,35 +375,35 @@ una cuerda (las formas de la [U07 de Oscilaciones](../oscilaciones/u07-limite-co
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Funcional y variación</summary>
+<summary>Funcional y variación</summary>
 
 $J[y]=\int f(y,y',x)\,dx$ con extremos fijos; $y+\varepsilon\eta$, $\eta(x_1)=\eta(x_2)=0$; $\delta J=\frac{d}{d\varepsilon}J\big|_0=\int\left(f_y-\frac d{dx}f_{y'}\right)\eta\,dx$.
 
 </details>
 
 <details>
-<summary>🃏 Ecuación de Euler</summary>
+<summary>Ecuación de Euler</summary>
 
 $\frac{\partial f}{\partial y}-\frac{d}{dx}\frac{\partial f}{\partial y'}=0$ (lema fundamental). Es Euler-Lagrange con $x\to t$, $f\to L$. Discretizada: $\nabla J=\mathbf 0$.
 
 </details>
 
 <details>
-<summary>🃏 Primeras integrales</summary>
+<summary>Primeras integrales</summary>
 
 Sin $y$: $f_{y'}=C$ (Snell: $n\sin\alpha=C$). Sin $x$: $f-y'f_{y'}=C$ (Beltrami; con $f=\sqrt{1+y'^2}/y$ da semicírculos).
 
 </details>
 
 <details>
-<summary>🃏 Ligaduras</summary>
+<summary>Ligaduras</summary>
 
 Integral ($\int g=\ell$): Euler para $f-\lambda g$, $\lambda$ constante. Puntual ($g(y_1,y_2,x)=0$): $\lambda(x)$ función. Ejemplo: $\min\int y'^2$ con $\int y=A$ da $y=6Ax(1-x)$.
 
 </details>
 
 <details>
-<summary>🃏 Estacionario ≠ mínimo</summary>
+<summary>Estacionario ≠ mínimo</summary>
 
 Legendre: $f_{y'y'}\geq0$. Jacobi: no pasar un punto conjugado. $f=y'^2-y^2$ en $[0,L]$ es punto de silla si $L>\pi$.
 
@@ -411,7 +411,7 @@ Legendre: $f_{y'y'}\geq0$. Jacobi: no pasar un punto conjugado. $f=y'^2-y^2$ en 
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el segundo capítulo, en las secciones de **técnicas del cálculo de variaciones** y de **ligaduras en problemas variacionales**.
+- **Goldstein**: el segundo capítulo, en las secciones de **técnicas del cálculo de variaciones** y de **ligaduras en problemas variacionales**.
 - **Apostol 2** y **Marsden-Tromba**: las secciones de extremos con restricciones, para el paso de $\nabla f=\lambda\nabla g$ a $f-\lambda g$.
-- Lecturas estándar que no tienes: Lanczos, *The Variational Principles of Mechanics*, los capítulos del cálculo de variaciones (la mejor explicación de por qué
+- Otras lecturas estándar: Lanczos, *The Variational Principles of Mechanics*, los capítulos del cálculo de variaciones (la mejor explicación de por qué
   importa que sea estacionario y no mínimo); Gelfand y Fomin, *Calculus of Variations*, para las condiciones de Legendre y Jacobi.

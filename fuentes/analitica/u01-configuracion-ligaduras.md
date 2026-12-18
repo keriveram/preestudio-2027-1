@@ -6,7 +6,7 @@
 ellas, describir el espacio de configuración (y reconocer cuándo es un círculo, una esfera o un toro), clasificar ligaduras (holónomas, no
 holónomas, esclerónomas, reónomas, isoperimétricas) y escribir la energía cinética en coordenadas generalizadas.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Para decir dónde está un péndulo no hacen falta las tres coordenadas $x$, $y$, $z$ de la masa: basta **un ángulo**. El hilo obliga a que la masa
 esté a distancia $\ell$ del soporte y el plano de oscilación la obliga a quedarse en un plano. Esas condiciones son **ligaduras**, y cada una
@@ -17,7 +17,7 @@ hay, porque de eso depende qué método sirve. Con ligaduras "buenas" (las holó
 automáticamente y las fuerzas que las imponen desaparecen del problema. Con las "malas" (no holónomas), como la de una moneda que rueda sobre
 una mesa, hará falta otra herramienta: los multiplicadores de Lagrange de la [U04](u04-multiplicadores-disipacion.ipynb).
 
-## 1. Grados de libertad y coordenadas generalizadas · 🟢 NÚCLEO
+## 1. Grados de libertad y coordenadas generalizadas · Esencial
 
 Un sistema de $N$ partículas en el espacio necesita $3N$ coordenadas cartesianas. Si hay $k$ ligaduras independientes de la forma
 $f(\mathbf r_1,\dots,\mathbf r_N,t)=0$, cada una permite despejar una coordenada en función de las otras, y quedan
@@ -64,7 +64,7 @@ $$
 Las dos ligaduras ($|\mathbf r_1|=\ell_1$ y $|\mathbf r_2-\mathbf r_1|=\ell_2$) se cumplen solas, para cualquier valor de los ángulos. Esa es la gracia de las coordenadas
 generalizadas: **ya no hay que imponer las ligaduras**, y las tensiones de las varillas, que solo sirven para imponerlas, no van a hacer falta.
 
-## 2. El espacio de configuración · 🟢 NÚCLEO
+## 2. El espacio de configuración · Esencial
 
 Si una configuración del sistema es una lista $(q_1,\dots,q_n)$, se puede pensar como **un punto** en un espacio de $n$ dimensiones: el **espacio de
 configuración**. Todo el movimiento del sistema, por complicado que sea, es **una curva** en ese espacio. No es el espacio físico: el péndulo doble se
@@ -139,7 +139,7 @@ interact(dibujar_configuracion,
 2. Con $120°$ y $0°$ el movimiento se vuelve caótico y la curva cruza los bordes del cuadrado: el péndulo da vueltas completas.
 3. Cambia $\theta_1(0)$ en un grado con ángulos grandes y compara el final: es la sensibilidad a las condiciones iniciales.
 
-## 3. Clasificación de las ligaduras · 🟢 NÚCLEO
+## 3. Clasificación de las ligaduras · Esencial
 
 | Tipo | Forma | Ejemplo |
 |---|---|---|
@@ -197,7 +197,7 @@ ax.set_title("maniobra de estacionamiento: θ y φ regresan, pero la moneda se c
 plt.tight_layout(); plt.show()
 ```
 
-## 4. Velocidades y energía cinética en coordenadas generalizadas · 🟢 NÚCLEO
+## 4. Velocidades y energía cinética en coordenadas generalizadas · Esencial
 
 Derivando $\mathbf r_i(q_1,\dots,q_n,t)$ con la regla de la cadena,
 
@@ -225,11 +225,11 @@ $$
 
 $T_0$ no depende de $\dot\theta$ y se comporta como una energía potencial más (es la "centrífuga"); en la U03 ese término parte en dos el equilibrio de abajo.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Una partícula obligada a moverse sobre una superficie tiene como coordenadas generalizadas los **parámetros**
+> **Conexión con Cálculo Vectorial.** Una partícula obligada a moverse sobre una superficie tiene como coordenadas generalizadas los **parámetros**
 > $(u,v)$ de una parametrización $\mathbf r(u,v)$, exactamente las superficies parametrizadas de la [U09 de Vectorial](../vectorial/u09-integrales-superficie.ipynb). La matriz de masas
 > es $m$ por la **primera forma fundamental**: $v^2=|\mathbf r_u|^2\dot u^2+2\,\mathbf r_u\cdot\mathbf r_v\,\dot u\dot v+|\mathbf r_v|^2\dot v^2$, con los mismos vectores $\mathbf r_u$ y $\mathbf r_v$ que dan el elemento de área allá.
 
-## 5. ¿Cuándo se integra una ligadura de velocidades? · 🔵 PROFUNDIZACIÓN
+## 5. ¿Cuándo se integra una ligadura de velocidades? · Para profundizar
 
 Una ligadura lineal en las velocidades se escribe como una forma diferencial, $\sum_ja_j(q)\,dq_j=0$. Es holónoma si existe una función $f$ y un factor $\mu(q)$ con
 $\mu\sum a_j\,dq_j=df$: entonces la ligadura dice $f=$ constante. Con dos coordenadas siempre existe ese factor integrante. Con tres coordenadas $(x,y,z)$ y el
@@ -301,7 +301,7 @@ $\dot y=a\omega\cos\omega t+\ell\dot\theta\sin\theta$ y $v^2=a^2\omega^2+\ell^2\
 
 </details>
 
-**4 ★★ ⏭️** *(repite el ejercicio 1).* ¿Cuántos grados de libertad tiene (a) una molécula de agua rígida, (b) una molécula de CO₂ rígida (lineal), (c) la cadena
+**4 ★★ · opcional** *(repite el ejercicio 1).* ¿Cuántos grados de libertad tiene (a) una molécula de agua rígida, (b) una molécula de CO₂ rígida (lineal), (c) la cadena
 de 10 masas de la [U05 de Oscilaciones](../oscilaciones/u05-n-osciladores.ipynb), si cada masa solo se mueve en una dirección?
 
 <details>
@@ -392,7 +392,7 @@ cualquier $(x,y)$ con los mismos $\theta$ y $\varphi$, así que esas funciones n
 
 </details>
 
-**10 ★★ (🔵).** Usa la condición de Frobenius para decidir si estas ligaduras son holónomas: (a) $dz-y\,dx=0$; (b) $dz-y\,dx-x\,dy=0$.
+**10 ★★ (para profundizar).** Usa la condición de Frobenius para decidir si estas ligaduras son holónomas: (a) $dz-y\,dx=0$; (b) $dz-y\,dx-x\,dy=0$.
 
 <details>
 <summary>Pista 1</summary>
@@ -476,21 +476,21 @@ $\theta\approx48.2°$. Desde ahí la ligadura (de desigualdad, $r\ge R$) deja de
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Grados de libertad</summary>
+<summary>Grados de libertad</summary>
 
 $n=3N-k$ ($2N-k$ en el plano), con $k$ ligaduras holónomas independientes. Cuerpo rígido libre: 6; con un punto fijo: 3.
 
 </details>
 
 <details>
-<summary>🃏 Coordenadas generalizadas</summary>
+<summary>Coordenadas generalizadas</summary>
 
 $n$ números independientes con $\mathbf r_i=\mathbf r_i(q_1,\dots,q_n,t)$. Cumplen las ligaduras holónomas automáticamente: las fuerzas de ligadura desaparecen del problema.
 
 </details>
 
 <details>
-<summary>🃏 Tipos de ligaduras</summary>
+<summary>Tipos de ligaduras</summary>
 
 Holónoma $f(\mathbf r,t)=0$ (esclerónoma sin $t$, reónoma con $t$); no holónoma: desigualdad o velocidades no integrables (moneda, patín); isoperimétrica: condición
 sobre una integral.
@@ -498,14 +498,14 @@ sobre una integral.
 </details>
 
 <details>
-<summary>🃏 Espacio de configuración</summary>
+<summary>Espacio de configuración</summary>
 
 Un punto por configuración; el movimiento es una curva. Péndulo: círculo; péndulo esférico: esfera; péndulo doble: toro.
 
 </details>
 
 <details>
-<summary>🃏 Energía cinética</summary>
+<summary>Energía cinética</summary>
 
 $\mathbf v_i=\sum\frac{\partial\mathbf r_i}{\partial q_j}\dot q_j+\frac{\partial\mathbf r_i}{\partial t}$; $T=T_2+T_1+T_0$. Esclerónomas: $T=\frac12\sum M_{jk}(q)\dot q_j\dot q_k$.
 
@@ -513,10 +513,10 @@ $\mathbf v_i=\sum\frac{\partial\mathbf r_i}{\partial q_j}\dot q_j+\frac{\partial
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el primer capítulo, en las secciones de **ligaduras** y de coordenadas generalizadas, con la clasificación de este capítulo y el
+- **Goldstein**: el primer capítulo, en las secciones de **ligaduras** y de coordenadas generalizadas, con la clasificación de este capítulo y el
   ejemplo del disco que rueda.
 - **Marsden-Tromba**: los campos gradiente y el criterio del rotacional, que es el caso más simple de la condición de la sección 5.
 - **Kleppner-Kolenkow**: el capítulo de cuerpo rígido, para el conteo de los grados de libertad de la orientación.
-- Lecturas estándar que no tienes: Marion y Thornton, *Dinámica clásica de partículas y sistemas*, el capítulo de las ecuaciones de Lagrange y Hamilton (la parte
+- Otras lecturas estándar: Marion y Thornton, *Dinámica clásica de partículas y sistemas*, el capítulo de las ecuaciones de Lagrange y Hamilton (la parte
   de coordenadas generalizadas y ligaduras); Lanczos, *The Variational Principles of Mechanics*, el capítulo inicial, con la mejor discusión de ligaduras no
   holónomas.

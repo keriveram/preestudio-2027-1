@@ -9,7 +9,7 @@ Esta página es un **resumen para usar ya** en la [U03](u03-potencial.ipynb). La
 [U06](../vectorial/u06-campos-integrales-linea.ipynb) (integrales de línea y campos conservativos) y la
 [U02](../vectorial/u02-gradiente-cadena.ipynb) (gradiente) de Cálculo Vectorial.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 En Mecánica, el trabajo de una fuerza constante en un desplazamiento recto es $W=\mathbf F\cdot\Delta\mathbf r$. Si la
 fuerza cambia de punto a punto y el camino es curvo, se parte el camino en pasitos $d\mathbf l$ y se suma
@@ -20,7 +20,7 @@ y por eso existe la energía potencial. La fuerza electrostática también la ti
 **potencial eléctrico** $V$ (energía por unidad de carga) y hablar de "el voltaje entre dos puntos". Y como $V$
 es un escalar, muchas veces es más fácil calcular $V$ y derivar ($\mathbf E=-\nabla V$) que sumar vectores.
 
-## 1. La integral de línea · 🟢 NÚCLEO
+## 1. La integral de línea · Esencial
 
 Si el camino $C$ se describe con $\mathbf r(t)$, $a\le t\le b$, entonces $d\mathbf l=\mathbf r'(t)\,dt$ y
 
@@ -48,7 +48,7 @@ distancia $r_B$:
 Cualquier camino se puede aproximar por escalones de tramos radiales y arcos; los arcos no aportan y los
 tramos radiales suman lo mismo que el camino radial. Por eso el resultado **no depende del camino**.
 
-## 2. Independencia del camino y potencial · 🟢 NÚCLEO
+## 2. Independencia del camino y potencial · Esencial
 
 Un campo es **conservativo** si $\int_C\mathbf E\cdot d\mathbf l$ solo depende de los extremos de $C$. Tres maneras
 equivalentes de decirlo:
@@ -73,7 +73,7 @@ la fuerza electromotriz de un generador. Para ese campo no existe $V$. La simula
 La prueba local es el rotacional: conservativo $\iff\nabla\times\mathbf E=\mathbf 0$ (en regiones sin agujeros; ver el
 [kit K4](kit4-rotacional.ipynb)).
 
-## 3. Del potencial al campo: el gradiente · 🟢 NÚCLEO
+## 3. Del potencial al campo: el gradiente · Esencial
 
 Si $V(B)-V(A)=-\int\mathbf E\cdot d\mathbf l$, para un paso pequeño $dV=-\mathbf E\cdot d\mathbf l$. Comparando con
 $dV=\nabla V\cdot d\mathbf l$ (regla de la cadena):
@@ -94,7 +94,7 @@ $$
 $V=\frac{kq}{r}$ con $r=\sqrt{x^2+y^2+z^2}$: $\frac{\partial V}{\partial x}=-\frac{kq\,x}{r^3}$, y lo mismo con $y,z$. Entonces
 $\mathbf E=-\nabla V=\frac{kq}{r^3}(x,y,z)=\frac{kq}{r^2}\hat{\mathbf r}$ ✓.
 
-> 🔗 **Conexión con Cálculo Vectorial.** Las integrales de línea, el teorema fundamental
+> **Conexión con Cálculo Vectorial.** Las integrales de línea, el teorema fundamental
 > $\int_C\nabla f\cdot d\mathbf r=f(B)-f(A)$ y la prueba para saber si un campo es conservativo están en la
 > [U06 de Vectorial](../vectorial/u06-campos-integrales-linea.ipynb), con el mismo campo tipo vórtice de la
 > simulación de abajo; el gradiente, su dirección de máximo crecimiento y su perpendicularidad a las curvas de
@@ -223,7 +223,7 @@ conservativo: el resultado es $V(A)-V(B)$ y no depende del camino.
 
 </details>
 
-**4 ★★ ⏭️** *(salta si la simulación ya te lo mostró).* Para el campo del vórtice
+**4 ★★ · opcional** *(salta si la simulación ya te lo mostró).* Para el campo del vórtice
 $\mathbf E=\frac{(-y,\ x)}{x^2+y^2}$, calcula $\oint\mathbf E\cdot d\mathbf l$ sobre la circunferencia de radio $R$ centrada en el origen,
 en sentido antihorario. ¿Existe un potencial $V$ con $\mathbf E=-\nabla V$ en el plano sin el origen?
 
@@ -266,7 +266,7 @@ $V(A)-V(A)=0$).
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Integral de línea</summary>
+<summary>Integral de línea</summary>
 
 $\int_C\mathbf E\cdot d\mathbf l=\int_a^b\mathbf E(\mathbf r(t))\cdot\mathbf r'(t)\,dt$. Trabajo: $W=q\int\mathbf E\cdot d\mathbf l$. Tramos paralelos: $E\,dl$;
 perpendiculares: $0$.
@@ -274,7 +274,7 @@ perpendiculares: $0$.
 </details>
 
 <details>
-<summary>🃏 Conservativo y potencial</summary>
+<summary>Conservativo y potencial</summary>
 
 No depende del camino $\iff\oint\mathbf E\cdot d\mathbf l=0\iff\mathbf E=-\nabla V$. $V(B)-V(A)=-\int_A^B\mathbf E\cdot d\mathbf l$; carga puntual:
 $V=kq/r$.
@@ -282,7 +282,7 @@ $V=kq/r$.
 </details>
 
 <details>
-<summary>🃏 Gradiente</summary>
+<summary>Gradiente</summary>
 
 $\mathbf E=-\nabla V$: apunta hacia donde $V$ baja más rápido, perpendicular a las equipotenciales. 1D: $E_x=-dV/dx$.
 

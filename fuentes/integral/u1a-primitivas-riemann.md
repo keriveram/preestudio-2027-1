@@ -6,7 +6,7 @@
 inicial (posición a partir de la aceleración), manejar la notación $\sum$ y calcular un área
 como límite de sumas de rectángulos.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Vas en un bus y no ves la carretera, solo el velocímetro. ¿Cuánto avanzaste en una hora? Si la
 velocidad fuera constante, $d = v\,t$: el **área del rectángulo** bajo la gráfica de $v(t)$. Si
@@ -25,11 +25,11 @@ Esta unidad presenta esas dos ideas por separado:
 En la [U1B](u1b-tfc-numerica.ipynb), el **teorema fundamental del cálculo** muestra que las dos
 dan lo mismo.
 
-> 🔗 **Conexión con Mecánica Newtoniana** (ya aprobada). En cinemática pasaste de $a(t)$ a
+> **Conexión con Mecánica Newtoniana** (materia previa). En cinemática pasaste de $a(t)$ a
 > $v(t)$ y de $v(t)$ a $x(t)$ con fórmulas como $x=x_0+v_0t+\frac12at^2$. Eso era integrar con
 > aceleración constante. Aquí lo hacemos para cualquier $a(t)$.
 
-## 1. Primitivas · 🟢 NÚCLEO
+## 1. Primitivas · Esencial
 
 Una **primitiva** (o antiderivada) de $f$ en un intervalo es una función $F$ con $F'(x)=f(x)$.
 Si $F$ es una primitiva, también lo es $F+C$ para cualquier constante $C$, y **no hay otras**:
@@ -72,7 +72,7 @@ $$
 
 El truco: antes de integrar, **convertir todo en potencias** de $x$.
 
-## 2. Problemas de valor inicial · 🟢 NÚCLEO
+## 2. Problemas de valor inicial · Esencial
 
 Un problema de valor inicial (PVI) da la derivada y un valor de la función: la condición fija
 la constante $C$.
@@ -96,7 +96,7 @@ Así $y(t)=2+15t-4.9t^2$: la fórmula de cinemática, deducida.
 Si $f''(x)=6x$, $f'(0)=2$ y $f(0)=1$: $f'(x)=3x^2+C_1$ con $C_1=2$; después
 $f(x)=x^3+2x+C_2$ con $C_2=1$. Resultado: $f(x)=x^3+2x+1$.
 
-## 3. Sumatorias · 🟢 NÚCLEO
+## 3. Sumatorias · Esencial
 
 $$
 \sum_{k=1}^{n}a_k = a_1+a_2+\dots+a_n .
@@ -124,7 +124,7 @@ $$
 
 Comprobación con $n=2$: $(3-2)+(12-4)=9$ y $\frac{2\cdot3\cdot3}{2}=9$ ✓.
 
-## 4. Área y sumas de Riemann · 🟢 NÚCLEO
+## 4. Área y sumas de Riemann · Esencial
 
 Para el área bajo $f\ge0$ en $[a,b]$:
 
@@ -234,7 +234,7 @@ Curiosidad: si cambias la función por $\sin x$ en $[0,\pi]$, las sumas izquierd
 también mejoran como $1/n^2$. Como $\sin 0=\sin\pi=0$, en ese caso coinciden con la regla del
 trapecio, que es de segundo orden (U1B).
 
-## 5. Sumas superiores e inferiores · 🔵 PROFUNDIZACIÓN
+## 5. Sumas superiores e inferiores · Para profundizar
 
 ¿Y si $f$ no es monótona? En cada pedazo se toma el **ínfimo** $m_k$ y el **supremo** $M_k$ de
 $f$, y se forman la suma inferior $s_n=\sum m_k\Delta x$ y la superior $S_n=\sum M_k\Delta x$.
@@ -265,7 +265,7 @@ $x^4-\frac43x^{3/2}-\frac1x+C$. Derivando: $4x^3-2x^{1/2}+x^{-2}$ ✓.
 
 </details>
 
-**2 ★ ⏭️** *(salta si hiciste el 1: misma técnica).* Calcula
+**2 ★ · opcional** *(salta si hiciste el 1: misma técnica).* Calcula
 $\displaystyle\int\left(2\cos t-3\sin t+\sec^2t\right)dt$.
 
 <details>
@@ -340,7 +340,7 @@ $f(0)=1$ y $f(2)=5$, ancho 2: $\frac{1+5}{2}\cdot2=6$ ✓.
 
 </details>
 
-**6 ★★ ⏭️** *(salta si hiciste el 5 y el ejemplo 6).* Muestra que el área bajo $x^3$ en
+**6 ★★ · opcional** *(salta si hiciste el 5 y el ejemplo 6).* Muestra que el área bajo $x^3$ en
 $[0,1]$ es $\frac14$.
 
 <details>
@@ -460,7 +460,7 @@ y 480 m da una idea de la incertidumbre.
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 ¿Qué es una primitiva y por qué lleva $+C$?</summary>
+<summary>¿Qué es una primitiva y por qué lleva $+C$?</summary>
 
 $F$ con $F'=f$. Dos primitivas en un intervalo difieren en una constante, así que todas son
 $F+C$.
@@ -468,28 +468,28 @@ $F+C$.
 </details>
 
 <details>
-<summary>🃏 $\int x^n\,dx$ y $\int\frac{dx}{x}$</summary>
+<summary>$\int x^n\,dx$ y $\int\frac{dx}{x}$</summary>
 
 $\frac{x^{n+1}}{n+1}+C$ si $n\neq-1$; $\ln|x|+C$ si $n=-1$.
 
 </details>
 
 <details>
-<summary>🃏 Las tres sumas que hay que saber</summary>
+<summary>Las tres sumas que hay que saber</summary>
 
 $\sum k=\frac{n(n+1)}2$, $\sum k^2=\frac{n(n+1)(2n+1)}6$, $\sum k^3=\left[\frac{n(n+1)}2\right]^2$.
 
 </details>
 
 <details>
-<summary>🃏 Suma de Riemann con extremos derechos</summary>
+<summary>Suma de Riemann con extremos derechos</summary>
 
 $R_n=\sum_{k=1}^n f(a+k\Delta x)\,\Delta x$ con $\Delta x=\frac{b-a}{n}$.
 
 </details>
 
 <details>
-<summary>🃏 ¿Qué suma de Riemann es mejor y por qué?</summary>
+<summary>¿Qué suma de Riemann es mejor y por qué?</summary>
 
 El punto medio: su error baja como $1/n^2$; el de los extremos, como $1/n$. Si $f$ crece,
 $L_n\le$ área $\le R_n$.
@@ -505,4 +505,4 @@ $L_n\le$ área $\le R_n$.
   la parábola, igual que el ejemplo 6) y el capítulo de **los conceptos del cálculo integral**
   (funciones escalonadas, integrales superior e inferior).
 - **Spivak**, *Calculus*: el capítulo de **integrales** (definición con sumas inferiores y
-  superiores; muy riguroso, ideal para la sección 🔵).
+  superiores; muy riguroso, ideal para la sección para profundizar).

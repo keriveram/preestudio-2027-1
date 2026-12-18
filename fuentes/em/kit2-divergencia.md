@@ -10,7 +10,7 @@ Esta página es un **resumen para usar ya** en la [U02](u02-gauss.ipynb). La ver
 [U08](../vectorial/u08-divergencia-rotacional.ipynb) (divergencia y rotacional) y la
 [U10](../vectorial/u10-stokes-gauss.ipynb) (teorema de la divergencia) de Cálculo Vectorial.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 El flujo del K1 es una cantidad **global**: se mide en una superficie grande. La ley de Gauss dice que es
 la carga encerrada sobre $\varepsilon_0$. ¿Y si encogemos la superficie hasta una cajita alrededor de un punto?
@@ -28,7 +28,7 @@ $$
 Si el flujo por una superficie grande es la carga adentro, el flujo por unidad de volumen debe ser la
 **carga por unidad de volumen**: $\nabla\cdot\mathbf E=\rho/\varepsilon_0$. Esa es la ley de Gauss "punto por punto".
 
-## 1. Cómo se calcula · 🟢 NÚCLEO
+## 1. Cómo se calcula · Esencial
 
 Cajita de lados $dx,dy,dz$ con una esquina en $(x,y,z)$. Por la cara de la derecha sale
 $E_x(x+dx,y,z)\,dy\,dz$; por la de la izquierda entra $E_x(x,y,z)\,dy\,dz$. La diferencia es
@@ -57,7 +57,7 @@ $$
   hay carga ahí, y lo que entra a una cajita, sale. Toda la "fuente" está concentrada en el origen.
 - **Campo uniforme** $\mathbf E=E_0\hat{\mathbf z}$: $\nabla\cdot\mathbf E=0$.
 
-## 2. El teorema de la divergencia, sin demostración · 🟢 NÚCLEO
+## 2. El teorema de la divergencia, sin demostración · Esencial
 
 Parte un sólido $V$ en muchas cajitas. Suma el flujo que sale de cada una. Por cada cara **interior**,
 lo que sale de una cajita entra a su vecina: se cancela. Solo sobrevive lo que sale por las caras que
@@ -77,7 +77,7 @@ $$
 Las dos formas de la ley de Gauss dicen lo mismo: la **integral** es útil para calcular campos con
 simetría (U02); la **diferencial**, para relacionar el campo con la carga en cada punto.
 
-> 🔗 **Conexión con Cálculo Vectorial.** La definición, la interpretación (fuentes y sumideros), la fórmula
+> **Conexión con Cálculo Vectorial.** La definición, la interpretación (fuentes y sumideros), la fórmula
 > en esféricas y la identidad $\nabla\cdot(\nabla\times\mathbf F)=0$ están en la
 > [U08 de Vectorial](../vectorial/u08-divergencia-rotacional.ipynb); el teorema de la divergencia, con sus
 > hipótesis y el caso del campo de Coulomb (singular en el origen), en la
@@ -217,7 +217,7 @@ $\rho=\varepsilon_0\nabla\cdot\mathbf E=\frac{2\varepsilon_0E_0x}{a^2}$: positiv
 
 </details>
 
-**4 ★★ ⏭️** *(salta si el Ejemplo 1 te quedó claro).* Usa la fórmula radial para hallar la densidad de
+**4 ★★ · opcional** *(salta si el Ejemplo 1 te quedó claro).* Usa la fórmula radial para hallar la densidad de
 carga que produce el campo $E_r=Ar^2$ (con $A$ constante) dentro de una esfera.
 
 <details>
@@ -258,7 +258,7 @@ $\nabla\cdot\mathbf E=\frac1{r^2}\frac{d}{dr}(Ar^4)=4Ar$, así que $\rho=4\varep
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Definición</summary>
+<summary>Definición</summary>
 
 $\nabla\cdot\mathbf E=\partial_xE_x+\partial_yE_y+\partial_zE_z$ = flujo saliente por unidad de volumen. Radial:
 $\frac1{r^2}\frac{d}{dr}(r^2E_r)$.
@@ -266,14 +266,14 @@ $\frac1{r^2}\frac{d}{dr}(r^2E_r)$.
 </details>
 
 <details>
-<summary>🃏 Teorema de la divergencia</summary>
+<summary>Teorema de la divergencia</summary>
 
 $\oint_{\partial V}\mathbf E\cdot d\mathbf a=\iiint_V\nabla\cdot\mathbf E\,dV$: las caras interiores se cancelan.
 
 </details>
 
 <details>
-<summary>🃏 Gauss diferencial</summary>
+<summary>Gauss diferencial</summary>
 
 $\nabla\cdot\mathbf E=\rho/\varepsilon_0$. Carga puntual: divergencia cero fuera del origen. Esfera uniforme por dentro:
 $\mathbf E=\frac{\rho}{3\varepsilon_0}\mathbf r$.

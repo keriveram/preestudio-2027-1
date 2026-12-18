@@ -6,7 +6,7 @@ descomposición $T=T_2+T_1+T_0$ de la [U01](u01-configuracion-ligaduras.ipynb).
 Legendre para pasar de $L(q,\dot q,t)$ a $H(q,p,t)$, decidir por separado si $H$ se conserva y si $H$ es la energía, y usar coordenadas ignorables para reducir un
 problema.
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 Hasta ahora las ecuaciones de Lagrange salieron de D'Alembert, es decir, de Newton. El **principio de Hamilton** las pone como punto de partida: de todos los
 caminos $q(t)$ que salen de una configuración en $t_1$ y llegan a otra en $t_2$, el sistema sigue aquel para el cual la **acción**
@@ -22,7 +22,7 @@ La segunda parte de la unidad cambia de variables: en vez de posiciones y veloci
 y el resultado es el **hamiltoniano** $H(q,p,t)$, la función que ya apareció como $h$ en la U06. Aquí se responde con calma la pregunta que quedó pendiente: ¿cuándo es $H$
 la energía?
 
-## 1. El principio de Hamilton · 🟢 NÚCLEO
+## 1. El principio de Hamilton · Esencial
 
 Compara el camino real $q(t)$ con caminos vecinos $q(t)+\varepsilon\eta(t)$ que tienen **los mismos extremos en el tiempo**: $\eta(t_1)=\eta(t_2)=0$. El cálculo de la U07, con $x\to t$, $y\to q$
 y $f\to L$, da
@@ -46,7 +46,7 @@ Tres consecuencias:
 ¿Por qué $L=T-V$ y no otra cosa? Porque da las ecuaciones de Newton. Para sistemas nuevos se adivina un $L$ con las simetrías correctas (las de la [U06](u06-simetrias-noether.ipynb)) y se
 comprueba que da lo que se mide. Así se obtuvo el lagrangiano de la carga en la [U05](u05-lagrangiano-em.ipynb).
 
-## 2. Momentos canónicos y transformada de Legendre · 🟢 NÚCLEO
+## 2. Momentos canónicos y transformada de Legendre · Esencial
 
 Los momentos canónicos son $p_j=\frac{\partial L}{\partial\dot q_j}$. La idea es usar $(q,p)$ como variables en lugar de $(q,\dot q)$. Para cambiar de variable sin perder información se usa la
 **transformada de Legendre**.
@@ -96,7 +96,7 @@ plt.tight_layout(); plt.show()
 El ejemplo de la figura es la partícula libre relativista, $L=-mc^2\sqrt{1-v^2/c^2}$ (la [U05](u05-lagrangiano-em.ipynb), sección 7). Su momento es $p=\gamma mv$, que crece sin límite cuando $v\to c$, y la
 transformada da $H=\sqrt{p^2c^2+m^2c^4}$: la energía de la relatividad especial, que para $p\ll mc$ es $mc^2+\frac{p^2}{2m}$.
 
-## 3. ¿Cuándo es $H$ la energía? · 🟢 NÚCLEO
+## 3. ¿Cuándo es $H$ la energía? · Esencial
 
 Son **dos preguntas distintas**, con respuestas independientes.
 
@@ -120,7 +120,7 @@ Dos advertencias. Primera: $H$ **depende de las coordenadas**. Una partícula li
 conserva, pero son cantidades distintas. Segunda: con potenciales que dependen de la velocidad, como el de la carga, se recalcula todo: para $L=\frac12mv^2-q\phi+q\mathbf v\cdot\mathbf A$ sale
 $H=\frac12mv^2+q\phi=\frac{(\mathbf p-q\mathbf A)^2}{2m}+q\phi$. El campo magnético no aparece en la energía, porque no hace trabajo.
 
-## 4. Coordenadas ignorables e integrales primeras · 🟢 NÚCLEO
+## 4. Coordenadas ignorables e integrales primeras · Esencial
 
 Una coordenada cíclica (o **ignorable**) en $L$ también lo es en $H$, porque $\frac{\partial H}{\partial q_k}=-\frac{\partial L}{\partial q_k}=0$. En $H$ la ventaja es completa: su momento es una constante $p_k=\alpha$ que
 entra como un **número** en $H$, y el problema pierde de golpe dos variables, $q_k$ y $p_k$. En $L$, en cambio, $\dot q_k$ sigue apareciendo.
@@ -139,7 +139,7 @@ variables. Este es el punto de partida de la [U11](u11-fuerza-central.ipynb).
 general. Con $n$ grados de libertad, si hay $n$ integrales primeras independientes (y compatibles entre sí), el problema se resuelve con integrales: es
 **integrable**. La fuerza central (2 grados, $H$ y $p_\varphi$) lo es; el péndulo doble (2 grados, solo $H$) no, y por eso es caótico.
 
-## 5. Simulación: el paisaje de la acción · 🟢 NÚCLEO
+## 5. Simulación: el paisaje de la acción · Esencial
 
 Un oscilador ($m=1$, $\omega=2\pi$, período $1$) sigue el camino real $x(t)=\cos\omega t$ entre $t=0$ y $t=T$. A ese camino se le suman dos deformaciones que respetan los extremos,
 $\varepsilon_1\sin\frac{\pi t}T$ y $\varepsilon_2\sin\frac{2\pi t}T$, y se calcula la acción. A la derecha, el mapa de $S(\varepsilon_1,\varepsilon_2)-S_{\text{real}}$: el camino real está siempre en un punto **estacionario**
@@ -194,7 +194,7 @@ interact(dibujar_accion, T=FloatSlider(min=0.2, max=1.4, step=0.05, value=0.4, d
 3. Lo que cambia de signo en cada dirección es $\frac{k^2\pi^2}{T^2}-\omega^2$ (ejercicio 10): la deformación con $k$ jorobas deja de subir la acción cuando $T$ pasa de $\frac k2$ períodos. Son los
    puntos conjugados de la U07.
 
-## 6. El routhiano · 🔵 PROFUNDIZACIÓN
+## 6. El routhiano · Para profundizar
 
 A veces conviene un híbrido: tratar las coordenadas ignorables con $H$ (para que su momento sea un número) y las demás con $L$. Si $q_n$ es ignorable, el **routhiano**
 
@@ -281,7 +281,7 @@ El real tiene velocidad constante $u=\frac{x_2-x_1}{t_2-t_1}$ y $S=\frac{m(x_2-x
 
 </details>
 
-**8 ★★ ⏭️** *(un caso de la tabla).* Clasifica en la tabla de la sección 3: (a) una partícula en un potencial $V(x)$; (b) la Atwood con polea de masa; (c) la carga con resorte en
+**8 ★★ · opcional** *(un caso de la tabla).* Clasifica en la tabla de la sección 3: (a) una partícula en un potencial $V(x)$; (b) la Atwood con polea de masa; (c) la carga con resorte en
 un campo magnético de la U05.
 
 <details>
@@ -362,35 +362,35 @@ mínimo en la dirección $k$ cuando $T>\frac{k\pi}\omega$, es decir, $\frac k2$ 
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 Principio de Hamilton</summary>
+<summary>Principio de Hamilton</summary>
 
 $\delta\int_{t_1}^{t_2}L\,dt=0$ con $q(t_1)$, $q(t_2)$ fijos $\iff$ Euler-Lagrange. Estacionario: mínimo solo para tiempos cortos (oscilador: hasta $\frac k2$ períodos en la dirección $k$).
 
 </details>
 
 <details>
-<summary>🃏 Transformada de Legendre</summary>
+<summary>Transformada de Legendre</summary>
 
 $p=\partial L/\partial\dot q$; $H(q,p,t)=\sum p\dot q-L$ con $\dot q(q,p)$. $\partial_pH=\dot q$, $\partial_qH=-\partial_qL$, $\partial_tH=-\partial_tL$. Relativista: $H=\sqrt{p^2c^2+m^2c^4}$.
 
 </details>
 
 <details>
-<summary>🃏 H y la energía</summary>
+<summary>H y la energía</summary>
 
 $H=T_2-T_0+V$. $H=E$ si $\mathbf r(q)$ no depende de $t$. $H$ se conserva si $\partial_tL=0$. Preguntas independientes: aro que gira (se conserva, $\neq E$), resorte $k(t)$ ($=E$, no se conserva).
 
 </details>
 
 <details>
-<summary>🃏 Ignorables en H</summary>
+<summary>Ignorables en H</summary>
 
 $\partial H/\partial q_k=0\Rightarrow p_k=\alpha$ constante, que entra como número: el problema pierde dos variables. Fuerza central: $V_{\text{ef}}=V+\frac{\ell^2}{2mr^2}$ con el signo correcto.
 
 </details>
 
 <details>
-<summary>🃏 Carga en campos</summary>
+<summary>Carga en campos</summary>
 
 $H=\frac{(\mathbf p-q\mathbf A)^2}{2m}+q\phi=\frac12mv^2+q\phi$. El campo magnético no entra en la energía.
 
@@ -398,8 +398,8 @@ $H=\frac{(\mathbf p-q\mathbf A)^2}{2m}+q\phi=\frac12mv^2+q\phi$. El campo magné
 
 ## Para leer más
 
-- **Goldstein** (en el Drive): el segundo capítulo, en la sección del **principio de Hamilton**, y el capítulo de las ecuaciones de Hamilton, en las secciones de
+- **Goldstein**: el segundo capítulo, en la sección del **principio de Hamilton**, y el capítulo de las ecuaciones de Hamilton, en las secciones de
   la **transformada de Legendre**, las coordenadas cíclicas y el routhiano.
 - **Kleppner-Kolenkow**: el apéndice o capítulo de relatividad, para comparar $H=\sqrt{p^2c^2+m^2c^4}$ con la deducción de la energía relativista.
-- Lecturas estándar que no tienes: Landau y Lifshitz, *Mecánica*, el primer capítulo (el principio de mínima acción como punto de partida); Feynman, *Lectures on
+- Otras lecturas estándar: Landau y Lifshitz, *Mecánica*, el primer capítulo (el principio de mínima acción como punto de partida); Feynman, *Lectures on
   Physics*, volumen II, la lección especial sobre el principio de mínima acción.

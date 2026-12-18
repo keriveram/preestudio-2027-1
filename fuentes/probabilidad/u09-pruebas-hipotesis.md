@@ -11,7 +11,7 @@ una varianza y la comparación de dos poblaciones, con datos independientes o pa
 from scipy import stats
 ```
 
-## La idea · 🟢 NÚCLEO
+## La idea · Esencial
 
 El fabricante dice que el período de tu péndulo debería ser $2.000$ s, y tus cinco mediciones dan $\bar x=2.009$ s. ¿La diferencia es real o es ruido? La
 U08 respondería con un intervalo. Una **prueba de hipótesis** hace la pregunta al revés: **si el valor de referencia fuera cierto, ¿qué tan raro sería ver
@@ -19,7 +19,7 @@ datos como los tuyos?** Si sería muy raro, dudas de la referencia; si no, los d
 
 Es un razonamiento por contradicción con ruido: se supone algo, se calcula qué deberías ver, y se compara con lo que viste.
 
-## 1. Las dos hipótesis y el estadístico · 🟢 NÚCLEO
+## 1. Las dos hipótesis y el estadístico · Esencial
 
 - La **hipótesis nula** $H_0$ es la afirmación de referencia, la que se pone a prueba: "no hay efecto", "el valor es el nominal". Siempre lleva un igual:
   $H_0:\ \mu=2.000$ s.
@@ -30,7 +30,7 @@ Es un razonamiento por contradicción con ruido: se supone algo, se calcula qué
   que, **si $H_0$ es cierta** y los datos son normales, sigue una $t_{n-1}$ (U07). Con $\sigma$ conocida se usa $z=\frac{\bar x-\mu_0}{\sigma/\sqrt n}$ y la
   $N(0,1)$.
 
-## 2. El valor $p$ · 🟢 NÚCLEO
+## 2. El valor $p$ · Esencial
 
 El **valor $p$** es la probabilidad, calculada suponiendo que $H_0$ es cierta, de obtener un estadístico **al menos tan extremo** como el observado, en la
 dirección de $H_1$. Un valor $p$ pequeño dice: "si $H_0$ fuera cierta, esto sería raro".
@@ -57,7 +57,7 @@ $1-\alpha$.** El intervalo dice además qué valores son compatibles con los dat
 - No mide el tamaño del efecto. Con millones de datos, una diferencia diminuta y sin importancia da $p$ minúsculo.
 - $p=0.051$ y $p=0.049$ son prácticamente la misma evidencia; el $0.05$ es una convención, no una frontera natural.
 
-## 3. Errores tipo I y II · 🟢 NÚCLEO
+## 3. Errores tipo I y II · Esencial
 
 Una decisión con datos ruidosos puede fallar de dos maneras:
 
@@ -119,7 +119,7 @@ interact(errores,
 
 Con $\delta=0$ las dos curvas coinciden y la "potencia" es $\alpha$: si no hay efecto, solo se rechaza por falsa alarma.
 
-## 4. Pruebas para una proporción y una varianza · 🟢 NÚCLEO
+## 4. Pruebas para una proporción y una varianza · Esencial
 
 **Proporción.** Para $H_0:\ p=p_0$, con $n$ grande:
 
@@ -136,7 +136,7 @@ $$\chi^2=\frac{(n-1)s^2}{\sigma_0^2}\ \sim\ \chi^2_{n-1}.$$
 $\chi^2=\frac{14\cdot2.8^2}{2^2}=27.4$, y $p=P(\chi^2_{14}\ge27.4)=0.017$. Al $5\,\%$ se rechaza: el lote es más disperso de lo prometido. Como en la U08, esta
 prueba depende mucho de que los datos sean normales.
 
-## 5. Dos poblaciones · 🟢 NÚCLEO
+## 5. Dos poblaciones · Esencial
 
 **Dos medias, muestras independientes.** Para $H_0:\ \mu_1=\mu_2$, el estadístico compara la diferencia con su error estándar, que suma las varianzas
 (U05):
@@ -158,7 +158,7 @@ variación entre individuos, que suele ser la mayor, y da pruebas mucho más pot
 **Dos proporciones.** Para $H_0:\ p_1=p_2$, con $\hat p$ la proporción de los dos grupos juntos,
 $z=\frac{\hat p_1-\hat p_2}{\sqrt{\hat p(1-\hat p)\left(\frac1{n_1}+\frac1{n_2}\right)}}$.
 
-> 🧪 **Esto lo mediste en el Lab 9 (campo de una bobina plana).** De la pendiente de $B$ contra $NI$ obtuvieron $\mu_0=(1.51\pm0.07)\times10^{-6}$ T·m/A,
+> **En el laboratorio, práctica 9 (campo de una bobina plana).** De la pendiente de $B$ contra $NI$ obtuvieron $\mu_0=(1.51\pm0.07)\times10^{-6}$ T·m/A,
 > frente a $4\pi\times10^{-7}=1.257\times10^{-6}$ T·m/A. Como prueba de hipótesis: $z=\frac{1.51-1.257}{0.07}=3.6$, y $p=0.0003$. Si la única diferencia
 > fuera el ruido aleatorio, un resultado así saldría en $3$ de cada $10\,000$ experimentos. Por eso concluyeron que hay un **error sistemático**, y lo
 > buscaron: un sensor corrido unos $2.8$ cm del centro explica el $20\,\%$. Así se usa una prueba en el laboratorio: un $p$ pequeño no dice qué falló,
@@ -194,7 +194,7 @@ $z=\frac{-2.2}{1}=-2.2$, $p=2\Phi(-2.2)=0.028<0.05$: se rechaza $H_0$. Hay evide
 
 </details>
 
-**3 ★ ⏭️** *(repite el ejercicio 2).* Con $\sigma=8$ conocida, $36$ datos dan $\bar x=1003.1$ contra $H_0:\ \mu=1000$. Da $z$ y el valor $p$ bilateral y el
+**3 ★ · opcional** *(repite el ejercicio 2).* Con $\sigma=8$ conocida, $36$ datos dan $\bar x=1003.1$ contra $H_0:\ \mu=1000$. Da $z$ y el valor $p$ bilateral y el
 unilateral ($H_1:\ \mu>1000$).
 
 <details>
@@ -299,7 +299,7 @@ simulación, $\delta=0.5$ y $n=16$ dan esa misma potencia.
 
 </details>
 
-**10 ★★.** **El $\mu_0$ del Lab 9.** (a) Repite la cuenta del recuadro: $z$ y valor $p$. (b) ¿Qué incertidumbre habría hecho falta para que la diferencia
+**10 ★★.** **El $\mu_0$ de la práctica 9.** (a) Repite la cuenta del recuadro: $z$ y valor $p$. (b) ¿Qué incertidumbre habría hecho falta para que la diferencia
 fuera de solo $2\sigma$? (c) ¿Por qué no sería correcto "arreglar" el resultado inflando la incertidumbre hasta ese valor?
 
 <details>
@@ -376,7 +376,7 @@ repetición. Por eso un resultado significativo entre muchas pruebas, sin correc
 ## Tarjetas de repaso
 
 <details>
-<summary>🃏 El esquema</summary>
+<summary>El esquema</summary>
 
 $H_0$ (con igual) contra $H_1$ (uni o bilateral, escogida antes). Estadístico $=\frac{\text{estimación}-\text{valor de }H_0}{\text{error estándar}}$. Rechazar si $p\le\alpha$.
 No rechazar no es aceptar.
@@ -384,7 +384,7 @@ No rechazar no es aceptar.
 </details>
 
 <details>
-<summary>🃏 El valor p</summary>
+<summary>El valor p</summary>
 
 Probabilidad, suponiendo $H_0$, de un resultado al menos tan extremo como el observado. No es $P(H_0)$ ni mide el tamaño del efecto. Bilateral al nivel $\alpha$
 equivale a "$\mu_0$ fuera del intervalo de $1-\alpha$".
@@ -392,7 +392,7 @@ equivale a "$\mu_0$ fuera del intervalo de $1-\alpha$".
 </details>
 
 <details>
-<summary>🃏 Errores y potencia</summary>
+<summary>Errores y potencia</summary>
 
 Tipo I: rechazar $H_0$ cierta, probabilidad $\alpha$. Tipo II: no rechazar $H_0$ falsa, probabilidad $\beta$. Potencia $1-\beta$; sube con $n$ y con el efecto.
 $n\approx\left(\frac{(z_{1-\alpha/2}+z_{1-\beta})\sigma}{\delta}\right)^2$.
@@ -400,7 +400,7 @@ $n\approx\left(\frac{(z_{1-\alpha/2}+z_{1-\beta})\sigma}{\delta}\right)^2$.
 </details>
 
 <details>
-<summary>🃏 Una muestra</summary>
+<summary>Una muestra</summary>
 
 Media: $t=\frac{\bar x-\mu_0}{s/\sqrt n}$, $t_{n-1}$ (o $z$ con $\sigma$). Proporción: $z=\frac{\hat p-p_0}{\sqrt{p_0(1-p_0)/n}}$. Varianza: $\chi^2=\frac{(n-1)s^2}{\sigma_0^2}$,
 $\chi^2_{n-1}$.
@@ -408,7 +408,7 @@ $\chi^2_{n-1}$.
 </details>
 
 <details>
-<summary>🃏 Dos muestras</summary>
+<summary>Dos muestras</summary>
 
 Independientes: $t=\frac{\bar x_1-\bar x_2}{\sqrt{s_1^2/n_1+s_2^2/n_2}}$ (Welch). Pareadas: prueba de una media con las diferencias. Proporciones: $z$ con la proporción
 conjunta.
