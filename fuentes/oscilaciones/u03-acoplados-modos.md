@@ -253,6 +253,8 @@ interact(dibujar_acoplados, acople=FloatSlider(min=0.02, max=1.0, step=0.01, val
 - **Coordenadas normales como cambio de base.** Si $A$ es la matriz cuyas columnas son los modos, el cambio $\mathbf x=A\mathbf q$ diagonaliza a la vez $M$ y $K$, y la
   energía queda como suma de energías de osciladores independientes: $E=\sum_n\frac12\left(\mu_n\dot q_n^2+\mu_n\omega_n^2q_n^2\right)$. Por eso los modos no intercambian energía entre sí.
 
+> 🔗 **Conexión con Mecánica Analítica I (más ejemplos).** Los mismos modos y batidos reaparecen en cuatro unidades de la sección extra: dos masas unidas por un resorte se reducen a una sola con la masa reducida y un modo de "respiración" ([U11](../analitica/u11-fuerza-central.ipynb)); una órbita casi circular son dos osciladores cuya razón de frecuencias decide si la figura de Lissajous se cierra ([U12](../analitica/u12-kepler.ipynb)); el giro del plano del péndulo de Foucault es un batido entre dos modos circulares ([U14](../analitica/u14-sistemas-rotantes.ipynb)); y los ejes principales del tensor de inercia ([U15](../analitica/u15-cuerpo-rigido.ipynb)) salen de la misma diagonalización de una matriz simétrica que da los modos normales.
+
 ## Ejercicios
 
 **1 ★.** Dos péndulos de $1$ m y $0.5$ kg están unidos por un resorte de $0.5$ N/m. Halla las dos frecuencias normales y el tiempo que tarda la energía en

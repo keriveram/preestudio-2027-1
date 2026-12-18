@@ -154,6 +154,8 @@ interact(dibujar_ruedita, campo=Dropdown(options=list(CAMPOS_ROT)),
 4. Núcleo suave: el rotacional es positivo cerca del centro y negativo afuera (cambia de signo en $s=1$). Es como un
    alambre grueso con corriente en un sentido, rodeado de corriente de vuelta.
 
+> 🔗 **Conexión con Cálculo Vectorial (Maxwell).** Las ecuaciones de Maxwell en forma diferencial son afirmaciones sobre divergencias y rotacionales; la identidad de la [U08 de Vectorial](../vectorial/u08-divergencia-rotacional.ipynb) es la que permite deducir de ahí la ecuación de onda de la luz.
+
 ## Ejercicios
 
 **1 ★.** Calcula el rotacional de $\mathbf F=(yz,\ xz,\ xy)$. ¿Es conservativo?

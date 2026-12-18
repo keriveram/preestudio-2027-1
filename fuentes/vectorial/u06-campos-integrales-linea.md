@@ -222,6 +222,8 @@ que aumenta $2\pi$ en cada vuelta y por eso no es una función bien definida.) E
 salvo constantes, el **campo magnético de un alambre recto**, y esa circulación $\ne0$ es la ley de
 Ampère: $\oint\mathbf B\cdot d\mathbf r=\mu_0I$ ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)).
 
+> 🔗 **Conexión con Electricidad y Magnetismo.** El campo magnético de un alambre es conservativo fuera de él pero tiene circulación no nula alrededor: el ejemplo clásico de un campo con rotacional cero en una región con agujero ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)). La ley de Faraday da el otro ejemplo, un campo con rotacional no nulo que **no** es un gradiente ([U09 de E&M](../em/u09-induccion.ipynb)).
+
 ## Ejercicios
 
 **1 ★.** Parametriza (a) el segmento de $(1,2)$ a $(4,-1)$ y (b) la circunferencia de radio 3

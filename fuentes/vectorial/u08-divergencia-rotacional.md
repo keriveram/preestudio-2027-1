@@ -206,6 +206,8 @@ tiene $\nabla\cdot=\frac1{r^2}\frac{d}{dr}(1)=0$, y $\frac{\hat{\mathbf s}}{s}$ 
 cargado) también tiene divergencia 0 fuera del eje. Las fórmulas completas, con el rotacional, están
 en cualquier tabla de E&M; no hace falta memorizarlas.
 
+> 🔗 **Conexión con otras materias.** El laplaciano (divergencia del gradiente) es el operador de la ecuación de onda circular y de Bessel en la [U09 de Oscilaciones](../oscilaciones/u09-sonido.ipynb) y de la ecuación de Laplace del potencial; la ley de Ampère en forma diferencial es un cálculo de rotacional ([U08 de E&M](../em/u08-biot-savart-ampere.ipynb)); y para un cuerpo que rota, $\nabla\times\mathbf v=2\boldsymbol\omega$ ([U14 de Analítica](../analitica/u14-sistemas-rotantes.ipynb)).
+
 ## Ejercicios
 
 **1 ★.** Divergencia y rotacional de $\mathbf F=(xy,\ yz,\ zx)$.

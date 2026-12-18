@@ -333,6 +333,8 @@ Si $f$ es un voltaje sobre una resistencia, $f^2$ es la potencia, y Parseval dic
 cruzados**: es la ortogonalidad otra vez. Para la cuadrada, $f^2=1$ y la suma da $\frac12\cdot\frac{16}{\pi^2}\sum_{n\text{ impar}}\frac1{n^2}=\frac{8}{\pi^2}\cdot\frac{\pi^2}{8}=1$ ✓. La
 fundamental sola lleva $\frac{8}{\pi^2}\approx81\%$ de la potencia.
 
+> 🔗 **Conexión con Cálculo Integral.** Los coeficientes $a_n$ y $b_n$ son las integrales de productos de senos y cosenos de la [U2B de Integral](../integral/u2b-trigonometricas.ipynb): su ortogonalidad es lo que permite proyectar $f$ sobre cada armónico.
+
 ## Ejercicios
 
 **1 ★.** Comprueba con la identidad $\sin A\sin B=\frac12[\cos(A-B)-\cos(A+B)]$ que $\int_0^L\sin\frac{2\pi x}L\sin\frac{3\pi x}L\,dx=0$ y que $\int_0^L\sin^2\frac{3\pi x}L\,dx=\frac L2$.

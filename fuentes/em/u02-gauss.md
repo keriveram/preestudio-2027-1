@@ -217,6 +217,8 @@ Un caso físico importante es el **átomo de hidrógeno** en su estado fundament
 carga encerrada resulta $Q_{\text{enc}}(r)=e\,e^{-2r/a}\left(1+\frac{2r}{a}+\frac{2r^2}{a^2}\right)$ (ejercicio 9): el campo del protón
 queda **apantallado** por la nube y desaparece exponencialmente lejos del átomo.
 
+> 🔗 **Conexión con Oscilaciones y Ondas.** Un objeto que cae por un túnel que atraviesa una esfera uniforme siente una fuerza lineal en $r$ (por Gauss) y oscila como un resorte: el oscilador de la [U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb).
+
 ## Ejercicios
 
 **1 ★.** Dentro de una superficie cerrada hay cargas de $+3$ nC y $-5$ nC; afuera hay una de $+7$ nC. ¿Cuál es el

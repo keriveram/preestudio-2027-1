@@ -289,6 +289,8 @@ términos es legítimo porque la serie converge absolutamente.
 > [módulo P1 de Oscilaciones](../oscilaciones/p1-complejos-fasores.ipynb); si los complejos están
 > oxidados, empieza por el [repaso de complejos](../modulo0/repasos/complejos.ipynb).
 
+> 🔗 **Conexión con otras materias.** El $\sin\theta\approx\theta$ de las pequeñas oscilaciones (la brújula de la [U07 de E&M](../em/u07-campo-magnetico-lorentz.ipynb)) y la expansión de segundo orden que da la ecuación de onda en la [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb) son series de Taylor de esta unidad.
+
 ## Ejercicios
 
 **1 ★.** ¿Converge $\sum_{n=1}^\infty\frac{(-1)^n}{\sqrt n}$? ¿Absoluta o condicionalmente?

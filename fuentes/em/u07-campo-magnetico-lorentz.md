@@ -265,6 +265,8 @@ interact(resorte_en_B, w0=FloatSlider(value=2.0, min=0.0, max=3.0, step=0.05),
          t_fin=FloatSlider(value=40.0, min=5.0, max=100.0, step=5.0));
 ```
 
+> 🔗 **Conexión con Mecánica Analítica I (trompo).** Un momento magnético $\boldsymbol\mu=\gamma\mathbf L$ en un campo $\mathbf B$ cumple $\dot{\mathbf L}=\boldsymbol\mu\times\mathbf B$, la misma estructura del trompo: precesa con la frecuencia de Larmor $\omega_L=\gamma B$ ([U16 de Analítica](../analitica/u16-trompo.ipynb)).
+
 ## Ejercicios
 
 **1 ★.** Un protón se mueve a $5\times10^6$ m/s hacia $+x$ en un campo $\mathbf B=0.4\,\hat{\mathbf y}$ T. Halla la fuerza (magnitud y dirección).

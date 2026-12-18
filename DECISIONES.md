@@ -347,3 +347,34 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     el umbral del trompo dormido ($\omega_c=4$ en las unidades de la simulación) y la precesión de los equinoccios ($50.6''$/año). Dos errores propios corregidos al
     revisar: la frontera ondulado/lazos con $\dot\phi_0>0$ (hay un segundo caso de cúspides en $\dot\phi_0=0.2$) y el umbral de la simulación (el deslizador de $\omega_3$ baja hasta $3$ para poder verlo).
     El tipo de camino (cúspides/lazos/ondulado) se calcula desde $u^*=b_\phi/b_\psi$ y los puntos de retorno de la cúbica.
+
+## Cierre de Mecánica Analítica I y revisión final del sitio
+
+66. **Formulario, parciales y referencias de `analitica/` (18 dic 2026).** Se escribieron como páginas Markdown en `book/analitica/`
+    (`formulario`, `parcial-1`, `parcial-2`, `parcial-3`, `referencias`), igual que el formulario, la evaluación final y las referencias de las
+    otras cinco materias (que no están en `fuentes/`: `construir.py` solo convierte cuadernos) y como ya las enlazaba `analitica/index.md`
+    con extensión `.md`. El formulario va en el contenedor `formulario` (dos columnas, imprimible), organizado por capítulo con las fórmulas de las
+    tarjetas de repaso de U01-U16. Cada parcial son 110 min y 100 puntos (nota UNAL = puntos/20): P1 (5 problemas: péndulo elástico, Atwood doble
+    con multiplicadores, partícula en un cono, cuenta cargada en un anillo con $B(t)$, cadena de dos barras con trabajo virtual e impulso), P2 (4:
+    funcional con peso y frontera natural, geodésicas del cono, alambre parabólico que gira, lagrangiano $e^{\gamma t}$ de Caldirola-Kanai),
+    P3 (5: Yukawa, dispersión $\alpha/r^2$, disco en plataforma rotante, placa sobre una diagonal, trompo). Ninguno repite un ejercicio de las unidades.
+    Referencias: se respeta la decisión 59 (Goldstein, Kleppner-Kolenkow, French, Alonso-Finn y los de cálculo como propios; Marion, Hand-Finch,
+    Lanczos, Landau y otros solo nombrados como "no tienes").
+67. **Verificación de los parciales.** Cada resultado se comprobó con SymPy/SciPy antes de subirlo: ecuaciones de Lagrange del péndulo elástico y sus
+    frecuencias (también integrando: $4.964$ y $10.000$ rad/s), aceleraciones y tensiones de la Atwood doble (con dos formulaciones, multiplicadores y
+    coordenadas independientes), $\omega_\rho=\sqrt3\,\Omega_0\sin\alpha$ y el avance de $294^\circ$ entre pericentros en el cono, $p_\varphi$, $h$, $dh/dt$ y
+    la energía de $B(t)$ en el anillo, equilibrio por trabajo virtual y matriz de masa de las dos barras ($\dot\theta_1=-\tfrac67\hat J/m\ell$,
+    $\dot\theta_2=\tfrac{30}7\hat J/m\ell$); extremal y $J=180/7$ del funcional con peso y su frontera natural ($J=7/5$), Beltrami y longitud del cono
+    (también por integración numérica), $H$, $E-H$ y $\omega_c=\sqrt{2ga}$ del alambre parabólico, divergencia nula y determinantes del oscilador de
+    Caldirola-Kanai; $\beta^2=(1+x-x^2)/(1+x)$ y $394.4^\circ$ del Yukawa, $\Theta(b)$ y $\sigma(\Theta)$ de $\alpha/r^2$ (integral numérica y derivada
+    numérica), $r(t)=r_0\sqrt{1+\omega^2t^2}$ y $\varphi=-91.5^\circ$ del disco, tensor, torque ($21$ N m), tasa $5.29$ s$^{-1}$ de la placa, y umbral
+    ($97.0$ rad/s), raíces de la precesión y nutación ($62.72$ rad/s, integrada) del trompo. Dos correcciones de redacción al revisar: la hipótesis
+    "ecuación libre con $\ell'$" de la dispersión $1/r^2$ solo vale para la parte radial, y se retiró una frase sin respaldo sobre $\alpha\to90^\circ$ en el cono.
+68. **Revisión final (18 dic 2026).** `jupyter-book build book` completo, sin errores ni advertencias (solo las líneas de configuración de myst).
+    1192 enlaces relativos revisados en `book/`: ninguno roto. Conexiones: los tres pares pedidos están en ambos sentidos (Vectorial U03 ↔ Analítica U04,
+    Integral U3B ↔ Analítica U08, E&M U07/U08 ↔ Analítica U05). Había 24 recuadros 🔗 que nombraban una página sin recuadro de vuelta (los pendientes de la
+    decisión 58 y los de Analítica U10-U16); se agregaron recuadros recíprocos en Oscilaciones U01, U03 y U08A, Vectorial U02-U08 y U10, E&M U01-U03, U07,
+    U08, U10 y K4, Integral U2C, U3B, U5A y U5B, Probabilidad U06A y Analítica U15, y se reconstruyeron esos cuadernos. Queda sin recíproco solo
+    Integral U5B → repaso de complejos del Módulo 0 (el Módulo 0 es común, no una materia) y los enlaces de una misma materia, que son referencias internas.
+    Casillas de PROGRESO.md: todas marcadas y los archivos existen. Se anotó que `book/_toc.yml` no incluía las cinco páginas nuevas hasta regenerarlo con
+    `construir.py --solo-indice`.

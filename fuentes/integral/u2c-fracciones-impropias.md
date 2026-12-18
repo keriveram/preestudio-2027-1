@@ -218,6 +218,8 @@ for T in [1, 5, 10, 20, 40]:
 print(f"∫ e^(−x²) en [−10, 10] ≈ {trapecio(lambda x: np.exp(-x**2), -10, 10):.6f};  √π = {np.sqrt(np.pi):.6f}")
 ```
 
+> 🔗 **Conexión con otras materias.** La energía disipada en el RC, $\int_0^\infty I^2R\,dt=\frac12CV^2$, es una integral impropia de este tipo ([U06 de E&M](../em/u06-corriente-circuitos-dc.ipynb)); y la gaussiana, que aquí solo se declara convergente, se calcula exactamente en la [U04 de Vectorial](../vectorial/u04-integrales-dobles.ipynb).
+
 ## Ejercicios
 
 **1 ★.** $\displaystyle\int\frac{dx}{x^2-9}$

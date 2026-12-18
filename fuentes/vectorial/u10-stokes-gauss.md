@@ -390,6 +390,8 @@ $$
 
 para todo sólido $E$, y por eso $\nabla\cdot(\nabla\times\mathbf F)=0$.
 
+> 🔗 **Conexión con Electricidad y Magnetismo.** Los teoremas de esta unidad son los que usan los kits de E&M: la divergencia y Gauss ([K1](../em/kit1-flujo.ipynb), [K2](../em/kit2-divergencia.ipynb)), Stokes ([K4](../em/kit4-rotacional.ipynb)), y la carga ligada $\rho_b=-\nabla\cdot\mathbf P$ de los [dieléctricos](../em/u05-dielectricos.ipynb), cuya carga total en un trozo neutro es cero por el teorema de la divergencia.
+
 ## Ejercicios
 
 **1 ★.** Comprueba el teorema de la divergencia para $\mathbf F=(x,0,0)$ en el cubo $[0,1]^3$.

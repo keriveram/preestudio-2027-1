@@ -226,6 +226,8 @@ electrostático: **teorema de Earnshaw**), y el valor de $V$ en un punto es el p
 esfera centrada en él. El método numérico más simple ("relajación": reemplazar cada punto por el promedio de sus
 vecinos) sale de ahí (ejercicio 10).
 
+> 🔗 **Conexión con Cálculo Vectorial.** La hessiana del potencial de una carga tiene traza cero ($\nabla^2V=0$ en el vacío), de ahí que no haya mínimos y el teorema de Earnshaw: es el ejercicio 14 de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb).
+
 ## Ejercicios
 
 **1 ★.** ¿Cuánto trabajo hace el campo sobre un protón que pasa de un punto a $+150$ V a otro a $+50$ V? ¿Gana o

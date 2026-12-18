@@ -145,3 +145,8 @@ parts:
       - file: analitica/u14-sistemas-rotantes
       - file: analitica/u15-cuerpo-rigido
       - file: analitica/u16-trompo
+      - file: analitica/formulario
+      - file: analitica/parcial-1
+      - file: analitica/parcial-2
+      - file: analitica/parcial-3
+      - file: analitica/referencias

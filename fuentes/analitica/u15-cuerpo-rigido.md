@@ -256,6 +256,8 @@ con $W$ el valor asintótico de $\omega_2$, $\lambda=W\sqrt{\frac{(I_3-I_2)(I_2-
 Se verifica sustituyendo en las ecuaciones de Euler (ejercicio 9, con SymPy). El mismo $\lambda$ de la linealización aparece como la tasa de acercamiento a la silla: es la escala de tiempo de **un volteo**. Las otras órbitas se resuelven con **funciones elípticas de Jacobi**
 ($\operatorname{sn},\operatorname{cn},\operatorname{dn}$), cuyo período da el tiempo entre volteos; la separatriz es el límite en que ese período diverge. El efecto de volteos periódicos observado en el espacio se conoce como *efecto Dzhanibekov*.
 
+> 🔗 **Conexión con la U16.** Las ecuaciones de Euler de esta unidad, con el torque del peso como $\mathbf N$, describen el mismo movimiento que el lagrangiano en ángulos de Euler de la [U16](u16-trompo.ipynb): ahí se comprueba que ambas formulaciones dan las mismas ecuaciones del trompo.
+
 ## Ejercicios
 
 **1 ★.** Calcula por integración (a) el momento de inercia de una barra delgada de largo $\ell$ y masa $M$ respecto a un eje perpendicular que pasa por su centro y (b) respecto a uno de sus extremos, y comprueba (b) con Steiner. (c) ¿Cuánto vale respecto a su propio eje?

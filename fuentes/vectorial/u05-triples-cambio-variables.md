@@ -218,6 +218,8 @@ $$
 \qquad A=\int_1^2\int_1^2\frac{1}{2v}\,dv\,du=\frac{\ln2}{2}\approx0.347 .
 $$
 
+> 🔗 **Conexión con Mecánica Analítica I.** Los momentos de inercia $I_{ij}=\int\rho\,(r^2\delta_{ij}-x_ix_j)\,dV$ se calculan con estas integrales triples en cilíndricas y esféricas ([U15 de Analítica](../analitica/u15-cuerpo-rigido.ipynb)).
+
 ## Ejercicios
 
 **1 ★.** $\displaystyle\iiint_Bxyz\,dV$ con $B=[0,1]\times[0,2]\times[0,3]$.

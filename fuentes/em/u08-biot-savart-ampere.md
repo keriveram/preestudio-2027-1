@@ -246,6 +246,8 @@ $\mathbf A$ resulta más fundamental que $\mathbf B$.
 > lagrangiano de una carga es $L=\frac12mv^2-qV+q\mathbf v\cdot\mathbf A$, y de él sale la fuerza de Lorentz. La fuerza magnética no se puede escribir con $\mathbf B$
 > dentro de un lagrangiano, y el momento que se conserva es $m\mathbf v+q\mathbf A$.
 
+> 🔗 **Conexión con Cálculo Vectorial (Taylor).** El desarrollo de segundo orden de la [U03 de Vectorial](../vectorial/u03-maximos-lagrange.ipynb) en una variable es el de las bobinas de Helmholtz del ejercicio 7 de esta unidad.
+
 ## Ejercicios
 
 **1 ★.** ¿Qué campo produce un alambre recto muy largo con $25$ A a $5$ cm?

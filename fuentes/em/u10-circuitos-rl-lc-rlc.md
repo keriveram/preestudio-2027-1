@@ -184,6 +184,8 @@ El mismo método funciona para cualquier red lineal: se reemplaza cada elemento 
 las reglas de serie y paralelo con números complejos. Un filtro **pasa-bajas** RC, por ejemplo, tiene
 $\frac{\tilde V_C}{\tilde V}=\frac{1}{1+i\omega RC}$: deja pasar las frecuencias $\omega\ll1/RC$ y atenúa las altas.
 
+> 🔗 **Conexión con Oscilaciones y Ondas (fasores).** Los circuitos de corriente alterna son los fasores e impedancias del [módulo P1](../oscilaciones/p1-complejos-fasores.ipynb), y el RLC en serie es la misma ecuación de la [P2](../oscilaciones/p2-edo-segundo-orden.ipynb) con $\gamma=R/L$ y $\omega_0=1/\sqrt{LC}$.
+
 ## Ejercicios
 
 **1 ★.** ¿Cuál es la frecuencia natural (en Hz) de un circuito LC con $L=25$ mH y $C=10\ \mu$F?

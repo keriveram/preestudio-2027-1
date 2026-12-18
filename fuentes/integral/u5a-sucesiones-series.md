@@ -280,6 +280,8 @@ valor exacto $\frac{\pi^2}{6}=1.64493$. ¡Mucho mejor que sumar mil términos a 
 Para series con criterio de la razón, el residuo se acota con una geométrica: si
 $\left|\frac{a_{n+1}}{a_n}\right|\le r<1$ para $n\ge N+1$, entonces $R_N\le\frac{a_{N+1}}{1-r}$.
 
+> 🔗 **Conexión con Oscilaciones y Ondas.** Evaluar una serie de Fourier en un punto da series numéricas de este tipo: la cuadrada en $x=\frac\pi2$ da la serie de Leibniz ([U08A de Oscilaciones](../oscilaciones/u08a-series-fourier.ipynb)).
+
 ## Ejercicios
 
 **1 ★.** Calcula el límite o di que no existe: (a) $\frac{5n^3-2}{2n^3+n}$; (b) $\frac{(-1)^n n}{n+1}$;

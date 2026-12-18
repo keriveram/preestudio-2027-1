@@ -302,6 +302,8 @@ energía.
 > alturas en $N$ puntos, el funcional es una función de $N$ variables, y $\nabla J=\mathbf 0$ se vuelve, cuando $N\to\infty$, la ecuación de Euler. Las ligaduras
 > integrales se tratan con un multiplicador constante, como aquí.
 
+> 🔗 **Conexión con Probabilidad.** Minimizar $S(a,b)$ para ajustar una recta es este problema de extremos de dos variables; la fórmula de mínimos cuadrados de la [U10 de Probabilidad](../probabilidad/u10-regresion.ipynb) es la misma cuenta.
+
 ## Ejercicios
 
 **1 ★.** Encuentra y clasifica los puntos críticos de $f=x^2+xy+y^2-3y$.

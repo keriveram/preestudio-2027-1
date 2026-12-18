@@ -284,6 +284,8 @@ MAS alrededor de un equilibrio corrido $\pm\frac{\mu g}{\omega_0^2}$, y la ampli
 exponencialmente, y el bloque se detiene en un tiempo finito. Para saber qué fricción tiene un oscilador real, se grafican los máximos contra el número
 de oscilación: si $\ln x_n$ da una recta, es viscosa; si $x_n$ da una recta, es seca.
 
+> 🔗 **Conexión con Mecánica Analítica I.** En el plano $(x,p)$ el oscilador amortiguado dibuja una **espiral** y el área de fases se encoge; el retrato de fases, la energía y esa pérdida de área se desarrollan en la [U10 de Analítica](../analitica/u10-ecuaciones-hamilton.ipynb).
+
 ## Ejercicios
 
 **1 ★.** ¿Cuál es el período de un péndulo de $1.00$ m en Bogotá, donde $g=9.77$ m/s²? ¿Cuánto debe medir para que $T=2.00$ s exactos?

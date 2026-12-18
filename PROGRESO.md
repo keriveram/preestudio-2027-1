@@ -176,4 +176,4 @@ Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propi
 - [x] Referencias
 
 ## Cierre
-- [ ] Revisión final: enlaces entre unidades, recuadros de conexión en ambos lados, compilación sin advertencias graves
+- [x] Revisión final: enlaces entre unidades, recuadros de conexión en ambos lados, compilación sin advertencias graves

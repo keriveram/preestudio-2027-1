@@ -300,6 +300,8 @@ $\mathbf F=(\mathbf p\cdot\nabla)\mathbf E$ hacia donde el campo crece. Por eso 
 pedacitos de papel **neutros**: el campo del globo los polariza (crea dipolos alineados) y luego los
 jala hacia la región de campo intenso.
 
+> 🔗 **Conexión con otras materias.** La ley de Coulomb con $k=\frac{e^2}{4\pi\varepsilon_0}$ es la fuerza del átomo clásico de la [U12 de Analítica](../analitica/u12-kepler.ipynb) (órbitas de Kepler) y de la dispersión de Rutherford de la [U13](../analitica/u13-dispersion.ipynb); y el electrón en el eje de un anillo cargado es un oscilador armónico para pequeños desplazamientos ([U01 de Oscilaciones](../oscilaciones/u01-osciladores-libres.ipynb)).
+
 ## Ejercicios
 
 **1 ★.** Una carga de $3$ nC está en el origen y otra de $-5$ nC en $(0.2,\ 0,\ 0)$ m. ¿Cuál es la

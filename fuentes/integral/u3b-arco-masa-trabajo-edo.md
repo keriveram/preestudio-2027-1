@@ -244,6 +244,8 @@ $\pi\int_1^\infty\frac{dx}{x^2}=\pi$ (finito), pero la superficie es
 $2\pi\int_1^\infty\frac1x\sqrt{1+\frac1{x^4}}\,dx\ge2\pi\int_1^\infty\frac{dx}{x}=\infty$.
 "Se puede llenar con pintura, pero no pintar."
 
+> 🔗 **Conexión con Mecánica Analítica I (momentos de inercia).** Los centros de masa de esta unidad son integrales del mismo tipo que los momentos de inercia $I=\int\rho\,r^2\,dm$ del tensor de la [U15 de Analítica](../analitica/u15-cuerpo-rigido.ipynb), una dimensión más arriba.
+
 ## Ejercicios
 
 **1 ★.** Calcula con la fórmula la longitud de $y=2x+1$ entre $x=0$ y $x=3$, y comprueba con

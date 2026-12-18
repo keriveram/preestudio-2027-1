@@ -257,6 +257,8 @@ $$
 implícita**). La "regla cíclica" del gas ideal ([U01](u01-derivadas-parciales.ipynb),
 ejercicio 10) sale de aquí para cualquier ecuación de estado $F(P,V,T)=0$.
 
+> 🔗 **Conexión con otras materias.** El gradiente y las curvas de nivel son la base del [kit K3 de E&M](../em/kit3-integral-linea.ipynb) (campo y potencial), y la regla de la cadena con $u=x-vt$ es la que prueba que cualquier $f(x-vt)$ resuelve la ecuación de onda en la [U07 de Oscilaciones](../oscilaciones/u07-limite-continuo.ipynb).
+
 ## Ejercicios
 
 **1 ★.** Gradiente de (a) $f=xe^y+\cos(xy)$; (b) $g=x^2+y^2+z^2$; (c) $h=\ln r$ con $r=\sqrt{x^2+y^2}$.

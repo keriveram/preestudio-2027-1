@@ -206,6 +206,8 @@ $$
 
 Es el $\frac12MR^2$ de las tablas de Mecánica: ahora sabes de dónde sale.
 
+> 🔗 **Conexión con Oscilaciones y Probabilidad.** El truco de las coordenadas polares del ejemplo 5 da la constante $\sigma_t\sqrt{2\pi}$ del paquete gaussiano ([U08B de Oscilaciones](../oscilaciones/u08b-paquetes-incertidumbre.ipynb)), que es la misma que normaliza la distribución normal.
+
 ## Ejercicios
 
 **1 ★.** $\displaystyle\iint_R(x+y)\,dA$ con $R=[0,1]\times[0,2]$.

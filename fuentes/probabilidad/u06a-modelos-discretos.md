@@ -169,6 +169,8 @@ lanzarlo $6$ veces.
 diez sellos seguidos, y "ya le toca cara" es la **falacia del jugador**. La versión continua de esta propiedad es la de la exponencial en la
 [U06B](u06b-modelos-continuos.ipynb).
 
+> 🔗 **Conexión con Mecánica Analítica I.** Contar partículas dispersadas en un detector es un proceso de Poisson, con fluctuación $\sqrt N$ ([U13 de Analítica](../analitica/u13-dispersion.ipynb)).
+
 ## Ejercicios
 
 **1 ★.** Un quiz tiene $10$ preguntas de selección múltiple con $4$ opciones. Si contestas todas al azar: (a) ¿qué modelo sigue el número de aciertos y

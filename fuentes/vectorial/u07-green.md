@@ -185,6 +185,8 @@ así que la circulación por $C$ es la misma que por la circunferencia: $2\pi$, 
 forma de $C$. Es la razón por la que, en la ley de Ampère, la circulación de $\mathbf B$ alrededor de
 un alambre no depende del camino elegido.
 
+> 🔗 **Conexión con otras materias.** El área $A=\oint x\,dy$ que da Green es la de la ley de las áreas de Kepler, $dA/dt=\ell/2\mu$ ([U11 de Analítica](../analitica/u11-fuerza-central.ipynb)); la versión plana del teorema de Stokes es el [kit K4 de E&M](../em/kit4-rotacional.ipynb); y la regla $\oint x\,dy=A$ para curvas paramétricas es el ejemplo 4 de la [U4B de Integral](../integral/u4b-parametricas.ipynb).
+
 ## Ejercicios
 
 **1 ★.** Verifica el teorema de Green para $\mathbf F=(x,\ xy)$ en el cuadrado $[0,1]\times[0,1]$,
