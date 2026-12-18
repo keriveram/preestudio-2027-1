@@ -407,3 +407,13 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     (decenas de MB por página), exige construir JupyterLite dentro de Sphinx y su compatibilidad con Jupyter Book 1.x no está garantizada; el botón
     da lo mismo con un solo sitio lite compartido. El quiz funciona en JupyterLite porque las salidas recién ejecutadas son de confianza; los enlaces
     del diagnóstico a los repasos usan rutas del libro y desde JupyterLite no resuelven (detalle menor: se usan desde la página del libro).
+71. **Enlaces dentro de JupyterLite y formularios en el celular (18 dic 2026).** Al probar el sitio publicado se vio que, dentro de
+    JupyterLite, las rutas relativas del Markdown se resuelven contra `lite/files/`: el botón «▶ Abrir interactivo aquí» de cada cuaderno
+    llevaba a `lite/files/lite/notebooks/…` (ruta rota) y los enlaces a prerrequisitos abrían el `.ipynb` crudo. Se arregla solo en la copia
+    que va a lite (`construir_lite.py`, función `adaptar_para_lite`; los `.ipynb` de `book/` y el libro estático no cambian): se quita el botón
+    (ya estás en el modo interactivo; queda Colab) y los enlaces a cuadernos pasan a `/preestudio-2027-1/lite/notebooks/index.html?path=…`
+    (y a páginas `.md`, a su `.html` del libro). Se usan rutas absolutas del sitio porque JupyterLite no toca las que empiezan por «/»
+    (`URLExt.isLocal`); la raíz sale de `REPO` en `construir.py`, así que si el sitio cambia de dominio o de nombre hay que revisarla.
+    Formularios: un celular en «vista de escritorio» dice tener ~980 px, así que la regla `max-width: 800px` no entraba y quedaban dos
+    columnas apretadas con fórmulas cortadas. Ahora las columnas dependen del ancho real del contenido (`columns: 22rem 2`) y párrafos y
+    fórmulas largas hacen scroll horizontal en vez de cortarse; al imprimir siguen las dos columnas y sin scroll.
