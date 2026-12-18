@@ -173,7 +173,7 @@ Para un amigo de Orizo (la ve en 2027-1); va después del Paso 4. Sección propi
 - [x] Parcial 1 (Cap. 1)
 - [x] Parcial 2 (Cap. 2)
 - [x] Parcial 3 (Caps. 3-4)
-- [ ] Referencias
+- [x] Referencias
 
 ## Cierre
 - [ ] Revisión final: enlaces entre unidades, recuadros de conexión en ambos lados, compilación sin advertencias graves
