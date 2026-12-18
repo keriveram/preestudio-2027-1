@@ -14,8 +14,10 @@ frescos.
    mínimo para llegar bien a clase; lo 🔵 **PROFUNDIZACIÓN**, si te sobra tiempo.
 3. **Ejercicios**: ★ fácil, ★★ medio, ★★★ difícil; ⏭️ indica que repite técnica y lo puedes
    saltar. Abre *Pista 1* antes que *Pista 2*, y la *Solución* solo al final.
-4. **Simulaciones**: en el sitio ves la gráfica fija. Con el botón **Abrir en Colab** (arriba de
-   cada unidad) ejecuta primero la celda ⚙️ *Configuración* y luego las celdas con deslizadores.
+4. **Simulaciones**: en la página ves la gráfica fija. Con el botón **▶ Abrir interactivo aquí**
+   (arriba de cada unidad) el cuaderno corre en tu navegador, sin instalar nada: espera a que
+   cargue (la primera vez tarda uno o dos minutos) y corre las celdas con `Shift+Enter` o
+   *Run → Run All Cells*. **Abrir en Colab** queda como alternativa.
 5. **Quiz y tarjetas**: el quiz del final se califica solo, aquí mismo. Vuelve a las 🃏
    tarjetas de repaso 2-3 días después.
 6. Los recuadros 🔗 **Conexión** muestran dónde se toca una materia con otra.

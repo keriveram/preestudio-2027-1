@@ -156,7 +156,7 @@ plt.tight_layout(); plt.show()
 
 Las derivadas de Euler-Lagrange son mecánicas pero largas, y es fácil equivocarse en un signo. SymPy las hace en forma simbólica, y con `lambdify`
 el resultado se vuelve una función de NumPy que `solve_ivp` puede integrar. Este flujo se usa en el resto del curso, así que las celdas de esta sección
-están a la vista: ábrelas en Colab y cámbiales el sistema.
+están a la vista: ábrelas con «▶ Abrir interactivo aquí» (o en Colab) y cámbiales el sistema.
 
 **Paso 0. Herramientas.** `dynamicsymbols` crea funciones del tiempo, e `init_vprinting` muestra sus derivadas con puntos, como en el papel. Las
 tres funciones de abajo son todo el flujo: las ecuaciones de Lagrange, el paso a NumPy y el sistema de primer orden para `solve_ivp`.
@@ -270,7 +270,7 @@ interact(dibujar_instante, tiempo=FloatSlider(min=1, max=20, step=0.05, value=6,
 
 Cuando $\theta_2$ pasa de $180°$ (o baja de $-180°$), la masa 2 dio la vuelta por encima del soporte; las curvas no se recortan a $\pm180°$ para que esas vueltas se
 vean. Para otro sistema, solo cambian el paso 1 (coordenadas, posiciones, $T$ y $V$) y los valores del paso 3. Si prefieres una animación de verdad,
-`matplotlib.animation.FuncAnimation` con `HTML(anim.to_jshtml())` la produce en Colab a partir de `sol`.
+`matplotlib.animation.FuncAnimation` con `HTML(anim.to_jshtml())` la produce en el modo interactivo o en Colab a partir de `sol`.
 
 ## 5. Soportes que se mueven · 🟢 NÚCLEO
 

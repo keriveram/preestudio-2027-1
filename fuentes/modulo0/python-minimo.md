@@ -9,9 +9,13 @@ saber programar en serio: basta con tres herramientas.
 | `matplotlib.pyplot` (`plt`) | gráficas | `plt.plot`, `plt.xlabel`, `plt.legend`, `plt.subplots` |
 | `ipywidgets` | deslizadores | `interact(funcion, parametro=(min, max, paso))` |
 
-**Cómo correr un cuaderno.** Pulsa el botón **Abrir en Colab** de arriba. En Colab, ejecuta
-primero la celda ⚙️ *Configuración* (botón ▶ a la izquierda, o `Shift+Enter`) y luego cada
-celda en orden. Si algo falla, *Entorno de ejecución → Reiniciar y ejecutar todo*.
+**Cómo correr un cuaderno (modo interactivo del sitio).** Pulsa **▶ Abrir interactivo aquí**,
+arriba de cada página: el cuaderno se abre en una pestaña nueva con Python corriendo en tu propio
+navegador, sin instalar nada. La primera vez tarda uno o dos minutos en cargar (descarga Python y
+las librerías); después es más rápido. Corre las celdas en orden con `Shift+Enter`, o todas con
+*Run → Run All Cells*; la celda ⚙️ *Configuración* va primero. Tus cambios se guardan solo en tu
+navegador. Alternativa: **Abrir en Colab** (si algo falla allí, *Entorno de ejecución → Reiniciar
+y ejecutar todo*).
 
 ## 1. numpy: cuentas con muchos números a la vez
 
@@ -102,8 +106,9 @@ def dibujar_seno(A=1.0, w=1.0, fase=0.0):
 dibujar_seno()    # en el sitio se ve esta figura fija
 ```
 
-En Colab o Jupyter, la celda siguiente muestra los deslizadores (en el sitio web no aparecen,
-porque no hay Python corriendo detrás):
+En el modo interactivo (botón **▶ Abrir interactivo aquí**), en Colab o en Jupyter, la celda
+siguiente muestra los deslizadores (en la página estática no aparecen, porque no hay Python
+corriendo detrás):
 
 ```{code-cell}
 :tags: [interactivo]
@@ -129,7 +134,7 @@ interact(dibujar, parametro1=(min, max, paso))     # deslizadores
 ```
 
 Para experimentar, cambia **la fórmula del paso 3** o **el rango del deslizador**. Si algo se
-rompe, vuelve a abrir el cuaderno desde el sitio: tu copia en Colab no afecta el original.
+rompe, vuelve a abrir el cuaderno desde el sitio: tu copia (en el navegador o en Colab) no afecta el original.
 
 ## Ejercicios
 
@@ -266,7 +271,7 @@ Escribo una función `dibujar(p=...)` y llamo `interact(dibujar, p=(min, max, pa
 </details>
 
 <details>
-<summary>🃏 ¿Qué hago si sale `NameError` en Colab?</summary>
+<summary>🃏 ¿Qué hago si sale `NameError` (en el modo interactivo o en Colab)?</summary>
 
 Ejecutar primero la celda ⚙️ de configuración (o *Reiniciar y ejecutar todo*).
 

@@ -378,3 +378,20 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     Integral U5B → repaso de complejos del Módulo 0 (el Módulo 0 es común, no una materia) y los enlaces de una misma materia, que son referencias internas.
     Casillas de PROGRESO.md: todas marcadas y los archivos existen. Se anotó que `book/_toc.yml` no incluía las cinco páginas nuevas hasta regenerarlo con
     `construir.py --solo-indice`.
+69. **Modo interactivo dentro del sitio con JupyterLite (18 dic 2026).** Cada página trae ahora el botón principal «▶ Abrir interactivo aquí»
+    (`construir.py`, función `botones`) que abre su cuaderno en `lite/notebooks/index.html?path=<materia>/<página>.ipynb`, con ruta relativa
+    (`../` según la profundidad), así que sirve igual en `keriveram.github.io/preestudio-2027-1/` y en local; Colab queda al lado como alternativa.
+    `herramientas/construir_lite.py` (lo llama `deploy.yml` después de `jupyter-book build`) copia todos los `.ipynb` de `book/` conservando carpetas y
+    corre `jupyter lite build` (jupyterlite-core y jupyterlite-pyodide-kernel 0.9.0, fijados porque con esas versiones se probó; Pyodide 314.0.8 se
+    carga desde jsdelivr, como trae el kernel por defecto). Se incluyen las interfaces `notebooks` (Notebook 7, más sencilla que JupyterLab) y `lab`.
+    ipywidgets no viene en Pyodide: sus ruedas (ipywidgets, comm, jupyterlab_widgets, mismas versiones que el entorno de compilación) se publican
+    en el índice de piplite del sitio (`lite/pypi/`), para no depender de PyPI. La celda ⚙️ detecta Pyodide (`"pyodide" in sys.modules` o
+    `sys.platform == "emscripten"`) y entonces hace `await piplite.install(["numpy", "matplotlib", "ipywidgets"])` (o micropip); hay que pedir numpy
+    y matplotlib explícitamente porque con un `await` en la celda el cargador automático de Pyodide no detecta los `import`. En Colab y Jupyter la celda
+    sigue igual (el `await` está en una rama que no se ejecuta). Los cuadernos existentes se actualizaron con un script (celda ⚙️, botones, aviso de
+    las celdas `interactivo`) sin re-ejecutarlos; solo se reconstruyeron Python mínimo, Integral U2A y Analítica U03, cuyo texto mencionaba Colab.
+    Prueba: Chromium headless con Pyodide servido localmente, «Run All Cells» en los 106 cuadernos del sitio: todos corren de principio a fin sin errores (253 deslizadores y 290 figuras dibujados, quices montados; numpy, scipy, sympy, matplotlib e ipywidgets cargan).
+    **Se descartó** incrustar los deslizadores en la página con jupyterlite-sphinx (Voici/NotebookLite): cada página cargaría Pyodide en un iframe
+    (decenas de MB por página), exige construir JupyterLite dentro de Sphinx y su compatibilidad con Jupyter Book 1.x no está garantizada; el botón
+    da lo mismo con un solo sitio lite compartido. El quiz funciona en JupyterLite porque las salidas recién ejecutadas son de confianza; los enlaces
+    del diagnóstico a los repasos usan rutas del libro y desde JupyterLite no resuelven (detalle menor: se usan desde la página del libro).

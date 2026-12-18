@@ -175,7 +175,7 @@ $$
 
 Derivar tu respuesta es la mejor manera de verificarla. Esta función lo hace numéricamente:
 dibuja $f$ y la derivada numérica de tu $F$; si las curvas coinciden, tu primitiva es correcta.
-En Colab, cámbiala por tus propias respuestas de los ejercicios.
+En el modo interactivo (o en Colab), cámbiala por tus propias respuestas de los ejercicios.
 
 ```{code-cell}
 def comprobar(F, f, a=0.2, b=3.0, titulo=""):

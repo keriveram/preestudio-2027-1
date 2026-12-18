@@ -25,7 +25,7 @@ html:
   use_edit_page_button: false
   home_page_in_navbar: false
   extra_footer: |
-    <p>Material de estudio original para preparar el semestre 2027-1. Los quices se califican solos en el navegador.</p>
+    <p>Material de estudio original para preparar el semestre 2027-1. Los quices se califican solos en el navegador. Con «▶ Abrir interactivo aquí» cada cuaderno corre en tu navegador (JupyterLite, sin instalar nada; la primera carga tarda un poco); «Abrir en Colab» queda como alternativa.</p>
 
 parse:
   myst_enable_extensions:
