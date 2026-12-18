@@ -20,6 +20,7 @@
   var AVISO_MS = 5 * 60 * 1000;
   var instancias = [];
   var audioCtx = null;
+  var activa = null;      /* cronómetro que se muestra flotante */
 
   /* ---------- utilidades ---------- */
   function guardar(clave, valor) {
@@ -86,6 +87,7 @@
     this.t0 = g.t0 || null;            /* marca de inicio del tramo en curso (null si está parado) */
     this.estado = g.estado || 'listo'; /* listo | corriendo | pausa | terminado */
     this.sonido = (leer('sonido') !== false);
+    this.flota = (leer('flota') !== false);
     this.avisoDado = false;
     this.finDado = false;
     this.confirmaReinicio = null;
@@ -93,6 +95,7 @@
     this.construir();
     this.sincronizarBanderas();
     if (this.estado === 'corriendo' && !this.t0) this.estado = 'pausa';
+    if (this.estado === 'corriendo' || (this.estado === 'pausa' && !activa)) activa = this;
     this.pintar();
     var yo = this;
     this.timer = setInterval(function () { yo.tic(); }, 250);
@@ -107,20 +110,15 @@
       '<div class="cr-cuerpo" data-estado="listo">' +
         '<div class="cr-cabecera">' +
           '<span class="cr-etiqueta"></span>' +
-          '<span class="cr-estado"><i class="cr-led" aria-hidden="true"></i><b class="cr-estado-txt"></b></span>' +
+          '<span class="cr-estado-txt"></span>' +
         '</div>' +
-        '<div class="cr-pantalla" role="timer" aria-live="off">' +
-          '<div class="cr-digitos"><span class="cr-fantasma" aria-hidden="true"></span><span class="cr-valor"></span></div>' +
-          '<div class="cr-sub"></div>' +
-          '<div class="cr-barra" aria-hidden="true"><span class="cr-relleno"></span></div>' +
-        '</div>' +
+        '<div class="cr-digitos" role="timer" aria-live="off"><span class="cr-valor"></span></div>' +
         '<div class="cr-controles">' +
           '<button type="button" class="cr-tecla cr-principal"></button>' +
           '<button type="button" class="cr-tecla cr-terminar">Terminé</button>' +
-          '<button type="button" class="cr-tecla cr-reiniciar">Reiniciar</button>' +
+          '<button type="button" class="cr-tecla cr-reiniciar" aria-label="Reiniciar" title="Reiniciar">Reiniciar</button>' +
         '</div>' +
         '<div class="cr-config">' +
-          '<span class="cr-config-et">Duración</span>' +
           '<span class="cr-stepper">' +
             '<button type="button" class="cr-mini cr-menos" aria-label="Quitar 5 minutos">−</button>' +
             '<input class="cr-min" type="number" inputmode="numeric" min="1" max="600" step="1" aria-label="Duración en minutos">' +
@@ -129,6 +127,7 @@
           '<span class="cr-unidad">min</span>' +
           '<button type="button" class="cr-enlace cr-sug"></button>' +
           '<button type="button" class="cr-enlace cr-snd" aria-pressed="true"></button>' +
+          '<button type="button" class="cr-enlace cr-flt" aria-pressed="true"></button>' +
         '</div>' +
         '<p class="cr-resultado" role="status" aria-live="polite"></p>' +
       '</div>';
@@ -137,9 +136,6 @@
     this.etiqueta = q('.cr-etiqueta');
     this.estadoTxt = q('.cr-estado-txt');
     this.valor = q('.cr-valor');
-    this.fantasma = q('.cr-fantasma');
-    this.sub = q('.cr-sub');
-    this.relleno = q('.cr-relleno');
     this.bPrincipal = q('.cr-principal');
     this.bTerminar = q('.cr-terminar');
     this.bReiniciar = q('.cr-reiniciar');
@@ -148,6 +144,7 @@
     this.bMas = q('.cr-mas');
     this.bSug = q('.cr-sug');
     this.bSnd = q('.cr-snd');
+    this.bFlt = q('.cr-flt');
     this.resultado = q('.cr-resultado');
     this.etiqueta.textContent = this.titulo;
 
@@ -165,6 +162,11 @@
       guardar('sonido', yo.sonido);
       yo.sincronizarSonidoTecla();
       if (yo.sonido) prepararAudio();
+    });
+    this.bFlt.addEventListener('click', function () {
+      yo.flota = !yo.flota;
+      guardar('flota', yo.flota);
+      yo.pintar();
     });
   };
 
@@ -192,6 +194,8 @@
     if (this.estado === 'listo') { this.acum = 0; this.avisoDado = (this.plan <= 5); this.finDado = false; this.resultado.textContent = ''; }
     this.t0 = Date.now();
     this.estado = 'corriendo';
+    activa = this;
+    instancias.forEach(function (o) { if (o !== yo) o.pintar(); });
     this.pedirPantallaActiva();
     this.persistir(); this.pintar();
   };
@@ -265,7 +269,7 @@
   };
 
   Cronometro.prototype.sincronizarSonidoTecla = function () {
-    this.bSnd.textContent = this.sonido ? '🔔 Avisos: sí' : '🔕 Avisos: no';
+    this.bSnd.textContent = this.sonido ? 'avisos: sí' : 'avisos: no';
     this.bSnd.setAttribute('aria-pressed', this.sonido ? 'true' : 'false');
   };
 
@@ -277,41 +281,40 @@
     var txt = extra ? '+' + reloj(-r, horas) : reloj(r, horas);
     if (this.estado === 'listo') txt = reloj(plan, horas);
     this.valor.textContent = txt;
-    this.fantasma.textContent = txt.replace(/[0-9]/g, '8');
 
-    /* nivel de color de la pantalla */
-    var nivel = 'normal';
-    if (this.estado === 'listo') nivel = 'normal';
-    else if (extra) nivel = 'extra';
-    else if (r <= AVISO_MS && this.plan > 5) nivel = 'rojo';
-    else if (r <= 10 * 60000 && this.plan > 10) nivel = 'ambar';
-    if (this.estado === 'terminado') nivel = 'quieto';
+    /* Blanco todo el tiempo; rojo solo en los últimos 5 min (y al pasarse). */
+    var rojo = this.estado !== 'listo' && this.estado !== 'terminado' && (extra || (r <= AVISO_MS && this.plan > 5));
+    if (this.estado === 'terminado') rojo = extra;
     this.cuerpo.setAttribute('data-estado', this.estado);
-    this.cuerpo.setAttribute('data-nivel', nivel);
+    this.cuerpo.setAttribute('data-rojo', rojo ? '1' : '0');
 
-    var etiquetas = { listo: 'LISTO', corriendo: 'EN CURSO', pausa: 'EN PAUSA', terminado: 'TERMINADO' };
+    var etiquetas = { listo: '', corriendo: '', pausa: 'en pausa', terminado: 'terminado' };
     var et = etiquetas[this.estado];
-    if (this.estado === 'corriendo' && extra) et = 'TIEMPO CUMPLIDO';
+    if (this.estado === 'corriendo' && extra) et = 'tiempo cumplido';
     this.estadoTxt.textContent = et;
-
-    var frac = this.estado === 'listo' ? 0 : limitar(this.usado() / plan, 0, 1);
-    this.relleno.style.width = (frac * 100).toFixed(2) + '%';
-    this.sub.textContent = this.estado === 'listo'
-      ? 'Duración: ' + duracion(plan)
-      : (extra ? 'Tiempo de más sobre ' + duracion(plan) : 'Transcurrido ' + duracion(this.usado()) + ' de ' + duracion(plan));
 
     this.bPrincipal.textContent = { corriendo: 'Pausar', pausa: 'Continuar', terminado: 'Terminado', listo: 'Iniciar' }[this.estado];
     this.bPrincipal.disabled = this.estado === 'terminado';
     this.bTerminar.disabled = (this.estado === 'listo' || this.estado === 'terminado');
     this.bReiniciar.disabled = (this.estado === 'listo');
-    this.bReiniciar.textContent = this.confirmaReinicio !== null ? '¿Seguro? Toca otra vez' : 'Reiniciar';
+    this.bReiniciar.textContent = this.confirmaReinicio !== null ? '¿Seguro?' : 'Reiniciar';
 
     var editable = this.estado === 'listo';
     this.inputMin.disabled = !editable; this.bMenos.disabled = !editable || this.plan <= 1; this.bMas.disabled = !editable || this.plan >= 600;
     if (document.activeElement !== this.inputMin) this.inputMin.value = this.plan;
-    this.bSug.textContent = 'Sugerido: ' + this.sugerido + ' min';
+    this.bSug.textContent = 'sugerido ' + this.sugerido + ' min';
     this.bSug.disabled = !editable || this.plan === this.sugerido;
+    this.bSnd.style.display = this.bFlt.style.display = this.bSug.style.display = this.estado === 'terminado' ? 'none' : '';
     this.sincronizarSonidoTecla();
+    this.bFlt.textContent = this.flota ? 'esquina: sí' : 'esquina: no';
+    this.bFlt.setAttribute('aria-pressed', this.flota ? 'true' : 'false');
+
+    /* Flotante: mientras corre o está en pausa se queda fijo en una esquina de la pantalla. */
+    var activo = (this.estado === 'corriendo' || this.estado === 'pausa') && this.flota && activa === this;
+    if (activo && !this.el.classList.contains('cr-flota-activo')) this.el.style.minHeight = this.el.offsetHeight + 'px';
+    if (!activo && this.el.classList.contains('cr-flota-activo')) this.el.style.minHeight = '';
+    this.el.classList.toggle('cr-flota-activo', activo);
+    this.cuerpo.classList.toggle('cr-flota', activo);
   };
 
   /* ---------- arranque ---------- */
@@ -320,6 +323,7 @@
     for (var i = 0; i < nodos.length; i++) {
       if (!nodos[i].dataset.listo) new Cronometro(nodos[i], i);
     }
+    instancias.forEach(function (c) { c.pintar(); });
   }
   document.addEventListener('visibilitychange', function () {
     if (document.visibilityState !== 'visible') return;
