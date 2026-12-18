@@ -378,7 +378,19 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     Integral U5B → repaso de complejos del Módulo 0 (el Módulo 0 es común, no una materia) y los enlaces de una misma materia, que son referencias internas.
     Casillas de PROGRESO.md: todas marcadas y los archivos existen. Se anotó que `book/_toc.yml` no incluía las cinco páginas nuevas hasta regenerarlo con
     `construir.py --solo-indice`.
-69. **Modo interactivo dentro del sitio con JupyterLite (18 dic 2026).** Cada página trae ahora el botón principal «▶ Abrir interactivo aquí»
+69. **Cronómetro opcional para todas las evaluaciones (18 dic 2026).** Un único componente reutilizable en `book/_static/cronometro.js` y
+    `cronometro.css`, registrado en `book/_config.yml` (`html_js_files` / `html_css_files`). Se usa con una línea de HTML en cualquier página:
+    `<div class="cronometro" data-minutos="110" data-titulo="Parte A" data-id="em-A"></div>`; al cambiarlo se actualizan todas las evaluaciones.
+    Diseño **minimalista y plano** (a pedido de Orizo, tras una primera versión muy vistosa): panel oscuro, hora en blanco, esquinas apenas redondeadas
+    (4 px), sin sombras ni degradados ni bordes; la hora solo se pone **roja en los últimos 5 min** (y al pasarse). La hora usa la fuente de siete segmentos **DSEG7 Classic Bold** (SIL OFL 1.1, de npm `dseg`; archivo en `book/_static/fonts/` con su licencia). Mientras corre o está en pausa se
+    queda **fijo en una esquina de la pantalla** (se puede desactivar con «esquina: no») y se puede pausar en cualquier momento.
+    Es **opcional**: la duración por defecto sale de la propia evaluación (Analítica 110 por parcial; E&M 110 por parte, la Parte C no lleva; Integral 90;
+    Oscilaciones 100; Vectorial 100; Probabilidad 60) y se puede cambiar (−/+ de 5 min o escribiendo el número). Sin ruido salvo dos avisos: a 5 min del final
+    y al llegar a cero (se puede silenciar con «avisos»). Pasado el cero sigue contando «tiempo de más»; «Terminé» dice si fuiste sobrado (≤85 % del
+    tiempo), justo (≤100 %) o corto (te pasaste). Guarda el estado en `localStorage` (sobrevive a recargar) y no se imprime. El sonido necesita un toque previo
+    (por eso solo suena después de «Iniciar») y en iPhone no suena con el interruptor de silencio. Se corrigió la redacción de las introducciones: el reloj es
+    una sugerencia, no una obligación.
+70. **Modo interactivo dentro del sitio con JupyterLite (18 dic 2026).** Cada página trae ahora el botón principal «▶ Abrir interactivo aquí»
     (`construir.py`, función `botones`) que abre su cuaderno en `lite/notebooks/index.html?path=<materia>/<página>.ipynb`, con ruta relativa
     (`../` según la profundidad), así que sirve igual en `keriveram.github.io/preestudio-2027-1/` y en local; Colab queda al lado como alternativa.
     `herramientas/construir_lite.py` (lo llama `deploy.yml` después de `jupyter-book build`) copia todos los `.ipynb` de `book/` conservando carpetas y

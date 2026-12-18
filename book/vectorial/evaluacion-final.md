@@ -1,7 +1,7 @@
 # Evaluación final · Cálculo Vectorial
 
 Simulacro en dos partes, como los parciales del semestre. Hazlo **con reloj, sin calculadora** y sin
-mirar las soluciones hasta terminar cada parte. Las soluciones están plegadas debajo de cada problema.
+mirar las soluciones hasta terminar cada parte. Las soluciones están plegadas debajo de cada problema. Cada parte trae un cronómetro opcional; puedes cambiar su duración para saber si vas justo, sobrado o corto.
 
 - **Parte A** (unidades U01-U05: derivadas, extremos, integrales múltiples): 100 minutos, 50 puntos.
 - **Parte B** (unidades U06-U10: campos, integrales de línea y de superficie, teoremas): 100 minutos,
@@ -15,6 +15,9 @@ para las primeras semanas: los problemas B1, B4 y B6 son el "kit" que E&M da por
 ---
 
 ## Parte A · Derivadas, extremos e integrales múltiples (50 puntos)
+
+<div class="cronometro" data-minutos="100" data-titulo="Parte A" data-id="vectorial-A"></div>
+
 
 **A1 (8 pts).** (a) Muestra que $\displaystyle\lim_{(x,y)\to(0,0)}\frac{x^2y}{x^4+y^2}$ no existe.
 (b) Con $f(x,y)=x\,e^{xy}$, calcula $f_x$, $f_y$ y comprueba que $f_{xy}=f_{yx}$.
@@ -120,6 +123,9 @@ sube el centro.)
 ---
 
 ## Parte B · Campos, integrales de línea y de superficie, teoremas (50 puntos)
+
+<div class="cronometro" data-minutos="100" data-titulo="Parte B" data-id="vectorial-B"></div>
+
 
 **B1 (8 pts).** (a) Calcula $\int_C(x+y)\,ds$ sobre el segmento de $(0,0)$ a $(3,4)$.
 (b) Calcula el trabajo de $\mathbf F=(y,\ x^2)$ a lo largo de la parábola $y=x^2$ de $(0,0)$ a $(1,1)$.

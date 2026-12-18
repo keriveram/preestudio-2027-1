@@ -2,7 +2,7 @@
 
 Simulacro en dos partes, con problemas de varios pasos como los de un parcial. Hazlo **con reloj** (calculadora sí, Python no),
 con el [formulario](formulario.md) y su tabla de valores críticos a la mano, y sin mirar las soluciones hasta terminar cada parte.
-Las soluciones están plegadas debajo de cada problema. Todos los datos son inventados para el ejercicio, salvo donde se dice.
+Las soluciones están plegadas debajo de cada problema. Todos los datos son inventados para el ejercicio, salvo donde se dice. Cada parte trae un cronómetro opcional; puedes cambiar su duración para saber si vas justo, sobrado o corto.
 
 - **Parte A** (U01-U06B: datos, probabilidad, variables aleatorias y modelos): 60 minutos, 50 puntos.
 - **Parte B** (U07-U10: muestreo, intervalos, pruebas y regresión): 60 minutos, 50 puntos.
@@ -14,6 +14,9 @@ vas corto de tiempo, prioriza A2, A4, B1 y B4.
 ---
 
 ## Parte A · Datos y probabilidad (50 puntos)
+
+<div class="cronometro" data-minutos="60" data-titulo="Parte A" data-id="probabilidad-A"></div>
+
 
 **A1 (10 pts).** Diez mediciones del tiempo de caída de una esfera, en segundos:
 $0.452,\ 0.447,\ 0.461,\ 0.455,\ 0.449,\ 0.458,\ 0.503,\ 0.451,\ 0.456,\ 0.453$.
@@ -109,6 +112,9 @@ probabilidad hay a lo sumo una fuera?
 ---
 
 ## Parte B · Inferencia (50 puntos)
+
+<div class="cronometro" data-minutos="60" data-titulo="Parte B" data-id="probabilidad-B"></div>
+
 
 **B1 (12 pts).** Ocho mediciones de la velocidad del sonido en el aire, en m/s:
 $341.2,\ 344.8,\ 339.5,\ 343.1,\ 345.6,\ 340.9,\ 342.7,\ 344.0$.

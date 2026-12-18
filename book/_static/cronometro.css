@@ -1,0 +1,104 @@
+/* Tipografía de siete segmentos: DSEG7 Classic (Keshikan), licencia SIL OFL 1.1; ver fonts/DSEG-LICENSE.txt */
+@font-face {
+  font-family: "DSEG7";
+  src: url("fonts/DSEG7Classic-Bold.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+/* Cronómetro de evaluaciones · diseño plano y minimalista.
+   Pantalla oscura con la hora en blanco; solo se pone roja en los últimos 5 minutos.
+   Sin sombras, sin degradados y sin bordes: igual en tema claro y oscuro. */
+
+.cronometro { margin: 1.2rem 0; max-width: 400px; }
+
+.cr-cuerpo {
+  --cr-fondo: #161616;
+  --cr-tecla: #262626;
+  --cr-tecla-h: #333333;
+  --cr-tenue: #8c8c8c;
+  --cr-hora: #ffffff;
+  padding: 12px 14px 12px;
+  border-radius: 4px;
+  background: var(--cr-fondo);
+  color: var(--cr-hora);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Liberation Sans", Arial, sans-serif;
+  box-sizing: border-box;
+}
+.cr-cuerpo *, .cr-cuerpo *::before, .cr-cuerpo *::after { box-sizing: border-box; }
+.cr-cuerpo[data-rojo="1"] { --cr-hora: #ff4b4b; }
+
+.cr-cabecera {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+  font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--cr-tenue);
+  min-height: 1em;
+}
+.cr-etiqueta { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cr-estado-txt { white-space: nowrap; }
+
+.cr-digitos {
+  margin: 6px 0 12px; line-height: 1.1; color: var(--cr-hora);
+  font-family: "DSEG7", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: clamp(2rem, 10.5vw, 3.1rem); font-weight: 700; letter-spacing: .02em;
+  white-space: nowrap;
+}
+.cr-cuerpo[data-estado="pausa"] .cr-digitos { opacity: .45; }
+.cr-cuerpo[data-estado="terminado"] .cr-digitos { opacity: .85; }
+
+.cr-controles { display: flex; gap: 8px; }
+.cr-tecla {
+  appearance: none; border: 0; border-radius: 3px; cursor: pointer; flex: 0 0 auto;
+  min-height: 38px; padding: 0 14px; font: inherit; font-size: .85rem; font-weight: 500;
+  color: #e6e6e6; background: var(--cr-tecla);
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.cr-tecla:hover:not(:disabled) { background: var(--cr-tecla-h); }
+.cr-tecla:disabled { opacity: .35; cursor: default; }
+.cr-principal { flex: 1 1 auto; background: #ffffff; color: #111111; font-weight: 600; }
+.cr-principal:hover:not(:disabled) { background: #dcdcdc; }
+.cr-principal:disabled { background: var(--cr-tecla); color: #e6e6e6; }
+.cr-tecla:focus-visible, .cr-mini:focus-visible, .cr-enlace:focus-visible, .cr-min:focus-visible { outline: 1px solid #ffffff; outline-offset: 2px; }
+
+/* ajustes (solo antes de empezar) */
+.cr-config { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 12px; font-size: .78rem; color: var(--cr-tenue); }
+.cr-stepper { display: inline-flex; align-items: stretch; gap: 2px; }
+.cr-mini { appearance: none; border: 0; border-radius: 3px; width: 34px; min-height: 34px; cursor: pointer; font: inherit; font-size: 1.1rem; color: #e6e6e6; background: var(--cr-tecla); touch-action: manipulation; }
+.cr-mini:hover:not(:disabled) { background: var(--cr-tecla-h); }
+.cr-mini:disabled { opacity: .35; cursor: default; }
+.cr-min {
+  width: 54px; min-height: 34px; border: 0; border-radius: 3px; text-align: center; font: inherit; font-size: .95rem;
+  font-variant-numeric: tabular-nums; color: #ffffff; background: var(--cr-tecla); -moz-appearance: textfield;
+}
+.cr-min::-webkit-outer-spin-button, .cr-min::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.cr-min:disabled { opacity: .5; }
+.cr-unidad { margin-left: -6px; }
+.cr-enlace { appearance: none; background: none; border: 0; padding: 6px 0; font: inherit; font-size: .78rem; color: var(--cr-tenue); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; touch-action: manipulation; }
+.cr-enlace:hover:not(:disabled) { color: #ffffff; }
+.cr-enlace:disabled { text-decoration: none; opacity: .5; cursor: default; }
+
+.cr-resultado { margin: 12px 0 0; padding: 0 0 0 10px; font-size: .88rem; line-height: 1.45; color: #e6e6e6; border-left: 2px solid var(--cr-hora); }
+.cr-resultado:empty { display: none; }
+
+/* al terminar solo queda Reiniciar y el veredicto */
+.cr-cuerpo[data-estado="terminado"] .cr-principal,
+.cr-cuerpo[data-estado="terminado"] .cr-terminar,
+.cr-cuerpo[data-estado="terminado"] .cr-config { display: none; }
+.cr-cuerpo[data-estado="terminado"] .cr-reiniciar { flex: 1 1 auto; }
+
+/* en la esquina de la pantalla mientras corre o está en pausa */
+.cronometro.cr-flota-activo::before {
+  content: "El cronómetro está en la esquina de la pantalla."; display: block; padding: 10px 0; font-size: .85rem; color: var(--pst-color-text-muted, #777);
+}
+.cr-cuerpo.cr-flota {
+  position: fixed; z-index: 1000; right: 16px; bottom: 16px; width: 252px; padding: 8px 10px 10px;
+}
+.cr-flota .cr-digitos { font-size: 1.85rem; margin: 4px 0 10px; }
+.cr-flota .cr-config, .cr-flota .cr-resultado { display: none; }
+.cr-flota .cr-tecla { min-height: 34px; padding: 0 10px; font-size: .8rem; }
+
+@media (max-width: 520px) {
+  .cronometro { max-width: none; }
+  .cr-cuerpo.cr-flota { right: 8px; bottom: 8px; width: 190px; }
+  .cr-flota .cr-digitos { font-size: 1.6rem; }
+  .cr-flota .cr-reiniciar { display: none; }
+}
+@media print { .cronometro { display: none; } }

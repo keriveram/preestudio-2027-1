@@ -2,7 +2,7 @@
 
 Simulacro en dos partes, como los parciales del semestre. Hazlo **con reloj, sin calculadora**
 (salvo donde se indica) y sin mirar las soluciones hasta terminar cada parte. Las soluciones
-están plegadas debajo de cada problema.
+están plegadas debajo de cada problema. Cada parte trae un cronómetro opcional; puedes cambiar su duración para saber si vas justo, sobrado o corto.
 
 - **Parte A** (unidades U1-U2, tipo primer parcial): 90 minutos, 50 puntos.
 - **Parte B** (unidades U3-U5, tipo segundo y tercer parcial): 90 minutos, 50 puntos.
@@ -14,6 +14,9 @@ vuelve a las unidades correspondientes y repite sus ejercicios ★★.
 ---
 
 ## Parte A · Integral definida y técnicas (50 puntos)
+
+<div class="cronometro" data-minutos="90" data-titulo="Parte A" data-id="integral-A"></div>
+
 
 **A1 (10 pts).** (a) Calcula $\displaystyle\frac{d}{dx}\int_{x^2}^{\sin x}e^{t^2}\,dt$.
 (b) Escribe $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac1n\sqrt{\frac in}$ como una integral
@@ -113,6 +116,9 @@ $$
 ---
 
 ## Parte B · Aplicaciones, polares, paramétricas y series (50 puntos)
+
+<div class="cronometro" data-minutos="90" data-titulo="Parte B" data-id="integral-B"></div>
+
 
 **B1 (8 pts).** (a) Halla $m>0$ tal que la región $R$ entre $y=x^2$ y $y=mx$ tenga área
 $\frac43$. Con ese $m$: (b) volumen al girar $R$ alrededor del eje $x$; (c) volumen al girar $R$

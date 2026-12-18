@@ -2,7 +2,7 @@
 
 Simulacro en dos partes, como los parciales del curso real: problemas largos de varios pasos, en los que hay que hallar
 parámetros y justificar. Hazlo **con reloj** (calculadora sí), con el [formulario](formulario.md) a la mano y sin mirar las
-soluciones hasta terminar cada parte. Las soluciones están plegadas debajo de cada problema.
+soluciones hasta terminar cada parte. Las soluciones están plegadas debajo de cada problema. Cada parte trae un cronómetro opcional; puedes cambiar su duración para saber si vas justo, sobrado o corto.
 
 - **Parte A** (U01-U05: un oscilador, osciladores acoplados y N osciladores): 100 minutos, 50 puntos. Es el material del
   primer parcial.
@@ -15,6 +15,9 @@ vas corto de tiempo antes del primer parcial, prioriza A2, A4 y A5.
 ---
 
 ## Parte A · Osciladores (50 puntos)
+
+<div class="cronometro" data-minutos="100" data-titulo="Parte A" data-id="oscilaciones-A"></div>
+
 
 **A1 (8 pts).** Una partícula de masa $m=0.05$ kg se mueve en una dimensión con energía potencial
 $U(x)=U_0\left[\left(\frac xa\right)^4-2\left(\frac xa\right)^2\right]$, con $U_0=0.02$ J y $a=0.1$ m. (a) Halla los puntos de equilibrio y di cuáles son estables.
@@ -111,6 +114,9 @@ $x_1=0.5\cdot0.71-0.5\cdot0.71=0$ y $x_2=0.5+0.5=1$ cm ✓.
 ---
 
 ## Parte B · Ondas (50 puntos)
+
+<div class="cronometro" data-minutos="100" data-titulo="Parte B" data-id="oscilaciones-B"></div>
+
 
 **B1 (8 pts).** La cuerda la de una guitarra mide $0.65$ m entre la cejuela y el puente, tiene $\mu=3.4$ g/m y suena a $110$ Hz. (a) ¿Qué tensión tiene? (b) Se pulsa a
 un cuarto de su largo. ¿Qué armónicos faltan? (c) ¿Qué amplitud tiene el segundo armónico comparada con la fundamental?
