@@ -1,0 +1,6 @@
+{
+  "LiteBuildConfig": {
+    "apps": ["notebooks", "lab"],
+    "no_sourcemaps": true
+  }
+}

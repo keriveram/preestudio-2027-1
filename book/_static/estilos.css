@@ -48,3 +48,11 @@
   .formulario table td, .formulario table th { padding: 0.1em 0.4em; }
   a { color: inherit !important; text-decoration: none !important; }
 }
+
+/* Botón "▶ Abrir interactivo aquí" (JupyterLite del propio sitio) */
+a.boton-lite {
+  display: inline-block; vertical-align: middle; margin-right: 0.5em;
+  padding: 0.25em 0.8em; border-radius: 4px; font-weight: 600; font-size: 0.95em;
+  background: #2e7d32; color: #fff !important; text-decoration: none !important;
+}
+a.boton-lite:hover { background: #1b5e20; }

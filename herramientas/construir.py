@@ -8,12 +8,13 @@ Uso:
     python herramientas/construir.py --solo-indice        # solo regenera book/_toc.yml
 
 Cada fuente `fuentes/<ruta>.md` produce `book/<ruta>.ipynb`:
-  * agrega el botón "Abrir en Colab" debajo del título;
+  * agrega los botones "▶ Abrir interactivo aquí" (JupyterLite del sitio, en lite/) y
+    "Abrir en Colab" debajo del título;
   * agrega una celda de configuración oculta (librerías y motor de quices);
   * convierte los bloques {quiz} y {diagnostico} en celdas autocalificadas;
   * ejecuta el cuaderno de principio a fin y guarda las salidas;
   * borra la salida de las celdas con la etiqueta `interactivo` (los deslizadores
-    solo tienen sentido con un kernel vivo: Colab o Jupyter).
+    solo tienen sentido con un kernel vivo: JupyterLite, Colab o Jupyter).
 Al final regenera `book/_toc.yml` con las páginas que existan.
 
 Formato de las fuentes
@@ -461,13 +462,22 @@ def parsear_fuente(texto: str, origen: str) -> list[dict]:
 # ---------------------------------------------------------------------------
 CONFIG = '''#@title ⚙️ Configuración: ejecuta esta celda primero (no necesitas leerla)
 # Carga numpy, matplotlib e ipywidgets y define el motor de los quices.
+# Sirve en el modo interactivo del sitio (JupyterLite/Pyodide), en Colab y en Jupyter.
+import sys
+_EN_NAVEGADOR = "pyodide" in sys.modules or sys.platform == "emscripten"  # JupyterLite (Pyodide)
+if _EN_NAVEGADOR:  # en el navegador no hay pip: piplite/micropip (el await impide la carga automática)
+    try:
+        import piplite as _instalador
+    except ImportError:
+        import micropip as _instalador
+    await _instalador.install(["numpy", "matplotlib", "ipywidgets"])
 import numpy as np
 import matplotlib.pyplot as plt
 from IPython.display import HTML, display
 try:
     import ipywidgets as widgets
 except ImportError:  # entornos sin ipywidgets
-    import subprocess, sys
+    import subprocess
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "ipywidgets"])
     import ipywidgets as widgets
 from ipywidgets import interact, FloatSlider, IntSlider, Dropdown, Checkbox, fixed
@@ -490,6 +500,10 @@ def mostrar_quiz(datos):
 '''
 
 
+AVISO_INTERACTIVO = ("# ▶ Deslizadores: pulsa «▶ Abrir interactivo aquí» (arriba de la página) y ejecuta "
+                     "las celdas en orden.\n# Alternativa: Colab o Jupyter. En la página estática no aparecen.\n")
+
+
 def celda_config(pagina: str) -> nbformat.NotebookNode:
     profundidad = pagina.count("/")
     raiz = "../" * profundidad
@@ -510,9 +524,20 @@ def celda_quiz(datos: dict) -> nbformat.NotebookNode:
     return c
 
 
+def url_lite(pagina: str) -> str:
+    """Ruta relativa (desde la página HTML del libro) al cuaderno en el JupyterLite del sitio."""
+    return "../" * pagina.count("/") + f"lite/notebooks/index.html?path={pagina}.ipynb"
+
+
 def boton_colab(pagina: str) -> str:
     url = f"https://colab.research.google.com/github/{REPO}/blob/{RAMA}/book/{pagina}.ipynb"
     return f"[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)]({url})"
+
+
+def botones(pagina: str) -> str:
+    """Botón principal (JupyterLite en el propio sitio) y Colab como alternativa."""
+    return (f'<a class="boton-lite" href="{url_lite(pagina)}" target="_blank" rel="noopener">'
+            f"▶ Abrir interactivo aquí</a> {boton_colab(pagina)}")
 
 
 def construir_cuaderno(fuente: Path) -> tuple[nbformat.NotebookNode, str]:
@@ -531,7 +556,7 @@ def construir_cuaderno(fuente: Path) -> tuple[nbformat.NotebookNode, str]:
             texto = c["texto"]
             if k == 0:
                 titulo, _, resto = texto.lstrip().partition("\n")
-                texto = f"{titulo}\n\n{boton_colab(pagina)}\n{resto}"
+                texto = f"{titulo}\n\n{botones(pagina)}\n{resto}"
             nb.cells.append(new_markdown_cell(texto))
             if k == 0:
                 nb.cells.append(celda_config(pagina))
@@ -539,7 +564,7 @@ def construir_cuaderno(fuente: Path) -> tuple[nbformat.NotebookNode, str]:
             tags = list(c["tags"])
             texto = c["texto"]
             if "interactivo" in tags:
-                texto = "# ▶ Deslizadores: ejecuta esta celda en Colab o Jupyter (en el sitio web no aparecen).\n" + texto
+                texto = AVISO_INTERACTIVO + texto
             cc = new_code_cell(texto)
             if "interactivo" in tags and "remove-output" not in tags:
                 tags.append("remove-output")
