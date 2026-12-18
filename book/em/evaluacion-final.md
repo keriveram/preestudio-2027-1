@@ -2,7 +2,7 @@
 
 Simulacro en tres partes. Las dos primeras son como los parciales del semestre: hazlas **con reloj** (calculadora sí, para los números), con el
 [formulario](formulario.md) a la mano y sin mirar las soluciones hasta terminar cada parte. Las soluciones están plegadas
-debajo de cada problema.
+debajo de cada problema. Cada parte trae un cronómetro opcional; puedes cambiar su duración para saber si vas justo, sobrado o corto.
 
 - **Parte A** (U01-U06: electrostática, dieléctricos y circuitos DC): 110 minutos, 50 puntos.
 - **Parte B** (U07-U12: magnetismo, inducción, circuitos RLC y Maxwell): 110 minutos, 50 puntos.
@@ -16,6 +16,9 @@ Parte C se califica igual, pero importa más entender cada inciso que la nota. L
 ---
 
 ## Parte A · Electrostática y circuitos (50 puntos)
+
+<div class="cronometro" data-minutos="110" data-titulo="Parte A" data-id="em-A"></div>
+
 
 **A1 (8 pts).** Una carga $q_1=+2\ \mu$C está en el origen y otra $q_2=-3\ \mu$C en $(0.3\ \mathrm m,\ 0)$. (a) Halla el campo eléctrico
 (componentes, magnitud y dirección) en $P=(0,\ 0.4\ \mathrm m)$. (b) ¿Qué fuerza siente una carga de $+1\ \mu$C puesta en $P$?
@@ -111,6 +114,9 @@ se disipa $U_0(1-e^{-2})=0.216$ J. (Ojo: la energía decae con $2t/\tau$, el dob
 ---
 
 ## Parte B · Magnetismo, inducción y Maxwell (50 puntos)
+
+<div class="cronometro" data-minutos="110" data-titulo="Parte B" data-id="em-B"></div>
+
 
 **B1 (7 pts).** En un espectrómetro de masas, iones de carbono-12 y carbono-14 con carga $+e$ se aceleran desde el reposo con $1000$ V y
 entran perpendicularmente en un campo de $0.1$ T. Describen media circunferencia y chocan contra una placa. ¿A qué distancia

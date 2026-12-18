@@ -2,7 +2,9 @@
 
 Simulacro de parcial de la UNAL. Hazlo **con reloj** (110 minutos, calculadora sí, Python no), con el [formulario](formulario.md) a la mano y sin mirar las
 soluciones hasta terminar. Cada problema mezcla **planteamiento** (escoger coordenadas, ligaduras y lagrangiano) y **resolución** (ecuaciones, números y revisión).
-Las soluciones están plegadas debajo de cada problema. Todos los datos son inventados para el ejercicio.
+Las soluciones están plegadas debajo de cada problema. Todos los datos son inventados para el ejercicio. Hay un cronómetro opcional (puedes cambiar su duración) para saber si vas justo, sobrado o corto.
+
+<div class="cronometro" data-minutos="110" data-titulo="Parcial 1" data-id="analitica-p1"></div>
 
 | Problema | Tema | Unidades | Puntos |
 |---|---|---|---|
