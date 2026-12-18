@@ -417,3 +417,9 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     Formularios: un celular en «vista de escritorio» dice tener ~980 px, así que la regla `max-width: 800px` no entraba y quedaban dos
     columnas apretadas con fórmulas cortadas. Ahora las columnas dependen del ancho real del contenido (`columns: 22rem 2`) y párrafos y
     fórmulas largas hacen scroll horizontal en vez de cortarse; al imprimir siguen las dos columnas y sin scroll.
+72. **Botón del menú lateral (18 dic 2026).** El botón ☰ («Toggle primary sidebar») de la cabecera del artículo no hacía nada, ni en
+    computador ni en el celular. Con sphinx-book-theme 1.3 y pydata-sphinx-theme 0.17 los dos temas conectan su manejador solo al primer
+    `.primary-toggle` de la página, que es el de la barra superior de pydata (oculta aquí); el visible quedaba sin manejador. Lo mismo pasaba
+    con el botón del índice de la página (`.secondary-toggle`). `_static/barra-lateral.js` reenvía el clic de los botones visibles al primero,
+    así se usa la lógica de los temas sin copiarla: en pantallas de 992 px o más oculta o muestra el menú; en las angostas lo abre como panel.
+    Si se actualizan los temas, revisar si ya no hace falta.

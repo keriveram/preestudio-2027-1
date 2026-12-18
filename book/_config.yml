@@ -42,7 +42,7 @@ sphinx:
   config:
     language: es
     html_css_files: ["estilos.css", "cronometro.css"]
-    html_js_files: ["cronometro.js"]
+    html_js_files: ["cronometro.js", "barra-lateral.js"]
     myst_heading_anchors: 3
     mermaid_version: "10.9.1"
     mermaid_height: "560px"
