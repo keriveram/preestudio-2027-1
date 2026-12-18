@@ -35,6 +35,11 @@ jobs:
       - name: Compilar el libro
         run: jupyter-book build book
 
+      # Sitio JupyterLite (Pyodide) con todos los cuadernos en book/_build/html/lite/:
+      # el botón «▶ Abrir interactivo aquí» de cada página abre ahí su cuaderno.
+      - name: Construir el sitio interactivo (JupyterLite)
+        run: python herramientas/construir_lite.py
+
       - name: Subir el sitio como artefacto de Pages
         if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
