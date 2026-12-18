@@ -423,7 +423,8 @@ cada sección. Si algo no te convence, cámbialo y anota aquí la nueva decisió
     con el botón del índice de la página (`.secondary-toggle`). `_static/barra-lateral.js` reenvía el clic de los botones visibles al primero,
     así se usa la lógica de los temas sin copiarla: en pantallas de 992 px o más oculta o muestra el menú; en las angostas lo abre como panel.
     Si se actualizan los temas, revisar si ya no hace falta.
-
-## 73. Mapa de materias de la portada hecho a mano (18 dic 2026)
-
-El mapa de la portada estaba en Mermaid: el acomodo automático cruzaba líneas, encimaba las etiquetas y en el celular salía diminuto dentro de un recuadro de 560 px. Ahora es un SVG escrito a mano en `book/intro.md`, por niveles de arriba abajo, con líneas en ángulo recto que no se cruzan y texto legible en celular y computador. Los colores salen de las variables del tema (sirve en modo claro y oscuro) y los estilos están en `estilos.css`. Las coordenadas se generan con `herramientas/mapa_portada.py`; para cambiar el mapa, editar ese script y pegar su salida en la portada.
+73. **Mapa de materias de la portada hecho a mano (18 dic 2026).** El mapa estaba en Mermaid: el acomodo automático cruzaba líneas,
+    encimaba las etiquetas y en el celular salía diminuto dentro de un recuadro de 560 px. Ahora es un SVG escrito a mano en `intro.md`,
+    por niveles de arriba abajo, con líneas en ángulo recto que no se cruzan y texto legible en celular y computador. Los colores salen de
+    las variables del tema (sirve en modo claro y oscuro) y los estilos están en `estilos.css`. Las coordenadas salen de
+    `herramientas/mapa_portada.py`; para cambiar el mapa, editar ese script y pegar su salida en la portada.
